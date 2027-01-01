@@ -1,7 +1,7 @@
 /**
  * 济南本地题库 · 首页与各栏目
  * 试卷（筛选、搜索）、专项练习、错题本、单词本、我的（收藏、记录、设置、备份）。
- * 每个页面都有自己的网址（#/、#/practice、#/wrong、#/vocab、#/me、#/p/<试卷>/<大题>/<题号>），返回键和收藏网址都有效。
+ * 每个页面都有自己的网址（#/、#/knowledge、#/wrong、#/vocab、#/me、#/p/<试卷>/<大题>/<题号>），返回键和收藏网址都有效。
  */
 (function () {
   const E = window.QuanchengExamEngine, D = window.QCData, UI = window.QCUI, T = window.QCTopics, C = window.QCCore;
@@ -420,29 +420,6 @@
 
   // ==================== 专项练习 ====================
   let bank = null;
-  async function drawPractice() {
-    view.innerHTML = `<div class="page-t"><div><h1>专项练习</h1><p>题目都来自本站真题，随机抽取，优先出你没做过的。遇到错题点每题下方的红圈 ✕ 手动收入错题本，好题可点小星星收藏。</p></div></div><div id="pr"><div class="x-load"><i></i></div></div>`;
-    if (!bank) { try { bank = await D.bank(); } catch { $("#pr").innerHTML = '<div class="empty"><h3>练习目录没有加载出来</h3><button type="button" class="btn btn-primary" data-retry-pr>重新加载</button></div>'; return; } }
-    if (!$("#pr")) return;
-    const units = {};
-    const en = (s) => s === "英语";
-    bank.r.forEach((r) => { const p = D.get(bank.p[r[0]]); if (p && p.subject === R.subject && p.grade === R.grade) units[bank.t[r[3]]] = (units[bank.t[r[3]]] || 0) + 1; });
-    const subs = SUBJECTS.filter((s) => ["数学", "物理", "英语", "语文", "化学", "历史", "道法", "地理", "生物"].includes(s));
-    const G = R.subject === "数学" ? T.MATH : R.subject === "物理" ? T.PHYS : R.subject === "化学" ? T.CHEM : R.subject === "语文" ? T.CN : R.subject === "历史" ? T.HIS : R.subject === "道法" ? T.DF : R.subject === "地理" ? T.GEO : R.subject === "生物" ? T.BIO : null;
-    const groups = [];
-    if (G) G.forEach(([t, g]) => { if (!units[t]) return; let x = groups.find((y) => y.g === g); if (!x) groups.push((x = { g, l: [] })); x.l.push(t); });
-    else groups.push({ g: "", l: Object.keys(units).sort((a, b) => units[b] - units[a]) });
-    const seg = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${String(R[k]) === String(v) ? "on" : ""}" data-r="${k}" data-v="${v}">${t}</button>`).join("")}</div>`;
-    const prJr = JR_GRADES.filter((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject));
-    const prHs = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject));
-    const prGradeHTML = `<div class="fopts">${prJr.map((g) => `<button type="button" class="${R.grade === g ? "on" : ""}" data-r="grade" data-v="${g}">${g}</button>`).join("")}${prHs.length ? `<span class="f-sep" aria-hidden="true"></span><span class="f-grp-tag is-hs">高中</span>${prHs.map((g) => `<button type="button" class="${R.grade === g ? "on" : ""}" data-r="grade" data-v="${g}">${g}</button>`).join("")}` : ""}</div>`;
-    $("#pr").innerHTML = `<div class="filters">
-        <div class="frow"><span>学科</span>${seg("subject", subs.map((s) => [s, s]))}</div>
-        <div class="frow"><span>年级</span>${prGradeHTML}</div>
-        ${en(R.subject) ? "" : `<div class="frow"><span>题数</span>${seg("size", [[5, "5 题"], [10, "10 题"], [20, "20 题"]])}</div>`}</div>
-      ${groups.some((g) => g.l.length) ? `<div class="panel">${groups.map((g) => `<div class="tg">${g.g ? `<h3>${esc(g.g)}</h3>` : ""}<div class="topics">${g.l.map((t) => `<button type="button" data-topic="${esc(t)}">${esc(t)}<i>${units[t]} ${en(R.subject) ? "篇" : "题"}</i></button>`).join("")}</div></div>`).join("")}</div>` : '<div class="empty"><h3>这个年级暂时没有这一科的题</h3><p>换个年级看看。</p></div>'}`;
-  }
-
   const baseNum = (n) => String(n).match(/^\d+/)?.[0] || String(n);
   // 把若干道题组成一份临时练习卷。want：[{ paperId, secId, num }]；num 为空表示整篇（英语阅读、完形等）
   async function buildVirtual(title, want, opt) {
@@ -526,7 +503,10 @@
     if (!virtual) { UI.toast("题目没有加载出来，请检查网络后再试"); return; }
     if (location.hash === "#/do") E.openVirtual(virtual); else go("#/do");
   }
-  window.QCPractice = { start: startPractice, startCustom: startCustomPractice };
+  let freshAt = null;
+  // 这道题没做过：没抽到过，所在的试卷也没交过
+  const fresh = (r) => { if (!freshAt || freshAt.h !== location.hash || Date.now() - freshAt.t > 2000) freshAt = { h: location.hash, t: Date.now(), seen: new Set(load("quancheng_practice_seen_v1", [])), p: {} }; const f = freshAt; if (!(r.paperId in f.p)) { const g = progOf(r.paperId); f.p[r.paperId] = Boolean(g && g.submitted); } return !f.p[r.paperId] && !f.seen.has(`${r.paperId}|${r.secId}|${r.num}`); };
+  window.QCPractice = { start: startPractice, startCustom: startCustomPractice, fresh };
 
   // ==================== 错题本（含艾宾浩斯遗忘曲线周期复习） ====================
   const SRS_DAYS = [1, 3, 7, 15];
@@ -750,8 +730,7 @@
   // ==================== 导航与网址 ====================
   const NAV = [
     ["#/", "试卷", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'],
-    ["#/knowledge", "所有知识点", "知识点", '<path d="M4 19h4v-4h4v-4h4V7h4M4 19V5"/>'],
-    ["#/practice", "专项练习", "专项", '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/>'],
+    ["#/knowledge", "知识点", "知识", '<path d="M4 19h4v-4h4v-4h4V7h4M4 19V5"/>'],
     ["#/zujuan", "智能组卷", "组卷", '<path d="M9 5h10M9 10h10M9 15h6M5 5h.01M5 10h.01M5 15h.01M17 16v6M14 19h6"/>'],
     ["#/study", "飞速进步", "进步", '<path d="M4 17l5.5-5.5 3.5 3.5L20 7.5M14.5 7.5H20V13"/>'],
     ["#/schools", "济南学府", "学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
@@ -759,13 +738,14 @@
     ["#/wrong", "错题本", "错题", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],
     ["#/fav", "收藏", "收藏", '<path d="M12 3.8l2.5 5.1 5.6.8-4.1 4 .96 5.6L12 16.6l-4.96 2.7.96-5.6-4.1-4 5.6-.8z"/>'],
     ["#/vocab", "单词本", "单词", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'],
+    ["#/countdown", "考试倒计时", "考试", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.6 1.6M9.5 2.8h5"/>'],
     ["#/me", "我的", "我的", '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.700-5.700 7.5-5.700s6.700 1.900 7.5 5.700"/>']
   ];
   let base = "#/";
   function drawNav() {
     const w = E.getWrongBook().filter((x) => !x.ok).length, fq = E.getFavQuestions().length + favs.size, v = window.QuanchengVocab ? window.QuanchengVocab.count() : 0, z = window.QCZujuan ? window.QCZujuan.count() : 0;
     const activeBase = base === "#/history" ? "#/" : base;
-    $("#nav").innerHTML = NAV.map(([h, t, mt, d]) => { const n = h === "#/wrong" ? w : h === "#/fav" ? fq : h === "#/vocab" ? v : h === "#/zujuan" ? z : 0; return `<a href="${h}" class="${activeBase === h ? "on" : ""}"${activeBase === h ? ' aria-current="page"' : ""}>${svg(d, 23)}<span class="nav-d">${t}</span><span class="nav-m">${mt}</span>${n ? `<i>${n > 999 ? "999+" : n}</i>` : ""}</a>`; }).join("");
+    $("#nav").innerHTML = NAV.map(([h, t, mt, d]) => { const n = h === "#/wrong" ? w : h === "#/fav" ? fq : h === "#/vocab" ? v : h === "#/zujuan" ? z : 0, cd = h === "#/countdown" && window.QCCountdown ? window.QCCountdown.days() : -1; return `<a href="${h}" class="${activeBase === h ? "on" : ""}"${activeBase === h ? ' aria-current="page"' : ""}>${svg(d, 23)}<span class="nav-d">${t}</span><span class="nav-m">${mt}</span>${n ? `<i>${n > 999 ? "999+" : n}</i>` : cd >= 0 ? `<i class="is-d">${cd ? `${cd}<span class="nav-d"> 天</span>` : "今"}</i>` : ""}</a>`; }).join("");
     $("#prefChip").innerHTML = `${[me.grade, me.district].filter(Boolean).join(" · ") || "选年级和地区"}${E.ICO.chev}`;
   }
   const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
@@ -783,15 +763,16 @@
       if (window.QCZujuan && window.QCZujuan.openSharedCode) window.QCZujuan.openSharedCode(parts.slice(1).join("/"));
       return;
     }
-    if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/practice"); cur = "#/practice"; parts[0] = "practice"; }
+    if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/knowledge"); cur = "#/knowledge"; parts[0] = "knowledge"; }
+    if (parts[0] === "practice") { const q = new URLSearchParams(h.split("?")[1] || ""); const to = `#/knowledge${q.get("s") ? "/" + encodeURIComponent(q.get("s")) : ""}`; history.replaceState(null, "", to); route(); return; }
+    if (parts[0] === "study" && parts[1] === "countdown") { history.replaceState(null, "", "#/countdown"); route(); return; }
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
-    base = { history: "#/history", knowledge: "#/knowledge", practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
+    base = { history: "#/history", knowledge: "#/knowledge", countdown: "#/countdown", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
     if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
-    if (base === "#/practice" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); const qs = q.get("s"), qg = q.get("g"); if (qs && SUBJECTS.includes(qs)) R.subject = qs; if (qg && GRADES.includes(qg)) R.grade = qg; }
     const voc = base === "#/vocab"; if (voc) vocabAt = h;
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 济南本地题库" : navHit ? `${navHit[1]} - 济南本地题库` : "备考冲刺与诊断 - 济南本地题库";
     if (base === "#/vocab" && pendingVocabReturn) {
@@ -915,7 +896,6 @@
     }
     if ("more" in d) { const y = window.scrollY; F.n += PAGE; refreshList(false); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("r" in d) { R[d.r] = d.r === "size" ? +d.v : d.v; if (d.r === "subject" && !PAPERS.some((p) => p.grade === R.grade && p.subject === R.subject)) R.grade = GRADES.find((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject)); return drawPractice(); }
-    if ("retryPr" in d) return drawPractice();
     if ("topic" in d) return startPractice({ subject: R.subject, grade: R.grade, topic: d.topic, size: R.size });
     if ("w" in d) { W[d.w] = d.v; W.n = 30; return drawWrong(); }
     if ("wMore" in d) { W.n += 30; const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
