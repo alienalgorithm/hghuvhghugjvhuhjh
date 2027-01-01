@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-7-eng-b-tianqiao-fin-2026",
-  "title": "2026.06 济南市天桥区七年级下册期末英语真题",
-  "shortTitle": "2026天桥区七年级英语",
+  "title": "2026年6月济南市天桥区七年级下册期末英语真题",
+  "shortTitle": "26.6天桥七下期末英语",
   "stage": "zhongkao",
   "grade": "七年级",
   "term": "下册期末",

@@ -2,7 +2,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-chi-b-huaiyin-mock1-2025",
-  "title": "2025年济南市槐荫区九年级中考一模语文真题卷（2024-2025学年）",
+  "title": "2025年4月济南市槐荫区九年级中考一模语文真题卷（2024-2025学年）",
   "shortTitle": "2025槐荫九下语文一模",
   "stage": "zhongkao",
   "stageLabel": "济南中考 · 初中",
@@ -12,6 +12,7 @@ window.JINAN_PAPERS.push({
   "year": "2025",
   "schoolYear": "2024-2025学年第二学期",
   "district": "槐荫区",
+  "examDate": "2025年4月",
   "examType": "一模",
   "totalScore": 150,
   "duration": 120,

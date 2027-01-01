@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-shanghe-mock2-2026",
-  "title": "2026.05 济南市商河县九年级英语二模真题",
-  "shortTitle": "2026商河县九年级英语",
+  "title": "2026年5月济南市商河县九年级英语二模真题",
+  "shortTitle": "26.5商河九下二模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "二模",

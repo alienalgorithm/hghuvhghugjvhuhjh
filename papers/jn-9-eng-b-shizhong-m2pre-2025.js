@@ -10,7 +10,7 @@ window.JINAN_PAPERS.push({
   "stage": "zhongkao",
   "stageLabel": "济南中考 · 初中",
   "grade": "九年级",
-  "term": "中考二模",
+  "term": "中考二模前测",
   "subject": "英语",
   "year": "2025",
   "schoolYear": "2024-2025学年（2025.4）",

@@ -2828,6 +2828,7 @@
         if (nextV === "wrong") addManualWrong(set.paper, hit.sec, hit.q);
         else if (nextV === "right") resolveManualWrong(set.paper, hit.sec, hit.q, "right");
         else resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
+        if (nextV === "half") { const x = questionIdentity(set.paper, hit.sec, hit.q); window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper: set.paper, records: [{ id: x.id, paperId: x.f.paperId, secId: x.f.secId, qNum: String(x.f.num), subject: x.src.subject || set.paper.subject || "", grade: x.src.grade || "", topic: x.topic, correct: false, partial: true }], isFullSubmit: false, onlySecId: hit.sec.id, selfPaperStats: null } })); }
         afterAnswer(v);
         const rep = root.querySelector(".x-report"); if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
       },
@@ -3497,8 +3498,18 @@
     try { return renderAnswerPanel(sec, q, `__view_${secId}_${num}`, { self: false, pending: true }); } finally { engineState.paper = keep; }
   }
 
+  // 以前做过的卷子，算出每道题对了百分之几：[[大题, 题号, 百分比]]。没作答、还没自己判分的不算
+  function gradeSaved(paper, g) {
+    const out = [], keep = engineState.paper, all = g.submitted, ck = new Set(g.checkedSections || []);
+    engineState.paper = paper;
+    try {
+      (paper.sections || []).forEach((sec) => { if (sec.type === "writing") return; (sec.questions || []).forEach((q) => { const k = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, (g.answers || {})[k], { paper, marks: g.selfMarks || {} }); if (r.answered && !r.pending && (r.manual || all || ck.has(sec.id))) out.push([sec.id, String(q.num), r.correct ? 100 : r.partial ? 50 : 0]); }); });
+    } finally { engineState.paper = keep; }
+    return out;
+  }
+
   window.QuanchengExamEngine = {
-    renderAnswerFor, typesetMath,
+    renderAnswerFor, typesetMath, gradeSaved, evaluateQuestion,
     getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
     downloadPaperWord, downloadWrongBookWord, downloadFavQuestionsWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
     getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, isIdInWrongBook, addWrongFromSnapshot,

@@ -14,7 +14,7 @@ window.JINAN_PAPERS.push({
   "district": "市中区",
   "sourceOrg": "济南育英中学",
   "examDate": "2026年10月",
-  "examType": "九年级上册期中综合模拟（一）",
+  "examType": "名校期中模拟",
   "totalScore": 120,
   "examTime": "笔试 90 分钟（含听力全卷150分）",
   "tags": [

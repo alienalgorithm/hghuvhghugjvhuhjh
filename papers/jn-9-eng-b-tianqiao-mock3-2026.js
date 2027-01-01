@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-tianqiao-mock3-2026",
-  "title": "2026.06 济南市天桥区九年级英语三模（考前适应性模拟）真题",
-  "shortTitle": "2026天桥区九年级英语",
+  "title": "2026年6月济南市天桥区九年级英语三模（考前适应性模拟）真题",
+  "shortTitle": "26.6天桥九下三模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "三模",

@@ -5,7 +5,7 @@
  */
 (function () {
   const E = window.QuanchengExamEngine, D = window.QCData, UI = window.QCUI, T = window.QCTopics, C = window.QCCore;
-  const PAPERS = window.JINAN_PAPERS;
+  const PAPERS = window.JINAN_PAPERS.filter((p) => !p.same);            // 同一份卷子录了两次的只列一次
   const KEY = { fav: "quancheng_fav_p_v2", user: "quancheng_user_pref_v1", old: "quancheng_user_v2", prog: "quancheng_paper_prog_v1_", wrong: "quancheng_wrong_book_v1", prefs: "quancheng_exam_prefs_v1", vocab: "quancheng_vocab_v1" };
   const PAGE = 40;
   const view = document.getElementById("view"), vocabView = document.getElementById("vocabView");
@@ -17,61 +17,16 @@
   const SEARCH = svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>', 20);
 
   // ==================== 试卷信息 ====================
-  const JR_GRADES = ["七年级", "八年级", "九年级"];
-  const HS_GRADES = ["高一", "高二", "高三"];
-  const GRADES = [...JR_GRADES, ...HS_GRADES];
-  const matchGrade = (g, f) => !f || (f === "初中" ? JR_GRADES.includes(g) : f === "高中" ? HS_GRADES.includes(g) : g === f);
-  const SUBJECTS = ["数学", "英语", "语文", "物理", "化学", "历史", "道法", "地理", "生物"];
-  const TYPES = [["mid", "期中"], ["final", "期末"], ["mock", "一模二模"], ["zk", "中考真题"], ["other", "月考和单元"]];
-  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "莱芜区", "济阳区", "钢城区", "商河县", "平阴县", "济南市统考", "山东省实验中学"];
-  const districtsOf = (p) => (Array.isArray(p.districts) && p.districts.length ? p.districts : String(p.district || "").split(/[\/、&·，,]+/)).map((d) => { const v = String(d).trim(); return v === "济南市" || v === "济南统考" ? "济南市统考" : v; }).filter(Boolean);
-  function typeOf(p) {
-    const s = `${p.title} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
-    if (/中考真题|中考.{0,6}官方真题|年济南(?:市)?中考|年济南市.{0,8}中考(?:真题|试)/.test(s) && !/[一二三]模|模拟|适应/.test(s)) return "zk";
-    if (/[一二三]模|[一二三]诊|模拟|学业水平|适应性|中考|诊断/.test(s)) return "mock";
-    if (/期末/.test(s)) return "final";
-    if (/期中/.test(s)) return "mid";
-    return "other";
-  }
-  // 考试时间：examDate / 标题里的年月
-  function monthOf(p) {
-    const m = `${p.examDate || ""} ${p.title}`.match(/(20\d\d)\s*[年.\-/]\s*(\d{1,2})(?!\d)/);
-    if (m && +m[2] >= 1 && +m[2] <= 12) return +m[1] * 100 + +m[2];
-    const y = +p.year || 2000, s = `${p.examDate || ""} ${p.term || ""} ${p.title}`;
-    return y * 100 + (/中考真题/.test(s) ? 6 : /二模/.test(s) ? 5 : /一模/.test(s) ? 4 : /下.*期末|期末.*下/.test(s) ? 7 : /下.*期中|期中.*下/.test(s) ? 4 : /期末/.test(s) ? 1 : /期中/.test(s) ? 11 : 6);
-  }
-  // 列表标题：去掉年月（已按月份分组）和“真题卷”之类的尾巴，学期写全
-  function rowTitle(p) {
-    let t = E.cleanPaperTitle(p.title).replace(/^(?:20\d\d)\s*(?:年\s*\d{1,2}\s*月|[.]\d{1,2})\s*/, "").replace(/（上）|\(上\)/g, "上学期").replace(/（下）|\(下\)/g, "下学期").replace(/学期上册|上册学期/g, "上学期");
-    t = t.replace(/^20\d\d\s*年?\s*(?=济南|.{2}[区县])/, "").replace(/[（(](?:20\d\d[-—]20\d\d\s*学年|20\d\d[.年]\d{1,2}(?:[.月]\d{0,2}日?)?|20\d\d)[）)]/g, "");
-    t = t.replace(/(?:真题卷|试题卷|真题|试题|试卷)(?=（|$)/, "").replace(/^济南市(?=.{2,3}[区县])/, "").trim();
-    return C.typo(t.length < 5 ? E.cleanPaperTitle(p.title) : t);
-  }
+  const Q = window.QCFind, GRADES = Q.GRADES, JR_GRADES = GRADES.slice(0, 3), HS_GRADES = GRADES.slice(3), SUBJECTS = Q.SUBJECTS, DISTRICTS = Q.DISTRICTS, matchGrade = Q.grade;
+  const DNAME = { 济南市统考: "全市统考", 山东省实验中学: "省实验" };
   const meta = new Map();
   function info(p) {
     let m = meta.get(p.id);
     if (m) return m;
-    const dm = monthOf(p), y = Math.floor(dm / 100), mo = dm % 100;
-    m = { month: dm, type: typeOf(p), ds: districtsOf(p), title: rowTitle(p) };
-    const g = p.grade, gi = GRADES.indexOf(g), num = ["7", "8", "9"][gi] || "", cn = ["七", "八", "九"][gi] || g, cz = ["初一", "初二", "初三"][gi] || g;
-    const down = mo >= 2 && mo <= 7, term = down ? "下" : "上", yy = String(y).slice(2);
-    const base = [p.title, p.shortTitle, p.schoolYear, p.examDate, p.examType, p.term, p.subject, p.subject === "道法" ? "道德与法治 政治" : "", (p.f || "").includes("l") ? "含听力 听力录音" : "", g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
-    m.hay = base + " " + base.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
+    const q = Q.info(p); m = { month: q.month, type: q.kind, ds: q.ds, title: C.typo(Q.name(p)) };
     meta.set(p.id, m);
     return m;
   }
-  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|省实验|山师附|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三][上下]?|初中|高中|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|道德与法治|道法|政治|含?听力(?:录音)?|期中|期末|[一二三]模|[一二三]诊|诊断|模拟|适应性|中考|高考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
-  function matches(hay, kw) {
-    const norm = kw.toLowerCase().replace(/([789])(?=年级|上|下)/g, (m) => ({ 7: "七", 8: "八", 9: "九" }[m])).replace(/初中|真题|试题|试卷|卷子/g, " ");
-    return norm.split(/[\s,，、+/]+/).filter(Boolean).every((tk) => {
-      if (hay.includes(tk)) return true;
-      const c = tk.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
-      if (c && hay.includes(c)) return true;
-      const parts = c.match(WORDS);
-      return Boolean(parts && parts.length && parts.join("").length >= c.replace(/[区县市的]/g, "").length - 1 && parts.every((x) => hay.includes(x)));
-    });
-  }
-
   // ==================== 状态 ====================
   const old = load(KEY.old, null);
   const me = Object.assign({ grade: (old && GRADES.includes(old.grade) && old.grade) || "", district: "" }, load(KEY.user, {}));
@@ -103,7 +58,7 @@
   const pass = (p, skip) => {
     const m = info(p);
     return (skip === "grade" || matchGrade(p.grade, F.grade)) && (skip === "subject" || !F.subject || p.subject === F.subject) && (skip === "type" || !F.type || m.type === F.type)
-      && (skip === "district" || !F.district || m.ds.includes(F.district)) && (skip === "year" || !F.year || Math.floor(m.month / 100) === +F.year) && (!F.q.trim() || matches(m.hay, F.q.trim()));
+      && (skip === "district" || !F.district || m.ds.includes(F.district)) && (skip === "year" || !F.year || Math.floor(m.month / 100) === +F.year) && (skip === "q" || Q.test(p, F.q));
   };
   function filtered() {
     const l = PAPERS.filter((p) => pass(p));
@@ -112,11 +67,16 @@
   }
   function listHTML() {
     const list = filtered();
-    if (!list.length) return `<div class="lhead"><span>没有符合条件的试卷</span></div><div class="empty"><h3>换个条件试试</h3><p>可以只留一两个条件，或者换个说法搜索，比如“历下 八下 物理”。</p><button type="button" class="btn btn-primary" data-reset>清空条件</button></div>`;
+    // 现在用着哪几个条件：都列出来，点一下就去掉（年级和地区会按“我的档案”先选好，不列出来容易以为卷子少了）
+    const on = [["q", F.q.trim() && `“${F.q.trim()}”`], ["grade", F.grade], ["subject", F.subject], ["type", Q.KIND_NAME[F.type]], ["district", DNAME[F.district] || F.district], ["year", F.year && `${F.year} 年`]].filter((x) => x[1]);
+    const chips = on.length ? `<span class="fch">${on.map(([k, t]) => `<button type="button" data-drop="${k}" aria-label="去掉${esc(t)}这个条件">${esc(t)}<i aria-hidden="true">×</i></button>`).join("")}${on.length > 1 ? '<button type="button" class="btn-link" data-reset>全部清空</button>' : ""}</span>` : "";
+    if (!list.length) {
+      const less = on.map(([k, t]) => [k, t, PAPERS.filter((p) => pass(p, k)).length]).filter((x) => x[2]).sort((a, b) => a[2] - b[2]);
+      return `<div class="lhead"><span>${chips}</span></div><div class="empty"><h3>没有同时符合这几个条件的试卷</h3><p>${less.length ? "去掉一个条件就有：" : "换个说法搜一下，比如“历下 八下 物理”。想找某个知识点的题，到“知识点”里搜。"}</p>${less.length ? `<div class="fless">${less.slice(0, 4).map(([k, t, n]) => `<button type="button" class="btn" data-drop="${k}">去掉${esc(t)}，有 ${n} 套</button>`).join("")}</div>` : '<button type="button" class="btn btn-primary" data-reset>看全部试卷</button>'}</div>`;
+    }
     const groups = [];
     list.slice(0, F.n).forEach((p) => { const m = info(p).month; if (!groups.length || groups[groups.length - 1].m !== m) groups.push({ m, l: [] }); groups[groups.length - 1].l.push(p); });
-    const any = F.q.trim() || F.grade || F.subject || F.type || F.district || F.year;
-    return `<div class="lhead"><span><b>${list.length}</b> 套试卷${any ? '<button type="button" class="btn-link" data-reset>清空条件</button>' : ""}</span><select data-sort aria-label="排序"><option value="new"${F.sort === "new" ? " selected" : ""}>最新在前</option><option value="old"${F.sort === "old" ? " selected" : ""}>最早在前</option></select></div>
+    return `<div class="lhead"><span><b>${list.length}</b> 套试卷${chips}</span><select data-sort aria-label="排序"><option value="new"${F.sort === "new" ? " selected" : ""}>最新在前</option><option value="old"${F.sort === "old" ? " selected" : ""}>最早在前</option></select></div>
       ${groups.map((g) => `<h2 class="month">${Math.floor(g.m / 100)} 年 ${g.m % 100} 月</h2><ul class="plist">${g.l.map(row).join("")}</ul>`).join("")}
       ${list.length > F.n ? `<div class="more"><button type="button" class="btn btn-lg" data-more>再看 ${Math.min(PAGE, list.length - F.n)} 套</button></div>` : ""}`;
   }
@@ -130,7 +90,7 @@
     const rowF = (k, name, opts, ext) => `<div class="frow ${ext ? "ext" : ""}"><span>${name}</span><div class="fopts" role="group" aria-label="${name}"><button type="button" class="${F[k] ? "" : "on"}" data-f="${k}" data-v="">全部</button>${opts.map(([v, t]) => { const n = cnt(k, v); return `<button type="button" class="${F[k] === v ? "on" : n ? "" : "none"}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${F[k] === v}" title="${n} 套">${esc(t)}</button>`; }).join("")}</div></div>`;
     const has = (arr, get) => arr.filter((v) => PAPERS.some((p) => get(p) === v || (Array.isArray(get(p)) && get(p).includes(v)))).map((v) => [v, v]);
     const ext = [F.type, F.district, F.year].filter(Boolean).length;
-    return gradeRow + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", TYPES, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, v.replace(/统考$/, "统考")]), 1) + rowF("year", "年份", years, 1)
+    return gradeRow + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", Q.KINDS, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, DNAME[v] || v]), 1) + rowF("year", "年份", years, 1)
       + `<button type="button" class="btn-link f-more only-m" data-fmore>${E.ICO.chev}考试、地区、年份${ext ? `（已选 ${ext}）` : ""}</button>`;
   }
   function going() {
@@ -438,7 +398,7 @@
       const p = D.get(w.paperId), s = p && (p.sections || []).find((x) => x.id === w.secId);
       if (!s) return;
       const whole = s.passage || s.optionBank || C.getSectionVisualId(p, s) || w.num === "" || p.subject === "英语";
-      const qs = (s.questions || []).filter((q) => q.mode !== "draw" && String(q.answer || "").trim());
+      const qs = (s.questions || []).filter((q) => String(q.answer || "").trim());
       if (whole) {
         const k = `${p.id}|${s.id}`;
         if (used.has(k)) return; used.add(k);
@@ -528,7 +488,7 @@
     const subs = [...new Set(all.map((w) => w.subject).filter(Boolean))].sort((a, b) => SUBJECTS.indexOf(a) - SUBJECTS.indexOf(b));
     const shown = all.filter((w) => W.show === "all" || (W.show === "due" ? isSrsDue(w) : (W.show === "ok") === Boolean(w.ok))), part = list.slice(0, W.n);
     const groups = [...subs, ""].map((s) => { const g = part.filter((w) => (w.subject || "") === s); return g.length ? `${W.subject ? "" : `<h2 class="sec-h">${esc(s || "其他")}<small>${list.filter((w) => (w.subject || "") === s).length} 题</small></h2>`}<div class="plist">${g.map(wrongCard).join("")}</div>` : ""; }).join("");
-    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/diagnosis">薄弱知识点诊断 →</a></div></div><div class="empty"><h3>还没有错题</h3><p>做题时点击每道题下方的红圈 ✕，即可将真正需要攻克的错题手动收入错题本，并按艾宾浩斯遗忘曲线（1→3→7→15 天）定时提醒复习。交卷不会自动塞题。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
+    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/weak">看薄弱点</a></div></div><div class="empty"><h3>还没有错题</h3><p>做题时点击每道题下方的红圈 ✕，即可将真正需要攻克的错题手动收入错题本，并按艾宾浩斯遗忘曲线（1→3→7→15 天）定时提醒复习。交卷不会自动塞题。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
     const srsBar = `<section class="panel wb-srs-bar">
       <div class="wb-srs-l">
         <div class="wb-srs-t"><b>艾宾浩斯抗遗忘复习计划</b><span>1 天 → 3 天 → 7 天 → 15 天（跨轮连对 3 次自动毕业）</span></div>
@@ -543,7 +503,7 @@
       </div>
     </section>`;
     view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。按艾宾浩斯周期复习连对 3 轮自动毕业，也可以直接点“标为已掌握”。</p></div>
-        <div class="acts"><a class="btn" href="#/study/diagnosis${W.subject ? `?s=${encodeURIComponent(W.subject)}` : ""}">薄弱知识点诊断 →</a>${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
+        <div class="acts"><a class="btn" href="#/study/weak${W.subject ? `?s=${encodeURIComponent(W.subject)}` : ""}">看薄弱点</a>${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
       ${srsBar}
       <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", `没掌握 ${todo.length}`], ["due", `今日到期 ${dueAll.length}`], ["ok", `已掌握 ${all.length - todo.length}`], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
       ${subs.length ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部 <i>${shown.length}</i></button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)} <i>${shown.filter((w) => w.subject === s).length}</i></button>`).join("")}</div></div>` : ""}</div>
@@ -683,26 +643,6 @@
   }
 
   // ==================== 我的 ====================
-  function drawMe() {
-    const done = [], fv = [...favs].map(D.get).filter(Boolean);
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(KEY.prog)) { const p = D.get(k.slice(KEY.prog.length)), g = load(k, null); if (p && started(g)) done.push([p, g]); } }
-    done.sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
-    const sub = done.filter((x) => x[1].submitted), ans = done.reduce((n, x) => n + (x[1].answeredCount || 0), 0);
-    const cor = sub.reduce((n, x) => n + (x[1].correctCount || 0), 0), tot = sub.reduce((n, x) => n + (x[1].gradableCount === undefined ? x[1].totalCount || 0 : x[1].gradableCount), 0);
-    const min = Math.round(done.reduce((n, x) => n + (x[1].elapsedSec || 0), 0) / 60), pf = E.getPrefs();
-    const opt = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${(me[k] || "") === v ? "on" : ""}" data-me="${k}" data-v="${esc(v)}">${esc(t)}</button>`).join("")}</div>`;
-    view.innerHTML = `<div class="page-t"><h1>我的</h1></div>
-      <div class="stats"><div><b>${sub.length}</b><span>做完的试卷</span></div><div><b>${ans.toLocaleString("en-US")}</b><span>答过的题</span></div><div><b>${tot ? Math.round((cor / tot) * 100) + "%" : "暂无"}</b><span>总正确率</span></div><div><b>${min >= 60 ? `${Math.floor(min / 60)} 小时 ${min % 60} 分` : `${min} 分钟`}</b><span>累计用时</span></div></div>
-      ${window.QCStudy ? window.QCStudy.renderMeSummary() : ""}
-      <h2 class="sec-h">收藏的试卷<small>${fv.length ? `${fv.length} 套` : ""} · <a href="#/fav">打开收藏题库（已藏 ${E.getFavQuestions().length} 道好题）→</a></small></h2>
-      ${fv.length ? `<ul class="plist">${fv.map(row).join("")}</ul>` : '<div class="panel">还没有收藏。在试卷列表里点星星，就会出现在这里。</div>'}
-      ${done.length ? `<h2 class="sec-h">最近做过<small>共 ${collectHistory().length} 条记录 · <a href="#/history">查看完整做题历史时间轴 →</a></small></h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
-      <h2 class="sec-h" id="set">设置</h2><div class="panel">
-        <div class="setr"><span>我的年级</span><div class="fopts"><button type="button" class="${!me.grade ? "on" : ""}" data-me="grade" data-v="">不限</button>${JR_GRADES.map((g) => `<button type="button" class="${me.grade === g ? "on" : ""}" data-me="grade" data-v="${g}">${g}</button>`).join("")}${(() => { const hs = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g)); return hs.length ? `<span class="f-sep" aria-hidden="true"></span><span class="f-grp-tag is-hs">高中</span>${hs.map((g) => `<button type="button" class="${me.grade === g ? "on" : ""}" data-me="grade" data-v="${g}">${g}</button>`).join("")}` : ""; })()}</div></div>
-        <div class="setr"><span>我的地区</span>${opt("district", [["", "不限"], ...DISTRICTS.filter((d) => PAPERS.some((p) => info(p).ds.includes(d))).map((d) => [d, d])])}</div>
-        <div class="setr"><span>背景</span><div class="fopts">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="${(pf.theme || "light") === v ? "on" : ""}" data-theme-set="${v}">${t}</button>`).join("")}</div></div>
-        <div class="setr"><span>备份</span><div><button type="button" class="btn" data-backup>${E.ICO.down}导出备份</button><button type="button" class="btn" data-restore>导入备份</button><p>作答、错题、单词和收藏只存在这台设备的浏览器里，清理浏览器数据会丢失。换设备或清理前，先导出一份。</p></div></div></div>`;
-  }
   const backupKeys = () => { const l = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("quancheng_") && k !== KEY.old) l.push(k); } return l; };
   function backup() {
     const o = {}; backupKeys().forEach((k) => { o[k] = localStorage.getItem(k); });
@@ -772,7 +712,7 @@
     const voc = base === "#/vocab"; if (voc) vocabAt = h;
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": () => window.QCMeView.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 济南本地题库" : navHit ? `${navHit[1]} - 济南本地题库` : "备考冲刺与诊断 - 济南本地题库";
     if (base === "#/vocab" && pendingVocabReturn) {
@@ -840,11 +780,12 @@
     const b = e.target.closest("button, [data-wzoom]");
     if (!b || $("#examWorkspace").contains(b)) return;
     const d = b.dataset;
-    if (b.id === "prefChip") { go("#/me"); requestAnimationFrame(() => requestAnimationFrame(() => $("#set") && $("#set").scrollIntoView({ block: "start" }))); return; }
+    if (b.id === "prefChip") { go("#/me"); return; }
     if ("dl" in d) return E.openExportModal(d.dl);
     if ("fav" in d) { const on = window.QuanchengBridge.toggleFavPaper(d.fav); b.classList.toggle("fav", on); b.setAttribute("aria-pressed", on); if (base === "#/fav" && FV.tab === "p") drawFav(); return; }
     if ("f" in d) { F[d.f] = F[d.f] === d.v ? "" : d.v; F.n = PAGE; return refreshList(); }
     if ("fmore" in d) return b.closest(".filters").classList.toggle("open");
+    if ("drop" in d) { F[d.drop] = ""; F.n = PAGE; if (d.drop === "q") { $("#q").value = ""; $("[data-clearq]").classList.add("hidden"); } return refreshList(); }
     if ("reset" in d) { Object.assign(F, { q: "", grade: "", subject: "", type: "", district: "", year: "", n: PAGE }); $("#q").value = ""; $("[data-clearq]").classList.add("hidden"); return refreshList(); }
     if ("clearq" in d) { F.q = ""; $("#q").value = ""; b.classList.add("hidden"); refreshList(); return $("#q").focus(); }
     if ("h" in d) { H[d.h] = H[d.h] === d.v ? "" : d.v; H.n = 50; return drawHistory(); }
@@ -895,7 +836,6 @@
       return UI.toast("已删除该条历史记录");
     }
     if ("more" in d) { const y = window.scrollY; F.n += PAGE; refreshList(false); return window.scrollTo({ top: y, behavior: "instant" }); }
-    if ("r" in d) { R[d.r] = d.r === "size" ? +d.v : d.v; if (d.r === "subject" && !PAPERS.some((p) => p.grade === R.grade && p.subject === R.subject)) R.grade = GRADES.find((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject)); return drawPractice(); }
     if ("topic" in d) return startPractice({ subject: R.subject, grade: R.grade, topic: d.topic, size: R.size });
     if ("w" in d) { W[d.w] = d.v; W.n = 30; return drawWrong(); }
     if ("wMore" in d) { W.n += 30; const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
@@ -977,11 +917,11 @@
       return go("#/do");
     }
     if ("wzoom" in d) return E.openZoomModal(d.wzoom, "题目配图", b);
-    if ("me" in d) { me[d.me] = d.v; save(KEY.user, me); F[d.me] = d.v; if (d.me === "grade") { if (d.v) R.grade = d.v; try { const sc = JSON.parse(localStorage.getItem("quancheng_study_cfg_v1") || "{}"); if (d.v && GRADES.slice(0, 3).includes(d.v)) { sc.cdGrade = d.v; sc.cdGradeManual = false; sc.pinnedExamKey = ""; sc.dailyGrade = d.v; } localStorage.setItem("quancheng_study_cfg_v1", JSON.stringify(sc)); } catch {} } window.dispatchEvent(new CustomEvent("qc-pref", { detail: { key: d.me, value: d.v } })); const y = window.scrollY; drawMe(); drawNav(); return window.scrollTo({ top: y, behavior: "instant" }); }
-    if ("themeSet" in d) { E.setPref("theme", d.themeSet); const y = window.scrollY; drawMe(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("backup" in d) return backup();
     if ("restore" in d) return restore();
   });
+  // 档案改过以后，这里的年级和地区跟着换
+  window.addEventListener("qc-me", () => { Object.keys(me).forEach((k) => delete me[k]); Object.assign(me, { grade: "", district: "" }, load(KEY.user, {})); F.grade = me.grade; F.district = me.district; if (me.grade) R.grade = me.grade; drawNav(); });
   window.QCApp = {
     openCustomPaper: (paper) => {
       virtual = paper;

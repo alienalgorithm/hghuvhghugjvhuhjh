@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-7-eng-a-jinan-fin-2025",
-  "title": "2025.01 济南市七年级上学期期末统考英语试题",
-  "shortTitle": "2025济南市统考七年级英语",
+  "title": "2025年1月济南市七年级上学期期末统考英语试题",
+  "shortTitle": "25.1济南七上期末英语",
   "stage": "zhongkao",
   "grade": "七年级",
   "term": "上册期末",

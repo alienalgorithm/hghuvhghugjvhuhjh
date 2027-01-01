@@ -7,7 +7,7 @@ window.JINAN_PAPERS.push({
   stageLabel: "初中 · 济南中考",
   grade: "九年级",
   semester: "九年级下册",
-  term: "中考二模",
+  term: "中考二模前测",
   subject: "化学",
   year: "2025",
   schoolYear: "2024-2025学年",

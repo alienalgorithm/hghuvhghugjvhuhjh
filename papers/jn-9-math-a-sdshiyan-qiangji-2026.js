@@ -13,7 +13,7 @@ window.JINAN_PAPERS.push({
   region: "济南市",
   year: "2026",
   schoolYear: "2025-2026学年",
-  district: "济南市",
+  district: "山东省实验中学",
   sourceOrg: "山东省实验中学",
   date: "2026",
   examDate: "2026年",

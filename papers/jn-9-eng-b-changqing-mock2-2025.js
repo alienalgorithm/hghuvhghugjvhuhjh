@@ -4,7 +4,7 @@ window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-changqing-mock2-2025",
   "title": "2025年5月济南市长清区九年级中考二模英语真题卷（2024-2025学年）",
-  "shortTitle": "2025长清区九年级英语",
+  "shortTitle": "25.5长清九下二模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "中考二模",

@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-zhangqiu-mock1-apr2026",
-  "title": "2026.04 济南市章丘区九年级一模英语试题",
-  "shortTitle": "2026章丘区九年级英语",
+  "title": "2026年4月济南市章丘区九年级一模英语试题",
+  "shortTitle": "26.4章丘九下一模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "一模",

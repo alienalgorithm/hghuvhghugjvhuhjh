@@ -7,7 +7,7 @@ window.JINAN_PAPERS.push({
   stage: "zhongkao",
   stageLabel: "初中 · 济南中考",
   grade: "九年级",
-  term: "中考二模",
+  term: "中考二模前测",
   subject: "物理",
   year: "2025",
   schoolYear: "2024-2025学年",

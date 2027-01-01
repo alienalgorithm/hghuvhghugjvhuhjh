@@ -3,11 +3,11 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-b-jiaxuan-fin-mock2-2026",
-  "title": "2026.06 济南稼轩八年级下册期末模拟二英语真题",
-  "shortTitle": "2026历城区八年级英语",
+  "title": "2026年6月济南市历城区稼轩学校八年级下学期期末模拟（二）英语真题",
+  "shortTitle": "26.6稼轩八下期末模拟二英语",
   "stage": "zhongkao",
   "grade": "八年级",
-  "term": "二模",
+  "term": "下册期末",
   "subject": "英语",
   "year": "2026",
   "district": "历城区",

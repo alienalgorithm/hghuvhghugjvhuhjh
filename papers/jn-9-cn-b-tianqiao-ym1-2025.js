@@ -20,6 +20,7 @@ window.JINAN_PAPERS.push({
   "date": "2025-03",
   "schoolYear": "2024-2025学年第二学期（2025.3）",
   "district": "天桥区",
+  "districts": ["天桥区", "莱芜区"],
   "sourceOrg": "济南市天桥区·莱芜区教研室联考",
   "examDate": "2025年3月 · 九年级中考一模",
   "examType": "一模",

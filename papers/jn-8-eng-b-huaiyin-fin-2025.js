@@ -17,7 +17,7 @@ window.JINAN_PAPERS.push({
   "schoolYear": "2024-2025学年第二学期（2025.06）",
   "district": "槐荫区",
   "sourceOrg": "济南市槐荫区教研室",
-  "examDate": "2025年6月 · 八年级下学期期末",
+  "examDate": "2025年7月 · 八年级下学期期末",
   "examType": "八年级下学期期末考试",
   "totalScore": 120,
   "duration": 100,

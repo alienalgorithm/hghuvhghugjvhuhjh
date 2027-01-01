@@ -135,7 +135,7 @@
         return;
       }
       const sc = document.createElement("script");
-      sc.src = "data/dict.js?v=" + ((window.QC_INDEX || {}).built || "1");
+      sc.src = "data/dict.js?v=" + (((window.QC_INDEX || {}).fv || {}).dict || "1");
       sc.onload = () => { buildDictIndex(); ok(); };
       sc.onerror = () => { dictJob = null; ok(); };
       document.head.appendChild(sc);

@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-b-licheng-mid-2026",
-  "title": "2026.05 济南市历城区八年级下册期中英语真题",
-  "shortTitle": "2026历城区八年级英语",
+  "title": "2026年5月济南市历城区八年级下册期中英语真题",
+  "shortTitle": "26.5历城八下期中英语",
   "stage": "zhongkao",
   "grade": "八年级",
   "term": "下册期中",
