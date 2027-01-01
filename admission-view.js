@@ -46,7 +46,7 @@
   function zoneHTML(p) {
     const m = p.m, wide = m && m.w / m.h >= 1.2;
     const txt = `<div class="xf-zt">
-      ${p.l ? `<h4>学区范围</h4>${rowsHTML(p.l)}` : `<p>${esc(p.z || "")}</p>`}
+      ${p.z ? `${p.l ? "<h4>四周到哪里</h4>" : ""}${paras(p.z)}` : ""}${p.l ? `<h4>${p.z ? "里面的小区和街巷" : "学区范围"}</h4>${rowsHTML(p.l)}` : ""}
       ${p.x ? `<h4>图上标出的小区和街巷</h4><p>${esc(p.x)}</p>` : ""}
       ${p.no ? `<p class="xf-zno"><b>不算在内：</b>学区里的${esc(p.no)}，不在招生范围里。</p>` : ""}
       ${p.note ? `<p>${esc(p.note)}</p>` : ""}
@@ -80,7 +80,7 @@
       ${a.tight ? `<p class="xf-warn">${esc(a.tight)}</p>` : ""}
       ${zone.length ? `<h3>初中的招生范围</h3><ul class="xf-prims">${zone.map((w) => `<li class="xf-prim"><p>${esc(w.zone)}</p>${w.note ? `<em>${esc(w.note)}</em>` : ""}${yearTag(w.y)}</li>`).join("")}</ul>` : ""}
       ${prims.length ? `<h3>${esc(a.head || "对口小学")}<small>${prims.length > 1 ? "点小学的名字，看它的学区；" : ""}买房要看的就是这个范围</small></h3>${primsHTML(prims, d)}` : ""}
-      ${other.length ? `<h3>${pub && (prims.length || zone.length) ? "别的办法" : "怎么报名"}</h3><dl class="xf-dl">${other.map((w) => `<div><dt>${esc(w.name || WAY[w.t] || "其他")}</dt><dd>${esc(w.note)}${yearTag(w.y)}</dd></div>`).join("")}</dl>` : ""}
+      ${other.length ? `<h3>${pub && (prims.length || zone.length) ? "别的办法" : "怎么报名"}</h3><dl class="xf-dl">${other.map((w) => `<div><dt>${esc(w.name || WAY[w.t] || "其他")}</dt><dd>${/\n/.test(w.note) ? paras(w.note) : esc(w.note)}${yearTag(w.y)}</dd></div>`).join("")}</dl>` : ""}
       ${pub && keys.length ? `<h3>房子、户口、租房<small>${esc(d)} ${A.year} 年的规定，点开看详细</small></h3><div class="xf-qas">${keys.filter((k) => TOP.includes(k)).map((k) => qa(d, k)).join("")}</div>${foldQA(d, keys.filter((k) => !TOP.includes(k)))}` : ""}
       <p class="xf-note">${a.phone ? `学校电话 <b>${esc(a.phone)}</b>。` : ""}${D.phone && D.phone.a ? `${esc(d)}招生咨询电话 <b>${esc(D.phone.a)}</b>。` : ""}规定每年都可能变，买房、报名以前先打电话问清楚。</p>
     </div></section>`;
