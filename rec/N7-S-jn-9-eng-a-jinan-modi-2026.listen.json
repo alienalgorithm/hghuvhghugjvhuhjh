@@ -1,0 +1,70 @@
+{
+"id": "jn-9-eng-a-jinan-modi-2026",
+"clips": [
+{
+"kind": "s",
+"key": "aa5b2e89",
+"text": "Fred: With pleasure. Let me think...hmm...I know! The Four Great Inventions!",
+"ps": "fɹˈɛd : wˌɪð plˈɛʒəɹ . lˈɛt mˌi θˈɪŋk . . . hˈʌm . . . ˌI nˈO ! ðə fˈɔɹ ɡɹˈAt ɪnvˈɛnʃənz !",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.022,
+"asr": [
+"Fred with pleasure, let me think. Hum, I know the four great inventions.",
+"Fred, with pleasure, let me think. Hum, I know, the four great inventions."
+],
+"said": "f ɹ ɛ d w ɪ ð p l ɛ ʒ ɚ l ɛ t m i θ ɪ ŋ k h ʌ m aɪ n oʊ ð ə f oːɹ ɡ ɹ eɪ ɾ ɪ n v ɛ n ʃ ə n z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.68,
+"peak": -6.3,
+"level": -22.1,
+"head": -70.0,
+"tail": -84.4,
+"floor": -88.4,
+"pause": 0.34,
+"click": 14.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "c9330ba6",
+"text": "Zhang Wei.",
+"ps": "ʤˈɑŋ wˈA .",
+"ok": false,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Zhongwei",
+"Zhang Wei"
+],
+"said": "ts. a5 ŋ w ei5",
+"diff": [
+[
+"ʤˈɑŋ",
+1,
+"ɑ",
+"a5",
+-5.3
+]
+],
+"weak": 5.3,
+"bad": [],
+"dur": 0.89,
+"peak": -9.6,
+"level": -21.9,
+"head": -78.6,
+"tail": -81.1,
+"floor": -102.4,
+"pause": 0.01,
+"click": 17.7,
+"blip": 0
+}
+],
+"alt": {
+"s:c9330ba6": 28
+}
+}
