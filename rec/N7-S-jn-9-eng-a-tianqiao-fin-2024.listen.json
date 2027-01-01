@@ -1,0 +1,71 @@
+{
+"id": "jn-9-eng-a-tianqiao-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "f1e40020",
+"text": "These are the questions asked in this show.",
+"ps": "ðˌiz ɑɹ ðə kwˈɛsʧᵊnz ˈæskt ɪn ðɪs ʃˈO .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.08,
+"asr": [
+"These are the questions asked in the show.",
+"These are the questions asked in the show."
+],
+"said": "ð iː z ɑːɹ ð ə k w ɛ s tʃ ə n z æ s k t ɪ n ð ə ʃ oʊ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.14,
+"peak": -3.3,
+"level": -22.0,
+"head": -65.4,
+"tail": -87.4,
+"floor": -100.1,
+"pause": 0.04,
+"click": 13.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3703e67b",
+"text": "Scientists with Me is going to be with you.",
+"ps": "sˈIəntɪsts wɪð mˌi ɪz ɡˈOɪŋ tə bi wɪð ju .",
+"ok": false,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Scientist with me is going to be with you.",
+"Scientists with me is going to be with you."
+],
+"said": "s aɪ ə n t ɪ s t w ɪ ð m iː ɪ z ɡ oʊ ŋ t ə b iː w ɪ θ j uː",
+"diff": [
+[
+"sˈIəntɪsts",
+8,
+"s",
+"t",
+-9.6
+]
+],
+"weak": 9.6,
+"bad": [],
+"dur": 2.53,
+"peak": -4.3,
+"level": -22.0,
+"head": -77.4,
+"tail": -86.4,
+"floor": -100.0,
+"pause": 0.27,
+"click": 22.7,
+"blip": 0
+}
+],
+"alt": {
+"s:3703e67b": 19,
+"s:f1e40020": 48
+}
+}
