@@ -41,6 +41,58 @@ window.JINAN_PAPERS.push({
             "B": "一个（用于元音音素前）",
             "C": "这个；那个（表特指）",
             "D": "不填（零冠词）"
+          },
+          "sit": {
+            "fill": "an",
+            "en": "I had an egg and some milk for breakfast this morning.",
+            "zh": "今天早上我早餐吃了一个鸡蛋和一些牛奶。",
+            "ask": "空格后面是 egg（鸡蛋），没有加 s，说明只有一个，所以空格要填“一个”。\n“一个”有 a 和 an 两种写法，要听后面那个词开头的读音。\negg 开头读 /e/，是元音，所以用 an。",
+            "parts": [
+              [
+                "I had",
+                "吃了",
+                "I 是“我”。had 是 have 的过去式。have 在这里是“吃、喝”。早餐是今天早上吃的，已经过去了，所以用过去式。"
+              ],
+              [
+                "an",
+                "一个",
+                "an 是“一个”，用在开头是元音读音的词前面。egg 开头正好是元音。"
+              ],
+              [
+                "egg and some milk",
+                "鸡蛋和一些牛奶",
+                "egg 是“鸡蛋”，milk 是“牛奶”。牛奶不能一个一个数，所以用 some（一些），milk 不加 s。"
+              ],
+              [
+                "for breakfast",
+                "早餐",
+                "breakfast 是“早餐”。说“早餐吃……”，用 for breakfast。"
+              ],
+              [
+                "this morning",
+                "今天早上",
+                "this morning 是“今天早上”，前面不加 in。"
+              ]
+            ],
+            "no": {
+              "A": "a 也是“一个”，但只用在开头是辅音读音的词前面，比如 a cake（一个蛋糕）。egg 开头是元音，不能用 a。",
+              "C": "the 是“这个、那个”，说的是大家都知道的那一个。这里第一次说到鸡蛋，只是说吃了一个，不用 the。",
+              "D": "egg（鸡蛋）能一个一个数，只说一个时，前面要有 an，不能空着。"
+            },
+            "e": "不要写成 a egg。看到 egg、apple、orange 这样开头是元音读音的词，“一个”都用 an。",
+            "k": "an + 开头是元音读音的词，例：an egg",
+            "w": [
+              [
+                "an",
+                "art.",
+                "一个（用在元音读音开头的词前面）"
+              ],
+              [
+                "for breakfast",
+                "phr.",
+                "（吃）早餐"
+              ]
+            ]
           }
         },
         {
@@ -61,6 +113,58 @@ window.JINAN_PAPERS.push({
             "B": "他们的；她们的；它们的",
             "C": "他的",
             "D": "它的"
+          },
+          "sit": {
+            "fill": "its",
+            "en": "The bike is my favorite gift and its color is red.",
+            "zh": "这辆自行车是我最喜欢的礼物，而且它的颜色是红色的。",
+            "ask": "空格后面是 color（颜色），所以空格要说明是谁的颜色。\n前半句说的是 The bike（这辆自行车），红色的就是这辆自行车。\n自行车是东西，又只有一辆，“它的”用 its。",
+            "parts": [
+              [
+                "The bike is",
+                "这辆自行车是",
+                "the 在这里是“这（辆）”，bike 是“自行车”。"
+              ],
+              [
+                "my favorite gift",
+                "我最喜欢的礼物",
+                "favorite 是“最喜欢的”，gift 是“礼物”。my（我的）后面接东西的名字。"
+              ],
+              [
+                "and",
+                "而且",
+                "and 把前后两句话连起来，两句说的都是这辆自行车。"
+              ],
+              [
+                "its",
+                "它的",
+                "its 是“它的”，后面要接东西的名字。这里指 The bike（这辆自行车）的。"
+              ],
+              [
+                "color is red",
+                "颜色是红色的",
+                "color 是“颜色”，red 是“红色的”。颜色只有一种，所以用 is。"
+              ]
+            ],
+            "no": {
+              "A": "her 是“她的”，说的是一位女性的东西。这里说的是自行车的颜色，自行车不是人。",
+              "B": "their 是“他们的、它们的”，说的不止一个。自行车只有一辆，不能用。",
+              "C": "his 是“他的”，说的是一位男性的东西。这里说的是自行车的颜色，自行车不是人。"
+            },
+            "e": "its 和 it's 不一样。its 是“它的”；it's 是 it is 的缩写，意思是“它是”。color（颜色）前面要用 its。",
+            "k": "its + 东西的名字：它的……",
+            "w": [
+              [
+                "its",
+                "pron.",
+                "它的"
+              ],
+              [
+                "favorite",
+                "adj.",
+                "最喜欢的"
+              ]
+            ]
           }
         },
         {
@@ -81,6 +185,58 @@ window.JINAN_PAPERS.push({
             "B": "变化；改变",
             "C": "演讲；发言",
             "D": "自豪；骄傲"
+          },
+          "sit": {
+            "fill": "chance",
+            "en": "When making small talk, we should give the other person a chance to speak.",
+            "zh": "当闲聊时，我们应该给对方一个说话的机会。",
+            "ask": "空格前面是 give the other person a（给对方一个），后面是 to speak（说话的），所以缺一样东西的名字。\n闲聊是两个人说话，不能只顾自己说，也要让对方说，就是给对方说话的“机会”。\nchance 是“机会”。前面有 a，说的是一个，所以不加 s。",
+            "parts": [
+              [
+                "When making small talk",
+                "当闲聊时",
+                "when 是“当……时”。small talk 是“闲聊”，make small talk 是“聊聊天”。when 后面省掉了 we are，所以用 making。"
+              ],
+              [
+                "we should give the other person",
+                "我们应该给对方",
+                "should 是“应该”，后面的动词用原形 give（给）。the other person 是“另一个人”，这里就是“对方”。"
+              ],
+              [
+                "a",
+                "一个",
+                "a 是“一个”。chance 开头是辅音读音，所以用 a。"
+              ],
+              [
+                "chance",
+                "机会",
+                "chance 是“机会”。后面可以接 to + 动词原形，说明是做什么的机会。"
+              ],
+              [
+                "to speak",
+                "说话的",
+                "speak 是“说话”。to speak 跟在 chance 后面，说明是说话的机会。"
+              ]
+            ],
+            "no": {
+              "B": "change 是“变化”。“给对方一个说话的变化”，讲不通。",
+              "C": "speech 是“演讲”。闲聊是让对方也说几句，不是给对方一篇演讲。",
+              "D": "pride 是“自豪”。“给对方一个说话的自豪”，讲不通。"
+            },
+            "e": "chance（机会）和 change（变化）只差一个字母，一个是 c，一个是 g，选之前要看清楚。",
+            "k": "give + 人 + a chance to + 动词原形：给某人做某事的机会",
+            "w": [
+              [
+                "chance",
+                "n.",
+                "机会"
+              ],
+              [
+                "small talk",
+                "phr.",
+                "闲聊"
+              ]
+            ]
           }
         },
         {
@@ -101,6 +257,63 @@ window.JINAN_PAPERS.push({
             "B": "方便的；便利的",
             "C": "紧张的",
             "D": "自豪的；骄傲的"
+          },
+          "sit": {
+            "fill": "impolite",
+            "en": "—Please be quiet! It's impolite to talk loudly in public. —Sorry, I won't make any noise again.",
+            "zh": "—请保持安静！在公共场合大声说话是不礼貌的。—对不起，我不会再制造任何噪音了。",
+            "ask": "空格要说“在公共场合大声说话”这件事怎么样。\nA 先说 Please be quiet（请保持安静），B 又说 Sorry（对不起），说明大声说话是不好的。\nimpolite 是“不礼貌的”，正好说这件事不好。",
+            "parts": [
+              [
+                "Please be quiet! It's",
+                "请保持安静",
+                "quiet 是“安静的”，be quiet 是“安静一点”。It's 是 It is 的缩写，这里的 It 指后面的 to talk loudly in public（在公共场合大声说话）这件事。"
+              ],
+              [
+                "impolite",
+                "不礼貌的",
+                "polite 是“礼貌的”，前面加 im，意思变成相反的：impolite（不礼貌的）。"
+              ],
+              [
+                "to talk loudly",
+                "大声说话",
+                "talk 是“说话”，loudly 是“大声地”。It's + 怎么样 + to + 动词原形，是“做某事是……的”。"
+              ],
+              [
+                "in public",
+                "在公共场合",
+                "in public 是一个搭配，意思是“在公共场合”，public 前面不加 the。"
+              ],
+              [
+                "Sorry, I won't make any noise again.",
+                "对不起，我不会再制造任何噪音了",
+                "won't 是 will not 的缩写，意思是“不会”。make noise 是“制造噪音”。前面有 won't，所以用 any（任何）。again 是“再、又一次”。"
+              ]
+            ],
+            "no": {
+              "B": "convenient 是“方便的”。A 让 B 安静，是因为大声说话会打扰别人，和方便不方便没有关系。",
+              "C": "nervous 是“紧张的”，说的是人的心情，不能说“大声说话”这件事。",
+              "D": "proud 是“自豪的”，说的是人的心情。大声吵到别人，也没有什么可以自豪的。"
+            },
+            "e": "只看空格这一句不好选。要看前后两句：一个让人安静，一个道歉，说明空格是不好的意思。",
+            "k": "It's + 形容词 + to + 动词原形：做某事是……的",
+            "w": [
+              [
+                "impolite",
+                "adj.",
+                "不礼貌的（polite 是“礼貌的”）"
+              ],
+              [
+                "in public",
+                "phr.",
+                "在公共场合"
+              ],
+              [
+                "make noise",
+                "phr.",
+                "制造噪音"
+              ]
+            ]
           }
         },
         {
@@ -121,6 +334,58 @@ window.JINAN_PAPERS.push({
             "B": "广泛地",
             "C": "很少；不常",
             "D": "大量地；沉重地"
+          },
+          "sit": {
+            "fill": "widely",
+            "en": "Our country is widely known for its long history.",
+            "zh": "我们的国家以它悠久的历史而广泛闻名。",
+            "ask": "空格后面是 known（闻名的、被人知道的），缺一个词来说明我们的国家有多出名。\n后面说 for its long history（因为它悠久的历史）。历史悠久，很多地方的人都知道。\nwidely 是“广泛地”，is widely known 就是“很多人都知道”。",
+            "parts": [
+              [
+                "Our country is",
+                "我们的国家",
+                "our 是“我们的”，country 是“国家”。is 和后面的 known 连在一起用。"
+              ],
+              [
+                "widely",
+                "广泛",
+                "wide 是“宽的、广的”，后面加 ly，变成 widely（广泛地），放在 known 前面，说明知道的人很多。"
+              ],
+              [
+                "known",
+                "闻名",
+                "known 是 know（知道）的过去分词。is known 是“被人知道”，也就是“闻名”。"
+              ],
+              [
+                "for its long history",
+                "以它悠久的历史",
+                "be known for + 东西，是“因为……而闻名”。its（它的）指我们的国家的。long 在这里是“悠久的”，history 是“历史”。"
+              ]
+            ],
+            "no": {
+              "A": "wisely 是“明智地”，说做事做得聪明，不能说一个国家有多出名。",
+              "C": "seldom 是“很少”。“很少闻名”和 long history（悠久的历史）合不上，历史悠久应该是很多人知道。",
+              "D": "heavily 是“大量地、重重地”，常说雨下得大，不和 known（闻名的）一起用。"
+            },
+            "e": "widely（广泛地）和 wisely（明智地）只差一个字母，一个是 d，一个是 s，选之前要看清楚。",
+            "k": "be widely known for + 东西：因为……而广为人知",
+            "w": [
+              [
+                "widely",
+                "adv.",
+                "广泛地"
+              ],
+              [
+                "be known for",
+                "phr.",
+                "因为……而闻名"
+              ],
+              [
+                "history",
+                "n.",
+                "历史"
+              ]
+            ]
           }
         },
         {
@@ -141,6 +406,58 @@ window.JINAN_PAPERS.push({
             "B": "在（年、月、季节、早中晚等前）",
             "C": "在（具体某天等前）",
             "D": "为了；持续（一段时间）"
+          },
+          "sit": {
+            "fill": "in",
+            "en": "—What time do you usually get up on weekends? —I usually get up at 6:30 in the morning.",
+            "zh": "—你周末通常几点起床？—我通常在早上 6:30 起床。",
+            "ask": "空格后面是 the morning（早上），缺一个放在时间前面的“在”。\n英语里的“在”要看后面是什么时间：几点用 at，某一天用 on，早上、下午、晚上这样的一段时间用 in。\nthe morning 是一段时间，所以用 in，说成 in the morning。",
+            "parts": [
+              [
+                "What time do you usually get up on weekends?",
+                "你周末通常几点起床",
+                "What time 是“几点”。usually 是“通常”，get up 是“起床”，on weekends 是“在周末”。"
+              ],
+              [
+                "I usually get up",
+                "我通常",
+                "B 用一般现在时回答，说的是平时都这样做。get up 是“起床”。"
+              ],
+              [
+                "at 6:30",
+                "6:30",
+                "说在几点，用 at。"
+              ],
+              [
+                "in",
+                "在",
+                "in 在这里是“在（一段时间里）”，后面接 the morning。"
+              ],
+              [
+                "the morning",
+                "早上",
+                "morning 是“早上”。说“在早上”，整个搭配是 in the morning，中间的 the 不能漏。"
+              ]
+            ],
+            "no": {
+              "A": "at 后面接几点，比如 at 6:30。the morning 是一段时间，不用 at。",
+              "C": "on 后面接某一天，比如 on Sunday（在星期天）。这里的 the morning 没有说是哪一天的早上，不用 on。",
+              "D": "for 后面接有多长，比如 for two hours（两个小时）。这里说的是在早上，不是多长时间。"
+            },
+            "e": "容易跟着上一句的 on weekends 填 on。只说早上，用 in the morning；说出是哪一天的早上，才用 on，比如 on Sunday morning。",
+            "k": "at + 几点；on + 某一天；in + the morning / the afternoon / the evening",
+            "w": [
+              [
+                "in the morning",
+                "phr.",
+                "在早上"
+              ],
+              [
+                "get up",
+                "phr.",
+                "起床"
+              ]
+            ]
           }
         },
         {
@@ -161,6 +478,63 @@ window.JINAN_PAPERS.push({
             "B": "禁止；绝不可以",
             "C": "不必；不需要",
             "D": "不应该"
+          },
+          "sit": {
+            "fill": "can't",
+            "en": "—Would you like to come to my birthday party tonight? —Sorry, I can't. I have to visit my sick grandma.",
+            "zh": "—你今晚愿意来参加我的生日派对吗？—对不起，我不能。我不得不去看望我生病的奶奶。",
+            "ask": "A 请 B 今晚来参加生日派对。B 先说 Sorry（对不起），说明他来不了。\nB 接着说了原因：I have to visit my sick grandma（我不得不去看望我生病的奶奶）。他有别的事，所以去不成。\n说自己做不到、去不成，用 can't（不能）。",
+            "parts": [
+              [
+                "Would you like to come to my birthday party tonight?",
+                "你今晚愿意来参加我的生日派对吗",
+                "Would you like to + 动词原形 …? 是“你愿意……吗？”，用来邀请别人。birthday party 是“生日派对”，tonight 是“今晚”。"
+              ],
+              [
+                "Sorry, I",
+                "对不起，我",
+                "别人邀请你，你去不了，先说 Sorry（对不起）。"
+              ],
+              [
+                "can't",
+                "不能",
+                "can't 是 cannot 的缩写，意思是“不能”。后面省掉了 come（来）。"
+              ],
+              [
+                "I have to",
+                "我不得不",
+                "have to 是“不得不、只好”，后面的动词用原形 visit。"
+              ],
+              [
+                "visit my sick grandma",
+                "去看望我生病的奶奶",
+                "visit 是“看望”，sick 是“生病的”，grandma 是“奶奶”。"
+              ]
+            ],
+            "no": {
+              "B": "mustn't 是“禁止、不许”。没有人不许 B 去，他只是有别的事。",
+              "C": "needn't 是“不用”。B 不是觉得不用去，而是要看奶奶，去不了。",
+              "D": "shouldn't 是“不应该”。去生日派对没有什么不对，B 只是没有时间去。"
+            },
+            "e": "容易填 mustn't。mustn't 是“不许”，说的是规定。自己有事去不了，用 can't。",
+            "k": "拒绝邀请：Sorry, I can't. + 原因",
+            "w": [
+              [
+                "can't",
+                "v.",
+                "不能（cannot 的缩写）"
+              ],
+              [
+                "have to",
+                "phr.",
+                "不得不；只好"
+              ],
+              [
+                "visit",
+                "v.",
+                "看望；参观"
+              ]
+            ]
           }
         },
         {
@@ -181,6 +555,58 @@ window.JINAN_PAPERS.push({
             "B": "发现",
             "C": "避免",
             "D": "谈话；交谈"
+          },
+          "sit": {
+            "fill": "warn",
+            "en": "Our teachers always warn us not to swim in the river.",
+            "zh": "我们的老师们总是告诫我们不要在河里游泳。",
+            "ask": "空格前面是 Our teachers always（我们的老师们总是），后面是 us not to swim（我们不要游泳），缺的是老师做的动作。\n在河里游泳很危险，老师会提醒我们不要去。warn 是“警告、告诫”，意思正好。\n老师不止一位，说的又是平时总这样做，所以 warn 用原形，不用加 s。",
+            "parts": [
+              [
+                "Our teachers",
+                "我们的老师们",
+                "our 是“我们的”。teachers 后面有 s，说明不止一位老师。"
+              ],
+              [
+                "always",
+                "总是",
+                "always 是“总是”，放在动词 warn 前面。"
+              ],
+              [
+                "warn",
+                "告诫",
+                "warn 是“警告、告诫”。整个搭配是 warn + 人 + not to + 动词原形，意思是“告诫某人不要做某事”。"
+              ],
+              [
+                "us",
+                "我们#2",
+                "us 是“我们”。放在动词后面，用 us，不用 we。"
+              ],
+              [
+                "not to swim in the river",
+                "不要在河里游泳",
+                "not to + 动词原形，是“不要做某事”，not 放在 to 前面。swim 是“游泳”，in the river 是“在河里”。"
+              ]
+            ],
+            "no": {
+              "B": "discover 是“发现”，后面接发现的东西。“发现我们不要游泳”，讲不通。",
+              "C": "avoid 是“避免”，后面接要避开的事。“避免我们不要游泳”，讲不通。",
+              "D": "talk 是“谈话”。talk 后面要先有 to 才能接人，说 talk to us，不能直接说 talk us。"
+            },
+            "e": "容易填 talk，觉得是“老师说我们”。talk 后面不能直接接 us，也没有“告诫”的意思。",
+            "k": "warn + 人 + not to + 动词原形：告诫某人不要做某事",
+            "w": [
+              [
+                "warn",
+                "v.",
+                "警告；告诫"
+              ],
+              [
+                "always",
+                "adv.",
+                "总是"
+              ]
+            ]
           }
         },
         {
@@ -201,6 +627,63 @@ window.JINAN_PAPERS.push({
             "B": "虽然；尽管",
             "C": "但是",
             "D": "否则；或者"
+          },
+          "sit": {
+            "fill": "and",
+            "en": "—What's the key to success, Dad? —More time and hard work, and you'll make it one day.",
+            "zh": "—爸爸，成功的关键是什么？—更多的时间和努力，那么有一天你会成功的。",
+            "ask": "空格前面说的是要做到的事：More time and hard work（更多的时间和努力）。\n空格后面说的是结果：you'll make it one day（有一天你会成功的）。\n先做到前面的事，就会有后面的好结果，意思是顺着下来的，所以用 and（那么）。",
+            "parts": [
+              [
+                "What's the key to success, Dad?",
+                "爸爸，成功的关键是什么",
+                "key 平时是“钥匙”，这里是“关键”。the key to … 是“……的关键”。success 是“成功”。"
+              ],
+              [
+                "More time and hard work",
+                "更多的时间和努力",
+                "more 是“更多的”。hard work 是“努力”。这里的 and 是“和”，把两样东西连起来。"
+              ],
+              [
+                "and",
+                "那么",
+                "这个 and 是“那么、就”，前面是要做到的事，后面是好结果。"
+              ],
+              [
+                "you'll make it",
+                "你会成功的",
+                "you'll 是 you will 的缩写，意思是“你将会”。make it 合起来是“成功、做到”，不是“制作它”。"
+              ],
+              [
+                "one day",
+                "有一天",
+                "one day 是“（将来）有一天”。"
+              ]
+            ],
+            "no": {
+              "B": "although 是“虽然”。“虽然有一天你会成功”放在后面，和前面的努力接不上。",
+              "C": "but 是“但是”，前后意思要相反。努力和成功是顺着的，不是相反的。",
+              "D": "or 在这里是“否则”。“要努力，否则你会成功”，意思正好说反了。"
+            },
+            "e": "容易在 and 和 or 之间选错。后面是好结果，用 and；后面是坏结果，用 or（否则）。",
+            "k": "要做到的事 + and + 好结果；要做到的事 + or + 坏结果",
+            "w": [
+              [
+                "and",
+                "conj.",
+                "和；那么"
+              ],
+              [
+                "the key to",
+                "phr.",
+                "……的关键"
+              ],
+              [
+                "make it",
+                "phr.",
+                "成功；做到"
+              ]
+            ]
           }
         },
         {
@@ -221,6 +704,58 @@ window.JINAN_PAPERS.push({
             "B": "在哪里",
             "C": "什么时候",
             "D": "为什么"
+          },
+          "sit": {
+            "fill": "Why",
+            "en": "—Why do you go to school early every day, Sam? —To clean the classroom.",
+            "zh": "—萨姆，你每天为什么早早去上学？—为了打扫教室。",
+            "ask": "要知道 A 问什么，先看 B 怎样回答。B 说 To clean the classroom（为了打扫教室）。\nto + 动词原形放在这里是“为了做某事”，说的是早早去上学的目的。\n回答的是目的，所以 A 问的是“为什么”，用 Why。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "why 是“为什么”，问原因或者目的，放在问句最前面。"
+              ],
+              [
+                "do you go to school",
+                "去上学",
+                "go to school 是“去上学”，school 前面不加 the。变成问句时，在 you 前面加 do。"
+              ],
+              [
+                "early",
+                "早早",
+                "early 是“早”，说明去上学去得早。"
+              ],
+              [
+                "every day, Sam?",
+                "萨姆，你每天",
+                "every day 是“每天”。Sam（萨姆）就是 A 正在问的人，也就是 you（你）。"
+              ],
+              [
+                "To clean the classroom.",
+                "为了打扫教室",
+                "clean 是“打扫”，classroom 是“教室”。to + 动词原形，说明做事的目的。"
+              ]
+            ],
+            "no": {
+              "A": "How 是“怎样”，问去的方式。回答应该是 By bike（骑自行车）这样的话。",
+              "B": "Where 是“在哪里”，问地方。A 句里已经说了去 school（学校），不用再问地方。",
+              "C": "When 是“什么时候”，问时间。回答应该是 At 7:00（在 7 点）这样的话。"
+            },
+            "e": "容易看到 early（早）就填 When。选什么词，要看 B 回答的是什么。B 说的是为了做什么，不是几点。",
+            "k": "用 To + 动词原形回答，问的就是 Why …?",
+            "w": [
+              [
+                "why",
+                "adv.",
+                "为什么"
+              ],
+              [
+                "early",
+                "adv.",
+                "早"
+              ]
+            ]
           }
         },
         {
@@ -241,6 +776,63 @@ window.JINAN_PAPERS.push({
             "B": "来（一般过去时）",
             "C": "将会来（一般将来时）",
             "D": "已经来（现在完成时）"
+          },
+          "sit": {
+            "fill": "come",
+            "en": "Laiwu has changed a lot in the past few years. You will see the changes if you come.",
+            "zh": "在过去的几年里，莱芜已经有了很大变化。如果你来，你将会看到这些变化。",
+            "ask": "空格前面是 if you（如果你），说的是“如果你来莱芜”。这件事还没有发生。\n前半句 You will see the changes（你将会看到这些变化）已经用了 will，说的是将来。\nif（如果）后面的事，虽然也在将来，却用一般现在时。主语是 you，动词用原形 come。",
+            "parts": [
+              [
+                "Laiwu has changed a lot",
+                "莱芜已经有了很大变化",
+                "has + 过去分词，表示从过去到现在已经发生的事。changed 是 change（变化）的过去分词，a lot 是“很多”。Laiwu（莱芜）是一个地方，所以用 has。"
+              ],
+              [
+                "in the past few years.",
+                "在过去的几年里",
+                "past 是“过去的”，a few 是“几个”，the past few years 是“过去的几年”。常和 has / have + 过去分词一起用。"
+              ],
+              [
+                "You will see the changes",
+                "你将会看到这些变化",
+                "will 是“将会”，后面的动词用原形 see（看到）。这里的 changes 是名词，意思是“变化”，不止一处，所以加 s。"
+              ],
+              [
+                "if you",
+                "如果你",
+                "if 是“如果”。"
+              ],
+              [
+                "come",
+                "来",
+                "come 是“来”。前面有 if，用一般现在时；主语是 you（你），所以用原形，不加 s。"
+              ]
+            ],
+            "no": {
+              "B": "came 是过去式，说的是过去来过。前半句的 will 说的是将来，对不上。",
+              "C": "will come 是“将会来”。意思像是对的，可是 if（如果）后面说将来的事，不用 will。",
+              "D": "have come 是“已经来了”。人要是已经来了，就不用说“如果你来，你将会看到”了。"
+            },
+            "e": "最容易填 will come。一句话里有 if（如果）时，will 只用在说结果的那一半，if 这一半用一般现在时。",
+            "k": "主语 + will + 动词原形 + if + 一般现在时",
+            "w": [
+              [
+                "come",
+                "v.",
+                "来（过去式 came）"
+              ],
+              [
+                "change",
+                "v./n.",
+                "变化"
+              ],
+              [
+                "in the past few years",
+                "phr.",
+                "在过去的几年里"
+              ]
+            ]
           }
         },
         {
@@ -261,6 +853,53 @@ window.JINAN_PAPERS.push({
             "B": "别紧张；放轻松",
             "C": "不客气",
             "D": "恐怕是这样"
+          },
+          "sit": {
+            "fill": "Take it easy",
+            "en": "—Mom, I'll have an exam tomorrow. —Take it easy. You have prepared well for it.",
+            "zh": "—妈妈，我明天将有一场考试。—别紧张。你已经为它做好充分准备了。",
+            "ask": "A 告诉妈妈明天要考试，心里有点担心。空格是妈妈说的第一句话。\n妈妈接着说 You have prepared well for it（你已经为它做好充分准备了），这是在让 A 放心。\nTake it easy 是“别紧张、放轻松”，用来安慰人，正合适。",
+            "parts": [
+              [
+                "Mom, I'll have an exam tomorrow.",
+                "妈妈，我明天将有一场考试",
+                "I'll 是 I will 的缩写，说将来的事。exam 是“考试”，开头是元音，所以前面用 an。tomorrow 是“明天”。"
+              ],
+              [
+                "Take it easy",
+                "别紧张",
+                "easy 是“轻松的”。Take it easy 合起来是“别紧张、放轻松”，用来安慰担心的人。"
+              ],
+              [
+                "You have prepared well",
+                "做好充分准备了",
+                "have + 过去分词，表示“已经做了”。prepare 是“准备”，well 是“好地”，说明准备得很好。"
+              ],
+              [
+                "for it",
+                "为它",
+                "prepare for + 事情，是“为某事做准备”。it（它）指 A 说的 an exam（考试）。"
+              ]
+            ],
+            "no": {
+              "A": "Sounds good 是“听起来不错”，用在别人提出一个好主意的时候。A 说的是要考试，不是提主意。",
+              "C": "You're welcome 是“不客气”，用在别人说谢谢的时候。A 没有说谢谢。",
+              "D": "I'm afraid so 是“恐怕是这样”，用来回答别人的问题。A 没有问问题，也和后面的“准备得很好”接不上。"
+            },
+            "e": "不要把 Take it easy 看成“拿着它很容易”。这几个词要合起来记，意思是“别紧张”。",
+            "k": "安慰紧张的人：Take it easy.",
+            "w": [
+              [
+                "Take it easy.",
+                "phr.",
+                "别紧张；放轻松。"
+              ],
+              [
+                "prepare for",
+                "phr.",
+                "为……做准备"
+              ]
+            ]
           }
         },
         {
@@ -281,6 +920,63 @@ window.JINAN_PAPERS.push({
             "B": "多么（修饰复数名词或不可数名词）",
             "C": "多么一个（修饰辅音音素开头的可数名词单数）",
             "D": "多么一个（修饰元音音素开头的可数名词单数）"
+          },
+          "sit": {
+            "fill": "What a",
+            "en": "—How about going to the amusement park after the exam? —What a good idea it is!",
+            "zh": "—考试后去游乐园怎么样？—这是多么好的一个主意啊！",
+            "ask": "空格后面是 good idea（好主意），idea 是东西的名字（名词）。句末是感叹号，说的是“多么好的一个主意”。\n“多么……”后面有名词时，用 What 开头。\nidea 能数，这里只有一个，前面要有“一个”。紧跟在后面的 good 开头是辅音读音，所以用 a，合起来是 What a。",
+            "parts": [
+              [
+                "How about going to the amusement park",
+                "去游乐园怎么样",
+                "How about …? 是“……怎么样？”，用来提建议。about 后面的动词用 -ing 形式，所以是 going。amusement park 是“游乐园”。"
+              ],
+              [
+                "after the exam?",
+                "考试后",
+                "after 是“在……之后”，exam 是“考试”。"
+              ],
+              [
+                "What a",
+                "多么",
+                "What a 合起来是“多么……的一个”，后面接形容词和一个东西的名字。"
+              ],
+              [
+                "good idea",
+                "好的一个主意",
+                "good 是“好的”，idea 是“主意”。"
+              ],
+              [
+                "it is",
+                "这是",
+                "it 指 A 提的建议：考试后去游乐园。这种感叹的句子里，it is 放在最后，不说 is it。"
+              ]
+            ],
+            "no": {
+              "A": "How 后面直接接形容词，中间没有名词，比如 How good!（多么好！）。这里 good 后面还有名词 idea，不能用 How。",
+              "B": "What 后面直接接 good idea，少了“一个”。idea 能数，只有一个时要加 a。",
+              "D": "an 用在开头是元音读音的词前面。紧跟着的是 good，开头是辅音读音，不能用 an。"
+            },
+            "e": "容易填 What an，因为 idea 开头是元音。用 a 还是 an，只看紧跟在后面的那个词，这里是 good，不是 idea。",
+            "k": "What a / an + 形容词 + 一个东西的名字 + 主语 + 动词：多么……的一个……啊",
+            "w": [
+              [
+                "what a",
+                "phr.",
+                "多么……的一个"
+              ],
+              [
+                "How about doing …?",
+                "phr.",
+                "做……怎么样？"
+              ],
+              [
+                "idea",
+                "n.",
+                "主意"
+              ]
+            ]
           }
         },
         {
@@ -301,6 +997,63 @@ window.JINAN_PAPERS.push({
             "B": "张贴；搭建",
             "C": "查阅；抬头看",
             "D": "打碎；分手"
+          },
+          "sit": {
+            "fill": "look up",
+            "en": "You needn't look up every word in the dictionary while reading English books.",
+            "zh": "你在读英语书时，不必在词典里查阅每个单词。",
+            "ask": "空格后面是 every word（每个单词）和 in the dictionary（在词典里），缺的是在词典里对单词做的动作。\n单词和词典放在一起，做的事就是“查”。look up 是“查阅”，意思正好。\n前面的 needn't（不必）后面接动词原形，所以 look 不用变。",
+            "parts": [
+              [
+                "You needn't",
+                "不必",
+                "you 是“你”。needn't 是 need not 的缩写，意思是“不必、不用”，后面直接接动词原形。"
+              ],
+              [
+                "look up",
+                "查阅",
+                "look up 合起来是“查阅”，在词典里查单词就用它。"
+              ],
+              [
+                "every word",
+                "每个单词",
+                "every 是“每一个”，后面的名词用单数，所以 word 不加 s。"
+              ],
+              [
+                "in the dictionary",
+                "在词典里",
+                "dictionary 是“词典”。在词典里查，用 in。"
+              ],
+              [
+                "while reading English books",
+                "在读英语书时",
+                "while 是“在……的时候”。while 后面省掉了 you are，所以用 reading。"
+              ]
+            ],
+            "no": {
+              "A": "pick up 是“捡起、接人”。单词在词典里，不能用手捡起来。",
+              "B": "put up 是“张贴、搭建”，比如贴海报、搭帐篷。和词典里的单词接不上。",
+              "D": "break up 是“打碎、分手”。“在词典里打碎每个单词”，讲不通。"
+            },
+            "e": "四个选项都有 up，不同的是前面的动词。不要看到 pick 就想到“挑出单词”，pick up 是“捡起”，不是“挑选”。",
+            "k": "look up + 单词 + in the dictionary：在词典里查单词",
+            "w": [
+              [
+                "look up",
+                "phr.",
+                "查阅；抬头看"
+              ],
+              [
+                "dictionary",
+                "n.",
+                "词典"
+              ],
+              [
+                "needn't",
+                "v.",
+                "不必；不用"
+              ]
+            ]
           }
         },
         {
@@ -321,6 +1074,53 @@ window.JINAN_PAPERS.push({
             "B": "乐队将在哪里开始演奏（陈述语序）",
             "C": "乐队将在什么时候开始演奏（疑问语序）",
             "D": "乐队将在什么时候开始演奏（陈述语序）"
+          },
+          "sit": {
+            "fill": "when the band will start playing",
+            "en": "—Excuse me, do you know when the band will start playing? —At 8:00 p.m.",
+            "zh": "—打扰一下，你知道乐队将在什么时候开始演奏吗？—在晚上 8:00。",
+            "ask": "先看 B 的回答：At 8:00 p.m.（在晚上 8:00）。这是时间，所以 A 问的是“什么时候”，用 when，不用 where。\n再看顺序。前面已经有 do you know（你知道……吗），整句已经是问句了。\n后面这一部分就不再用问句的顺序，要先说 the band（乐队），再说 will，写成 when the band will start playing。",
+            "parts": [
+              [
+                "Excuse me, do you know",
+                "打扰一下，你知道",
+                "Excuse me 是“打扰一下”，问人之前先说的客气话。do you know …? 是“你知道……吗？”。"
+              ],
+              [
+                "when the band will start playing",
+                "乐队将在什么时候开始演奏",
+                "when 是“什么时候”，band 是“乐队”。will 是“将要”，后面用动词原形 start（开始）。start 后面接 playing（演奏），是“开始演奏”。the band 放在 will 前面。"
+              ],
+              [
+                "At 8:00 p.m.",
+                "在晚上 8:00",
+                "说在几点，用 at。p.m. 表示中午 12 点以后，8:00 p.m. 就是晚上 8 点。"
+              ]
+            ],
+            "no": {
+              "A": "where 是“在哪里”，和回答的时间对不上。而且 will 放在了 the band 前面，顺序也不对。",
+              "B": "顺序是对的，可是 where 是“在哪里”，问的是地方。B 回答的是时间，对不上。",
+              "C": "when 是对的，可是 will 放在了 the band 前面，这是单独提问时的顺序。放在 do you know 后面，要把 the band 放回 will 前面。"
+            },
+            "e": "最容易选 when will the band start playing。单独问一句话时这样说是对的，放在 do you know 后面就要换顺序。",
+            "k": "Do you know + when + 主语 + will + 动词原形 …?",
+            "w": [
+              [
+                "when",
+                "adv.",
+                "什么时候"
+              ],
+              [
+                "band",
+                "n.",
+                "乐队"
+              ],
+              [
+                "start doing",
+                "phr.",
+                "开始做某事"
+              ]
+            ]
           }
         }
       ]
@@ -3478,11 +4278,59 @@ window.JINAN_PAPERS.push({
             "What is the girl's age?",
             "What's the girl's age?",
             "What is her age?",
-            "What's her age?"
+            "What's her age?",
+            "How old is this girl?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问年龄（How old is ...?）",
-          "stemZh": "A：______\nB：她 12 岁了。"
+          "stemZh": "A：______\nB：她 12 岁了。",
+          "sit": {
+            "en": "How old is the girl?",
+            "zh": "这个女孩多大了？",
+            "see": "图里有一个女孩双手合在一起，闭着眼，面前放着一个插了蜡烛的生日蛋糕。",
+            "ask": "B 回答 She is 12 years old（她 12 岁了），说的是年龄，所以 A 问的是“多大了”，用 How old 开头。\nB 说的 She（她）就是图里的女孩，所以问“这个女孩多大了”。\nB 用的是 is，是一般现在时，所以 A 也用 is。",
+            "parts": [
+              [
+                "How old",
+                "多大",
+                "How old 是“多大年纪”，问年龄。B 回答 12 years old，正好对得上。"
+              ],
+              [
+                "is",
+                "",
+                "女孩只有一个，所以用 is。问句里 is 放在 the girl 前面。中文里不用说出来。"
+              ],
+              [
+                "the girl",
+                "这个女孩",
+                "girl 是“女孩”。说的就是图里这一个，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How old is she?",
+                "用 she（她）代替 the girl"
+              ],
+              [
+                "What is the girl's age?",
+                "age 是“年龄”，问的是“这个女孩的年龄是多少”"
+              ]
+            ],
+            "e": "不要写成 How old the girl is? 问句里 is 要放到 the girl 前面。",
+            "k": "问年龄：How old is + 人?",
+            "w": [
+              [
+                "how old",
+                "phr.",
+                "多大年纪"
+              ],
+              [
+                "… years old",
+                "phr.",
+                "……岁"
+              ]
+            ]
+          }
         },
         {
           "num": 72,
@@ -3494,11 +4342,59 @@ window.JINAN_PAPERS.push({
             "Where would you like to go?",
             "Where would you like to go on vacation?",
             "Which city would you like to visit?",
-            "What place would you like to visit?"
+            "What place would you like to visit?",
+            "What city would you like to visit?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问旅游意向（Where would you like to visit?）",
-          "stemZh": "A：______\nB：我想游览巴黎。"
+          "stemZh": "A：______\nB：我想游览巴黎。",
+          "sit": {
+            "en": "Where would you like to visit?",
+            "zh": "你想游览哪里？",
+            "see": "图里是一座高高的铁塔，是巴黎的埃菲尔铁塔。",
+            "ask": "B 回答 I'd like to visit Paris（我想游览巴黎）。Paris（巴黎）是一个地方，所以 A 用 Where（哪里）来问。\nB 说的 I'd like to 就是 I would like to（我想要），所以 A 也用 would … like to 来问。",
+            "parts": [
+              [
+                "Where",
+                "哪里",
+                "Where 是“哪里”，问地方。"
+              ],
+              [
+                "would you like",
+                "你想",
+                "would like 是“想要”。变成问句时，would 放到 you 前面。B 说的是 I（我），所以问的是 you（你）。"
+              ],
+              [
+                "to visit",
+                "游览",
+                "visit 是“游览、参观”。would like 后面接 to + 动词原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Where would you like to go?",
+                "go 是“去”，问的是“你想去哪里”"
+              ],
+              [
+                "Which city would you like to visit?",
+                "Which city 是“哪座城市”，巴黎就是一座城市"
+              ]
+            ],
+            "e": "不要漏掉 to，写成 Where would you like visit? would like 后面接动词时，中间一定要有 to。",
+            "k": "问想去哪里：Where would you like to + 动词原形?",
+            "w": [
+              [
+                "would like to",
+                "phr.",
+                "想要做"
+              ],
+              [
+                "visit",
+                "v.",
+                "游览；参观"
+              ]
+            ]
+          }
         },
         {
           "num": 73,
@@ -3516,7 +4412,68 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 方式状语（by doing sth.）",
-          "stemZh": "A：你是怎样学习英语的？\nB：______"
+          "stemZh": "A：你是怎样学习英语的？\nB：______",
+          "sit": {
+            "en": "I study English by listening to tapes.",
+            "zh": "我通过听磁带学习英语。",
+            "see": "图里是一盘磁带，下面写着“听磁带”。",
+            "ask": "A 问 How do you study English?（你是怎样学习英语的？）How（怎样）问的是方法，图上写着“听磁带”，所以 B 回答：通过听磁带。\n说用什么方法，用 by + 动词的 -ing 形式。\nA 用的是 do you，说的是平时的习惯，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "study English",
+                "学习英语",
+                "study 是“学习”，照着 A 的话写。主语是 I，study 用原形。English 第一个字母大写。"
+              ],
+              [
+                "by listening to",
+                "通过听",
+                "by 是“通过”，后面说用什么方法。by 后面的动词要用 -ing 形式，所以 listen 写成 listening。listen to 是“听”，to 不能丢。"
+              ],
+              [
+                "tapes",
+                "磁带",
+                "tape 是“磁带”。平时听的不止一盘，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "I learn English by listening to tapes.",
+                "learn 也是“学习”"
+              ],
+              [
+                "I study by listening to tapes.",
+                "A 已经说过 English，省掉也可以"
+              ],
+              [
+                "I study English by listening to a tape.",
+                "说听一盘磁带，前面加 a，tape 就不加 s"
+              ]
+            ],
+            "e": "常见的错有两个：写成 by listen to tapes，by 后面要用 listening；漏掉 to，写成 by listening tapes。",
+            "k": "说用什么方法做事：… by + 动词 -ing",
+            "w": [
+              [
+                "by",
+                "prep.",
+                "通过（某种方法）"
+              ],
+              [
+                "listen to",
+                "phr.",
+                "听"
+              ],
+              [
+                "tape",
+                "n.",
+                "磁带"
+              ]
+            ]
+          }
         },
         {
           "num": 74,
@@ -3535,7 +4492,49 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在进行时（be doing）",
-          "stemZh": "A：海伦正在做什么？\nB：______"
+          "stemZh": "A：海伦正在做什么？\nB：______",
+          "sit": {
+            "en": "She is reading a book.",
+            "zh": "她正在看一本书。",
+            "see": "图里有一个女孩，双手拿着一本打开的书。",
+            "ask": "A 问 What is Helen doing?（海伦正在做什么？）看图可以知道：她正在看书。\nA 用的是 is … doing，所以 B 用现在进行时，表示“正在做”：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 说的 Helen（海伦）。"
+              ],
+              [
+                "is reading",
+                "正在看",
+                "read 是“读、看（书）”。正在做，所以用 is + reading。主语是 She（她），只有一个人，所以用 is。"
+              ],
+              [
+                "a book",
+                "一本书",
+                "book 是“书”。图里是一本，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Helen is reading a book.",
+                "不用 She，直接写名字 Helen"
+              ],
+              [
+                "She is reading.",
+                "不说看什么，只说“她正在看书”，也可以"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She reading a book；看书用 read，不要写成 She is looking a book。",
+            "k": "说正在做的事：She is + 动词 -ing",
+            "w": [
+              [
+                "read a book",
+                "phr.",
+                "看书"
+              ]
+            ]
+          }
         },
         {
           "num": 75,
@@ -3550,7 +4549,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般现在时被动语态（be made of）",
-          "stemZh": "A：______\nB：它们是由木头制成的。"
+          "stemZh": "A：______\nB：它们是由木头制成的。",
+          "sit": {
+            "en": "What are chopsticks made of?",
+            "zh": "筷子是由什么制成的？",
+            "see": "图里是好几根细长的筷子，印得不太清楚。",
+            "ask": "B 回答 They are made of wood（它们是由木头制成的）。wood（木头）是材料，所以 A 问的是“由什么制成”，用 What 开头。\nB 说的 They（它们）就是图里的筷子。\nB 用的是 are，是一般现在时，所以 A 也用 are。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”，这里问的是材料。"
+              ],
+              [
+                "are",
+                "是",
+                "筷子不止一根，所以用 are。变成问句时，are 放到 chopsticks 前面。"
+              ],
+              [
+                "chopsticks",
+                "筷子",
+                "chopstick 是一根筷子。筷子都是成双用的，所以加 s，写成 chopsticks。"
+              ],
+              [
+                "made of",
+                "制成的",
+                "be made of 是“由……制成”，中文的“由”和“制成的”都在里面。made 是 make（制作）的过去分词（这里表示“被做成”）。问句也不能丢掉最后的 of。"
+              ]
+            ],
+            "also": [
+              [
+                "What are the chopsticks made of?",
+                "加了 the，说的就是图里的筷子"
+              ],
+              [
+                "What are these chopsticks made of?",
+                "these chopsticks 是“这些筷子”"
+              ]
+            ],
+            "e": "最容易漏掉最后的 of，写成 What are chopsticks made? B 说的是 made of wood，把 wood 换成 What 放到前面，of 还要留在后面。",
+            "k": "问东西用什么材料做的：What are + 复数名词 + made of?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "由……制成"
+              ],
+              [
+                "chopsticks",
+                "n.",
+                "筷子"
+              ],
+              [
+                "wood",
+                "n.",
+                "木头"
+              ]
+            ]
+          }
         }
       ]
     },

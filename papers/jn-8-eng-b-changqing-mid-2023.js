@@ -2204,7 +2204,59 @@ window.JINAN_PAPERS.push({
           "answer": "importance",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词变名词（important → importance）",
-          "stemZh": "如今，越来越多的人开始意识到食品安全的 ______ (important)。"
+          "stemZh": "如今，越来越多的人开始意识到食品安全的 ______ (important)。",
+          "sit": {
+            "fill": "importance",
+            "en": "Nowadays, more and more people begin to realize the importance of the food safety.",
+            "zh": "如今，越来越多的人开始意识到食品安全的重要性。",
+            "ask": "空格前面是 the，后面是 of（……的）。the 和 of 中间要放一个名词，也就是东西或事情的名字。\n提示词 important 是“重要的”，用来说明怎么样，不能放在这里。它对应的名词是“重要性”。\nimportant 去掉最后的 t，换成 ce，写成 importance。“重要性”不能一个一个数，所以不加 s。",
+            "parts": [
+              [
+                "Nowadays, more and more people",
+                "如今，越来越多的人",
+                "nowadays 是“如今”。more and more 是“越来越多的”。people（人们）本身就不止一个人。"
+              ],
+              [
+                "begin to realize",
+                "开始意识到",
+                "begin to do 是“开始做某事”。realize 是“意识到”。"
+              ],
+              [
+                "the",
+                "",
+                "the 放在 importance 前面，说的是食品安全的那个重要性，中文不用翻译。"
+              ],
+              [
+                "importance",
+                "重要性",
+                "important（重要的）把 t 换成 ce，变成 importance（重要性）。"
+              ],
+              [
+                "of the food safety",
+                "食品安全的",
+                "of 是“……的”。food 是“食品”，safety 是“安全”。英文里放在 importance 后面，中文要放到前面。"
+              ]
+            ],
+            "e": "不要照抄 important。the 和 of 中间要的是名词。important 要放在东西的名字前面，或者放在 is 这样的词后面。",
+            "k": "the + 名词 + of …：……的……；important（重要的）→ importance（重要性）",
+            "w": [
+              [
+                "importance",
+                "n.",
+                "重要性"
+              ],
+              [
+                "important",
+                "adj.",
+                "重要的"
+              ],
+              [
+                "realize",
+                "v.",
+                "意识到"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -2212,7 +2264,49 @@ window.JINAN_PAPERS.push({
           "answer": "excited",
           "score": 1,
           "knowledgePoint": "阅读填空 · 动词变形容词（feel excited about）",
-          "stemZh": "我们对这个好消息感到 ______ (excite)。"
+          "stemZh": "我们对这个好消息感到 ______ (excite)。",
+          "sit": {
+            "fill": "excited",
+            "en": "We felt excited about the good news.",
+            "zh": "我们对这个好消息感到兴奋。",
+            "ask": "空格前面是 We felt（我们感到），后面是 about the good news（对这个好消息）。空格要说的是我们有什么感觉。\n提示词 excite 是“使兴奋”，是一个动作。felt（感到）后面要用形容词（说明人或东西怎么样的词）。\n人感到兴奋，用 excited。exciting 是“令人兴奋的”，用来说事情。这里说的是 We（我们），所以用 excited。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "We 是“我们”，是有这种感觉的人。"
+              ],
+              [
+                "felt",
+                "感到",
+                "feel（感到）的过去式（说过去的事时动词的样子）是 felt，后面跟说明感觉的词。"
+              ],
+              [
+                "excited",
+                "兴奋",
+                "excite 最后有 e，加 d 就行，写成 excited（感到兴奋的），用来说人。"
+              ],
+              [
+                "about the good news",
+                "对这个好消息",
+                "about 在这里是“对”。news 是“消息”，最后的 s 是这个词本来就有的。"
+              ]
+            ],
+            "e": "不要填 exciting。人感到兴奋，用 excited；事情让人兴奋，用 exciting。也不要照抄 excite，felt 后面不能直接跟动词。",
+            "k": "人 + feel excited about + 事情：对某事感到兴奋",
+            "w": [
+              [
+                "excited",
+                "adj.",
+                "感到兴奋的"
+              ],
+              [
+                "news",
+                "n.",
+                "消息"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -2220,7 +2314,49 @@ window.JINAN_PAPERS.push({
           "answer": "to do",
           "score": 1,
           "knowledgePoint": "阅读填空 · 疑问词 + 动词不定式（what to do）",
-          "stemZh": "他们并不真正知道接下来 ______ (do) 什么。"
+          "stemZh": "他们并不真正知道接下来 ______ (do) 什么。",
+          "sit": {
+            "fill": "to do",
+            "en": "They don't really know what to do next.",
+            "zh": "他们并不真正知道接下来要做什么。",
+            "ask": "空格前面是 know what（知道……什么），后面是 next（接下来）。空格要说的是接下来做的事。提示词 do 是“做”。\n句子里已经有动词 know（知道），what 后面又没有写出是谁来做，所以不能直接用 do。\n这时用 what + to + 动词原形（不做变化的样子），意思是“要做什么”。所以填 to do。",
+            "parts": [
+              [
+                "They don't really know",
+                "他们并不真正知道",
+                "don't know 是“不知道”。really 是“真正地”。They 不止一个人，所以用 don't。"
+              ],
+              [
+                "what",
+                "什么",
+                "what 是“什么”，在这里指接下来要做的那件事。"
+              ],
+              [
+                "to do",
+                "要做",
+                "what to do 是“要做什么”，说的是还没有做的事。"
+              ],
+              [
+                "next",
+                "接下来",
+                "next 是“接下来”，英文里放在最后。"
+              ]
+            ],
+            "e": "不要只填 do，也不要填 doing。what 后面没有写出是谁，就要写 to do。如果写出是谁，要用 what they should do（他们应该做什么）。",
+            "k": "know what to + 动词原形：知道要做什么",
+            "w": [
+              [
+                "what to do",
+                "phr.",
+                "要做什么"
+              ],
+              [
+                "next",
+                "adv.",
+                "接下来"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -2228,7 +2364,54 @@ window.JINAN_PAPERS.push({
           "answer": "swept",
           "score": 1,
           "knowledgePoint": "阅读填空 · 一般过去时与不规则动词（sweep → swept）",
-          "stemZh": "清洁工刚才 ______ (sweep) 这里的树叶。"
+          "stemZh": "清洁工刚才 ______ (sweep) 这里的树叶。",
+          "sit": {
+            "fill": "swept",
+            "en": "The cleaner swept the leaves here just now.",
+            "zh": "清洁工刚才清扫了这里的树叶。",
+            "ask": "空格前面是 The cleaner（清洁工），后面是 the leaves（树叶）。空格要填一个动作。提示词 sweep 是“扫”，意思正好。\n句子最后有 just now（刚才），说明扫树叶已经是过去的事。\n所以 sweep 要用过去式（说过去的事时动词的样子）。sweep 的过去式是 swept，少一个 e，再加 t，要单独记。",
+            "parts": [
+              [
+                "The cleaner",
+                "清洁工",
+                "clean（打扫）加 er，变成 cleaner（清洁工），也就是做打扫的人。"
+              ],
+              [
+                "swept",
+                "清扫了",
+                "sweep（扫）的过去式是 swept。句末的 just now 说明是过去的事。"
+              ],
+              [
+                "the leaves here",
+                "这里的树叶",
+                "一片树叶是 leaf，不止一片是 leaves。here 是“这里”。"
+              ],
+              [
+                "just now",
+                "刚才",
+                "just now 是“刚才”，和动词的过去式一起用。"
+              ]
+            ],
+            "e": "不要写成 sweeped，sweep 的过去式不是加 ed。也不要看到 now（现在）就写成 is sweeping。just now 合起来是“刚才”，说的是过去。",
+            "k": "动词过去式 + just now：刚才做了某事",
+            "w": [
+              [
+                "sweep",
+                "v.",
+                "扫；打扫（过去式 swept）"
+              ],
+              [
+                "just now",
+                "phr.",
+                "刚才"
+              ],
+              [
+                "leaf",
+                "n.",
+                "树叶（不止一片是 leaves）"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -2236,7 +2419,54 @@ window.JINAN_PAPERS.push({
           "answer": "was making",
           "score": 1,
           "knowledgePoint": "阅读填空 · 过去进行时（While 引导同步动作）",
-          "stemZh": "当本的妈妈 ______ (make) 晚饭时，他的爸爸正在打扫客厅。"
+          "stemZh": "当本的妈妈 ______ (make) 晚饭时，他的爸爸正在打扫客厅。",
+          "sit": {
+            "fill": "was making",
+            "en": "While Ben's mom was making dinner, his father was cleaning the living room.",
+            "zh": "当本的妈妈正在做晚饭时，他的爸爸正在打扫客厅。",
+            "ask": "空格前面是 Ben's mom（本的妈妈），后面是 dinner（晚饭）。空格要填一个动作，make dinner 就是“做晚饭”。\n句子开头是 While（当……的时候），后半句是 his father was cleaning（他的爸爸正在打扫）。两件事在过去同一段时间里一起进行。\n后半句用的是 was + 动词 ing，前半句也要一样。Ben's mom 是一个人，用 was。make 去掉 e，再加 ing，写成 making。",
+            "parts": [
+              [
+                "While Ben's mom",
+                "当本的妈妈",
+                "while 是“当……的时候”，后面说的事会持续一段时间。Ben's 是“本的”。"
+              ],
+              [
+                "was making",
+                "正在做",
+                "was + making 表示过去那时候正在做。Ben's mom 是一个人，所以用 was。"
+              ],
+              [
+                "dinner",
+                "晚饭",
+                "make dinner 是“做晚饭”，dinner 前面不加 the。"
+              ],
+              [
+                "his father was cleaning the living room",
+                "他的爸爸正在打扫客厅",
+                "his（他的）指 Ben（本）的。was cleaning 是“那时正在打扫”。living room 是“客厅”。"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 was，只填 making；写成 is making，后半句是 was，说的是过去；没去掉 e，写成 makeing。",
+            "k": "While + 主语 + was / were + 动词 ing，主语 + was / were + 动词 ing：过去两件事同时在进行",
+            "w": [
+              [
+                "while",
+                "conj.",
+                "当……的时候"
+              ],
+              [
+                "make dinner",
+                "phr.",
+                "做晚饭"
+              ],
+              [
+                "living room",
+                "phr.",
+                "客厅"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -2244,7 +2474,54 @@ window.JINAN_PAPERS.push({
           "answer": "interest",
           "score": 1,
           "knowledgePoint": "阅读填空 · 固定短语与词性转换（take an interest in）",
-          "stemZh": "他对养宠物有 ______ (interested)。"
+          "stemZh": "他对养宠物有 ______ (interested)。",
+          "sit": {
+            "fill": "interest",
+            "en": "He takes an interest in keeping pets.",
+            "zh": "他对养宠物有兴趣。",
+            "ask": "空格前面是 takes an，后面是 in（在……方面）。an 后面要跟一个名词，也就是东西或事情的名字。\n提示词 interested 是“感兴趣的”，说明人怎么样，不能放在 an 后面。它对应的名词是 interest（兴趣）。\ninterested 去掉 ed，就是 interest。前面有 an，只说一个，所以不加 s。take an interest in 合起来是“对……有兴趣”。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He 是“他”，是一个人，所以后面的 take 加 s。"
+              ],
+              [
+                "takes an",
+                "有",
+                "take an interest 是一个搭配，take 在这里不是“拿”，翻译成“有”。interest 开头读元音，所以用 an。"
+              ],
+              [
+                "interest",
+                "兴趣",
+                "interested（感兴趣的）去掉 ed，变成 interest（兴趣）。"
+              ],
+              [
+                "in keeping pets",
+                "对养宠物",
+                "in 后面说对什么有兴趣。keep pets 是“养宠物”，前面有 in，所以 keep 加 ing。"
+              ]
+            ],
+            "e": "不要照抄 interested。interested 要和 is、am、are 一起用，比如 He is interested in keeping pets。这里前面是 takes an，要用名词 interest。",
+            "k": "take an interest in = be interested in：对……感兴趣",
+            "w": [
+              [
+                "interest",
+                "n.",
+                "兴趣"
+              ],
+              [
+                "take an interest in",
+                "phr.",
+                "对……有兴趣"
+              ],
+              [
+                "pet",
+                "n.",
+                "宠物"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -2252,7 +2529,49 @@ window.JINAN_PAPERS.push({
           "answer": "heavily",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词变副词（heavy → heavily）",
-          "stemZh": "我们正在往山上爬，这时开始 ______ (heavy) 下雨。"
+          "stemZh": "我们正在往山上爬，这时开始 ______ (heavy) 下雨。",
+          "sit": {
+            "fill": "heavily",
+            "en": "We were climbing up the mountain when it began to rain heavily.",
+            "zh": "我们正在往山上爬，这时开始下大雨。",
+            "ask": "空格前面是 it began to rain（开始下雨），这句话已经完整。空格要说的是雨下得怎么样。\n提示词 heavy 是“重的、大的”，用来说东西，比如 a heavy rain（一场大雨），这里的 rain 是名词“雨”。\n句子里的 rain 前面有 to，是动作“下雨”。说明动作怎么样，要用副词（说明动作怎么样的词）。heavy 把 y 变成 i，再加 ly，写成 heavily。",
+            "parts": [
+              [
+                "We were climbing up the mountain",
+                "我们正在往山上爬",
+                "were climbing 是“那时正在爬”。climb up 是“往上爬”。"
+              ],
+              [
+                "when it began to rain",
+                "这时开始下",
+                "when 在这里是“这时”。说天气用 it。began 是 begin（开始）的过去式（说过去的事时动词的样子）。rain 是“下雨”。"
+              ],
+              [
+                "heavily",
+                "大",
+                "heavy 把 y 变成 i，再加 ly，变成 heavily，说明雨下得很大。"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 heavy；没有把 y 变成 i，写成 heavyly。正确的拼写是 heavily。",
+            "k": "rain heavily：雨下得很大；heavy rain：大雨",
+            "w": [
+              [
+                "heavily",
+                "adv.",
+                "（雨、雪）下得很大"
+              ],
+              [
+                "heavy",
+                "adj.",
+                "重的；（雨、雪）大的"
+              ],
+              [
+                "climb",
+                "v.",
+                "爬"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -3100,7 +3419,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达身体不适（have a headache）",
-          "stemZh": "A：你怎么了？\nB：______。"
+          "stemZh": "A：你怎么了？\nB：______。",
+          "sit": {
+            "en": "I have a headache.",
+            "zh": "我头疼。",
+            "see": "图里有一个男孩，两手抱着头，皱着眉，很难受的样子。",
+            "ask": "A 问 What's the matter with you?（你怎么了？）这是问对方哪里不舒服。看图可以知道是头疼。\nA 问的是 you（你），所以 B 用 I（我）回答。说的是现在的情况，用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问“你”，回答就用 I（我）。"
+              ],
+              [
+                "have",
+                "",
+                "have 是“有”。说自己哪里疼，英文说“有一个什么病”，用 have a + 病。中文里不说“有”。主语是 I，用 have，不用 has。"
+              ],
+              [
+                "a headache",
+                "头疼",
+                "head 是“头”，ache 是“疼”，合起来就是“头疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I have a bad headache.",
+                "bad 在这里是“严重的”，说头疼得厉害"
+              ],
+              [
+                "I've got a headache.",
+                "have got 和 have 意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 a，写成 I have headache；写成 I am a headache，这就成了“我是头疼”。",
+            "k": "说哪里不舒服：主语 + have / has + a + 病",
+            "w": [
+              [
+                "headache",
+                "n.",
+                "头疼"
+              ],
+              [
+                "What's the matter?",
+                "phr.",
+                "怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -3128,12 +3494,72 @@ window.JINAN_PAPERS.push({
             "Jack can give out food to help homeless people.",
             "Jack can give out food.",
             "Jack can hand out food at the food bank.",
-            "Jack can hand out food.",
-            "He can give them something useful."
+            "Jack can hand out food."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 志愿服务表达（give out food）",
-          "stemZh": "A：杰克能为无家可归的人做什么？\nB：______。"
+          "stemZh": "A：杰克能为无家可归的人做什么？\nB：______。",
+          "sit": {
+            "en": "He can give out food to help them.",
+            "zh": "他能分发食物来帮助他们。",
+            "see": "图里有一个男孩站在门口，把一箱食物递给一位女士。",
+            "ask": "A 问 What can Jack do for homeless people?（杰克能为无家可归的人做什么？）看图可以知道，他把食物分给别人。\nA 用了 can（能），所以 B 也用 can，后面接动词原形。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Jack（杰克）。"
+              ],
+              [
+                "can",
+                "能",
+                "can 是“能”。A 用 can 问，B 也用 can 回答。"
+              ],
+              [
+                "give out food",
+                "分发食物",
+                "give out 是“分发”，把东西发给大家。can 后面的动词用原形，所以是 give。food 是“食物”，这里不是一个一个数的，所以不加 s。"
+              ],
+              [
+                "to help",
+                "来帮助",
+                "to + 动词原形，说明做这件事是为了什么。发食物，是为了帮助别人。"
+              ],
+              [
+                "them",
+                "他们",
+                "them（他们）指 A 句里的 homeless people（无家可归的人）。放在动词 help 后面，用 them，不用 they。"
+              ]
+            ],
+            "also": [
+              [
+                "He can hand out food to homeless people.",
+                "hand out 也是“分发”，to 后面说发给谁"
+              ],
+              [
+                "He can give them some food.",
+                "give them 是“给他们”，give 后面不用 out"
+              ],
+              [
+                "He can give out food at the food bank.",
+                "the food bank 是“食物银行”，给有困难的人发食物的地方"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He can gives out food，can 后面的动词不加 s；写成 to help they，help 后面要用 them。",
+            "k": "说能做什么：主语 + can + 动词原形 + to + 动词原形（为了……）",
+            "w": [
+              [
+                "give out",
+                "phr.",
+                "分发"
+              ],
+              [
+                "homeless",
+                "adj.",
+                "无家可归的"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -3158,7 +3584,58 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉提出家务请求（Could you please make your bed?）",
-          "stemZh": "A：弗兰克，______？\nB：好的，妈妈。"
+          "stemZh": "A：弗兰克，______？\nB：好的，妈妈。",
+          "sit": {
+            "en": "could you please make your bed?",
+            "zh": "可以请你整理一下你的床铺吗？",
+            "see": "图里有一个男孩站在床边，正在整理床上的被子。",
+            "ask": "B 回答 Sure, mom（好的，妈妈），说明 A 是妈妈，她在请 Frank（弗兰克）做一件事。看图可以知道，这件事是整理床铺。\n请别人做事，用 could you please + 动词原形，比较客气。\n空格前面有 Frank 和逗号，could 不在句子开头，所以 c 小写。",
+            "parts": [
+              [
+                "could you please",
+                "可以请你",
+                "could 是“可以、能”，这里不是说过去的事，用它是为了客气。please 是“请”。三个词连在一起，用来请别人做事。"
+              ],
+              [
+                "make",
+                "整理一下",
+                "make the bed 是一个搭配，意思是“铺床、整理床铺”，不是“做一张床”。could you please 后面的动词用原形，所以写 make。"
+              ],
+              [
+                "your bed",
+                "你的床铺",
+                "妈妈在对 Frank 说话，说的是他的床，所以用 your（你的）。"
+              ]
+            ],
+            "also": [
+              [
+                "could you please make the bed?",
+                "your 换成 the 也可以"
+              ],
+              [
+                "can you make your bed?",
+                "can 没有 could 那么客气"
+              ],
+              [
+                "could you please fold your quilt?",
+                "fold your quilt 是“叠被子”"
+              ]
+            ],
+            "e": "不要写成 could you please making your bed，也不要写成 could you please to make your bed。please 后面直接用动词原形 make。",
+            "k": "请别人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "make the bed",
+                "phr.",
+                "铺床；整理床铺"
+              ],
+              [
+                "Could you please …?",
+                "phr.",
+                "可以请你……吗？"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -3183,7 +3660,68 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 提出建议（You should write him a letter.）",
-          "stemZh": "A：我和吉姆吵了一架。我应该做什么？\nB：______。"
+          "stemZh": "A：我和吉姆吵了一架。我应该做什么？\nB：______。",
+          "sit": {
+            "en": "You should write him a letter.",
+            "zh": "你应该给他写一封信。",
+            "see": "图里有一张信纸、一支钢笔和一个信封。",
+            "ask": "A 说 I had a fight with Jim（我和吉姆吵了一架），又问 What should I do?（我应该做什么？）所以 B 要给 A 出主意。\n图里是信纸、钢笔和信封，这个主意就是写信。信是写给吉姆的。\nA 用了 should（应该），所以 B 也用 should，后面接动词原形。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 问“我应该做什么”，B 就用 You（你）来回答。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来给别人出主意。"
+              ],
+              [
+                "write",
+                "写",
+                "write 是“写”。should 后面的动词用原形。"
+              ],
+              [
+                "him",
+                "给他",
+                "him（他）指 Jim（吉姆）。write 后面先说写给谁，再说写什么。放在动词后面，用 him，不用 he。"
+              ],
+              [
+                "a letter",
+                "一封信",
+                "letter 是“信”，一封信，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You should write a letter to him.",
+                "先说写信，再说写给谁，这时 him 前面要加 to"
+              ],
+              [
+                "You could write him a letter.",
+                "could 是“可以”，语气比 should 轻"
+              ],
+              [
+                "Why don't you write him a letter?",
+                "意思是“你为什么不给他写一封信呢”，也是出主意"
+              ]
+            ],
+            "e": "常见的错有两个：写成 write he a letter，动词后面要用 him；写成 You should to write，should 后面不加 to。",
+            "k": "出主意：You should + 动词原形；write + 人 + a letter",
+            "w": [
+              [
+                "write sb. a letter",
+                "phr.",
+                "给某人写信（sb. 换成 him、her 这样的词）"
+              ],
+              [
+                "have a fight with",
+                "phr.",
+                "和……吵架、打架"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -3200,7 +3738,60 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时特殊疑问句（What was ... doing when ...?）",
-          "stemZh": "A：______？\nB：当吉娜的妈妈进来时，吉娜正在看一本书。"
+          "stemZh": "A：______？\nB：当吉娜的妈妈进来时，吉娜正在看一本书。",
+          "sit": {
+            "en": "What was Gina doing when her mum came in?",
+            "zh": "吉娜的妈妈进来时，吉娜正在做什么？",
+            "see": "图里有一个女孩，盘着腿坐着看书。",
+            "ask": "B 回答 Gina was reading a book（吉娜正在看一本书），说的是她那时在做什么，所以 A 问“正在做什么”。\nB 用了 was reading，是过去某个时候正在做的事，所以 A 用 was … doing 来问。\nB 的后半句 when her mum came in（当她妈妈进来时）说明是什么时候，问句里照着写。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”，放在句子最前面。"
+              ],
+              [
+                "was Gina doing",
+                "吉娜正在做",
+                "说过去某个时候正在做的事，用 was / were + 动词 -ing。Gina 只有一个人，用 was。变成问句时，was 放到 Gina 前面。"
+              ],
+              [
+                "when",
+                "时",
+                "when 是“当……的时候”，后面说那时候发生了什么。"
+              ],
+              [
+                "her mum",
+                "吉娜的妈妈",
+                "her 是“她的”，指 Gina（吉娜）的。mum 是“妈妈”。"
+              ],
+              [
+                "came in",
+                "进来",
+                "come in 是“进来”。这件事已经发生了，come 要用过去式 came。"
+              ]
+            ],
+            "also": [
+              [
+                "What was she doing when her mother came in?",
+                "用 she（她）代替 Gina，mother 也是“妈妈”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 What is Gina doing，B 用的是 was，说的是过去，问句也要用 was；写成 What Gina was doing，这是问句，was 要放到 Gina 前面。",
+            "k": "问过去那时正在做什么：What was + 人 + doing when …?",
+            "w": [
+              [
+                "come in",
+                "phr.",
+                "进来（come 的过去式是 came）"
+              ],
+              [
+                "when",
+                "conj.",
+                "当……的时候"
+              ]
+            ]
+          }
         }
       ]
     },

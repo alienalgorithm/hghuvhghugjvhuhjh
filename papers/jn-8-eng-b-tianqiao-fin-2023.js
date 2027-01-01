@@ -3380,7 +3380,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 提建议句型（You should/can see a dentist.）",
-          "stemZh": "A：我牙疼。我应该怎么办？\nB：______。"
+          "stemZh": "A：我牙疼。我应该怎么办？\nB：______。",
+          "sit": {
+            "en": "You should see a dentist.",
+            "zh": "你应该去看牙医。",
+            "see": "图里有一个人低着头，好像是医生，正在给躺着的人看牙。图印得不太清楚。",
+            "ask": "A 说 I have a toothache. What should I do?（我牙疼。我应该怎么办？）牙疼要找牙医，图里也是在看牙，所以 B 的建议是：你应该去看牙医。\nA 用的是 should（应该），所以 B 也用 should，后面接动词原形。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 说 I（我），B 对 A 说话，要换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来提建议。"
+              ],
+              [
+                "see",
+                "去看",
+                "see 在这里是“看（医生）”。should 后面用动词原形，所以写 see。"
+              ],
+              [
+                "a dentist",
+                "牙医",
+                "dentist 是“牙医”。说的是一位牙医，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "You should go to the dentist.",
+                "go to the dentist 也是“去看牙医”"
+              ],
+              [
+                "You'd better see a dentist.",
+                "You'd better 是 You had better 的缩写，意思是“你最好”，后面接动词原形"
+              ]
+            ],
+            "e": "不要写成 You should to see a dentist。should 后面直接用动词原形，不加 to。",
+            "k": "提建议：You should + 动词原形",
+            "w": [
+              [
+                "dentist",
+                "n.",
+                "牙医"
+              ],
+              [
+                "toothache",
+                "n.",
+                "牙疼"
+              ],
+              [
+                "see a dentist",
+                "phr.",
+                "看牙医"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3401,7 +3458,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was reading a newspaper）",
-          "stemZh": "A：你爸爸昨晚八点正在做什么？\nB：______。"
+          "stemZh": "A：你爸爸昨晚八点正在做什么？\nB：______。",
+          "sit": {
+            "en": "My father was reading a newspaper.",
+            "zh": "我爸爸当时正在看报纸。",
+            "see": "图里有一个戴眼镜的男人坐在沙发上，双手拿着报纸在看。",
+            "ask": "A 问 What was your father doing at eight o'clock last night?（你爸爸昨晚八点正在做什么？）看图可以知道：他正在看报纸。\nA 用的是 was … doing，说的是过去的一个时间，所以 B 用过去进行时，表示“那时正在做”：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "My father",
+                "我爸爸",
+                "A 说 your father（你爸爸），B 说自己的爸爸，要把 your（你的）换成 My（我的）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "说的是昨晚八点，爸爸只有一个人，所以用 was。was 和后面的 reading 连在一起，表示“当时正在做”。"
+              ],
+              [
+                "reading",
+                "看",
+                "read 是“读、看（书报）”。was 后面用 -ing 形式，写成 reading。"
+              ],
+              [
+                "a newspaper",
+                "报纸",
+                "newspaper 是“报纸”，说的是一份，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "He was reading a newspaper.",
+                "用 He（他）代替 My father"
+              ],
+              [
+                "My father was reading newspapers.",
+                "写成复数 newspapers，前面就不加 a"
+              ],
+              [
+                "He was reading the newspaper at eight o'clock last night.",
+                "把时间“昨晚八点”也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：照抄成 Your father，B 说的是自己的爸爸，要用 My father；看报纸用 read，不要写成 looking a newspaper。",
+            "k": "说过去某个时候正在做的事：was + 动词 -ing",
+            "w": [
+              [
+                "newspaper",
+                "n.",
+                "报纸"
+              ],
+              [
+                "read a newspaper",
+                "phr.",
+                "看报纸"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3419,7 +3532,58 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉拒绝请求与说明原因（have to / need to / 现在进行时）",
-          "stemZh": "A：汤姆，你能倒一下垃圾吗？\nB：对不起，妈妈。______。"
+          "stemZh": "A：汤姆，你能倒一下垃圾吗？\nB：对不起，妈妈。______。",
+          "sit": {
+            "en": "I have to do my homework.",
+            "zh": "我得做作业。",
+            "see": "图里有一个男孩坐在桌子前，面前放着一本打开的书。",
+            "ask": "A 是妈妈，她问 Tom, could you take out the rubbish?（汤姆，你能倒一下垃圾吗？）B 说 Sorry, mom（对不起，妈妈），所以空格要说明不能倒垃圾的原因。\n图里男孩坐在桌子前对着书本，所以原因是他要做作业。\n说“不得不做的事”，用 have to + 动词原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "B 是 Tom（汤姆），说自己的原因，所以用 I（我）。"
+              ],
+              [
+                "have to",
+                "得",
+                "have to 是“不得不、得”，用来说明为什么不能倒垃圾。主语是 I，用 have，不用 has。"
+              ],
+              [
+                "do my homework",
+                "做作业",
+                "do one's homework 是“做作业”，说自己就用 my（我的）。中文里不用说“我的”，英文里习惯写出 my。have to 后面接动词原形，所以写 do。"
+              ]
+            ],
+            "also": [
+              [
+                "I'm doing my homework.",
+                "说的是“我正在做作业”，也能说明为什么不能倒垃圾"
+              ],
+              [
+                "I need to do my homework.",
+                "need to 是“需要做”"
+              ],
+              [
+                "I have to finish my homework.",
+                "finish 是“完成”"
+              ]
+            ],
+            "e": "不要写成 I have to doing my homework。to 后面要用动词原形 do。",
+            "k": "说明不能做的原因：Sorry. I have to + 动词原形",
+            "w": [
+              [
+                "do one's homework",
+                "phr.",
+                "做作业"
+              ],
+              [
+                "have to",
+                "phr.",
+                "不得不；得"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3435,7 +3599,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时一般疑问句（Have you ever read ...?）",
-          "stemZh": "A：______？\nB：是的，有过。美猴王聪明又勇敢。"
+          "stemZh": "A：______？\nB：是的，我读过。美猴王聪明又勇敢。",
+          "sit": {
+            "en": "Have you ever read Journey to the West?",
+            "zh": "你曾经读过《西游记》吗？",
+            "see": "图里是一本书，封面上写着“西游记”，还画着孙悟空。",
+            "ask": "B 回答 Yes, I have（是的，我读过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“做过没有”。\nB 又说 The Monkey King is clever and brave（美猴王聪明又勇敢），图里也是《西游记》，所以问的是“读过《西游记》没有”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词（和 have 连用的动词形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，拼写不变，但是读音变了，和 red（红色）一样。前面有 Have，表示“读过”。"
+              ],
+              [
+                "Journey to the West",
+                "《西游记》",
+                "journey 是“旅行”，west 是“西方”，合起来是《西游记》的英文名。Journey 和 West 的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read Journey to the West?",
+                "省掉 ever，意思差不多"
+              ],
+              [
+                "Have you ever read the book Journey to the West?",
+                "the book 是“这本书”，放在书名前面"
+              ]
+            ],
+            "e": "不要写成 Did you read Journey to the West? 用 Did 问，就要回答 Yes, I did，和 B 的 Yes, I have 对不上。",
+            "k": "问读没读过某本书：Have you ever read + 书名?",
+            "w": [
+              [
+                "Journey to the West",
+                "n.",
+                "《西游记》"
+              ],
+              [
+                "read",
+                "v.",
+                "读（过去式和过去分词都是 read）"
+              ],
+              [
+                "brave",
+                "adj.",
+                "勇敢的"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3459,7 +3680,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时特殊疑问句（How long have you had/owned ...?）",
-          "stemZh": "A：______？\nB：我已经拥有它三年了。"
+          "stemZh": "A：______？\nB：我已经拥有它三年了。",
+          "sit": {
+            "en": "How long have you had the bike?",
+            "zh": "你拥有这辆自行车多久了？",
+            "see": "图里是一辆蓝色的自行车。",
+            "ask": "B 回答 I've had it for three years（我已经拥有它三年了）。for three years（三年）是一段时间，所以 A 用 How long（多久）来问。\nB 说的 it（它）就是图里的自行车。\nB 用的是 I've had，也就是 I have had，说的是从以前一直到现在，所以 A 也用 have … had。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "How long 是“多久”，问一段时间有多长。"
+              ],
+              [
+                "have you",
+                "你",
+                "B 说 I have had，问对方时 I 换成 you（你）。变成问句，have 放到 you 前面。"
+              ],
+              [
+                "had",
+                "拥有",
+                "have 是“有、拥有”，它的过去分词（和 have 连用的动词形式）是 had。have had 表示“一直拥有到现在”，前一个 have 用来帮忙，后一个 had 才是“拥有”。"
+              ],
+              [
+                "the bike",
+                "这辆自行车",
+                "bike 是“自行车”。说的就是图里这一辆，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How long have you had your bike?",
+                "your bike 是“你的自行车”"
+              ],
+              [
+                "How long have you owned the bike?",
+                "owned 是 own（拥有）的过去分词"
+              ]
+            ],
+            "e": "不要写成 How long have you bought the bike? buy（买）是一下子就做完的事，不能和 How long（多久）一起用。说“有多久了”，要用 had。",
+            "k": "问拥有某物多久了：How long have you had + 东西?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "bike",
+                "n.",
+                "自行车"
+              ]
+            ]
+          }
         }
       ]
     },

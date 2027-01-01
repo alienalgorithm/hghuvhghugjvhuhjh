@@ -2904,17 +2904,65 @@ window.JINAN_PAPERS.push({
             "I have a bad stomachache.",
             "I've got a stomachache.",
             "I have a stomach ache.",
-            "I have a bad stomach ache."
+            "I have a bad stomach ache.",
+            "I've got a bad stomachache."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达身体不适（have a stomachache）",
-          "stemZh": "A：你看起来不太好。怎么了？\nB：______。"
+          "stemZh": "A：你看起来不太好。怎么了？\nB：______。",
+          "sit": {
+            "en": "I have a stomachache.",
+            "zh": "我肚子疼。",
+            "see": "图里有一个男孩皱着眉，弯着腰，双手捂着肚子。",
+            "ask": "A 说 You don't look well. What's the matter?（你看起来不太好。怎么了？）所以 B 要说自己哪里不舒服。图里男孩捂着肚子，所以是肚子疼。\n说的是现在的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问的是 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "have",
+                "",
+                "英文说得了什么病，用 have a + 病，have 在这里是“得了、有”。主语是 I，用原形 have，不用 has。中文里不用说出来。"
+              ],
+              [
+                "a stomachache",
+                "肚子疼",
+                "stomach 是“胃、肚子”，ache 是“疼”，合起来是“肚子疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I have a bad stomachache.",
+                "bad 在这里是“厉害的”，说明疼得很厉害"
+              ],
+              [
+                "I've got a stomachache.",
+                "I've got 是 I have got 的缩写，也是“有、得了”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 a，写成 I have stomachache；写成 I am a stomachache，说得了什么病用 have，不用 am。",
+            "k": "说自己哪里不舒服：I have a + 病",
+            "w": [
+              [
+                "stomachache",
+                "n.",
+                "胃痛；肚子疼"
+              ],
+              [
+                "What's the matter?",
+                "phr.",
+                "怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
           "stem": "A: I made my best friend angry. What should I do?\nB: ______________________________________________.",
           "visual": "eng8b_sz_mid23_q77",
-          "answer": "You should write a letter to him/her.",
+          "answer": "You should write a letter to him.",
           "accept": [
             "You should write a letter to him/her.",
             "You should write a letter to him.",
@@ -2951,7 +2999,68 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 情态动词 should 提建议（write a letter）",
-          "stemZh": "A：我让我最好的朋友生气了。我应该怎么办？\nB：______。"
+          "stemZh": "A：我让我最好的朋友生气了。我应该怎么办？\nB：______。",
+          "sit": {
+            "en": "You should write a letter to him.",
+            "zh": "你应该给他写一封信。",
+            "see": "图里有一个信封、一张写了字的信纸和一支笔。",
+            "ask": "A 说 I made my best friend angry. What should I do?（我让我最好的朋友生气了。我应该怎么办？）A 在请 B 出主意。图里是信封和信纸，所以 B 的建议是：给这个朋友写一封信。\nA 用的是 should（应该），所以 B 也用 should，后面接动词原形。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 说 I（我），B 对 A 说话，要换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来提建议。"
+              ],
+              [
+                "write a letter",
+                "写一封信",
+                "write 是“写”，letter 是“信”，一封信前面加 a。should 后面用动词原形，所以写 write。"
+              ],
+              [
+                "to him",
+                "给他",
+                "写信给谁，用 to + 人。him（他）指 A 最好的朋友。题目没说这个朋友是男是女，写 her（她）也对。"
+              ]
+            ],
+            "also": [
+              [
+                "You should write a letter to her.",
+                "把这个朋友当成女生，就用 her（她）"
+              ],
+              [
+                "You could write her a letter.",
+                "could 是“可以”，语气更轻。write her a letter 就是“给她写一封信”，人放在前面时不加 to"
+              ],
+              [
+                "Why not write a letter to him?",
+                "Why not + 动词原形，是“为什么不……呢”，也用来提建议"
+              ]
+            ],
+            "e": "常见的错有两个：写成 You should to write a letter，should 后面不加 to；漏掉 letter 后面的 to，写成 write a letter him。",
+            "k": "提建议：You should + 动词原形；write a letter to + 人",
+            "w": [
+              [
+                "write a letter to",
+                "phr.",
+                "给……写信"
+              ],
+              [
+                "letter",
+                "n.",
+                "信"
+              ],
+              [
+                "angry",
+                "adj.",
+                "生气的"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -2972,7 +3081,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般将来时与志愿服务表达（volunteer to clean up the city park）",
-          "stemZh": "A：他们周末将志愿做什么？\nB：______。"
+          "stemZh": "A：他们周末将志愿做什么？\nB：______。",
+          "sit": {
+            "en": "They will volunteer to clean up the city park.",
+            "zh": "他们将志愿打扫城市公园。",
+            "see": "图里有人拿着扫帚在扫地上的落叶，上面写着 city park（城市公园）。",
+            "ask": "A 问 What will they volunteer to do on the weekend?（他们周末将志愿做什么？）看图可以知道：他们要打扫城市公园。\nA 用的是 will（将会），说的是还没做的事，所以 B 也用 will，后面接动词原形。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）就是 A 说的 they，指图里打扫的人。"
+              ],
+              [
+                "will",
+                "将",
+                "will 是“将会”，说还没做的事。不管主语是谁，will 都不变。"
+              ],
+              [
+                "volunteer to",
+                "志愿",
+                "volunteer 在这里是动词，意思是“自愿做”。后面接 to + 动词原形。前面有 will，所以用原形。"
+              ],
+              [
+                "clean up",
+                "打扫",
+                "clean up 是“打扫干净”。前面有 to，所以用原形 clean。"
+              ],
+              [
+                "the city park",
+                "城市公园",
+                "照着图上的字写 city park（城市公园），前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "They will clean up the city park.",
+                "省掉 volunteer to，直接说将要做什么"
+              ],
+              [
+                "They will volunteer to clean up the city park on the weekend.",
+                "把时间 on the weekend（在周末）也写出来"
+              ]
+            ],
+            "e": "不要漏掉 to，写成 They will volunteer clean up the city park。volunteer 后面接动词时，中间要有 to。",
+            "k": "说将要志愿做什么：人 + will volunteer to + 动词原形",
+            "w": [
+              [
+                "volunteer",
+                "v.",
+                "志愿做；自愿做"
+              ],
+              [
+                "clean up",
+                "phr.",
+                "打扫干净"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -2990,7 +3156,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（were waiting for the bus）",
-          "stemZh": "A：当暴风雨来临时，他们正在做什么？\nB：______。"
+          "stemZh": "A：当暴风雨来临时，他们正在做什么？\nB：______。",
+          "sit": {
+            "en": "They were waiting for the bus.",
+            "zh": "他们当时正在等公共汽车。",
+            "see": "图里有两个人站在站牌旁边，站牌上写着 BUS（公共汽车）。",
+            "ask": "A 问 What were they doing when the rainstorm came?（当暴风雨来临时，他们正在做什么？）图里他们站在公共汽车站牌旁边，所以 B 回答：他们在等公共汽车。\nA 用的是 were … doing，说的是过去暴风雨来的那个时候，所以 B 用过去进行时，表示“那时正在做”：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）指图里的两个人。"
+              ],
+              [
+                "were",
+                "当时正在",
+                "说的是过去那个时候，主语 They 不止一个人，所以用 were。were 和后面的 waiting 连在一起，表示“当时正在做”。"
+              ],
+              [
+                "waiting for",
+                "等",
+                "wait for 是“等”，后面接要等的人或东西，for 不能丢。were 后面用 -ing 形式，写成 waiting。"
+              ],
+              [
+                "the bus",
+                "公共汽车",
+                "bus 是“公共汽车”。the bus 指他们要坐的那一辆，所以前面加 the。写 a bus 也可以。"
+              ]
+            ],
+            "also": [
+              [
+                "They were waiting for a bus at the bus stop.",
+                "at the bus stop 是“在公共汽车站”，把地点也写出来"
+              ],
+              [
+                "They were waiting for the bus when the rainstorm came.",
+                "when the rainstorm came 是“当暴风雨来临时”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 for，写成 They were waiting the bus；写成 They are waiting for the bus，说的是过去，are 要换成 were。",
+            "k": "说过去某个时候正在做的事：They were + 动词 -ing",
+            "w": [
+              [
+                "wait for",
+                "phr.",
+                "等；等候"
+              ],
+              [
+                "rainstorm",
+                "n.",
+                "暴风雨"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3013,7 +3231,68 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉提出家务请求（Could you please take out the rubbish?）",
-          "stemZh": "A：______？\nB：好的，当然。"
+          "stemZh": "A：______？\nB：好的，当然。",
+          "sit": {
+            "en": "Could you please take out the rubbish?",
+            "zh": "请你把垃圾倒掉好吗？",
+            "see": "图里有一个女孩提着一袋垃圾，正往写着“垃圾桶”的桶里放。",
+            "ask": "B 回答 Yes, sure（好的，当然），是答应别人时说的话，所以 A 是在请 B 做一件事。\n看图可以知道，这件事是倒垃圾。\n客气地请别人做事，用 Could you please + 动词原形。",
+            "parts": [
+              [
+                "Could",
+                "好吗",
+                "Could 放在句子开头，是“可以……吗、……好吗”，用来客气地请人做事。"
+              ],
+              [
+                "you",
+                "你",
+                "you（你）指 B。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 后面，听起来更客气。"
+              ],
+              [
+                "take out",
+                "倒掉",
+                "take out 是“拿出去”，和垃圾连在一起，就是“倒掉”。前面有 Could，所以 take 用原形。"
+              ],
+              [
+                "the rubbish",
+                "垃圾",
+                "rubbish 是“垃圾”，不能一个一个数，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please take out the trash?",
+                "trash 也是“垃圾”"
+              ],
+              [
+                "Can you take out the rubbish?",
+                "Can 也可以，Could 听起来更客气"
+              ],
+              [
+                "Could you help me take out the rubbish?",
+                "help me 是“帮我”，后面接动词原形 take"
+              ]
+            ],
+            "e": "不要写成 Could you please to take out the rubbish? 或者 Could you please taking out the rubbish? please 后面直接用动词原形 take。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "take out the rubbish",
+                "phr.",
+                "倒垃圾"
+              ],
+              [
+                "rubbish",
+                "n.",
+                "垃圾"
+              ]
+            ]
+          }
         }
       ]
     },

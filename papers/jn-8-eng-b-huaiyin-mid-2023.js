@@ -2258,7 +2258,59 @@ window.JINAN_PAPERS.push({
           "answer": "an",
           "score": 1,
           "knowledgePoint": "阅读填空 · 不定冠词（an + 元音音素开头词汇）",
-          "stemZh": "我昨天在医院拍了 ______ X 光片。"
+          "stemZh": "我昨天在医院拍了 ______ X 光片。",
+          "sit": {
+            "fill": "an",
+            "en": "I got an X-ray in the hospital yesterday.",
+            "zh": "我昨天在医院拍了一张 X 光片。",
+            "ask": "空格前面是 got（拍了），后面是 X-ray（X 光片），是一样能数的东西。空格没有提示词，要说的是“一张”X 光片。\n“一张”用 a 或 an。用哪一个，要看后面的词开头怎么读。\nX 读 /eks/，开头的 /e/ 是元音，所以用 an。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”。"
+              ],
+              [
+                "got",
+                "拍了",
+                "get（得到）的过去式（说过去的事时动词的样子）是 got。get an X-ray 是“拍 X 光片”。"
+              ],
+              [
+                "an",
+                "一张",
+                "an 是“一个”，用在开头读元音的词前面。"
+              ],
+              [
+                "X-ray",
+                "X 光片",
+                "X-ray 是“X 光片”，X 要大写，中间有一条短横线。"
+              ],
+              [
+                "in the hospital yesterday",
+                "昨天在医院",
+                "in the hospital 是“在医院里”。yesterday 是“昨天”，说明是过去的事。"
+              ]
+            ],
+            "e": "不要填 a。很多人看到 X 不是 a、e、i、o、u，就用了 a。用 a 还是 an，要看读音，不看字母。X 开头读 /e/，所以用 an。",
+            "k": "an + 开头读元音的词：an X-ray（一张 X 光片）、an hour（一小时）",
+            "w": [
+              [
+                "X-ray",
+                "n.",
+                "X 光片"
+              ],
+              [
+                "get an X-ray",
+                "phr.",
+                "拍 X 光片"
+              ],
+              [
+                "hospital",
+                "n.",
+                "医院"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -2266,7 +2318,54 @@ window.JINAN_PAPERS.push({
           "answer": "her",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词性物主代词（take one's temperature）",
-          "stemZh": "她应该量 ______ (she) 体温。"
+          "stemZh": "她应该量 ______ (she) 体温。",
+          "sit": {
+            "fill": "her",
+            "en": "She should take her temperature.",
+            "zh": "她应该量她的体温。",
+            "ask": "空格后面是 temperature（体温），是一样东西的名字。空格要说明这是谁的体温。\n提示词 she 是“她”，和句子开头的 She 是同一个人。她量的是“她的”体温。\nshe 变成“她的”，写成 her。",
+            "parts": [
+              [
+                "She should",
+                "她应该",
+                "should 是“应该”，后面跟动词原形，也就是不做变化的样子。"
+              ],
+              [
+                "take",
+                "量",
+                "take 在这里是“量”。前面有 should，所以不加 s。"
+              ],
+              [
+                "her",
+                "她的",
+                "she（她）变成“她的”，写成 her，后面跟东西的名字。"
+              ],
+              [
+                "temperature",
+                "体温",
+                "temperature 是“温度、体温”。take one's temperature 是“量体温”。"
+              ]
+            ],
+            "e": "不要照抄 she，也不要填 hers。hers 也是“她的”，但是后面不能再跟东西的名字。这里后面有 temperature，所以用 her。",
+            "k": "take + 谁的（my / your / his / her）+ temperature：量某人的体温",
+            "w": [
+              [
+                "take one's temperature",
+                "phr.",
+                "量体温"
+              ],
+              [
+                "temperature",
+                "n.",
+                "温度；体温"
+              ],
+              [
+                "her",
+                "pron.",
+                "她的"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -2274,7 +2373,54 @@ window.JINAN_PAPERS.push({
           "answer": "folds",
           "score": 1,
           "knowledgePoint": "阅读填空 · 一般现在时第三人称单数（fold → folds）",
-          "stemZh": "朱莉娅经常自己 ______ (fold) 衣服。"
+          "stemZh": "朱莉娅经常自己 ______ (fold) 衣服。",
+          "sit": {
+            "fill": "folds",
+            "en": "Julia often folds clothes by herself.",
+            "zh": "朱莉娅经常自己叠衣服。",
+            "ask": "空格前面是 Julia often（朱莉娅经常），后面是 clothes（衣服）。空格要填一个动作。提示词 fold 是“折叠”，fold clothes 就是“叠衣服”。\noften 是“经常”，说的是平时常做的事，用一般现在时（说平时情况的形式）。\nJulia 是一个人，所以动词后面要加 s，写成 folds。",
+            "parts": [
+              [
+                "Julia often",
+                "朱莉娅经常",
+                "Julia 是一个人的名字。often 是“经常”，放在动作前面。"
+              ],
+              [
+                "folds",
+                "叠",
+                "fold 是“折叠”。Julia 是一个人，又是经常做的事，所以加 s。"
+              ],
+              [
+                "clothes",
+                "衣服",
+                "clothes 是“衣服”，最后的 s 一直都有。"
+              ],
+              [
+                "by herself",
+                "自己",
+                "by herself 是“她自己一个人做”。herself（她自己）指 Julia（朱莉娅）。"
+              ]
+            ],
+            "e": "不要照抄 fold，忘了加 s。也不要写成 folding，前面没有 is，说的也不是正在做的事。",
+            "k": "一个人 + often + 动词加 s：某人经常做某事",
+            "w": [
+              [
+                "fold",
+                "v.",
+                "折叠"
+              ],
+              [
+                "clothes",
+                "n.",
+                "衣服"
+              ],
+              [
+                "by herself",
+                "phr.",
+                "她自己；独自"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -2282,7 +2428,44 @@ window.JINAN_PAPERS.push({
           "answer": "interested",
           "score": 1,
           "knowledgePoint": "阅读填空 · 固定短语与形容词转化（be interested in）",
-          "stemZh": "我的妹妹对做运动 ______ (interest)。"
+          "stemZh": "我的妹妹对做运动 ______ (interest)。",
+          "sit": {
+            "fill": "interested",
+            "en": "My sister is interested in doing sports.",
+            "zh": "我的妹妹对做运动感兴趣。",
+            "ask": "空格前面是 My sister is（我的妹妹……），后面是 in doing sports（对做运动）。空格要说妹妹对运动怎么样。\n提示词 interest 是“兴趣”，是名词（人、东西或事情的名字）。is 后面要说“感兴趣的”，得换成形容词（说明人或东西怎么样的词）。\n人感兴趣，用 interested。interesting 是“有趣的”，用来说东西。这里说的是妹妹，所以用 interested。",
+            "parts": [
+              [
+                "My sister is",
+                "我的妹妹",
+                "sister 是“姐姐”或“妹妹”。她是一个人，所以用 is。"
+              ],
+              [
+                "interested",
+                "感兴趣",
+                "interest（兴趣）加 ed，变成 interested（感兴趣的），用来说人。"
+              ],
+              [
+                "in doing sports",
+                "对做运动",
+                "be interested in 是“对……感兴趣”。in 后面跟动作，do 要加 ing。do sports 是“做运动”。"
+              ]
+            ],
+            "e": "不要填 interesting。填了就变成妹妹这个人很有趣，后面也接不上 in doing sports。也不要照抄 interest。",
+            "k": "人 + be interested in + 动词 ing：对做某事感兴趣",
+            "w": [
+              [
+                "be interested in",
+                "phr.",
+                "对……感兴趣"
+              ],
+              [
+                "do sports",
+                "phr.",
+                "做运动"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -2290,7 +2473,49 @@ window.JINAN_PAPERS.push({
           "answer": "heavily",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词变副词修饰动词（heavy → heavily）",
-          "stemZh": "现在开始 ______ (heavy) 下雨。"
+          "stemZh": "现在开始 ______ (heavy) 下雨。",
+          "sit": {
+            "fill": "heavily",
+            "en": "It begins to rain heavily now.",
+            "zh": "现在开始下大雨。",
+            "ask": "空格前面是 It begins to rain（开始下雨），这句话已经完整。空格要说的是雨下得怎么样。\n提示词 heavy 是“重的、大的”，用来说东西，比如 a heavy rain（一场大雨），这里的 rain 是名词“雨”。\n句子里的 rain 前面有 to，是动作“下雨”。说明动作怎么样，要用副词（说明动作怎么样的词）。heavy 把 y 变成 i，再加 ly，写成 heavily。",
+            "parts": [
+              [
+                "It begins to rain",
+                "开始下",
+                "说天气用 It。begin to do 是“开始做某事”。It 只有一个，所以 begin 加 s。rain 是“下雨”。"
+              ],
+              [
+                "heavily",
+                "大",
+                "heavy 把 y 变成 i，再加 ly，变成 heavily，说明雨下得很大。"
+              ],
+              [
+                "now",
+                "现在",
+                "now 是“现在”。"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 heavy；没有把 y 变成 i，写成 heavyly。正确的拼写是 heavily。",
+            "k": "rain heavily：雨下得很大；heavy rain：大雨",
+            "w": [
+              [
+                "heavily",
+                "adv.",
+                "（雨、雪）下得很大"
+              ],
+              [
+                "heavy",
+                "adj.",
+                "重的；（雨、雪）大的"
+              ],
+              [
+                "begin",
+                "v.",
+                "开始"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -2298,7 +2523,54 @@ window.JINAN_PAPERS.push({
           "answer": "kindness",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词变名词（kind → kindness）",
-          "stemZh": "本·史密斯感谢李小姐的 ______ (kind)。"
+          "stemZh": "本·史密斯感谢李小姐的 ______ (kind)。",
+          "sit": {
+            "fill": "kindness",
+            "en": "Ben Smith thanks Miss Li for her kindness.",
+            "zh": "本·史密斯感谢李小姐的善良。",
+            "ask": "空格前面是 for her（因为她的……）。her 是“她的”，后面要跟一个名词，也就是东西或事情的名字。空格说的是感谢李小姐的什么。\n提示词 kind 是“善良的”，说明人怎么样，不能单独放在 her 后面。它对应的名词是“善良”。\nkind 后面加 ness，变成名词 kindness（善良、好意）。",
+            "parts": [
+              [
+                "Ben Smith thanks",
+                "本·史密斯感谢",
+                "thank 是“感谢”。Ben Smith 是一个人，所以加 s。"
+              ],
+              [
+                "Miss Li",
+                "李小姐",
+                "Miss 是“小姐、女士”，放在姓前面，M 要大写。"
+              ],
+              [
+                "for her",
+                "的",
+                "thank + 人 + for + 事情，是“因为某事感谢某人”。her（她的）指 Miss Li（李小姐）的。"
+              ],
+              [
+                "kindness",
+                "善良",
+                "kind（善良的）加 ness，变成 kindness（善良、好意）。"
+              ]
+            ],
+            "e": "不要照抄 kind。kind 是“善良的”，her kind 后面还缺东西的名字。也不要填 kindly，kindly 是“善良地”，用来说明动作。",
+            "k": "thank + 人 + for + 谁的 + 名词：因为……感谢某人；kind + ness → kindness",
+            "w": [
+              [
+                "kindness",
+                "n.",
+                "善良；好意"
+              ],
+              [
+                "kind",
+                "adj.",
+                "善良的"
+              ],
+              [
+                "thank … for …",
+                "phr.",
+                "因为……感谢……"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -2306,7 +2578,59 @@ window.JINAN_PAPERS.push({
           "answer": "was watching",
           "score": 1,
           "knowledgePoint": "阅读填空 · 过去进行时（was/were + doing）",
-          "stemZh": "昨晚八点，我在客厅里 ______ (watch) 电视。"
+          "stemZh": "昨晚八点，我在客厅里 ______ (watch) 电视。",
+          "sit": {
+            "fill": "was watching",
+            "en": "I was watching TV in the living room at eight last night.",
+            "zh": "昨晚八点，我正在客厅里看电视。",
+            "ask": "空格前面是 I（我），后面是 TV（电视）。空格要说我做什么。提示词 watch 是“看”，watch TV 就是“看电视”。\n句子最后是 at eight last night（昨晚八点），是过去的一个时间点。在那个时间点，看电视这件事正在进行。\n说过去某个时间点正在做的事，用 was / were + 动词 ing。主语是 I，用 was。watch 加 ing，写成 watching。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”。说过去的事时，I 后面用 was。"
+              ],
+              [
+                "was watching",
+                "看",
+                "was + watching 表示“那时正在看”。watch 直接加 ing。"
+              ],
+              [
+                "TV",
+                "电视",
+                "watch TV 是“看电视”，TV 前面不加 the。"
+              ],
+              [
+                "in the living room",
+                "在客厅里",
+                "living room 是“客厅”，in 是“在……里”。"
+              ],
+              [
+                "at eight last night",
+                "昨晚八点",
+                "at eight 是“在八点”，last night 是“昨晚”。"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 was，只填 watching；写成 am watching，那是现在正在看；写成 watched。句子里有清楚的时间点 at eight（八点），说的是那时正在做，要用 was watching。",
+            "k": "was / were + 动词 ing + at + 几点 + 过去的时间：过去那时正在做某事",
+            "w": [
+              [
+                "watch TV",
+                "phr.",
+                "看电视"
+              ],
+              [
+                "living room",
+                "phr.",
+                "客厅"
+              ],
+              [
+                "last night",
+                "phr.",
+                "昨晚"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -2985,7 +3309,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达身体不适（have a toothache）",
-          "stemZh": "A：格蕾丝怎么了？\nB：______。"
+          "stemZh": "A：格蕾丝怎么了？\nB：______。",
+          "sit": {
+            "en": "She has a toothache.",
+            "zh": "她牙疼。",
+            "see": "图里有一个女孩，一只手捂着脸，张着嘴，很难受的样子。",
+            "ask": "A 问 What's the matter with Grace?（格蕾丝怎么了？）这是问她哪里不舒服。图里的女孩捂着脸，张着嘴，是牙疼。\n说的是现在的情况，用一般现在时。主语是 She（她），只有一个人，所以动词用 has。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Grace（格蕾丝）。"
+              ],
+              [
+                "has",
+                "",
+                "原形是 have（有）。说哪里疼，英文说“有一个什么病”，用 have a + 病。中文里不说“有”。主语 She 只有一个人，have 要变成 has。"
+              ],
+              [
+                "a toothache",
+                "牙疼",
+                "tooth 是“牙”，ache 是“疼”，合起来就是“牙疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Grace has a toothache.",
+                "不用 She，直接写名字"
+              ],
+              [
+                "She has got a toothache.",
+                "has got 和 has 意思一样"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She have a toothache，主语是 She，要用 has；漏掉 a，写成 She has toothache。",
+            "k": "说哪里不舒服：主语 + have / has + a + 病",
+            "w": [
+              [
+                "toothache",
+                "n.",
+                "牙疼"
+              ],
+              [
+                "What's the matter with …?",
+                "phr.",
+                "……怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -3010,7 +3381,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般将来时与修理短语（will fix up / repair）",
-          "stemZh": "A：这个周六你将做什么？\nB：______。"
+          "stemZh": "A：这个周六你将做什么？\nB：______。",
+          "sit": {
+            "en": "I will fix up the bike.",
+            "zh": "我将修理自行车。",
+            "see": "图里有一个男人，手里拿着扳手，身后架着一辆自行车。",
+            "ask": "A 问 What will you do this Saturday?（这个周六你将做什么？）图里的人拿着扳手，旁边是自行车，要做的事就是修自行车。\nA 问的是 you（你），所以 B 用 I（我）回答。\nA 用了 will（将），说的是还没发生的事，所以 B 也用 will + 动词原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问“你”，回答就用 I（我）。"
+              ],
+              [
+                "will",
+                "将",
+                "will 是“将、将要”，说以后要做的事。"
+              ],
+              [
+                "fix up",
+                "修理",
+                "fix up 是一个搭配，意思是“修理”。will 后面的动词用原形，所以 fix 不变。"
+              ],
+              [
+                "the bike",
+                "自行车",
+                "bike 是“自行车”。说的是要修的那一辆，前面加 the，也可以换成 my（我的）。"
+              ]
+            ],
+            "also": [
+              [
+                "I will repair my bike.",
+                "repair 也是“修理”，my bike 是“我的自行车”"
+              ],
+              [
+                "I will fix up the bike this Saturday.",
+                "把时间 this Saturday（这个周六）也说出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I will fixing up the bike，will 后面要用原形 fix；漏掉 will，写成 I fix up the bike，看不出是以后要做的事。",
+            "k": "说以后要做的事：主语 + will + 动词原形",
+            "w": [
+              [
+                "fix up",
+                "phr.",
+                "修理"
+              ],
+              [
+                "repair",
+                "v.",
+                "修理"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -3033,7 +3456,58 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉提出家务请求（Could you please ...?）",
-          "stemZh": "A：______？\nB：好的，当然可以。"
+          "stemZh": "A：______？\nB：好的，当然可以。",
+          "sit": {
+            "en": "Could you please sweep the floor?",
+            "zh": "可以请你扫一下地吗？",
+            "see": "图里有一个女孩，两只手握着一把扫帚。",
+            "ask": "B 回答 Yes, sure（好的，当然可以），这是答应别人的话，说明 A 在请 B 做一件事。\n图里的女孩拿着扫帚，这件事就是扫地。\n请别人做事，用 Could you please + 动词原形，比较客气。",
+            "parts": [
+              [
+                "Could you please",
+                "可以请你",
+                "Could 是“可以、能”，这里不是说过去的事，用它是为了客气。please 是“请”。三个词连在一起，用来请别人做事。"
+              ],
+              [
+                "sweep",
+                "扫一下",
+                "sweep 是“扫”。Could you please 后面的动词用原形。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面、地板”。sweep the floor 就是“扫地”。"
+              ]
+            ],
+            "also": [
+              [
+                "Can you sweep the floor?",
+                "can 没有 could 那么客气"
+              ],
+              [
+                "Could you please clean the room?",
+                "clean the room 是“打扫房间”"
+              ],
+              [
+                "Could you please do the housework?",
+                "do the housework 是“做家务”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Could you please sweeping，please 后面要用动词原形；把 sweep（扫）写成 sleep（睡觉），只差一个字母，意思完全不同。",
+            "k": "请别人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "sweep",
+                "v.",
+                "扫（过去式是 swept）"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -3045,7 +3519,49 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 寻求建议（What should I do?）",
-          "stemZh": "A：我和朱迪吵了一架。______？\nB：你应该和她谈谈。"
+          "stemZh": "A：我和朱迪吵了一架。______？\nB：你应该和她谈谈。",
+          "sit": {
+            "en": "What should I do?",
+            "zh": "我应该做什么？",
+            "see": "图里有一个女孩，两手托着脸，低着头，很难过的样子。",
+            "ask": "A 先说 I had a fight with Judy（我和朱迪吵了一架）。图里的女孩很难过，不知道怎么办。\nB 回答 You should talk with her（你应该和她谈谈），这是在出主意，所以 A 问的是“我应该做什么”。\nB 用了 You should，A 问的是自己，就用 should I。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "What 是“什么”，放在句子最前面。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”。变成问句时，should 放到 I 前面。"
+              ],
+              [
+                "I",
+                "我",
+                "B 说的是 You（你），所以 A 问的是 I（我）。"
+              ],
+              [
+                "do",
+                "做",
+                "do 是“做”。前面有 should，用原形。"
+              ]
+            ],
+            "e": "常见的错有两个：写成 What I should do?，这是问句，should 要放到 I 前面；漏掉最后的 do，写成 What should I?",
+            "k": "问自己该怎么办：What should I do?",
+            "w": [
+              [
+                "should",
+                "v.",
+                "应该（后面接动词原形）"
+              ],
+              [
+                "talk with",
+                "phr.",
+                "和……谈谈"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -3064,7 +3580,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was/were + doing）",
-          "stemZh": "A：暴风雨来的时候，你正在做什么？\nB：______。"
+          "stemZh": "A：暴风雨来的时候，你正在做什么？\nB：______。",
+          "sit": {
+            "en": "I was doing the dishes.",
+            "zh": "我当时正在洗碗。",
+            "see": "图里有一双手，在水龙头下面洗杯子。",
+            "ask": "A 问 What were you doing when the rainstorm came?（暴风雨来的时候，你正在做什么？）图里在洗餐具，用英文说就是 do the dishes（洗碗）。\nA 问的是 you（你），所以 B 用 I（我）回答。\nA 用了 were … doing，说的是过去那个时候正在做的事，所以 B 用 was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问“你”，回答就用 I（我）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "暴风雨来是过去的事，所以用过去式。主语是 I，用 was，不用 were。was 和后面的 doing 合起来，表示“当时正在”。"
+              ],
+              [
+                "doing",
+                "洗",
+                "do the dishes 是一个搭配，意思是“洗碗”。那时正在做，所以 do 写成 doing。"
+              ],
+              [
+                "the dishes",
+                "碗",
+                "dish 是“盘子”。the dishes 指吃完饭要洗的碗、盘子、杯子，不止一个，所以用复数。"
+              ]
+            ],
+            "also": [
+              [
+                "I was washing the dishes.",
+                "wash 是“洗”，意思一样"
+              ],
+              [
+                "I was doing the housework.",
+                "do the housework 是“做家务”"
+              ],
+              [
+                "I was doing the dishes when the rainstorm came.",
+                "把“暴风雨来的时候”也说出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I am doing the dishes，am 说的是现在，这里说的是过去；照着 A 写成 I were doing，主语是 I，要用 was。",
+            "k": "过去那时正在做某事：I was + 动词 -ing",
+            "w": [
+              [
+                "do the dishes",
+                "phr.",
+                "洗碗"
+              ],
+              [
+                "rainstorm",
+                "n.",
+                "暴风雨"
+              ]
+            ]
+          }
         }
       ]
     },

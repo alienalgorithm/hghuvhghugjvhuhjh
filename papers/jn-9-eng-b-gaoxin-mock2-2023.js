@@ -3674,7 +3674,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问物品价格（How much is ...? / What's the price of ...?）",
-          "stemZh": "A：______？\nB：2 美元。"
+          "stemZh": "A：______？\nB：2 美元。",
+          "sit": {
+            "en": "How much is the ruler?",
+            "zh": "这把尺子多少钱？",
+            "see": "图里是一把尺子。",
+            "ask": "B 回答 It's 2 dollars（2 美元），说的是价钱，所以 A 问“多少钱”，用 How much 开头。\nB 用了 It's（It is），说的是一样东西，所以 A 用 is 来问。看图可以知道，这样东西是尺子。",
+            "parts": [
+              [
+                "How much",
+                "多少钱",
+                "How much 是“多少”，问价钱时就是“多少钱”。"
+              ],
+              [
+                "is",
+                "",
+                "尺子只有一把，用 is。这是问句，is 要放到 the ruler 前面。中文里不用翻译出来。"
+              ],
+              [
+                "the ruler",
+                "这把尺子",
+                "ruler 是“尺子”。说的是眼前这一把，前面加 the，也可以换成 this（这个）。"
+              ]
+            ],
+            "also": [
+              [
+                "What's the price of the ruler?",
+                "price 是“价格”，of the ruler 是“这把尺子的”"
+              ],
+              [
+                "How much is this ruler?",
+                "the 换成 this（这个）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How many is the ruler?，how many 问的是有几个，不能问价钱；把两种问法混在一起，写成 How much is the price of the ruler?",
+            "k": "问价钱：How much is + 东西? / What's the price of + 东西?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少钱"
+              ],
+              [
+                "ruler",
+                "n.",
+                "尺子"
+              ],
+              [
+                "price",
+                "n.",
+                "价格"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3688,7 +3740,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时回答去向（went to the post office）",
-          "stemZh": "A：你上周末去哪里了？\nB：______。"
+          "stemZh": "A：你上周末去哪里了？\nB：______。",
+          "sit": {
+            "en": "I went to the post office.",
+            "zh": "我去了邮局。",
+            "see": "图里是一座房子，门口上面的牌子写着“邮局”。",
+            "ask": "A 问 Where did you go last weekend?（你上周末去哪里了？）Where（哪里）问的是地方。看图可以知道是邮局。\nA 问的是 you（你），所以 B 用 I（我）回答。\nA 用了 did 和 last weekend（上周末），说的是过去的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问“你”，回答就用 I（我）。"
+              ],
+              [
+                "went to",
+                "去了",
+                "go（去）的过去式是 went，这个词要单独记。后面说去什么地方，要加 to。"
+              ],
+              [
+                "the post office",
+                "邮局",
+                "post 是“邮件”，office 是“办公室”，合起来 post office 就是“邮局”。前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "I went to the post office last weekend.",
+                "把时间 last weekend（上周末）也说出来"
+              ],
+              [
+                "I went to a post office.",
+                "the 换成 a，是“一家邮局”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I go to the post office，说的是上周末，要用 went；漏掉 to，写成 I went the post office。",
+            "k": "说过去去了哪里：主语 + went to + 地方",
+            "w": [
+              [
+                "post office",
+                "phr.",
+                "邮局"
+              ],
+              [
+                "go",
+                "v.",
+                "去（过去式是 went）"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3705,7 +3804,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问频率（How often ...?）",
-          "stemZh": "A：______？\nB：一周两次。"
+          "stemZh": "A：______？\nB：一周两次。",
+          "sit": {
+            "en": "How often does Jack play soccer?",
+            "zh": "杰克多久踢一次足球？",
+            "see": "图里有一个男孩在踢足球，旁边写着 Jack（杰克）。",
+            "ask": "B 回答 Twice a week（一周两次），说的是一周做几次，所以 A 问“多久一次”，用 How often 开头。\n问的是什么事，看图可以知道：杰克踢足球。\n一周两次是平时的习惯，所以用一般现在时。Jack 只有一个人，用 does 来问。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "How often 问的是“多久一次”。B 用 Twice a week（一周两次）回答，正好对得上。"
+              ],
+              [
+                "does Jack",
+                "杰克",
+                "play（踢）是动词，变成问句时，要在 Jack 前面加 do。Jack 只有一个人，所以 do 变成 does。"
+              ],
+              [
+                "play",
+                "踢一次",
+                "play 后面接球类，是“踢、打”。前面已经有 does，play 用原形，不加 s。“一次”是从 How often 里来的。"
+              ],
+              [
+                "soccer",
+                "足球",
+                "soccer 是“足球”。play 后面接球类时，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How often does Jack play football?",
+                "football 也是“足球”"
+              ],
+              [
+                "How often do you play soccer, Jack?",
+                "直接问杰克本人，用 do you"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How long does Jack play soccer?，How long 问的是一段时间有多长，不能用“一周两次”回答；写成 does Jack plays，前面有 does，play 不加 s。",
+            "k": "问多久做一次：How often does + 人 + 动词原形 …?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "twice",
+                "adv.",
+                "两次"
+              ],
+              [
+                "play soccer",
+                "phr.",
+                "踢足球"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3722,7 +3878,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 复数物品归属一般疑问句（Are these/those/they your books?）",
-          "stemZh": "A：______？\nB：不是。我的在我的书包里。"
+          "stemZh": "A：______？\nB：不是。我的在我的书包里。",
+          "sit": {
+            "en": "Are these your books?",
+            "zh": "这些是你的书吗？",
+            "see": "图里有几本书摞在一起。",
+            "ask": "B 回答 No. Mine are in my schoolbag（不是。我的在我的书包里）。用 No 回答，说明 A 问的是“是不是”。\nMine（我的）说的是东西是谁的，所以 A 问“是你的吗”。\nB 用了 are，图里又是几本书，说明不止一本，所以 A 用 Are these … books 来问。",
+            "parts": [
+              [
+                "Are",
+                "是",
+                "书不止一本，用 are，不用 is。问“是不是”时，把 Are 放到句子最前面。"
+              ],
+              [
+                "these",
+                "这些",
+                "these 是“这些”，说的是不止一个。只有一个时才用 this（这个）。"
+              ],
+              [
+                "your",
+                "你的",
+                "B 用 Mine（我的）回答，所以 A 问的是 your（你的）。your 后面要接东西的名字。"
+              ],
+              [
+                "books",
+                "书",
+                "前面是 these（这些），所以 book 后面要加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Are those your books?",
+                "those 是“那些”"
+              ],
+              [
+                "Are these books yours?",
+                "yours 是“你的（东西）”，后面不再加名词"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Is this your book?，B 用的是 are，书不止一本；写成 Are these yours books?，后面有 books 时要用 your。",
+            "k": "问几样东西是不是对方的：Are these your + 复数名词?",
+            "w": [
+              [
+                "these",
+                "pron.",
+                "这些"
+              ],
+              [
+                "mine",
+                "pron.",
+                "我的（东西）"
+              ],
+              [
+                "schoolbag",
+                "n.",
+                "书包"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3739,7 +3952,55 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问物品材质（What's ... made of?）",
-          "stemZh": "A：______？\nB：它是丝绸做的。"
+          "stemZh": "A：______？\nB：它是丝绸做的。",
+          "sit": {
+            "en": "What's the dress made of?",
+            "zh": "这条连衣裙是用什么做的？",
+            "see": "图里是一条连衣裙。",
+            "ask": "B 回答 It's made of silk（它是丝绸做的）。silk（丝绸）是材料，所以 A 问“是用什么做的”，用 What 开头。\nIt（它）指图里的连衣裙。\nB 的话里有 is made of，A 把 is 放到 the dress 前面，made of 照着写。",
+            "parts": [
+              [
+                "What's",
+                "是用什么",
+                "What's 是 What is 的缩写。What 是“什么”，问的是材料，放在句子最前面。is 是“是”。中文里的“用”，是从后面的 made of 来的。"
+              ],
+              [
+                "the dress",
+                "这条连衣裙",
+                "dress 是“连衣裙”。说的是眼前这一条，前面加 the。"
+              ],
+              [
+                "made of",
+                "做的",
+                "be made of 是一个搭配，意思是“是用……（材料）做的”。made 是 make（做）的过去分词，这里表示“被做成”。of 后面本来接材料，材料换成 What 放到前面了，of 还要留着。"
+              ]
+            ],
+            "also": [
+              [
+                "What is this dress made of?",
+                "the 换成 this（这条），What's 写全是 What is"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉最后的 of，写成 What's the dress made?；写成 What does the dress made of?，B 用的是 is made of，问句也要用 is。",
+            "k": "问是用什么做的：What is + 东西 + made of?",
+            "w": [
+              [
+                "be made of",
+                "phr.",
+                "是用……做的"
+              ],
+              [
+                "silk",
+                "n.",
+                "丝绸"
+              ],
+              [
+                "dress",
+                "n.",
+                "连衣裙"
+              ]
+            ]
+          }
         }
       ]
     },

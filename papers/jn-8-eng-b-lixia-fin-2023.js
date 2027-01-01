@@ -3489,11 +3489,59 @@ window.JINAN_PAPERS.push({
             "I am taking the dog for a walk.",
             "I'm taking the dog for a walk.",
             "I need to walk the dog.",
-            "I need to take the dog for a walk."
+            "I need to take the dog for a walk.",
+            "I must walk the dog."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉拒绝请求与说明原因（have to / 现在进行时）",
-          "stemZh": "A：戴夫，请你打扫一下客厅好吗？\nB：对不起，妈妈。______。"
+          "stemZh": "A：戴夫，请你打扫一下客厅好吗？\nB：对不起，妈妈。______。",
+          "sit": {
+            "en": "I have to walk the dog.",
+            "zh": "我得遛狗。",
+            "see": "图里有一个人牵着绳子，绳子另一头是一只狗，他们在往前走。",
+            "ask": "A 是妈妈，她问 could you please clean the living room?（请你打扫一下客厅好吗？）B 说 Sorry, Mum（对不起，妈妈），所以空格要说明不能打扫的原因。\n看图可以知道，原因是他要遛狗。\n说“不得不做的事”，用 have to + 动词原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "B 是 Dave（戴夫），说自己的原因，所以用 I（我）。"
+              ],
+              [
+                "have to",
+                "得",
+                "have to 是“不得不、得”，用来说明为什么不能打扫。主语是 I，用 have，不用 has。"
+              ],
+              [
+                "walk the dog",
+                "遛狗",
+                "walk 在这里是“带……走”，walk the dog 就是“遛狗”。have to 后面接动词原形，所以写 walk。"
+              ]
+            ],
+            "also": [
+              [
+                "I have to take the dog for a walk.",
+                "take … for a walk 是“带……去散步”"
+              ],
+              [
+                "I am walking the dog.",
+                "说的是“我正在遛狗”，也能说明为什么不能打扫"
+              ]
+            ],
+            "e": "不要写成 I have to walking the dog。to 后面要用动词原形 walk。",
+            "k": "说明不能做的原因：Sorry. I have to + 动词原形",
+            "w": [
+              [
+                "walk the dog",
+                "phr.",
+                "遛狗"
+              ],
+              [
+                "have to",
+                "phr.",
+                "不得不；得"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3511,7 +3559,49 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was/were + doing）",
-          "stemZh": "A：昨晚 9:30 你正在做什么？\nB：______。"
+          "stemZh": "A：昨晚 9:30 你正在做什么？\nB：______。",
+          "sit": {
+            "en": "I was taking a shower.",
+            "zh": "我当时正在洗澡。",
+            "see": "图里有一个人在喷头下面，水正往下流，他双手放在头上洗头，头上有泡沫。",
+            "ask": "A 问 What were you doing at 9:30 last night?（昨晚 9:30 你正在做什么？）看图可以知道：他正在洗澡。\nA 用的是 were … doing，说的是过去的一个时间，所以 B 用过去进行时，表示“那时正在做”：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "说的是昨晚 9:30，主语是 I，所以用 was，不用 were。was 和后面的 taking 连在一起，表示“当时正在做”。"
+              ],
+              [
+                "taking a shower",
+                "洗澡",
+                "take a shower 是“洗淋浴、洗澡”。was 后面用 -ing 形式，take 要去掉 e 再加 ing，写成 taking。"
+              ]
+            ],
+            "also": [
+              [
+                "I was having a shower.",
+                "have a shower 也是“洗澡”"
+              ],
+              [
+                "I was taking a shower at 9:30 last night.",
+                "把时间“昨晚 9:30”也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：照着 A 写成 I were taking a shower，I 后面要用 was；写成 I am taking a shower，问的是昨晚，am 要换成 was。",
+            "k": "说过去某个时候正在做的事：I was + 动词 -ing",
+            "w": [
+              [
+                "take a shower",
+                "phr.",
+                "洗淋浴；洗澡"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3525,7 +3615,55 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问山峰高度（How high is ...?）",
-          "stemZh": "A：______？\nB：它有 1,545 米高。"
+          "stemZh": "A：______？\nB：它有 1,545 米高。",
+          "sit": {
+            "en": "How high is Mount Tai?",
+            "zh": "泰山有多高？",
+            "see": "图里有几块大石头，石头上刻着字。上面写着 Mount Tai（泰山）和“1,545 米”。",
+            "ask": "B 回答 It is 1,545 meters high（它有 1,545 米高），说的是高度，所以 A 问的是“多高”，用 How high 开头。\nB 说的 It（它）就是图上写的 Mount Tai（泰山）。\n山的高度是一直不变的事实，所以用一般现在时 is。",
+            "parts": [
+              [
+                "How high",
+                "多高",
+                "high 是“高的”，How high 是“多高”。B 回答里也有 high，正好对得上。"
+              ],
+              [
+                "is",
+                "有",
+                "中文说“有多高”，英文用 is。泰山只有一座，所以用 is，不用 are。问句里 is 放在 Mount Tai 前面。"
+              ],
+              [
+                "Mount Tai",
+                "泰山",
+                "Mount 是“山”，用在山的名字前面。名字里的两个词第一个字母都大写，前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "What is the height of Mount Tai?",
+                "height 是“高度”，问的是“泰山的高度是多少”"
+              ]
+            ],
+            "e": "不要写成 How high Mount Tai is? 问句里 is 要放到 Mount Tai 前面。另外，B 用的是 high，问句也用 high；tall 多用来说人和树。",
+            "k": "问山有多高：How high is + 山的名字?",
+            "w": [
+              [
+                "high",
+                "adj.",
+                "高的"
+              ],
+              [
+                "meter",
+                "n.",
+                "米"
+              ],
+              [
+                "Mount Tai",
+                "n.",
+                "泰山"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3543,7 +3681,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时一般疑问句（Have you ...?）",
-          "stemZh": "A：______？\nB：不，我没有。"
+          "stemZh": "A：______？\nB：不，我没有。",
+          "sit": {
+            "en": "Have you ever read Little Women?",
+            "zh": "你曾经读过《小妇人》吗？",
+            "see": "图里是一本书，封面上写着 Little Women 和“小妇人”。",
+            "ask": "B 回答 No, I haven't（不，我没有）。用 haven't 回答，说明 A 是用 Have 开头来问的，问的是“做过没有”。\n图里是《小妇人》这本书，所以问的是“读过这本书没有”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词（和 have 连用的动词形式）。B 用 I haven't 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，拼写不变，但是读音变了，和 red（红色）一样。前面有 Have，表示“读过”。"
+              ],
+              [
+                "Little Women",
+                "《小妇人》",
+                "这是封面上的英文书名。写进句子里时，两个词的第一个字母大写，其他字母小写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read the book Little Women?",
+                "the book 是“这本书”，放在书名前面"
+              ],
+              [
+                "Have you finished reading Little Women?",
+                "finish reading 是“读完”，finish 后面的动词要用 -ing 形式"
+              ],
+              [
+                "Have you read Little Women yet?",
+                "yet 放在句尾，问的是“已经读过了吗”"
+              ]
+            ],
+            "e": "不要写成 Did you read Little Women? 用 Did 问，就要回答 No, I didn't，和 B 的 No, I haven't 对不上。",
+            "k": "问读没读过某本书：Have you ever read + 书名?",
+            "w": [
+              [
+                "read",
+                "v.",
+                "读（过去式和过去分词都是 read）"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3559,7 +3753,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时特殊疑问句（How long has ... had ...?）",
-          "stemZh": "A：______？\nB：她拥有它已经 3 年了。"
+          "stemZh": "A：______？\nB：她拥有它已经 3 年了。",
+          "sit": {
+            "en": "How long has Mary had the scarf?",
+            "zh": "玛丽拥有这条围巾多久了？",
+            "see": "图里有一个围着围巾的女孩，下面写着她的名字 Mary（玛丽）。右边单独画着一条围巾。",
+            "ask": "B 回答 She has had it for 3 years（她拥有它已经 3 年了）。for 3 years（3 年）是一段时间，所以 A 用 How long（多久）来问。\nB 说的 She（她）是图里的 Mary（玛丽），it（它）是图里的围巾。\nB 用的是 has had，说的是从以前一直到现在，所以 A 也用 has … had。",
+            "parts": [
+              [
+                "How long",
+                "多久",
+                "How long 是“多久”，问一段时间有多长。"
+              ],
+              [
+                "has Mary",
+                "玛丽",
+                "B 说 She has had，变成问句时，has 放到 Mary 前面。Mary 是“她”，只有一个人，所以用 has，不用 have。"
+              ],
+              [
+                "had",
+                "拥有",
+                "have 是“有、拥有”，它的过去分词（和 has 连用的动词形式）是 had。has had 表示“一直拥有到现在”。"
+              ],
+              [
+                "the scarf",
+                "这条围巾",
+                "scarf 是“围巾”。说的就是图里这一条，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How long has Mary had her scarf?",
+                "her scarf 是“她的围巾”"
+              ],
+              [
+                "How long has Mary kept the scarf?",
+                "kept 是 keep（保存、留着）的过去分词"
+              ]
+            ],
+            "e": "不要写成 How long has Mary bought the scarf? buy（买）是一下子就做完的事，不能和 How long（多久）一起用。说“有多久了”，要用 had。",
+            "k": "问拥有某物多久了：How long has + 人 + had + 东西?",
+            "w": [
+              [
+                "how long",
+                "phr.",
+                "多久"
+              ],
+              [
+                "scarf",
+                "n.",
+                "围巾"
+              ]
+            ]
+          }
         }
       ]
     },

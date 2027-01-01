@@ -3271,7 +3271,50 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 特殊疑问句询问比赛时间（When is ...?）",
-          "stemZh": "A：______？\nB：它在11月3日。"
+          "stemZh": "A：______？\nB：它在11月3日。",
+          "sit": {
+            "en": "When is the basketball game?",
+            "zh": "篮球比赛是什么时候？",
+            "see": "图里有几个人在球场上打篮球，旁边有篮筐和记分牌。",
+            "ask": "B 回答 It's on November 3rd（它在 11 月 3 日），说的是日期，所以 A 用 When（什么时候）来问。\nB 说的 It（它）就是图里的篮球比赛。\nB 用的是 is，所以 A 也用 is。",
+            "parts": [
+              [
+                "When",
+                "什么时候",
+                "When 是“什么时候”，问时间。B 回答的是日期，正好对得上。"
+              ],
+              [
+                "is",
+                "是",
+                "比赛只有一场，所以用 is。问句里 is 放在 the basketball game 前面。"
+              ],
+              [
+                "the basketball game",
+                "篮球比赛",
+                "basketball 是“篮球”，game 是“比赛”，合起来是“篮球比赛”。说的就是这一场，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "When is the basketball match?",
+                "match 也是“比赛”"
+              ]
+            ],
+            "e": "不要写成 What time is the basketball game? What time 问的是几点，B 回答的是几月几日，要用 When。也不要写错顺序，写成 When the basketball game is?",
+            "k": "问某件事在哪天：When is + the + 活动?",
+            "w": [
+              [
+                "basketball game",
+                "phr.",
+                "篮球比赛"
+              ],
+              [
+                "November",
+                "n.",
+                "十一月"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3308,7 +3351,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时陈述活动（plant trees）",
-          "stemZh": "A：辛迪上个月做了什么？\nB：______。"
+          "stemZh": "A：辛迪上个月做了什么？\nB：______。",
+          "sit": {
+            "en": "She planted trees with her brother last month.",
+            "zh": "她上个月和她弟弟一起种了树。",
+            "see": "图里有一个女孩拿着铁锹，一个男孩弯着腰，两个人在一棵小树旁边种树。",
+            "ask": "A 问 What did Cindy do last month?（辛迪上个月做了什么？）看图可以知道：她和一个男孩一起种了树。图上没写男孩是谁，这里说是她弟弟。\nA 用的是 did，还有 last month（上个月），说的是已经做过的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 说的 Cindy（辛迪）。"
+              ],
+              [
+                "planted trees",
+                "种了树",
+                "plant 在这里是动词，意思是“种”，过去式加 ed，写成 planted。tree 是“树”。plant trees 是“种树”，没说只种一棵，所以 tree 加 s。图里画的是一棵，写 a tree 也可以。"
+              ],
+              [
+                "with her brother",
+                "和她弟弟一起",
+                "with 是“和……一起”。her 是“她的”，指辛迪的。brother 是“哥哥”或“弟弟”，英文用同一个词。"
+              ],
+              [
+                "last month",
+                "上个月",
+                "last month 是“上个月”，照着 A 的话写，放在句尾。"
+              ]
+            ],
+            "also": [
+              [
+                "She planted trees last month.",
+                "不写和谁一起也可以"
+              ],
+              [
+                "She planted trees with her friend last month.",
+                "friend 是“朋友”，把男孩说成朋友也可以"
+              ],
+              [
+                "She planted a tree with her classmate last month.",
+                "a tree 是“一棵树”，classmate 是“同学”"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She plants trees，A 问的是上个月，要用过去式 planted；写成 with his brother，辛迪是女孩，要用 her（她的）。",
+            "k": "说过去做了什么：人 + 动词过去式 + with + 人 + 过去的时间",
+            "w": [
+              [
+                "plant",
+                "v.",
+                "种；种植"
+              ],
+              [
+                "last month",
+                "phr.",
+                "上个月"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3325,7 +3424,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 形容词最高级表达特征（the biggest screen）",
-          "stemZh": "A：你认为哪家是最好的电影院？\nB：万达电影院。______。"
+          "stemZh": "A：你认为哪家是最好的电影院？\nB：万达电影院。______。",
+          "sit": {
+            "en": "It has the biggest screen.",
+            "zh": "它有最大的屏幕。",
+            "see": "图里有三块屏幕，写着“万达”的那一块最大，旁边写着“最大的”。",
+            "ask": "A 问 What do you think is the best movie theater?（你认为哪家是最好的电影院？）B 说了 Wanda Cinema（万达电影院），空格要接着说它好在哪里。\n图里万达的屏幕最大，所以写：它有最大的屏幕。\n说的是现在的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It（它）代替前面说的 Wanda Cinema（万达电影院）。"
+              ],
+              [
+                "has",
+                "有",
+                "have 是“有”。主语 It 只有一个，所以 have 变成 has。"
+              ],
+              [
+                "the biggest",
+                "最大的",
+                "big 是“大的”。图里是三块屏幕在比，说“最大的”，要加 est。big 要先多写一个 g，再加 est，写成 biggest，前面还要加 the。"
+              ],
+              [
+                "screen",
+                "屏幕",
+                "screen 是“屏幕”。说的是最大的那一块，不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Because it has the biggest screen.",
+                "Because 是“因为”，说明它为什么最好"
+              ],
+              [
+                "Wanda Cinema has the biggest screen.",
+                "不用 It，直接写电影院的名字"
+              ],
+              [
+                "It has the biggest screens.",
+                "screens 是复数，说电影院里的屏幕都是最大的"
+              ]
+            ],
+            "e": "常见的错有两个：少写一个 g，写成 bigest；漏掉 the，写成 It has biggest screen。",
+            "k": "说某处有最……的东西：It has the + 形容词 est + 东西",
+            "w": [
+              [
+                "screen",
+                "n.",
+                "屏幕"
+              ],
+              [
+                "big",
+                "adj.",
+                "大的（最大的是 biggest）"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3344,11 +3499,65 @@ window.JINAN_PAPERS.push({
             "You can go to see a dentist.",
             "You can go to see the dentist.",
             "You should go to a dentist.",
-            "You can go to a dentist."
+            "You can go to a dentist.",
+            "You'd better see a dentist.",
+            "You'd better go to the dentist."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 情态动词提建议（go to the dentist）",
-          "stemZh": "A：我牙痛。我应该怎么做？\nB：______。"
+          "stemZh": "A：我牙痛。我应该怎么做？\nB：______。",
+          "sit": {
+            "en": "You should go to the dentist.",
+            "zh": "你应该去看牙医。",
+            "see": "图里有一位医生低着头，正在给躺着的人看牙。",
+            "ask": "A 说 I have a toothache. What should I do?（我牙痛。我应该怎么做？）牙痛要找牙医，图里也是在看牙，所以 B 的建议是：你应该去看牙医。\nA 用的是 should（应该），所以 B 也用 should，后面接动词原形。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 说 I（我），B 对 A 说话，要换成 You（你）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来提建议。"
+              ],
+              [
+                "go to",
+                "去看",
+                "go to 本来是“去”，后面接医生时，就是“去看（医生）”。should 后面用动词原形，所以写 go。"
+              ],
+              [
+                "the dentist",
+                "牙医",
+                "dentist 是“牙医”。go to the dentist 是“去看牙医”，前面一般用 the。"
+              ]
+            ],
+            "also": [
+              [
+                "You should see a dentist.",
+                "see a dentist 也是“看牙医”"
+              ],
+              [
+                "You can go to the dentist.",
+                "can 是“可以”，也能用来提建议"
+              ]
+            ],
+            "e": "不要写成 You should to go to the dentist。should 后面直接用动词原形，不加 to。",
+            "k": "提建议：You should + 动词原形",
+            "w": [
+              [
+                "go to the dentist",
+                "phr.",
+                "去看牙医"
+              ],
+              [
+                "toothache",
+                "n.",
+                "牙痛"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3364,7 +3573,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时一般疑问句（Have you ever read ...?）",
-          "stemZh": "A：______？\nB：是的。美猴王聪明又勇敢。"
+          "stemZh": "A：______？\nB：是的，我读过。美猴王聪明又勇敢。",
+          "sit": {
+            "en": "Have you ever read Journey to the West?",
+            "zh": "你曾经读过《西游记》吗？",
+            "see": "图里是一本书，封面上写着“西游记”，还画着孙悟空。",
+            "ask": "B 回答 Yes, I have（是的，我读过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“做过没有”。\nB 又说 The Monkey King is clever and brave（美猴王聪明又勇敢），图里也是《西游记》，所以问的是“读过《西游记》没有”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词（和 have 连用的动词形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，拼写不变，但是读音变了，和 red（红色）一样。前面有 Have，表示“读过”。"
+              ],
+              [
+                "Journey to the West",
+                "《西游记》",
+                "journey 是“旅行”，west 是“西方”，合起来是《西游记》的英文名。Journey 和 West 的第一个字母要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read Journey to the West yet?",
+                "yet 放在句尾，问的是“已经读过了吗”"
+              ],
+              [
+                "Have you ever read the book Journey to the West?",
+                "the book 是“这本书”，放在书名前面"
+              ]
+            ],
+            "e": "不要写成 Did you read Journey to the West? 用 Did 问，就要回答 Yes, I did，和 B 的 Yes, I have 对不上。",
+            "k": "问读没读过某本书：Have you ever read + 书名?",
+            "w": [
+              [
+                "Journey to the West",
+                "n.",
+                "《西游记》"
+              ],
+              [
+                "read",
+                "v.",
+                "读（过去式和过去分词都是 read）"
+              ],
+              [
+                "clever",
+                "adj.",
+                "聪明的"
+              ]
+            ]
+          }
         }
       ]
     },

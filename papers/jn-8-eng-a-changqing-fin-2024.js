@@ -2229,7 +2229,59 @@ window.JINAN_PAPERS.push({
           "answer": "factories",
           "score": 1,
           "knowledgePoint": "阅读填空 · 可数名词复数（辅音字母 + y 变 i 加 es）",
-          "stemZh": "这个机器人能做许多工作，并且它被用在许多 ______ (factory) 里。"
+          "stemZh": "这个机器人能做许多工作，并且它被用在许多 ______ (factory) 里。",
+          "sit": {
+            "fill": "factories",
+            "en": "The robot can do lots of work and it's used in many factories.",
+            "zh": "这个机器人能做许多工作，并且它被用在许多工厂里。",
+            "ask": "空格前面是 in many（在许多……里），空格要说的是一个地方的名字。提示词 factory 是“工厂”，意思正好。\nmany 是“许多”，说明工厂不止一个，所以 factory 要用复数（不止一个的形式）。\nfactory 最后是 y，y 前面的 r 是辅音字母（a、e、i、o、u 以外的字母），要把 y 变成 i，再加 es，写成 factories。",
+            "parts": [
+              [
+                "The robot can do",
+                "这个机器人能做",
+                "robot 是“机器人”。can 是“能”，后面的 do 用原形。"
+              ],
+              [
+                "lots of work",
+                "许多工作",
+                "lots of 是“许多”。work 是“工作”，不能一个一个数，所以不加 s。"
+              ],
+              [
+                "and it's used in",
+                "并且它被用在",
+                "it（它）指 The robot（这个机器人）。it's used 是 it is used 的缩写，意思是“它被使用”。"
+              ],
+              [
+                "many",
+                "许多#2",
+                "many 是“许多”，后面跟不止一个的东西。"
+              ],
+              [
+                "factories",
+                "工厂",
+                "factory（工厂）不止一个，把 y 变成 i，再加 es，写成 factories。"
+              ]
+            ],
+            "e": "不要写成 factorys。factory 的 y 前面是辅音字母 r，不能直接加 s。也不要照抄 factory，前面有 many（许多）。",
+            "k": "many + 不止一个的名词；辅音字母 + y 结尾的，y 变 i 再加 es",
+            "w": [
+              [
+                "factory",
+                "n.",
+                "工厂"
+              ],
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ],
+              [
+                "lots of",
+                "phr.",
+                "许多"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -2237,7 +2289,59 @@ window.JINAN_PAPERS.push({
           "answer": "less",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词比较级（little → less）",
-          "stemZh": "未来将会有 ______ (little) 污染，因为人们将会更少地使用汽车。"
+          "stemZh": "未来将会有 ______ (little) 污染，因为人们将会更少地使用汽车。",
+          "sit": {
+            "fill": "less",
+            "en": "There will be less pollution in the future because people will use cars less.",
+            "zh": "未来将会有更少的污染，因为人们将会更少地使用汽车。",
+            "ask": "空格后面是 pollution（污染），空格要说的是污染多还是少。提示词 little 是“少的”。\n后面给了原因：people will use cars less（人们将会更少地使用汽车）。车用得比现在少，污染也会比现在少。\n和现在比，说的是“更少”，little 要变成 less。整个词都变了，要单独记。",
+            "parts": [
+              [
+                "There will be",
+                "将会有",
+                "There be 是“有”。说以后的事，be 前面加 will，就是“将会有”。"
+              ],
+              [
+                "less",
+                "更少的",
+                "little（少的）变成“更少的”，是 less，用在不能数的东西前面。"
+              ],
+              [
+                "pollution",
+                "污染",
+                "pollution 是“污染”，不能一个一个数，后面不加 s。"
+              ],
+              [
+                "in the future",
+                "未来",
+                "in the future 是一个搭配，意思是“在未来”。"
+              ],
+              [
+                "because people will use cars less",
+                "因为人们将会更少地使用汽车",
+                "because 是“因为”。这里的 less 放在最后，说明用车用得更少。"
+              ]
+            ],
+            "e": "不要填 fewer。fewer 也是“更少的”，但是后面要跟能数的东西，比如 fewer cars（更少的汽车）。pollution 不能数，用 less。也不要照抄 little，更不要写成 littler。",
+            "k": "less + 不能数的东西；fewer + 能数的东西（要加 s）",
+            "w": [
+              [
+                "less",
+                "adj.",
+                "更少的（原形是 little）"
+              ],
+              [
+                "pollution",
+                "n.",
+                "污染"
+              ],
+              [
+                "in the future",
+                "phr.",
+                "在未来"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -2245,7 +2349,49 @@ window.JINAN_PAPERS.push({
           "answer": "chose",
           "score": 1,
           "knowledgePoint": "阅读填空 · 一般过去时不规则动词（choose → chose）",
-          "stemZh": "当她的家人搬进新房子时，她 ______ (choose) 最小的房间。"
+          "stemZh": "当她的家人搬进新房子时，她 ______ (choose) 最小的房间。",
+          "sit": {
+            "fill": "chose",
+            "en": "She chose the smallest room when her family moved into the new house.",
+            "zh": "当她的家人搬进新房子时，她选择了最小的房间。",
+            "ask": "空格前面是 She（她），后面是 the smallest room（最小的房间）。空格要填一个动作。提示词 choose 是“选择”，意思正好。\n后半句的 moved 是 move（搬家）的过去式（说过去的事时动词的样子），说明搬家是过去的事。选房间也是那时候做的。\n所以 choose 也要用过去式。choose 的过去式是 chose，少一个 o，要单独记。",
+            "parts": [
+              [
+                "She",
+                "她#2",
+                "She（她）是选房间的人。"
+              ],
+              [
+                "chose",
+                "选择了",
+                "choose（选择）的过去式是 chose。后面的 moved 说明是过去的事。"
+              ],
+              [
+                "the smallest room",
+                "最小的房间",
+                "small 是“小的”，加 est 变成 smallest（最小的），前面要加 the。"
+              ],
+              [
+                "when her family moved into the new house",
+                "当她的家人搬进新房子时",
+                "when 是“当……的时候”。her family 是“她的家人”。move into 是“搬进”，move 的过去式是 moved。"
+              ]
+            ],
+            "e": "不要写成 choosed，也不要写成 chooses。choose 的过去式不是加 ed，是 chose。写 chooses 就成了平时的事，和后面的 moved 对不上。",
+            "k": "过去做某事 + when + 过去的事：两边的动词都用过去式",
+            "w": [
+              [
+                "choose",
+                "v.",
+                "选择（过去式 chose）"
+              ],
+              [
+                "move into",
+                "phr.",
+                "搬进"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -2253,7 +2399,54 @@ window.JINAN_PAPERS.push({
           "answer": "having",
           "score": 1,
           "knowledgePoint": "阅读填空 · 动名词（look forward to doing sth.）",
-          "stemZh": "新年快要到了，汤姆期待着和他的家人一起 ______ (have) 一场聚会。"
+          "stemZh": "新年快要到了，汤姆期待着和他的家人一起 ______ (have) 一场聚会。",
+          "sit": {
+            "fill": "having",
+            "en": "New Year's coming, Tom looks forward to having a party with his family.",
+            "zh": "新年快要到了，汤姆期待着和他的家人一起举办一场聚会。",
+            "ask": "空格前面是 looks forward to（期待），后面是 a party（一场聚会）。空格要说的是期待做什么事。\n提示词 have 和 a party 放在一起，是 have a party（举办聚会）。\nlook forward to 里的 to 是介词（放在名词前面的小词），后面跟动作时，动词要加 ing。have 去掉最后的 e，再加 ing，写成 having。",
+            "parts": [
+              [
+                "New Year's coming",
+                "新年快要到了",
+                "New Year's 在这里是 New Year is 的缩写。is coming 是“快要来了”。"
+              ],
+              [
+                "Tom looks forward to",
+                "汤姆期待着",
+                "look forward to 是“期待”。Tom 是一个人，所以 look 加 s。"
+              ],
+              [
+                "having",
+                "举办",
+                "have 在这里是“举办”。前面有 look forward to，所以去掉 e，再加 ing。"
+              ],
+              [
+                "a party",
+                "一场聚会",
+                "party 是“聚会”。"
+              ],
+              [
+                "with his family",
+                "和他的家人一起",
+                "with 是“和……一起”。his（他的）指 Tom（汤姆）的。"
+              ]
+            ],
+            "e": "不要看到 to 就填 have。want to 后面用动词原形，但是 look forward to 后面要用动词 ing。也不要写成 haveing，要先去掉 e。",
+            "k": "look forward to + 动词 ing：期待做某事",
+            "w": [
+              [
+                "look forward to",
+                "phr.",
+                "期待；盼望"
+              ],
+              [
+                "have a party",
+                "phr.",
+                "举办聚会"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -2261,7 +2454,59 @@ window.JINAN_PAPERS.push({
           "answer": "truly",
           "score": 1,
           "knowledgePoint": "阅读填空 · 副词构词与修饰动词（true → truly）",
-          "stemZh": "一个好朋友 ______ (true) 关心你，并且愿意做任何对你有益的事。"
+          "stemZh": "一个好朋友 ______ (true) 关心你，并且愿意做任何对你有益的事。",
+          "sit": {
+            "fill": "truly",
+            "en": "A good friend truly cares about you and would like to do anything good for you.",
+            "zh": "一个好朋友真正关心你，并且愿意做任何对你有益的事。",
+            "ask": "空格前面是 A good friend（一个好朋友），后面是 cares about you（关心你）。没有空格，句子也完整，所以空格是用来说明怎样关心的。\n提示词 true 是“真的”，用来说人或东西，比如 a true friend（一个真正的朋友）。\n这里说明的是 cares（关心）这个动作，要用副词（说明动作怎么样的词）。true 去掉最后的 e，再加 ly，写成 truly（真正地）。",
+            "parts": [
+              [
+                "A good friend",
+                "一个好朋友",
+                "good 是“好的”，friend 是“朋友”。"
+              ],
+              [
+                "truly",
+                "真正",
+                "true（真的）去掉 e，再加 ly，变成 truly（真正地），放在 cares 前面。"
+              ],
+              [
+                "cares about you",
+                "关心你",
+                "care about 是“关心”。主语是一个朋友，所以 care 加 s。"
+              ],
+              [
+                "and would like to do",
+                "并且愿意做",
+                "would like to 是“愿意、想要”，后面跟动词原形。"
+              ],
+              [
+                "anything good for you",
+                "任何对你有益的事",
+                "anything 是“任何事”。good for you 是“对你有好处的”，英文里放在 anything 后面。"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 true；没去掉 e，写成 truely。正确的拼写是 truly。",
+            "k": "true（真的）去掉 e + ly → truly（真正地）；truly + 动词",
+            "w": [
+              [
+                "truly",
+                "adv.",
+                "真正地"
+              ],
+              [
+                "true",
+                "adj.",
+                "真的"
+              ],
+              [
+                "care about",
+                "phr.",
+                "关心"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -2269,7 +2514,59 @@ window.JINAN_PAPERS.push({
           "answer": "in",
           "score": 1,
           "knowledgePoint": "阅读填空 · 固定短语介词搭配（play a part in）",
-          "stemZh": "我认为每个人都应该发挥作用 ______ 拯救地球。"
+          "stemZh": "我认为每个人都应该发挥作用 ______ 拯救地球。",
+          "sit": {
+            "fill": "in",
+            "en": "I think everyone should play a part in saving the earth.",
+            "zh": "我认为每个人都应该在拯救地球方面发挥作用。",
+            "ask": "空格前面是 play a part（发挥作用），后面是 saving the earth（拯救地球）。空格要说的是在什么事情上发挥作用。\n“在某件事上”用 in。整个搭配是 play a part in（在……方面发挥作用）。\nin 没有变化，直接填。in 是介词（放在名词前面的小词），所以后面的 save 写成了 saving，正好对得上。",
+            "parts": [
+              [
+                "I think",
+                "我认为",
+                "think 是“认为、想”。"
+              ],
+              [
+                "everyone should",
+                "每个人都应该",
+                "everyone 是“每个人”。should 是“应该”，后面跟动词原形。"
+              ],
+              [
+                "play a part",
+                "发挥作用",
+                "play a part 是“发挥作用”。part 在这里是“作用”，不是“部分”。"
+              ],
+              [
+                "in",
+                "在",
+                "play a part 后面说在什么事上，用 in。"
+              ],
+              [
+                "saving the earth",
+                "拯救地球",
+                "save 是“拯救”。前面有 in，所以去掉 e，再加 ing。the earth 是“地球”。"
+              ]
+            ],
+            "e": "不要填 to。填 to 是因为想到了“去拯救”，但是 to 后面多半跟动词原形 save。这里写的是 saving，前面又有 play a part，所以用 in。",
+            "k": "play a part in + 动词 ing：在做某事方面发挥作用",
+            "w": [
+              [
+                "play a part in",
+                "phr.",
+                "在……方面发挥作用"
+              ],
+              [
+                "save",
+                "v.",
+                "拯救"
+              ],
+              [
+                "earth",
+                "n.",
+                "地球"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -2277,7 +2574,62 @@ window.JINAN_PAPERS.push({
           "answer": "will finish",
           "score": 1,
           "knowledgePoint": "阅读填空 · 条件状语从句主将从现（will + 动词原形）",
-          "stemZh": "如果你帮助我，我很快 ______ (finish) 这项工作。"
+          "stemZh": "如果你帮助我，我很快 ______ (finish) 这项工作。",
+          "sit": {
+            "fill": "will finish",
+            "en": "If you help me, I will finish the work soon.",
+            "zh": "如果你帮助我，我很快就会完成这项工作。",
+            "ask": "空格前面是 I（我），后面是 the work（这项工作）。空格要说我做什么。提示词 finish 是“完成”，意思正好。\n句子开头是 If you help me（如果你帮助我），说的是条件，你还没有帮。工作做完是以后的事，句末的 soon（很快）也说明了这一点。\n说以后的事，用 will + 动词原形（不做变化的样子）。所以填 will finish。",
+            "parts": [
+              [
+                "If you help me",
+                "如果你帮助我",
+                "if 是“如果”。if 后面虽然说的也是以后的事，但是用 help，不用 will help。"
+              ],
+              [
+                "I",
+                "我#2",
+                "I 是“我”，是完成工作的人。"
+              ],
+              [
+                "will finish",
+                "会完成",
+                "will 是“将会”，后面跟动词原形 finish（完成）。"
+              ],
+              [
+                "the work",
+                "这项工作",
+                "work 在这里是“工作”。"
+              ],
+              [
+                "soon",
+                "很快",
+                "soon 是“很快、不久”，常和以后的事一起用。"
+              ]
+            ],
+            "e": "不要只填 finish。有 if 的句子，if 那一半用 help，也就是一般现在时（说现在、平时情况的形式），另一半说结果，要用 will。也不要写成 will finishes，will 后面用原形。",
+            "k": "If + 主语 + 动词（一般现在时），主语 + will + 动词原形：如果……，就会……",
+            "w": [
+              [
+                "finish",
+                "v.",
+                "完成"
+              ],
+              [
+                "soon",
+                "adv.",
+                "很快；不久"
+              ],
+              [
+                "if",
+                "conj.",
+                "如果"
+              ]
+            ]
+          },
+          "accept": [
+            "'ll finish"
+          ]
         }
       ]
     },
@@ -2932,7 +3284,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问频度（How often do you ...?）",
-          "stemZh": "A：______？\nB：一周两次。这对我的健康有好处。"
+          "stemZh": "A：______？\nB：一周两次。这对我的健康有好处。",
+          "sit": {
+            "en": "How often do you exercise?",
+            "zh": "你多久锻炼一次？",
+            "see": "图里有一个男孩，一只手举过头顶，另一只手叉着腰，身体弯向一边，在做运动。",
+            "ask": "B 回答 Twice a week（一周两次），说的是隔多久做一次，所以 A 用 How often（多久一次）来问。\nB 又说 It is good for my health（这对我的健康有好处）。对健康有好处的事，就是图里的锻炼，It（这）指的就是它。\n说的是平时的习惯，所以用一般现在时，用 do 来问。",
+            "parts": [
+              [
+                "How often",
+                "多久",
+                "How often 是“多久一次”，问隔多长时间做一次。中文里的“一次”也在这两个词里。"
+              ],
+              [
+                "do you",
+                "你",
+                "B 说 my health（我的健康），说的是自己，所以 A 问的是 you（你）。变成问句时，you 前面加 do。"
+              ],
+              [
+                "exercise",
+                "锻炼",
+                "exercise 在这里是动词，意思是“锻炼”。前面有 do，用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "How often do you do exercise?",
+                "do exercise 也是“锻炼”。前一个 do 用来问问题，后一个 do 是“做”"
+              ],
+              [
+                "How often do you do morning exercises?",
+                "do morning exercises 是“做早操”"
+              ]
+            ],
+            "e": "不要写成 How long do you exercise? How long 问的是做多长时间，要回答“半小时”这样的话，和 Twice a week（一周两次）对不上。",
+            "k": "问多久做一次：How often do you + 动词原形?",
+            "w": [
+              [
+                "how often",
+                "phr.",
+                "多久一次"
+              ],
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ],
+              [
+                "twice",
+                "adv.",
+                "两次"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -2947,7 +3351,60 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问制作方法（How do you make ...?）",
-          "stemZh": "A：______？\nB：首先，给香蕉剥皮。接下来，把香蕉放进搅拌机里。然后，把牛奶倒进搅拌机里。最后，打开搅拌机。"
+          "stemZh": "A：______？\nB：首先，给香蕉剥皮。接下来，把香蕉放进搅拌机里。然后，把牛奶倒进搅拌机里。最后，打开搅拌机。",
+          "sit": {
+            "en": "How do you make a banana milk shake?",
+            "zh": "你怎样做香蕉奶昔？",
+            "see": "图里有一杯插着吸管的奶昔，旁边放着香蕉和香蕉片。",
+            "ask": "B 说 First（首先）、Next（接下来）、Then（然后）、Finally（最后），是一步一步讲做法，所以 A 问的是“怎样做”，用 How 开头。\nB 用到了香蕉、牛奶和搅拌机，图里是香蕉奶昔，所以问的是香蕉奶昔怎样做。\n问的是平时的做法，所以用一般现在时，用 do 来问。",
+            "parts": [
+              [
+                "How",
+                "怎样",
+                "How 是“怎样”，问做事的方法。"
+              ],
+              [
+                "do you",
+                "你",
+                "you（你）指 B。变成问句时，you 前面加 do。"
+              ],
+              [
+                "make",
+                "做",
+                "make 是“做、制作”。前面有 do，用原形。"
+              ],
+              [
+                "a banana milk shake",
+                "香蕉奶昔",
+                "banana 是“香蕉”，milk shake 是“奶昔”。说的是一杯，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "How can I make a banana milk shake?",
+                "问的是“我怎样才能做香蕉奶昔”"
+              ]
+            ],
+            "e": "不要用 What 开头，写成 What do you make?（你做什么？）B 说的是步骤，问的是“怎样做”。也不要写成 How to make a banana milk shake，这不是一个完整的问句。",
+            "k": "问怎样做某样东西：How do you make + 东西?",
+            "w": [
+              [
+                "milk shake",
+                "n.",
+                "奶昔"
+              ],
+              [
+                "banana",
+                "n.",
+                "香蕉"
+              ],
+              [
+                "make",
+                "v.",
+                "做；制作"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -2964,11 +3421,60 @@ window.JINAN_PAPERS.push({
             "I have to study for a test.",
             "I have to study for a test",
             "I must do my homework.",
-            "I must study for a test."
+            "I must study for a test.",
+            "I have to finish my homework.",
+            "I need to do my homework."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉拒绝邀请并说明原因（have to do sth.）",
-          "stemZh": "A：你明天晚上能来参加我的聚会吗？\nB：对不起，我不能。______。"
+          "stemZh": "A：你明天晚上能来参加我的聚会吗？\nB：对不起，我不能。______。",
+          "sit": {
+            "en": "I have to do my homework.",
+            "zh": "我必须做作业。",
+            "see": "图里有一个女孩坐在书桌前，拿着笔在本子上写字。桌上还有一摞书和一盏台灯。",
+            "ask": "A 问 Can you come to my party tomorrow night?（你明天晚上能来参加我的聚会吗？）B 说 Sorry, I can't（对不起，我不能），所以空格要说明不能去的原因。\n图里的女孩在写作业，所以不能去的原因是要做作业。\n说“不得不做的事”，用 have to + 动词原形。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "B 说自己的原因，所以用 I（我）。"
+              ],
+              [
+                "have to",
+                "必须",
+                "have to 是“一定要做、不得不做”，用来说明为什么不能去。主语是 I，用 have，不用 has。"
+              ],
+              [
+                "do my homework",
+                "做作业",
+                "do one's homework 是“做作业”，说自己就用 my（我的）。中文里不用说“我的”，英文里习惯写出 my。have to 后面接动词原形，所以写 do。"
+              ]
+            ],
+            "also": [
+              [
+                "I have to study for a test.",
+                "study for a test 是“为考试学习”"
+              ],
+              [
+                "I must do my homework.",
+                "must 也是“一定要”，后面直接接动词原形，不加 to"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I has to do my homework，主语是 I，要用 have；写成 I have to doing my homework，to 后面要用原形 do。",
+            "k": "说明不能去的原因：Sorry, I can't. I have to + 动词原形",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "必须；不得不"
+              ],
+              [
+                "do one's homework",
+                "phr.",
+                "做作业"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -2979,11 +3485,70 @@ window.JINAN_PAPERS.push({
             "He wants to be a doctor.",
             "He wants to be a doctor",
             "Tim wants to be a doctor.",
-            "He wants to become a doctor."
+            "He wants to become a doctor.",
+            "He wants to be a doctor when he grows up.",
+            "Tim wants to be a doctor when he grows up."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达职业理想（want to be a/an ...）",
-          "stemZh": "A：蒂姆长大后想成为什么？\nB：______。"
+          "stemZh": "A：蒂姆长大后想成为什么？\nB：______。",
+          "sit": {
+            "en": "He wants to be a doctor.",
+            "zh": "他想成为一名医生。",
+            "see": "图里的人穿着白大褂，戴着有红十字的白帽子，脖子上挂着听诊器，是一名医生。",
+            "ask": "A 问 What does Tim want to be when he grows up?（蒂姆长大后想成为什么？）问的是想做什么工作，看图可以知道是医生。\nA 用的是 does … want，是一般现在时，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 说的 Tim（蒂姆）。"
+              ],
+              [
+                "wants to",
+                "想",
+                "want to 是“想要”。主语是 He（他），只有一个人，所以 want 后面加 s，写成 wants。"
+              ],
+              [
+                "be",
+                "成为",
+                "be 在这里是“成为、当”。to 后面用动词原形，所以写 be，不写 is。"
+              ],
+              [
+                "a doctor",
+                "一名医生",
+                "doctor 是“医生”。说一个人做什么工作，前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Tim wants to be a doctor.",
+                "不用 He，直接写名字 Tim"
+              ],
+              [
+                "He wants to become a doctor.",
+                "become 也是“成为”"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 He want to be a doctor；漏掉 doctor 前面的 a。",
+            "k": "说想做什么工作：He wants to be + a + 做这个工作的人",
+            "w": [
+              [
+                "want to be",
+                "phr.",
+                "想成为"
+              ],
+              [
+                "doctor",
+                "n.",
+                "医生"
+              ],
+              [
+                "grow up",
+                "phr.",
+                "长大"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -2996,11 +3561,74 @@ window.JINAN_PAPERS.push({
             "If he rides a bike to school, he will be late.",
             "He'll be late if he rides a bike to school.",
             "He will be late.",
-            "He'll be late."
+            "He'll be late.",
+            "If he rides a bike to school, he'll be late."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · if 引导的条件状语从句（主将从现）",
-          "stemZh": "A：如果他骑自行车去上学，将会发生什么？\nB：______。"
+          "stemZh": "A：如果他骑自行车去上学，将会发生什么？\nB：______。",
+          "sit": {
+            "en": "He will be late if he rides a bike to school.",
+            "zh": "如果他骑自行车去上学，他会迟到。",
+            "see": "图里有一个背着书包的男孩在骑自行车，头上冒着汗，旁边写着“又要迟到了”。",
+            "ask": "A 问 What will happen if he rides a bike to school?（如果他骑自行车去上学，将会发生什么？）图上写着“又要迟到了”，所以结果是他会迟到。\nA 用的是 will happen（将会发生），说的是还没发生的事，所以 B 说结果时用 will + 动词原形。\nif（如果）后面那半句，照着 A 的话写，用一般现在时 rides。",
+            "parts": [
+              [
+                "He",
+                "他#2",
+                "He（他）就是 A 说的 he，指图里骑车的男孩。"
+              ],
+              [
+                "will be late",
+                "会迟到",
+                "be late 是“迟到”。late 是形容词，前面要加 be。will（将会）后面用动词原形，所以写 be。"
+              ],
+              [
+                "if",
+                "如果",
+                "if 是“如果”，后面说条件。"
+              ],
+              [
+                "he rides a bike",
+                "他骑自行车",
+                "ride a bike 是“骑自行车”。if 后面说的事虽然还没发生，也用一般现在时，不用 will。主语是 he（他），只有一个人，所以 ride 加 s。"
+              ],
+              [
+                "to school",
+                "去上学",
+                "to school 是“去学校、去上学”。"
+              ]
+            ],
+            "also": [
+              [
+                "If he rides a bike to school, he will be late.",
+                "把 if 那半句放到前面，中间要加逗号"
+              ],
+              [
+                "He will be late.",
+                "只说结果也可以"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 be，写成 He will late；在 if 后面用 will，写成 if he will ride a bike。",
+            "k": "说如果怎样就会怎样：… will + 动词原形 + if + 一般现在时的句子",
+            "w": [
+              [
+                "be late",
+                "phr.",
+                "迟到"
+              ],
+              [
+                "if",
+                "conj.",
+                "如果"
+              ],
+              [
+                "ride a bike",
+                "phr.",
+                "骑自行车"
+              ]
+            ]
+          }
         }
       ]
     },

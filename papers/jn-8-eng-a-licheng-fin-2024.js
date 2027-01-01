@@ -2933,10 +2933,52 @@ window.JINAN_PAPERS.push({
           "answer": "Cut the turkey into thin pieces.",
           "accept": [
             "Cut the turkey into thin pieces.",
-            "Cut the turkey into thin pieces"
+            "Cut the turkey into thin pieces",
+            "Cut the turkey into thin slices."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 祈使句与动词短语（cut ... into ...）"
+          "knowledgePoint": "汉译英 · 祈使句与动词短语（cut ... into ...）",
+          "sit": {
+            "en": "Cut the turkey into thin pieces.",
+            "zh": "将火鸡切成薄片。",
+            "ask": "先找做什么：把“火鸡”“切成薄片”。中文没有说谁来切，这是在告诉别人怎么做。\n告诉别人做事时，英文不写主语，用动词原形（不做变化的样子）开头。\n“把……切成……”用 cut … into …，中间放要切的东西。",
+            "parts": [
+              [
+                "Cut",
+                "切",
+                "cut 是“切”。这句话是告诉别人怎么做，所以用原形，放在句首，C 大写。"
+              ],
+              [
+                "the turkey",
+                "火鸡",
+                "turkey 是“火鸡”。中文的“将火鸡切……”，英文要先写 cut，再写 the turkey。"
+              ],
+              [
+                "into thin pieces",
+                "成薄片",
+                "into 表示“变成”。thin 是“薄的”，piece 是“片、块”。切出来不止一片，所以加 s。"
+              ]
+            ],
+            "e": "常见的错有两个：piece 忘了加 s；照着中文的顺序，把 the turkey 放到 Cut 前面。into 也不要写成 to。",
+            "k": "cut + 东西 + into + 切成的样子：把……切成……",
+            "w": [
+              [
+                "cut … into …",
+                "phr.",
+                "把……切成……"
+              ],
+              [
+                "turkey",
+                "n.",
+                "火鸡"
+              ],
+              [
+                "thin",
+                "adj.",
+                "薄的"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -2947,7 +2989,48 @@ window.JINAN_PAPERS.push({
             "Do not forget to add some salt."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 否定祈使句（Don't forget to do sth.）"
+          "knowledgePoint": "汉译英 · 否定祈使句（Don't forget to do sth.）",
+          "sit": {
+            "en": "Don't forget to add some salt.",
+            "zh": "不要忘了加些盐。",
+            "ask": "先找做什么：“不要忘了”做一件事，这件事是“加些盐”。中文没有说谁，这是在提醒别人。\n叫别人不要做某事，用 Don't + 动词原形（不做变化的样子）开头。\n盐还没有加，提醒别人记得去做，用 forget to + 动词原形。",
+            "parts": [
+              [
+                "Don't forget",
+                "不要忘了",
+                "Don't 是 Do not 的缩写，意思是“不要”。forget 是“忘记”，用原形。"
+              ],
+              [
+                "to add",
+                "加",
+                "add 是“加”。forget to do 是“忘记去做某事”，所以 add 前面有 to。"
+              ],
+              [
+                "some salt",
+                "些盐",
+                "some 是“一些”。salt 是“盐”，不能一个一个数，所以不加 s。"
+              ]
+            ],
+            "e": "不要写成 Don't forget adding some salt。forget 后面用 ing 形式，说的是忘了已经做过的事。这里盐还没加，要用 to add。",
+            "k": "Don't forget to + 动词原形：不要忘了做某事",
+            "w": [
+              [
+                "forget",
+                "v.",
+                "忘记"
+              ],
+              [
+                "add",
+                "v.",
+                "加；添加"
+              ],
+              [
+                "salt",
+                "n.",
+                "盐"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -2957,10 +3040,58 @@ window.JINAN_PAPERS.push({
             "I want to be a writer.",
             "I want to become a writer.",
             "I would like to be a writer.",
-            "I'd like to be a writer."
+            "I'd like to be a writer.",
+            "I would like to become a writer.",
+            "I'd like to become a writer."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 动词不定式（want to be）"
+          "knowledgePoint": "汉译英 · 动词不定式（want to be）",
+          "sit": {
+            "en": "I want to be a writer.",
+            "zh": "我想成为一名作家。",
+            "ask": "先找谁、做什么：说的是“我”，“想”做的事是“成为一名作家”。\n说的是现在的想法，用一般现在时（说现在、平时情况的形式）。I 后面的 want 不用变。\n“想做某事”用 want to + 动词原形（不做变化的样子）。“成为”用 be。",
+            "parts": [
+              [
+                "I want",
+                "我想",
+                "want 是“想要”。主语是 I（我），所以 want 不加 s。"
+              ],
+              [
+                "to be",
+                "成为",
+                "be 在这里是“成为”。want 后面跟动作，要先加 to，再写原形 be。"
+              ],
+              [
+                "a writer",
+                "一名作家",
+                "write（写）加 r，变成 writer（作家）。只有一个人，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I want to become a writer.",
+                "become 也是“成为”"
+              ],
+              [
+                "I would like to be a writer.",
+                "would like to 也是“想要”，说得更客气"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 be，写成 I want to a writer；漏掉 writer 前面的 a；把 to be 写成 to am。to 后面要用原形 be。",
+            "k": "want to be a + 做这件事的人：想成为……",
+            "w": [
+              [
+                "writer",
+                "n.",
+                "作家"
+              ],
+              [
+                "want to be",
+                "phr.",
+                "想成为"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -2968,10 +3099,59 @@ window.JINAN_PAPERS.push({
           "answer": "Can you hang out with us on Monday night?",
           "accept": [
             "Can you hang out with us on Monday night?",
-            "Could you hang out with us on Monday night?"
+            "Could you hang out with us on Monday night?",
+            "Can you hang out with us on Monday evening?",
+            "Could you hang out with us on Monday evening?"
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 情态动词一般疑问句（hang out / on Monday night）"
+          "knowledgePoint": "汉译英 · 情态动词一般疑问句（hang out / on Monday night）",
+          "sit": {
+            "en": "Can you hang out with us on Monday night?",
+            "zh": "周一晚上你能和我们闲逛吗？",
+            "ask": "先找谁、做什么：说的是“你”，做的事是“和我们闲逛”。最后有“吗”，是一个问句。\n“能”用 can。问“你能……吗”，把 Can 放到 you 前面，后面跟动词原形（不做变化的样子）。\n时间“周一晚上”，英文放在句子最后。",
+            "parts": [
+              [
+                "Can you",
+                "你能",
+                "can 是“能”。问句里 Can 放到 you 前面，C 大写。"
+              ],
+              [
+                "hang out",
+                "闲逛",
+                "hang out 是一个搭配，意思是“闲逛、一起玩”。前面有 Can，所以用原形。"
+              ],
+              [
+                "with us",
+                "和我们",
+                "with 是“和……一起”。放在 with 后面，“我们”用 us，不用 we。"
+              ],
+              [
+                "on Monday night",
+                "周一晚上",
+                "说具体某一天的晚上，前面用 on。Monday（周一）的 M 要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you hang out with us on Monday night?",
+                "用 Could 开头，问得更客气"
+              ]
+            ],
+            "e": "常见的错有两个：看到 night 就用 at，写成 at Monday night。单说“在晚上”是 at night，说了周几就要用 on。另一个是把 us 写成 we。",
+            "k": "Can you + 动词原形 …?：你能……吗？；on + 周几 + night",
+            "w": [
+              [
+                "hang out",
+                "phr.",
+                "闲逛"
+              ],
+              [
+                "on Monday night",
+                "phr.",
+                "在周一晚上"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -2981,10 +3161,59 @@ window.JINAN_PAPERS.push({
             "She helped me to improve my English so much.",
             "She helped me to improve my English a lot.",
             "She helped me improve my English so much.",
-            "She helped me improve my English a lot."
+            "She helped me improve my English a lot.",
+            "She helped me to improve my English greatly.",
+            "She helped me improve my English greatly."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 一般过去时与动词搭配（help sb. (to) do sth.）"
+          "knowledgePoint": "汉译英 · 一般过去时与动词搭配（help sb. (to) do sth.）",
+          "sit": {
+            "en": "She helped me to improve my English so much.",
+            "zh": "她帮我大大提高了我的英语。",
+            "ask": "先找谁、做什么：说的是“她”，做的事是“帮我提高我的英语”。\n中文“提高了”有“了”，事情已经发生，所以 help 用过去式（说过去的事时动词的样子）helped。\n“帮某人做某事”用 help + 人 + to do，to 也可以不写。“大大”放在句子最后。",
+            "parts": [
+              [
+                "She helped me",
+                "她帮我",
+                "help（帮助）的过去式是 helped。放在动词后面，“我”用 me，不用 I。"
+              ],
+              [
+                "to improve",
+                "提高了",
+                "improve 是“提高”。过去的意思已经由 helped 说明了，to 后面用原形 improve。"
+              ],
+              [
+                "my English",
+                "我的英语",
+                "my 是“我的”。English 是“英语”，E 要大写。"
+              ],
+              [
+                "so much",
+                "大大",
+                "so much 放在句子最后，说明提高了很多。"
+              ]
+            ],
+            "also": [
+              [
+                "She helped me improve my English a lot.",
+                "不写 to 也可以；a lot 也是“很多”"
+              ]
+            ],
+            "e": "不要写成 She helped me improved my English。一句话里 helped 已经用了过去式，后面的 improve 要用原形。也不要把 me 写成 I。",
+            "k": "help + 人 + (to) + 动词原形：帮某人做某事",
+            "w": [
+              [
+                "improve",
+                "v.",
+                "提高；改善"
+              ],
+              [
+                "help sb. (to) do",
+                "phr.",
+                "帮某人做某事"
+              ]
+            ]
+          }
         },
         {
           "num": 81,
@@ -2992,10 +3221,59 @@ window.JINAN_PAPERS.push({
           "answer": "Most of the time, we make promises to other people.",
           "accept": [
             "Most of the time, we make promises to other people.",
-            "Most of the time, we make promises to others."
+            "Most of the time, we make promises to others.",
+            "We make promises to other people most of the time.",
+            "We make promises to others most of the time."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 固定短语（most of the time / make promises to）"
+          "knowledgePoint": "汉译英 · 固定短语（most of the time / make promises to）",
+          "sit": {
+            "en": "Most of the time, we make promises to other people.",
+            "zh": "大多时间，我们向其他人做出承诺。",
+            "ask": "先找谁、做什么：说的是“我们”，做的事是“向其他人做出承诺”。“大多时间”说的是时间。\n说的是平时常有的事，用一般现在时（说平时情况的形式）。we（我们）后面的 make 不用变。\n“向某人做出承诺”用 make promises to + 人。英文先说 make promises，再说向谁。",
+            "parts": [
+              [
+                "Most of the time",
+                "大多时间",
+                "most 是“大多数”，the time 是“时间”。放在句首，后面加逗号。"
+              ],
+              [
+                "we",
+                "我们",
+                "we 是“我们”，前面是逗号，所以 w 不大写。"
+              ],
+              [
+                "make promises",
+                "做出承诺",
+                "promise 是“承诺”。make a promise 是“做一个承诺”。这里不止一个，去掉 a，加 s。"
+              ],
+              [
+                "to other people",
+                "向其他人",
+                "to 是“向”。other 是“其他的”，people 是“人们”，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Most of the time, we make promises to others.",
+                "others 就是“其他人”，和 other people 一样"
+              ]
+            ],
+            "e": "常见的错有三个：把 make 写成 do；promise 忘了加 s；写成 others people。others 已经是“其他人”，后面不能再加 people。",
+            "k": "make promises to + 人：向某人做出承诺",
+            "w": [
+              [
+                "make promises",
+                "phr.",
+                "做出承诺"
+              ],
+              [
+                "most of the time",
+                "phr.",
+                "大多数时间"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -3003,10 +3281,53 @@ window.JINAN_PAPERS.push({
           "answer": "There will be fewer trees.",
           "accept": [
             "There will be fewer trees.",
-            "There are going to be fewer trees."
+            "There are going to be fewer trees.",
+            "There'll be fewer trees."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · there be 句型一般将来时与比较级（fewer）"
+          "knowledgePoint": "汉译英 · there be 句型一般将来时与比较级（fewer）",
+          "sit": {
+            "en": "There will be fewer trees.",
+            "zh": "将会有更少的树。",
+            "ask": "这句话说的是“有”什么东西：“更少的树”。没有说谁有，所以用 There be，不用 have。\n中文有“将会”，说的是以后的事，所以 be 前面加 will，写成 There will be。\n树可以一棵一棵数，“更少的”用 fewer，后面的 tree 加 s。",
+            "parts": [
+              [
+                "There will be",
+                "将会有",
+                "There be 是“有”。will 是“将会”，后面用原形 be。"
+              ],
+              [
+                "fewer",
+                "更少的",
+                "few 是“少的”，加 er 变成 fewer（更少的），后面跟能数的东西。"
+              ],
+              [
+                "trees",
+                "树",
+                "tree 是“树”，能数，而且不止一棵，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "There are going to be fewer trees.",
+                "be going to 也说以后的事；后面是 trees，所以用 are"
+              ]
+            ],
+            "e": "常见的错有两个：写成 There will have。说“有”用了 There，后面就用 be，不用 have。另一个是写成 less trees，less 后面要跟不能数的东西。",
+            "k": "There will be + 东西：将会有……；fewer + 能数的东西（加 s）",
+            "w": [
+              [
+                "fewer",
+                "adj.",
+                "更少的（原形是 few）"
+              ],
+              [
+                "there will be",
+                "phr.",
+                "将会有"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -3014,10 +3335,59 @@ window.JINAN_PAPERS.push({
           "answer": "These new robots will have many different shapes.",
           "accept": [
             "These new robots will have many different shapes.",
-            "These new robots are going to have many different shapes."
+            "These new robots are going to have many different shapes.",
+            "These new robots will have a lot of different shapes.",
+            "These new robots will have lots of different shapes."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 一般将来时（will have）"
+          "knowledgePoint": "汉译英 · 一般将来时（will have）",
+          "sit": {
+            "en": "These new robots will have many different shapes.",
+            "zh": "这些新机器人将有许多不同的形状。",
+            "ask": "先找谁、怎么样：说的是“这些新机器人”，它们“将有许多不同的形状”。\n中文有“将”，说的是以后的事，用 will + 动词原形（不做变化的样子）。\n这里说清楚了是机器人“有”，所以用 have，写成 will have。",
+            "parts": [
+              [
+                "These new robots",
+                "这些新机器人",
+                "these 是“这些”，说明不止一个，所以 robot 加 s。"
+              ],
+              [
+                "will have",
+                "将有",
+                "will 是“将”，have 是“有”。will 后面用原形。"
+              ],
+              [
+                "many different shapes",
+                "许多不同的形状",
+                "many 是“许多”，different 是“不同的”。shape 是“形状”，不止一种，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "These new robots are going to have many different shapes.",
+                "be going to 也说以后的事；robots 不止一个，用 are"
+              ]
+            ],
+            "e": "常见的错有三个：把 These 写成 This；robot 或 shape 忘了加 s；写成 There will be。这句话前面说了是谁有，就用 have。",
+            "k": "主语 + will have + 东西：某人或某物将有……",
+            "w": [
+              [
+                "shape",
+                "n.",
+                "形状"
+              ],
+              [
+                "different",
+                "adj.",
+                "不同的"
+              ],
+              [
+                "robot",
+                "n.",
+                "机器人"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -3025,10 +3395,53 @@ window.JINAN_PAPERS.push({
           "answer": "It's best not to run away from our problems.",
           "accept": [
             "It's best not to run away from our problems.",
-            "It is best not to run away from our problems."
+            "It is best not to run away from our problems.",
+            "We had better not run away from our problems.",
+            "We'd better not run away from our problems."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 固定句型（It's best not to do sth. / run away from）"
+          "knowledgePoint": "汉译英 · 固定句型（It's best not to do sth. / run away from）",
+          "sit": {
+            "en": "It's best not to run away from our problems.",
+            "zh": "最好不要逃避我们的问题。",
+            "ask": "先找怎么样、做什么：“最好”不要做一件事，这件事是“逃避我们的问题”。\n中文没有主语，英文句子不能没有主语，所以用 It 开头，It 指后面那件事。\n“最好做某事”是 It's best to do。“最好不要做”，把 not 放到 to 前面，写成 not to do。",
+            "parts": [
+              [
+                "It's best",
+                "最好",
+                "It's 是 It is 的缩写。best 是 good（好的）变来的，意思是“最好的”。"
+              ],
+              [
+                "not to",
+                "不要",
+                "说“不要做某事”，not 放在 to 前面，后面跟动词原形。"
+              ],
+              [
+                "run away from",
+                "逃避",
+                "run away 是“跑开”，run away from 是“逃避……”。前面有 to，所以 run 用原形。"
+              ],
+              [
+                "our problems",
+                "我们的问题",
+                "our 是“我们的”。problem 是“问题、难题”，不止一个，所以加 s。"
+              ]
+            ],
+            "e": "常见的错有两个：看到“不要”就用 don't，写成 It's best don't run away；漏掉 from，写成 run away our problems。句子里已经有动词 is，后面说“不要做”要用 not to。说逃避什么，from 不能少。",
+            "k": "It's best not to + 动词原形：最好不要做某事",
+            "w": [
+              [
+                "run away from",
+                "phr.",
+                "逃避"
+              ],
+              [
+                "problem",
+                "n.",
+                "问题；难题"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -3038,10 +3451,66 @@ window.JINAN_PAPERS.push({
             "Unless we talk to someone, we'll certainly feel worse.",
             "Unless we talk to someone, we will certainly feel worse.",
             "If we don't talk to someone, we'll certainly feel worse.",
-            "If we don't talk to someone, we will certainly feel worse."
+            "If we don't talk to someone, we will certainly feel worse.",
+            "We'll certainly feel worse unless we talk to someone.",
+            "We will certainly feel worse unless we talk to someone.",
+            "We'll certainly feel worse if we don't talk to someone.",
+            "We will certainly feel worse if we don't talk to someone."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 条件状语从句（unless 引导，主将从现）"
+          "knowledgePoint": "汉译英 · 条件状语从句（unless 引导，主将从现）",
+          "sit": {
+            "en": "Unless we talk to someone, we'll certainly feel worse.",
+            "zh": "如果我们不向某人聊聊，我们将一定感觉更糟。",
+            "ask": "这句话有两半：前一半是条件“如果我们不向某人聊聊”，后一半是结果“我们将一定感觉更糟”。\n“如果……不……”可以用一个词 unless（除非、如果不）。它里面已经有“不”，后面就不再写 don't。\n条件这一半用一般现在时（说现在、平时情况的形式），动词用 talk。结果有“将”，用 will + 动词原形（不做变化的样子）。",
+            "parts": [
+              [
+                "Unless we",
+                "如果我们不",
+                "unless 是“如果不、除非”，一个词就包括了“如果”和“不”。we 是“我们”。"
+              ],
+              [
+                "talk to someone",
+                "向某人聊聊",
+                "talk to + 人 是“和某人谈话”。someone 是“某人”。条件这一半不用 will。"
+              ],
+              [
+                "we'll certainly",
+                "我们将一定",
+                "we'll 是 we will 的缩写。certainly 是“一定”，放在 will 后面、动词前面。"
+              ],
+              [
+                "feel worse",
+                "感觉更糟",
+                "feel 是“感觉”，前面有 will，用原形。bad（糟的）变成“更糟的”，是 worse，要单独记。"
+              ]
+            ],
+            "also": [
+              [
+                "If we don't talk to someone, we'll certainly feel worse.",
+                "用 if（如果）时，“不”要另外写出来，加 don't"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Unless we don't talk to someone，这样多了一个“不”，意思就反了；把 worse 写成 badder，没有这个词。",
+            "k": "Unless + 一般现在时的句子，主语 + will + 动词原形：如果不……，就会……",
+            "w": [
+              [
+                "unless",
+                "conj.",
+                "除非；如果不"
+              ],
+              [
+                "certainly",
+                "adv.",
+                "一定；必定"
+              ],
+              [
+                "worse",
+                "adj.",
+                "更糟的（原形是 bad）"
+              ]
+            ]
+          }
         }
       ]
     },

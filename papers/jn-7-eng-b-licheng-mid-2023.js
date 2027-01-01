@@ -1877,7 +1877,49 @@ window.JINAN_PAPERS.push({
           "answer": "the",
           "score": 1,
           "knowledgePoint": "阅读填空 · 冠词用法（play the + 乐器）",
-          "stemZh": "——你会弹______吉他吗？——不，我不会。"
+          "stemZh": "——你会弹______吉他吗？——不，我不会。",
+          "sit": {
+            "fill": "the",
+            "en": "—Can you play the guitar? —No, I can't.",
+            "zh": "—你会弹吉他吗？—不，我不会。",
+            "ask": "空格前面是 play（弹），后面是 guitar（吉他）。没有提示词，从中文看，“弹吉他”的意思已经完整，说明缺的是一个中文不翻译的小词。\nguitar 是一种乐器。play 后面跟乐器时，乐器前面要加 the。\n所以填 the。play the guitar 就是“弹吉他”。",
+            "parts": [
+              [
+                "Can you play",
+                "你会弹",
+                "can 是“会”，问问题时放到 you 前面。play 后面跟乐器，是“弹、演奏”。前面有 Can，所以 play 用原形。"
+              ],
+              [
+                "the",
+                "",
+                "play 后面跟乐器，乐器前面加 the。中文不用翻译出来。"
+              ],
+              [
+                "guitar",
+                "吉他",
+                "guitar 是“吉他”，是一种乐器。"
+              ],
+              [
+                "No, I can't",
+                "不，我不会",
+                "A 用 Can 问，B 就用 can 回答。不会，就说 can't，它是 cannot 的缩写。"
+              ]
+            ],
+            "e": "不要填 a，也不要空着。球类前面才不加 the，比如 play basketball（打篮球）。guitar 是乐器，前面要加 the。",
+            "k": "play the + 乐器；play + 球类（不加 the）",
+            "w": [
+              [
+                "play the guitar",
+                "phr.",
+                "弹吉他"
+              ],
+              [
+                "guitar",
+                "n.",
+                "吉他"
+              ]
+            ]
+          }
         },
         {
           "num": 57,
@@ -1885,7 +1927,54 @@ window.JINAN_PAPERS.push({
           "answer": "their",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词性物主代词（their）",
-          "stemZh": "学生们应该按时做______ (they) 作业。"
+          "stemZh": "学生们应该按时做______ (they) 作业。",
+          "sit": {
+            "fill": "their",
+            "en": "Students should do their homework on time.",
+            "zh": "学生们应该按时做他们的作业。",
+            "ask": "空格后面是 homework（作业），是一样东西的名字。空格要说明这是谁的作业。\n提示词 they 是“他们”，指句子开头的 Students（学生们）。这里要说“他们的作业”。\nthey 变成“他们的”，写成 their。",
+            "parts": [
+              [
+                "Students should",
+                "学生们应该",
+                "student 是“学生”，加 s 说明不止一个。should 是“应该”，后面跟动词原形。"
+              ],
+              [
+                "do",
+                "做",
+                "do homework 是“做作业”。前面有 should，所以 do 用原形。"
+              ],
+              [
+                "their",
+                "他们的",
+                "they（他们）变成“他们的”，写成 their。这里指学生们的。"
+              ],
+              [
+                "homework",
+                "作业",
+                "homework 是“家庭作业”，后面不加 s。"
+              ],
+              [
+                "on time",
+                "按时",
+                "on time 是一个搭配，意思是“按时、准时”。"
+              ]
+            ],
+            "e": "不要填 them，也不要填 theirs。them 是“他们”，放在动词后面；theirs 后面不能再跟东西的名字。这里后面有 homework，所以用 their。",
+            "k": "their（他们的）+ 东西的名字",
+            "w": [
+              [
+                "their",
+                "pron.",
+                "他们的"
+              ],
+              [
+                "on time",
+                "phr.",
+                "按时；准时"
+              ]
+            ]
+          }
         },
         {
           "num": 58,
@@ -1893,7 +1982,49 @@ window.JINAN_PAPERS.push({
           "answer": "musician",
           "score": 1,
           "knowledgePoint": "阅读填空 · 词性转换（music → musician）",
-          "stemZh": "聂耳是一位伟大的______ (music)。"
+          "stemZh": "聂耳是一位伟大的______ (music)。",
+          "sit": {
+            "fill": "musician",
+            "en": "Nie Er is a great musician.",
+            "zh": "聂耳是一位伟大的音乐家。",
+            "ask": "空格前面是 Nie Er is a great（聂耳是一位伟大的……）。聂耳是人，空格要说的是他是做什么的人。\n提示词 music 是“音乐”，不是人。“音乐家”是 musician。\nmusic 后面加 ian，变成做音乐的人。前面有 a，说的是一个人，所以不加 s。",
+            "parts": [
+              [
+                "Nie Er is",
+                "聂耳是",
+                "Nie Er 是“聂耳”。他是一个人，所以用 is。"
+              ],
+              [
+                "a great",
+                "一位伟大的",
+                "a 是“一位”，great 是“伟大的”，后面要跟表示人的名词。"
+              ],
+              [
+                "musician",
+                "音乐家",
+                "music（音乐）加 ian，变成 musician（音乐家）。"
+              ]
+            ],
+            "e": "不要照抄 music。music 是“音乐”，说“聂耳是音乐”不通。也不要填 musical，musical 是“音乐的”，不是指人。",
+            "k": "music（音乐）+ ian → musician（音乐家）",
+            "w": [
+              [
+                "musician",
+                "n.",
+                "音乐家"
+              ],
+              [
+                "music",
+                "n.",
+                "音乐"
+              ],
+              [
+                "great",
+                "adj.",
+                "伟大的"
+              ]
+            ]
+          }
         },
         {
           "num": 59,
@@ -1901,7 +2032,54 @@ window.JINAN_PAPERS.push({
           "answer": "with",
           "score": 1,
           "knowledgePoint": "阅读填空 · 固定介词搭配（help with）",
-          "stemZh": "我们需要你为说英语的学生们帮忙______体育运动。"
+          "stemZh": "我们需要你为说英语的学生们帮忙______体育运动。",
+          "sit": {
+            "fill": "with",
+            "en": "We need you to help with sports for English-speaking students.",
+            "zh": "我们需要你为说英语的学生们帮忙做体育运动方面的事。",
+            "ask": "空格前面是 help（帮忙），后面是 sports（体育运动），是一类事情的名字。空格要把“帮忙”和“帮什么忙”连起来。\nhelp 后面直接跟 sports，意思会变成“帮助体育运动”，不通。说在某件事上帮忙，用 help with + 事情。\nwith 没有变化，直接填。",
+            "parts": [
+              [
+                "We need you",
+                "我们需要你",
+                "need 是“需要”。need 后面先说需要谁，再说让他做什么。"
+              ],
+              [
+                "to help",
+                "帮忙",
+                "need + 人 + to do 是“需要某人做某事”，所以 help 前面有 to。"
+              ],
+              [
+                "with",
+                "方面的事",
+                "help with 是“在……方面帮忙”，with 后面跟事情的名字。"
+              ],
+              [
+                "sports",
+                "体育运动",
+                "sport 是“体育运动”。这里说的是各种运动，所以加 s。"
+              ],
+              [
+                "for English-speaking students",
+                "为说英语的学生们",
+                "for 是“为、给”。English-speaking 是“说英语的”，中间有一条短横线，当成一个词用。"
+              ]
+            ],
+            "e": "不要填 to。help 后面可以跟 to，但是 to 后面要跟动作，比如 help to clean（帮忙打扫）。sports 是事情的名字，所以用 with。",
+            "k": "help with + 事情的名字：在某件事上帮忙",
+            "w": [
+              [
+                "help with",
+                "phr.",
+                "在……方面帮忙"
+              ],
+              [
+                "need",
+                "v.",
+                "需要"
+              ]
+            ]
+          }
         },
         {
           "num": 60,
@@ -1909,7 +2087,59 @@ window.JINAN_PAPERS.push({
           "answer": "listen",
           "score": 1,
           "knowledgePoint": "阅读填空 · 情态动词后接动词原形（must + V原）",
-          "stemZh": "我们在课堂上必须认真地______ (listen) 老师们。"
+          "stemZh": "我们在课堂上必须认真地______ (listen) 老师们。",
+          "sit": {
+            "fill": "listen",
+            "en": "We must listen to the teachers carefully in class.",
+            "zh": "我们必须在课堂上认真地听老师们讲课。",
+            "ask": "空格前面是 must（一定要），后面是 to the teachers（老师们）。空格要填一个动作。\n提示词 listen 是“听”，listen to the teachers 就是“听老师们讲课”。\nmust 后面的动词用原形，也就是不做任何变化的样子。所以 listen 不用变。",
+            "parts": [
+              [
+                "We must",
+                "我们必须",
+                "must 表示一定要这样做。不管主语是谁，must 都不变。"
+              ],
+              [
+                "listen",
+                "听",
+                "listen 是“听”。前面有 must，所以用原形。"
+              ],
+              [
+                "to the teachers",
+                "老师们讲课",
+                "listen 后面要先加 to，才能说听谁、听什么。"
+              ],
+              [
+                "carefully",
+                "认真地",
+                "careful 是“认真的、仔细的”，加 ly 变成 carefully（认真地），说明听得怎么样。"
+              ],
+              [
+                "in class",
+                "在课堂上",
+                "in class 是“在课堂上”，class 前面不加 the。"
+              ]
+            ],
+            "e": "不要写成 to listen 或 listening。must 后面直接跟动词原形，中间不加 to。",
+            "k": "must + 动词原形：一定要做某事",
+            "w": [
+              [
+                "listen to",
+                "phr.",
+                "听……"
+              ],
+              [
+                "carefully",
+                "adv.",
+                "认真地；仔细地"
+              ],
+              [
+                "in class",
+                "phr.",
+                "在课堂上"
+              ]
+            ]
+          }
         },
         {
           "num": 61,
@@ -1917,7 +2147,59 @@ window.JINAN_PAPERS.push({
           "answer": "to keep",
           "score": 1,
           "knowledgePoint": "阅读填空 · 固定句型（It is + adj. + for sb. + to do sth.）",
-          "stemZh": "对我们来说，在图书馆里______ (keep) 安静很重要。"
+          "stemZh": "对我们来说，在图书馆里______ (keep) 安静很重要。",
+          "sit": {
+            "fill": "to keep",
+            "en": "It is important for us to keep quiet in a library.",
+            "zh": "对我们来说，在图书馆里保持安静很重要。",
+            "ask": "句子前面说 It is important for us（对我们来说……很重要），空格要说的是做什么事很重要。\n提示词 keep 是“保持”，keep quiet 就是“保持安静”。\n句子开头的 It 没有说清楚是什么事，真正重要的事放在后面，用 to + 动词原形（不做变化的样子）来说。所以填 to keep。",
+            "parts": [
+              [
+                "It is important",
+                "很重要",
+                "important 是“重要的”。It 先占住主语的位置，指后面 to keep quiet（保持安静）这件事。"
+              ],
+              [
+                "for us",
+                "对我们来说",
+                "for 是“对……来说”。放在 for 后面，“我们”用 us，不用 we。"
+              ],
+              [
+                "to keep",
+                "保持",
+                "keep 是“保持”。前面加 to，说明重要的是做哪件事。"
+              ],
+              [
+                "quiet",
+                "安静",
+                "quiet 是“安静的”。keep quiet 是“保持安静”。"
+              ],
+              [
+                "in a library",
+                "在图书馆里",
+                "library 是“图书馆”，in 是“在……里”。"
+              ]
+            ],
+            "e": "不要只填 keep。句子里已经有动词 is，后面再说一个动作，要先加 to。也不要把 quiet（安静的）看成 quite（相当）。",
+            "k": "It is + 怎么样 + for + 人 + to + 动词原形：对某人来说做某事怎么样",
+            "w": [
+              [
+                "keep quiet",
+                "phr.",
+                "保持安静"
+              ],
+              [
+                "important",
+                "adj.",
+                "重要的"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -1925,7 +2207,49 @@ window.JINAN_PAPERS.push({
           "answer": "because",
           "score": 1,
           "knowledgePoint": "阅读填空 · 原因状语从句连词（because）",
-          "stemZh": "我喜爱这部新电影，______它很有趣。"
+          "stemZh": "我喜爱这部新电影，______它很有趣。",
+          "sit": {
+            "fill": "because",
+            "en": "I love this new movie because it's interesting.",
+            "zh": "我喜爱这部新电影，因为它很有趣。",
+            "ask": "空格前面是一句话：I love this new movie（我喜爱这部新电影）。后面又是一句话：it's interesting（它很有趣）。空格要把两句话连起来。\n后面的“它很有趣”是前面“我喜爱它”的原因，所以用 because（因为）。\n如果用 so（所以），就成了“我喜爱它，所以它有趣”，原因和结果反了。",
+            "parts": [
+              [
+                "I love",
+                "我喜爱",
+                "love 是“喜爱”，比 like（喜欢）程度更深。"
+              ],
+              [
+                "this new movie",
+                "这部新电影",
+                "this 是“这”，movie 是“电影”。只有一部，所以不加 s。"
+              ],
+              [
+                "because",
+                "因为",
+                "because 是“因为”，后面跟原因。"
+              ],
+              [
+                "it's interesting",
+                "它很有趣",
+                "it's 是 it is 的缩写。it（它）指 this new movie（这部新电影）。interesting 是“有趣的”。"
+              ]
+            ],
+            "e": "不要填 so，也不要填 but。so 后面跟结果，but 后面跟意思相反的话。这里后面是原因。because 也容易拼错，中间是 cau，不是 cua。",
+            "k": "结果 + because + 原因",
+            "w": [
+              [
+                "because",
+                "conj.",
+                "因为"
+              ],
+              [
+                "interesting",
+                "adj.",
+                "有趣的"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -1937,7 +2261,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "knowledgePoint": "阅读填空 · 现在进行时（be + V-ing）",
-          "stemZh": "——杰克在哪里？——他在书房里______ (write) 一封信。"
+          "stemZh": "——杰克在哪里？——他在书房里______ (write) 一封信。",
+          "sit": {
+            "fill": "is writing",
+            "en": "—Where is Jack? —He is writing a letter in the study.",
+            "zh": "—杰克在哪里？—他在书房里，正在写一封信。",
+            "ask": "空格前面是 He（他），后面是 a letter（一封信）。空格要说他在做什么。提示词 write 是“写”。\nA 问 Where is Jack?（杰克在哪里？）问的是现在。B 说的也是他这时候正在做的事。\n说“正在做某事”，用 am / is / are + 动词 ing。He 是一个人，用 is。write 去掉最后的 e，再加 ing，写成 writing。",
+            "parts": [
+              [
+                "Where is Jack",
+                "杰克在哪里",
+                "where 是“在哪里”。Jack 是一个人，所以用 is。"
+              ],
+              [
+                "He",
+                "他",
+                "He（他）指上一句的 Jack（杰克）。"
+              ],
+              [
+                "is writing",
+                "正在写",
+                "is + writing 表示“正在写”。write 去掉 e，再加 ing。"
+              ],
+              [
+                "a letter",
+                "一封信",
+                "letter 是“信”。write a letter 是“写信”。"
+              ],
+              [
+                "in the study",
+                "在书房里",
+                "study 前面有 the，在这里是“书房”，不是“学习”。"
+              ]
+            ],
+            "e": "常见的错有三个：漏掉 is，只填 writing；没去掉 e，写成 writeing；多写一个 t，写成 writting。",
+            "k": "正在做某事：am / is / are + 动词 ing",
+            "w": [
+              [
+                "write",
+                "v.",
+                "写"
+              ],
+              [
+                "letter",
+                "n.",
+                "信"
+              ],
+              [
+                "study",
+                "n.",
+                "书房"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -1945,7 +2321,59 @@ window.JINAN_PAPERS.push({
           "answer": "brushes",
           "score": 1,
           "knowledgePoint": "阅读填空 · 一般现在时第三人称单数（brushes）",
-          "stemZh": "吉姆每天早上起床后______ (brush) 牙。"
+          "stemZh": "吉姆每天早上起床后______ (brush) 牙。",
+          "sit": {
+            "fill": "brushes",
+            "en": "Jim brushes teeth every day after he gets up in the morning.",
+            "zh": "吉姆每天早上起床后刷牙。",
+            "ask": "空格前面是 Jim（吉姆），后面是 teeth（牙）。空格要说他做什么。提示词 brush 是“刷”，意思正好。\n句子里有 every day（每天），说的是平时天天做的事，用一般现在时（说平时常做的事的形式）。\nJim 是一个人，所以动词后面要加 s 或 es。brush 最后是 sh，要加 es，写成 brushes。",
+            "parts": [
+              [
+                "Jim",
+                "吉姆",
+                "Jim 是一个人的名字，所以后面的动词要变化。"
+              ],
+              [
+                "brushes",
+                "刷",
+                "brush 是“刷”。Jim 是一个人，又是每天做的事，所以加 es。"
+              ],
+              [
+                "teeth",
+                "牙",
+                "一颗牙是 tooth，不止一颗是 teeth。"
+              ],
+              [
+                "every day",
+                "每天",
+                "every day 说明这是天天做的事。"
+              ],
+              [
+                "after he gets up in the morning",
+                "早上起床后",
+                "after 是“在……以后”，get up 是“起床”。he（他）指 Jim（吉姆），是一个人，所以 get 加 s。"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 brush，忘了变化；只加 s，写成 brushs。sh 结尾的动词要加 es。",
+            "k": "一个人 + 每天做的事：动词加 s；sh、ch、s、x 结尾的加 es",
+            "w": [
+              [
+                "brush",
+                "v.",
+                "刷"
+              ],
+              [
+                "tooth",
+                "n.",
+                "牙齿（不止一颗是 teeth）"
+              ],
+              [
+                "get up",
+                "phr.",
+                "起床"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -1953,7 +2381,44 @@ window.JINAN_PAPERS.push({
           "answer": "children",
           "score": 1,
           "knowledgePoint": "阅读填空 · 名词不规则复数（child → children）",
-          "stemZh": "现在许多家庭有两个______ (child)。"
+          "stemZh": "现在许多家庭有两个______ (child)。",
+          "sit": {
+            "fill": "children",
+            "en": "Now many families have two children.",
+            "zh": "现在许多家庭有两个孩子。",
+            "ask": "空格前面是 have two（有两个），空格要说的是两个什么。提示词 child 是“孩子”，意思正好。\ntwo 是“两个”，不止一个，所以 child 要用复数（不止一个的形式）。\nchild 的复数不是加 s，是 children，要单独记。",
+            "parts": [
+              [
+                "Now many families",
+                "现在许多家庭",
+                "now 是“现在”。family 是“家庭”，前面有 many（许多），所以 y 变成 i，再加 es，写成 families。"
+              ],
+              [
+                "have two",
+                "有两个",
+                "have 是“有”。families 不止一个，所以用 have，不用 has。"
+              ],
+              [
+                "children",
+                "孩子",
+                "一个孩子是 child，不止一个是 children。"
+              ]
+            ],
+            "e": "不要写成 childs，也不要写成 childrens。children 已经表示不止一个，后面不能再加 s。",
+            "k": "one child（一个孩子）→ two children（两个孩子）",
+            "w": [
+              [
+                "child",
+                "n.",
+                "孩子（不止一个是 children）"
+              ],
+              [
+                "family",
+                "n.",
+                "家庭"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -1961,7 +2426,59 @@ window.JINAN_PAPERS.push({
           "answer": "bring",
           "score": 1,
           "knowledgePoint": "阅读填空 · 祈使句动词原形开头",
-          "stemZh": "吉尔，请把车钥匙______ (bring) 给我。它在沙发上。"
+          "stemZh": "吉尔，请把车钥匙______ (bring) 给我。它在沙发上。",
+          "sit": {
+            "fill": "bring",
+            "en": "Jill, bring me the car key please. It's on the sofa.",
+            "zh": "吉尔，请把车钥匙拿给我。它在沙发上。",
+            "ask": "句子开头是 Jill（吉尔）和逗号，这是在叫吉尔。句子里有 please（请），说明是请她做一件事。空格要填这个动作。\n提示词 bring 是“拿来、带来”。bring me the car key 就是“把车钥匙拿给我”。\n直接请别人做事，用动词原形，也就是不做变化的样子。所以 bring 不用变。",
+            "parts": [
+              [
+                "Jill",
+                "吉尔",
+                "Jill 是被叫的人，名字后面用逗号隔开。"
+              ],
+              [
+                "bring",
+                "拿",
+                "bring 是“拿来、带来”，拿到说话的人这里。请别人做事，用原形。"
+              ],
+              [
+                "me",
+                "给我",
+                "bring 后面先说给谁，再说拿什么。放在动词后面，“我”用 me。"
+              ],
+              [
+                "the car key please",
+                "请把车钥匙",
+                "car key 是“车钥匙”。please 是“请”，英文里可以放在最后。"
+              ],
+              [
+                "It's on the sofa",
+                "它在沙发上",
+                "It（它）指 the car key（车钥匙）。on 是“在……上面”。"
+              ]
+            ],
+            "e": "不要写成 brings。Jill 后面有逗号，她是被叫的人，这句话不是说“吉尔拿……”，是请她去拿。空格也不在句首，所以 b 不用大写。",
+            "k": "请别人做事：名字 + 逗号 + 动词原形",
+            "w": [
+              [
+                "bring",
+                "v.",
+                "拿来；带来"
+              ],
+              [
+                "key",
+                "n.",
+                "钥匙"
+              ],
+              [
+                "sofa",
+                "n.",
+                "沙发"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -1969,7 +2486,49 @@ window.JINAN_PAPERS.push({
           "answer": "friendly",
           "score": 1,
           "knowledgePoint": "阅读填空 · 词性转换（friend → friendly）",
-          "stemZh": "我们喜欢和露西交朋友，因为她______ (friend)。"
+          "stemZh": "我们喜欢和露西交朋友，因为她______ (friend)。",
+          "sit": {
+            "fill": "friendly",
+            "en": "We like to make friends with Lucy because she is friendly.",
+            "zh": "我们喜欢和露西交朋友，因为她很友好。",
+            "ask": "空格前面是 because she is（因为她……），空格要说的是她这个人怎么样。\n提示词 friend 是“朋友”，是名词（人、东西或事情的名字）。她为什么让大家想交朋友？因为她“友好”。\nfriend 后面加 ly，变成 friendly（友好的）。它是形容词，也就是说明人怎么样的词，可以放在 is 后面。",
+            "parts": [
+              [
+                "We like",
+                "我们喜欢",
+                "like 是“喜欢”。We 不止一个人，所以 like 不加 s。"
+              ],
+              [
+                "to make friends with Lucy",
+                "和露西交朋友",
+                "make friends with + 人，是“和某人交朋友”。friends 后面有 s，因为交朋友至少是两个人的事。"
+              ],
+              [
+                "because she is",
+                "因为她",
+                "because 是“因为”，后面说原因。she（她）指 Lucy（露西）。"
+              ],
+              [
+                "friendly",
+                "很友好",
+                "friend（朋友）加 ly，变成 friendly（友好的）。"
+              ]
+            ],
+            "e": "不要照抄 friend。friend（朋友）能一个一个数，只说一个时前面要有 a，比如 she is a friend（她是一个朋友）。空格前面没有 a，说的是她怎么样，所以用 friendly。",
+            "k": "be + friendly：（人）很友好",
+            "w": [
+              [
+                "friendly",
+                "adj.",
+                "友好的"
+              ],
+              [
+                "make friends with",
+                "phr.",
+                "和……交朋友"
+              ]
+            ]
+          }
         },
         {
           "num": 68,
@@ -1981,7 +2540,65 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "knowledgePoint": "阅读填空 · 特殊疑问词（What club）",
-          "stemZh": "——你想加入______社团？\n——我想加入国际象棋社团。"
+          "stemZh": "——你想加入______社团？\n——我想加入国际象棋社团。",
+          "sit": {
+            "fill": "What",
+            "en": "—What club do you want to join? —I want to join the chess club.",
+            "zh": "—你想加入什么社团？—我想加入国际象棋社团。",
+            "ask": "空格在句子开头，后面是 club（社团），句子最后是问号。空格要填一个问问题的词。\nB 回答 the chess club（国际象棋社团），说的是社团的种类。所以 A 问的是“什么社团”，用 What。\nWhat 放在句子开头，第一个字母要大写。",
+            "parts": [
+              [
+                "What",
+                "什么",
+                "what 是“什么”。放在 club 前面，问是什么社团。"
+              ],
+              [
+                "club",
+                "社团",
+                "club 是“社团、俱乐部”。"
+              ],
+              [
+                "do you want to join",
+                "你想加入",
+                "want to do 是“想做某事”，join 是“加入”。问问题时，do 放到 you 前面。"
+              ],
+              [
+                "I want to join",
+                "我想加入",
+                "B 照着 A 的问题回答，把 you（你）换成 I（我）。"
+              ],
+              [
+                "the chess club",
+                "国际象棋社团",
+                "chess 是“国际象棋”，放在 club 前面，说明是哪一类社团。"
+              ]
+            ],
+            "also": [
+              [
+                "Which",
+                "which 是“哪一个”，从几个社团里选一个时用它问"
+              ]
+            ],
+            "e": "不要填 Where 或 How。where 问在哪里，how 问怎么样，都不能放在 club 前面。也不要忘了大写，写成 what。",
+            "k": "What + 名词 + do you want to …?：你想……什么……？",
+            "w": [
+              [
+                "what",
+                "adj.",
+                "什么"
+              ],
+              [
+                "join",
+                "v.",
+                "加入；参加"
+              ],
+              [
+                "club",
+                "n.",
+                "社团；俱乐部"
+              ]
+            ]
+          }
         },
         {
           "num": 69,
@@ -1989,7 +2606,54 @@ window.JINAN_PAPERS.push({
           "answer": "really",
           "score": 1,
           "knowledgePoint": "阅读填空 · 形容词变副词修饰形容词（real → really）",
-          "stemZh": "我不喜欢狮子。因为它们______ (real) 吓人。"
+          "stemZh": "我不喜欢狮子。因为它们______ (real) 吓人。",
+          "sit": {
+            "fill": "really",
+            "en": "I don't like lions. Because they're really scary.",
+            "zh": "我不喜欢狮子。因为它们真的很吓人。",
+            "ask": "空格前面是 they're（它们是），后面是 scary（吓人的）。没有空格，“它们吓人”也说得通，所以空格是用来说吓人到什么程度。\n提示词 real 是“真的”，用来说东西，比如 a real lion（一头真的狮子）。\n这里要说明 scary（吓人的）这个形容词，real 要加 ly，变成 really（真的、非常）。",
+            "parts": [
+              [
+                "I don't like lions",
+                "我不喜欢狮子",
+                "don't like 是“不喜欢”。说一类动物，lion 后面加 s。"
+              ],
+              [
+                "Because they're",
+                "因为它们",
+                "because 是“因为”。they（它们）指 lions（狮子）。they're 是 they are 的缩写。"
+              ],
+              [
+                "really",
+                "真的",
+                "real（真的）加 ly，变成 really（真的、非常），放在 scary 前面，说明很吓人。"
+              ],
+              [
+                "scary",
+                "很吓人",
+                "scary 是“吓人的”，说的是狮子让人害怕。"
+              ]
+            ],
+            "e": "不要照抄 real。real 用来说人或东西是真的。这里后面是 scary（吓人的），是说明怎么样的词，前面要用 really。拼写时注意有两个 l：real + ly。",
+            "k": "really + 形容词：真的很……",
+            "w": [
+              [
+                "really",
+                "adv.",
+                "真的；非常"
+              ],
+              [
+                "scary",
+                "adj.",
+                "吓人的"
+              ],
+              [
+                "real",
+                "adj.",
+                "真的；真实的"
+              ]
+            ]
+          }
         },
         {
           "num": 70,
@@ -1997,7 +2661,49 @@ window.JINAN_PAPERS.push({
           "answer": "hundred",
           "score": 1,
           "knowledgePoint": "阅读填空 · 数词用法（基数词 + hundred 原形）",
-          "stemZh": "从北京到济南有四______ (hundred) 公里。"
+          "stemZh": "从北京到济南有四______ (hundred) 公里。",
+          "sit": {
+            "fill": "hundred",
+            "en": "It is four hundred kilometers from Beijing to Jinan.",
+            "zh": "从北京到济南有四百公里。",
+            "ask": "空格前面是 four（四），后面是 kilometers（公里）。空格和 four 合起来说有多少公里。\n提示词 hundred 是“百”，four hundred 就是“四百”。\nhundred 前面有清楚的数字 four 时，后面不加 s。所以 hundred 不用变。",
+            "parts": [
+              [
+                "It is four",
+                "有四",
+                "It 指从北京到济南的距离。说有多远，用 It is + 数字 + 长度单位。"
+              ],
+              [
+                "hundred",
+                "百",
+                "hundred 是“百”。前面有数字 four（四），所以不加 s。"
+              ],
+              [
+                "kilometers",
+                "公里",
+                "kilometer 是“公里”。四百公里不止一公里，所以加 s。"
+              ],
+              [
+                "from Beijing to Jinan",
+                "从北京到济南",
+                "from … to … 是“从……到……”。"
+              ]
+            ],
+            "e": "不要写成 hundreds。看到 four 就想加 s，这是最常见的错。没有清楚的数字，说“几百、许多”时，才写 hundreds of。",
+            "k": "数字 + hundred（不加 s）；hundreds of：许多、几百",
+            "w": [
+              [
+                "hundred",
+                "num.",
+                "百"
+              ],
+              [
+                "kilometer",
+                "n.",
+                "公里；千米"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -2323,7 +3029,49 @@ window.JINAN_PAPERS.push({
             "You do well in telling stories."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 固定短语 be good at doing sth. 与 tell stories"
+          "knowledgePoint": "汉译英 · 固定短语 be good at doing sth. 与 tell stories",
+          "sit": {
+            "en": "You are very good at telling stories.",
+            "zh": "你很擅长讲故事。",
+            "ask": "先找谁、做什么：说的是“你”，“擅长”一件事，这件事是“讲故事”。\n“擅长做某事”用 be good at + 动词 ing。\n说的是你平时就有的本领，用一般现在时（说现在、平时情况的形式）。You 后面的 be 写成 are。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "You 是“你”，放在句首，Y 要大写。"
+              ],
+              [
+                "are very good at",
+                "很擅长",
+                "be good at 是“擅长……”。very 是“很”，放在 good 前面。主语是 You，所以用 are。"
+              ],
+              [
+                "telling stories",
+                "讲故事",
+                "tell stories 是“讲故事”。前面有 at，所以 tell 加 ing。故事不止一个，story 的 y 变成 i，再加 es。"
+              ]
+            ],
+            "also": [
+              [
+                "You do very well in telling stories.",
+                "do well in 也是“擅长”。这时动词是 do，不用 are"
+              ]
+            ],
+            "e": "常见的错有两个：at 后面写成 tell stories，没有加 ing；用错动词，写成 saying stories 或 speaking stories。讲故事用 tell。",
+            "k": "be good at + 动词 ing：擅长做某事",
+            "w": [
+              [
+                "be good at",
+                "phr.",
+                "擅长……"
+              ],
+              [
+                "tell stories",
+                "phr.",
+                "讲故事"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -2340,7 +3088,62 @@ window.JINAN_PAPERS.push({
             "When do your friends work out?"
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · What time / When 引导的一般现在时特殊疑问句"
+          "knowledgePoint": "汉译英 · What time / When 引导的一般现在时特殊疑问句",
+          "sit": {
+            "en": "What time do your friends exercise?",
+            "zh": "你的朋友们什么时间锻炼？",
+            "ask": "先找谁、做什么：说的是“你的朋友们”，做的事是“锻炼”。这句话是在问“什么时间”。\n问平时什么时间做某事，用一般现在时（说平时常做的事的形式）。\n问句的顺序是：What time（什么时间）+ do + 谁 + 做什么。",
+            "parts": [
+              [
+                "What time",
+                "什么时间",
+                "what 是“什么”，time 是“时间”。问时间的词放在句子最前面。"
+              ],
+              [
+                "do",
+                "",
+                "一般现在时变成问句，要在“谁”的前面加 do。中文不用翻译。朋友们不止一个，所以用 do，不用 does。"
+              ],
+              [
+                "your friends",
+                "你的朋友们",
+                "your 是“你的”。朋友不止一个，所以 friend 加 s。"
+              ],
+              [
+                "exercise",
+                "锻炼",
+                "exercise 是“锻炼”。前面有 do，所以用原形，也就是不做变化的样子。"
+              ]
+            ],
+            "also": [
+              [
+                "When do your friends exercise?",
+                "when 是“什么时候”，也可以问时间"
+              ],
+              [
+                "What time do your friends do exercise?",
+                "do exercise 也是“锻炼”，前一个 do 用来问问题，后一个 do 是“做”"
+              ],
+              [
+                "When do your friends work out?",
+                "work out 也是“锻炼”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 do，写成 What time your friends exercise；friend 忘了加 s。中文有“们”，说明不止一个。",
+            "k": "What time + do + 不止一个人 + 动词原形?：某些人什么时间做某事？",
+            "w": [
+              [
+                "exercise",
+                "v.",
+                "锻炼"
+              ],
+              [
+                "what time",
+                "phr.",
+                "什么时间；几点"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -2352,7 +3155,53 @@ window.JINAN_PAPERS.push({
             "Are they using a computer?"
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 现在进行时的一般疑问句"
+          "knowledgePoint": "汉译英 · 现在进行时的一般疑问句",
+          "sit": {
+            "en": "Are they using the computer?",
+            "zh": "他们正在用电脑吗？",
+            "ask": "先找谁、做什么：说的是“他们”，做的事是“用电脑”。最后有“吗”，是一个问句。\n中文有“正在”，要用现在进行时：am / is / are + 动词 ing。\nthey（他们）后面用 are。变成问句时，把 are 放到 they 前面。",
+            "parts": [
+              [
+                "Are they",
+                "他们",
+                "they 是“他们”，不止一个人，所以用 are。问句里 Are 放到最前面，A 要大写。"
+              ],
+              [
+                "using",
+                "正在用",
+                "use 是“用”。正在做，所以加 ing。use 最后有 e，要先去掉 e，写成 using。"
+              ],
+              [
+                "the computer",
+                "电脑",
+                "computer 是“电脑”。一台电脑前面不能什么都没有，要加 the 或 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Are they using computers?",
+                "写成不止一台的 computers，前面就不用加 the"
+              ],
+              [
+                "Are they using a computer?",
+                "a computer 是“一台电脑”"
+              ]
+            ],
+            "e": "不要写成 Do they using the computer。说“正在做”，问句用 Are 开头，不用 Do。也不要写成 useing，要先去掉 e。",
+            "k": "Are they + 动词 ing …?：他们正在做……吗？",
+            "w": [
+              [
+                "use",
+                "v.",
+                "用；使用"
+              ],
+              [
+                "computer",
+                "n.",
+                "电脑"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -2370,7 +3219,67 @@ window.JINAN_PAPERS.push({
             "Before I can watch TV, I must read a book."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 情态动词 must 与 before 引导时间状语"
+          "knowledgePoint": "汉译英 · 情态动词 must 与 before 引导时间状语",
+          "sit": {
+            "en": "I must read a book before watching TV.",
+            "zh": "在我看电视之前必须读一本书。",
+            "ask": "先找谁、做什么：说的是“我”，做的事是“读一本书”。中文后半句省掉了“我”，英文里要把 I 写出来。\n中文说的是一定要做的事，用 must，后面跟动词原形，也就是不做变化的样子。\n“在……之前”用 before。英文里可以先说读书，再用 before 说看电视。",
+            "parts": [
+              [
+                "I must",
+                "必须",
+                "I 是“我”，中文省掉了，英文不能省。must 表示一定要做。"
+              ],
+              [
+                "read a book",
+                "读一本书",
+                "read 是“读”，前面有 must，所以用原形。a book 是“一本书”。"
+              ],
+              [
+                "before",
+                "之前",
+                "before 是“在……之前”，后面说晚一点才做的事。"
+              ],
+              [
+                "watching TV",
+                "我看电视",
+                "watch TV 是“看电视”。before 后面没有写出“我”，直接跟动作，所以 watch 要加 ing。"
+              ]
+            ],
+            "also": [
+              [
+                "I must read a book before I watch TV.",
+                "before 后面写出 I（我），动词就不加 ing，用 watch"
+              ],
+              [
+                "I have to read a book before watching TV.",
+                "have to 是“不得不”，在这里也能表示一定要这样做"
+              ],
+              [
+                "Before watching TV, I must read a book.",
+                "把 before 这一部分放到前面，后面加逗号"
+              ]
+            ],
+            "e": "常见的错有两个：must 后面加 to，写成 must to read；before 后面写成 before watch TV。before 后面没有 I，就要用 watching。",
+            "k": "must + 动词原形 + before + 动词 ing：做某事之前一定要先做另一件事",
+            "w": [
+              [
+                "before",
+                "prep.",
+                "在……之前"
+              ],
+              [
+                "must",
+                "v.",
+                "必须；一定要"
+              ],
+              [
+                "watch TV",
+                "phr.",
+                "看电视"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -2385,7 +3294,68 @@ window.JINAN_PAPERS.push({
             "There's a large river between their school and the village."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · there be 句型与介词短语 between ... and ..."
+          "knowledgePoint": "汉译英 · there be 句型与介词短语 between ... and ...",
+          "sit": {
+            "en": "There is a big river between their school and the village.",
+            "zh": "在他们的学校和村子之间有条大河。",
+            "ask": "这句话说的是“某个地方有某样东西”：东西是“一条大河”，地方是“学校和村子之间”。\n说某个地方有东西，用 There be。河只有一条，说的是现在的情况，所以用 There is。\n英文先说有什么，再说在哪里。“在 A 和 B 之间”用 between A and B，放在后面。",
+            "parts": [
+              [
+                "There is",
+                "有",
+                "There is 是“（某处）有……”。后面的 river 只有一条，所以用 is。"
+              ],
+              [
+                "a big river",
+                "条大河",
+                "river 是“河”，big 是“大的”。中文“有条”就是“有一条”，所以前面加 a。"
+              ],
+              [
+                "between",
+                "之间",
+                "between 是“在……之间”，用在两个地方或两个人中间。"
+              ],
+              [
+                "their school",
+                "他们的学校",
+                "their 是“他们的”，后面跟 school（学校）。"
+              ],
+              [
+                "and the village",
+                "和村子",
+                "and 是“和”，和 between 一起用。village 是“村子”，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "There is a large river between their school and the village.",
+                "large 也是“大的”"
+              ],
+              [
+                "There is a big river between their school and their village.",
+                "their village 是“他们的村子”"
+              ]
+            ],
+            "e": "不要写成 Between their school and the village has a big river。说某个地方有东西，用 There is，不用 has。也不要把 and 写成 to，between 和 and 是一对。",
+            "k": "There is + 东西 + between A and B：在 A 和 B 之间有……",
+            "w": [
+              [
+                "between … and …",
+                "phr.",
+                "在……和……之间"
+              ],
+              [
+                "river",
+                "n.",
+                "河"
+              ],
+              [
+                "village",
+                "n.",
+                "村子"
+              ]
+            ]
+          }
         }
       ]
     },

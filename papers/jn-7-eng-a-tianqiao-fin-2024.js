@@ -1787,7 +1787,54 @@ window.JINAN_PAPERS.push({
           "answer": "your",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 形容词性物主代词（your）",
-          "stemZh": "——______ (you) 身份证号码是多少？——它是623785。"
+          "stemZh": "——______ (you) 身份证号码是多少？——它是623785。",
+          "sit": {
+            "fill": "your",
+            "en": "—What's your ID card number? —It is 623785.",
+            "zh": "—你的身份证号码是多少？—它是 623785。",
+            "ask": "空格后面是 ID card number（身份证号码），是一样东西的名字。空格要说明这个号码是谁的。\n提示词 you 是“你”。说“你的号码”，要用“你的”。\nyou 变成“你的”，写成 your。",
+            "parts": [
+              [
+                "What's",
+                "是多少",
+                "What's 是 What is 的缩写。what 本来是“什么”，问号码时，中文说“是多少”。"
+              ],
+              [
+                "your",
+                "你的",
+                "you（你）变成“你的”，写成 your，后面要跟东西的名字。"
+              ],
+              [
+                "ID card number",
+                "身份证号码",
+                "ID card 是“身份证”，number 是“号码”。"
+              ],
+              [
+                "It is 623785",
+                "它是 623785",
+                "It（它）指上一句的 ID card number（身份证号码）。"
+              ]
+            ],
+            "e": "不要照抄 you，也不要填 yours。yours 也是“你的”，但是它后面不能再跟东西的名字。这里后面有 ID card number（身份证号码），所以用 your。",
+            "k": "your（你的）+ 东西的名字",
+            "w": [
+              [
+                "your",
+                "pron.",
+                "你的"
+              ],
+              [
+                "ID card",
+                "phr.",
+                "身份证"
+              ],
+              [
+                "number",
+                "n.",
+                "号码"
+              ]
+            ]
+          }
         },
         {
           "num": 57,
@@ -1795,7 +1842,49 @@ window.JINAN_PAPERS.push({
           "answer": "sale",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 词性转换（at a great sale）",
-          "stemZh": "我们有许多东西正在进行大______ (sell)。"
+          "stemZh": "我们有许多东西正在进行大______ (sell)。",
+          "sit": {
+            "fill": "sale",
+            "en": "We have many things at a great sale.",
+            "zh": "我们有许多东西正在进行大减价。",
+            "ask": "空格前面是 a great（一场大的）。a 和 great 后面要跟一个名词，也就是东西或事情的名字。\n提示词 sell 是“卖”，是一个动作，不能直接跟在 a great 后面。sell 对应的名词是 sale（减价出售）。\n前面有 a，说的是一场减价，所以 sale 后面不加 s。",
+            "parts": [
+              [
+                "We have",
+                "我们有",
+                "have 是“有”。主语 We（我们）不止一个人，所以用 have，不用 has。"
+              ],
+              [
+                "many things",
+                "许多东西",
+                "many 是“许多”，后面的 thing（东西）要加 s。"
+              ],
+              [
+                "at a great",
+                "正在进行大",
+                "at a great sale 是一个搭配，意思是“在大减价中”。great 在这里是“大的”。"
+              ],
+              [
+                "sale",
+                "减价",
+                "sell（卖）是动作，sale（减价出售）是这件事的名字。a great 后面要用 sale。"
+              ]
+            ],
+            "e": "不要照抄 sell。sell 是“卖”这个动作，a great 后面要的是一件事的名字。也不要写成 sales，因为前面有 a，只说一场。",
+            "k": "sell（卖，动作）→ sale（减价出售，名词）；at a great sale（在大减价中）",
+            "w": [
+              [
+                "sale",
+                "n.",
+                "减价出售；特价销售"
+              ],
+              [
+                "sell",
+                "v.",
+                "卖"
+              ]
+            ]
+          }
         },
         {
           "num": 58,
@@ -1803,7 +1892,49 @@ window.JINAN_PAPERS.push({
           "answer": "playing",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 动名词（be good at doing sth.）",
-          "stemZh": "我的爸爸擅长______ (play) 国际象棋。"
+          "stemZh": "我的爸爸擅长______ (play) 国际象棋。",
+          "sit": {
+            "fill": "playing",
+            "en": "My father is good at playing chess.",
+            "zh": "我的爸爸擅长下国际象棋。",
+            "ask": "空格前面是 is good at（擅长），后面是 chess（国际象棋）。空格要说的是擅长做什么事。\n提示词 play 和 chess 放在一起，是“下国际象棋”。\nat 是介词（放在名词前面的小词），后面跟动作时，动词要加 ing。所以 play 写成 playing。",
+            "parts": [
+              [
+                "My father",
+                "我的爸爸",
+                "my 是“我的”，father 是“爸爸”。"
+              ],
+              [
+                "is good at",
+                "擅长",
+                "be good at 是“擅长……”。主语 My father（我的爸爸）是一个人，所以 be 写成 is。"
+              ],
+              [
+                "playing",
+                "下",
+                "原形是 play。前面有 at，所以加 ing，写成 playing。"
+              ],
+              [
+                "chess",
+                "国际象棋",
+                "play chess 是“下国际象棋”，chess 前面不加 the。"
+              ]
+            ],
+            "e": "不要填 play，也不要填 to play。be good at 里已经有 at，后面的动词要用 ing 形式。",
+            "k": "be good at + 动词 ing：擅长做某事",
+            "w": [
+              [
+                "be good at",
+                "phr.",
+                "擅长……"
+              ],
+              [
+                "play chess",
+                "phr.",
+                "下国际象棋"
+              ]
+            ]
+          }
         },
         {
           "num": 59,
@@ -1811,7 +1942,49 @@ window.JINAN_PAPERS.push({
           "answer": "interesting",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 形容词转换（interesting 修饰物）",
-          "stemZh": "那是一款______ (interest) 电脑游戏。"
+          "stemZh": "那是一款______ (interest) 电脑游戏。",
+          "sit": {
+            "fill": "interesting",
+            "en": "That's an interesting computer game.",
+            "zh": "那是一款有趣的电脑游戏。",
+            "ask": "空格前面是 an（一个），后面是 computer game（电脑游戏）。空格要说的是这款游戏怎么样。\n提示词 interest 是“兴趣”，是名词（人、东西或事情的名字）。要说“怎么样”，得换成形容词（说明人或东西怎么样的词）。\n游戏让人觉得有趣，用 interesting（有趣的）。interested 是“感兴趣的”，说的是人的感觉，这里说的是游戏，所以不用它。",
+            "parts": [
+              [
+                "That's",
+                "那是",
+                "That's 是 That is 的缩写。That（那）指说话的人看到的那款游戏。"
+              ],
+              [
+                "an",
+                "一款",
+                "an 是“一个”。interesting 开头读元音，所以用 an，不用 a。"
+              ],
+              [
+                "interesting",
+                "有趣的",
+                "interest（兴趣）后面加 ing，变成 interesting（有趣的），用来说东西有趣。"
+              ],
+              [
+                "computer game",
+                "电脑游戏",
+                "computer 是“电脑”，game 是“游戏”。"
+              ]
+            ],
+            "e": "不要填 interested。人对什么感兴趣，用 interested；东西本身有趣，用 interesting。这里说的是游戏。",
+            "k": "interesting + 东西：有趣的……；人 + be interested in：对……感兴趣",
+            "w": [
+              [
+                "interesting",
+                "adj.",
+                "有趣的"
+              ],
+              [
+                "interest",
+                "n.",
+                "兴趣"
+              ]
+            ]
+          }
         },
         {
           "num": 60,
@@ -1819,7 +1992,59 @@ window.JINAN_PAPERS.push({
           "answer": "second",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 序数词（second）",
-          "stemZh": "一年中的______ (two) 个月是二月。"
+          "stemZh": "一年中的______ (two) 个月是二月。",
+          "sit": {
+            "fill": "second",
+            "en": "The second month of a year is February.",
+            "zh": "一年中的第二个月是二月。",
+            "ask": "空格前面是 The，后面是 month（月），month 后面没有 s，说的只是一个月。空格要说的是第几个月。\n句子最后说是 February（二月），二月是一年里的第二个月。\n提示词 two 是“二”，说的是数量。“第二”要换成 second，整个词都变了，要单独记。",
+            "parts": [
+              [
+                "The",
+                "",
+                "说“第几”时，前面常常要加 the，中文不用翻译出来。"
+              ],
+              [
+                "second",
+                "第二个",
+                "two 是“二”，second 是“第二”。这里说的是顺序，所以用 second。"
+              ],
+              [
+                "month",
+                "月",
+                "month 是“月”。只说一个月，后面不加 s。"
+              ],
+              [
+                "of a year",
+                "一年中的",
+                "of 是“……的”，a year 是“一年”。英文里 of a year 放在 month 后面，中文要放到前面。"
+              ],
+              [
+                "is February",
+                "是二月",
+                "February 是“二月”。月份的第一个字母要大写。"
+              ]
+            ],
+            "e": "不要照抄 two。two month 也不对，因为说“两个月”时 month 要加 s。也不要写成 twoth，没有这个词。",
+            "k": "the + 第几（first 第一，second 第二，third 第三）+ 名词",
+            "w": [
+              [
+                "second",
+                "num.",
+                "第二"
+              ],
+              [
+                "month",
+                "n.",
+                "月；月份"
+              ],
+              [
+                "February",
+                "n.",
+                "二月"
+              ]
+            ]
+          }
         },
         {
           "num": 61,
@@ -1827,7 +2052,54 @@ window.JINAN_PAPERS.push({
           "answer": "stories",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 可数名词复数（辅音字母 + y 变 i 加 es）",
-          "stemZh": "吉娜是一名作家，而且她总是写历史______ (story)。"
+          "stemZh": "吉娜是一名作家，而且她总是写历史______ (story)。",
+          "sit": {
+            "fill": "stories",
+            "en": "Gina is a writer and she always writes history stories.",
+            "zh": "吉娜是一名作家，而且她总是写历史故事。",
+            "ask": "空格前面是 writes history（写历史……），空格要说的是她写什么东西。提示词 story 是“故事”，意思正好。\nstory 是能一个一个数的。前面没有 a，句子又说她 always（总是）写，说明写的不止一个故事，所以要用复数（不止一个的形式）。\nstory 最后是 y，y 前面的 r 是辅音字母（a、e、i、o、u 以外的字母），要把 y 变成 i，再加 es，写成 stories。",
+            "parts": [
+              [
+                "Gina is a writer",
+                "吉娜是一名作家",
+                "write（写）后面加 r，就是 writer（作家），也就是写东西的人。"
+              ],
+              [
+                "and she always writes",
+                "而且她总是写",
+                "she（她）指 Gina（吉娜）。she 是一个人，说的又是平时总做的事，所以 write 后面加 s。always 是“总是”。"
+              ],
+              [
+                "history",
+                "历史",
+                "history 是“历史”，放在 stories 前面，说明是哪一类故事。"
+              ],
+              [
+                "stories",
+                "故事",
+                "story（故事）不止一个，把 y 变成 i，再加 es，写成 stories。"
+              ]
+            ],
+            "e": "不要写成 storys。story 的 y 前面是辅音字母 r，不能直接加 s，要变成 stories。也不要忘了变复数，照抄 story。",
+            "k": "辅音字母 + y 结尾的名词：y 变成 i，再加 es（story → stories）",
+            "w": [
+              [
+                "story",
+                "n.",
+                "故事"
+              ],
+              [
+                "history",
+                "n.",
+                "历史"
+              ],
+              [
+                "writer",
+                "n.",
+                "作家"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -1835,7 +2107,59 @@ window.JINAN_PAPERS.push({
           "answer": "watch",
           "score": 1,
           "knowledgePoint": "词汇语法填空 · 情态动词 can 后接动词原形",
-          "stemZh": "爱丽丝在周末完成家庭作业后可以______ (watch) 电视。"
+          "stemZh": "爱丽丝在周末完成家庭作业后可以______ (watch) 电视。",
+          "sit": {
+            "fill": "watch",
+            "en": "Alice can watch TV after she finishes homework on weekends.",
+            "zh": "爱丽丝可以在周末完成家庭作业后看电视。",
+            "ask": "空格前面是 can（可以），后面是 TV（电视）。空格要填一个动作，说爱丽丝可以做什么。\n提示词 watch 是“看”，watch TV 就是“看电视”。\ncan 后面的动词用原形（不做任何变化的样子）。所以 watch 不用变，直接填进去。",
+            "parts": [
+              [
+                "Alice can",
+                "爱丽丝可以",
+                "can 是“可以、能”。不管主语是谁，can 都不变。"
+              ],
+              [
+                "watch",
+                "看",
+                "watch 是“看”。前面有 can，所以用原形，不加 es。"
+              ],
+              [
+                "TV",
+                "电视",
+                "watch TV 是“看电视”，TV 前面不加 the。"
+              ],
+              [
+                "after she finishes homework",
+                "完成家庭作业后",
+                "after 是“在……以后”。she（她）指 Alice（爱丽丝）。she 是一个人，前面又没有 can，所以 finish（完成）要加 es。"
+              ],
+              [
+                "on weekends",
+                "在周末",
+                "weekend 是“周末”，on weekends 说的是每到周末。"
+              ]
+            ],
+            "e": "不要写成 watches。Alice（爱丽丝）虽然是一个人，但是前面有 can，后面的动词就不能再加 es。也不要写成 to watch，can 后面不加 to。",
+            "k": "can + 动词原形：可以做某事",
+            "w": [
+              [
+                "watch",
+                "v.",
+                "看；观看"
+              ],
+              [
+                "finish",
+                "v.",
+                "完成"
+              ],
+              [
+                "on weekends",
+                "phr.",
+                "在周末"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -2566,7 +2890,55 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般现在时第三人称单数一般疑问句（Does ... have ...?）",
-          "stemZh": "——______\n——是的，她有。而且她还有一个网球。"
+          "stemZh": "——______\n——是的，她有。而且她还有一个网球。",
+          "sit": {
+            "en": "Does she have a baseball?",
+            "zh": "她有一个棒球吗？",
+            "see": "图里是一个棒球，旁边写着 Lily's（莉莉的）。",
+            "ask": "回答是 Yes, she does（是的，她有）。用 does 回答，说明问句是用 Does 开头的。\n回答又说 she also has a tennis ball（她还有一个网球），说明前面问的也是“有没有”一样东西。图里是棒球，所以问“她有一个棒球吗”。\n回答里用的是 does 和 has，说的是现在的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "Does",
+                "吗",
+                "She has …（她有……）变成问句，要在最前面加 Does。回答用 does，正好对得上。"
+              ],
+              [
+                "she",
+                "她",
+                "she（她）指图里写的 Lily（莉莉）。回答里用的也是 she。"
+              ],
+              [
+                "have",
+                "有",
+                "have 是“有”。前面已经有 Does，后面的动词就用原形 have，不用 has。"
+              ],
+              [
+                "a baseball",
+                "一个棒球",
+                "baseball 是“棒球”。说一个棒球，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Does Lily have a baseball?",
+                "不用 she，直接写图里的名字 Lily（莉莉）"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Does she has a baseball?，Does 后面要用原形 have；写成 Is she have a baseball?，句子里已经有动词 have（有），就用 Does 来问，不用 Is。",
+            "k": "问她有没有某样东西：Does she have + a + 东西?",
+            "w": [
+              [
+                "baseball",
+                "n.",
+                "棒球"
+              ],
+              [
+                "have",
+                "v.",
+                "有（主语是 she、he、it 时写成 has）"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -2582,7 +2954,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问单数物品价格（How much is ...?）",
-          "stemZh": "——______\n——它是5美元。"
+          "stemZh": "——______\n——它是5美元。",
+          "sit": {
+            "en": "How much is the hat?",
+            "zh": "这顶帽子多少钱？",
+            "see": "图里是一顶黄色的帽子，上面有红色的带子和一朵花。",
+            "ask": "回答是 It is 5 dollars（它是 5 美元）。5 美元是价钱，所以空格要问“多少钱”，用 How much 开头。\n回答里的 It（它）指图里的帽子，所以问的是“这顶帽子多少钱”。\n回答用的是 is，说的是现在的价钱，所以问句也用 is。",
+            "parts": [
+              [
+                "How much",
+                "多少钱",
+                "问价钱用 How much（多少钱）。"
+              ],
+              [
+                "is",
+                "",
+                "hat 只有一顶，所以用 is，不用 are。问句里 is 放在 the hat 前面。"
+              ],
+              [
+                "the hat",
+                "这顶帽子",
+                "hat 是“帽子”。说的就是图里这一顶，前面加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "How much is this hat?",
+                "this 是“这个”，直接说“这顶帽子”"
+              ],
+              [
+                "What's the price of the hat?",
+                "price 是“价格”，问的是“这顶帽子的价格是多少”"
+              ]
+            ],
+            "e": "不要写成 How many is the hat? How many 问有几个，How much 才问多少钱。也不要漏掉 is，写成 How much the hat?",
+            "k": "问一样东西的价钱：How much is + the + 东西?",
+            "w": [
+              [
+                "how much",
+                "phr.",
+                "多少钱"
+              ],
+              [
+                "hat",
+                "n.",
+                "帽子"
+              ],
+              [
+                "dollar",
+                "n.",
+                "美元"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -2605,7 +3029,68 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 表达具体日期（on + 月份 + 序数词）",
-          "stemZh": "——你爸爸的生日是什么时候？\n——______"
+          "stemZh": "——你爸爸的生日是什么时候？\n——______",
+          "sit": {
+            "en": "My father's birthday is on August 1st.",
+            "zh": "我爸爸的生日是 8 月 1 日。",
+            "see": "图里是一本日历，上面写着“8月”和数字 1。",
+            "ask": "问句是 When is your father's birthday?（你爸爸的生日是什么时候？）When（什么时候）问时间，所以要回答一个日期：8 月 1 日。\n问句用的是 is，说的是每年都一样的日子，所以回答也用 is。",
+            "parts": [
+              [
+                "My father's",
+                "我爸爸的",
+                "问句说 your father's（你爸爸的），自己回答时要把 your（你的）换成 My（我的）。father 后面加 's，表示“爸爸的”。"
+              ],
+              [
+                "birthday",
+                "生日",
+                "birthday 是“生日”。"
+              ],
+              [
+                "is",
+                "是",
+                "birthday 只有一个，所以用 is。"
+              ],
+              [
+                "on August 1st",
+                "8 月 1 日",
+                "说“在几月几日”，前面用 on。August 是“八月”，第一个字母要大写。1st 是“第一”，读作 first，用来说“1 日”。"
+              ]
+            ],
+            "also": [
+              [
+                "It is on August 1st.",
+                "用 It（它）代替“我爸爸的生日”"
+              ],
+              [
+                "His birthday is on August 1st.",
+                "His 是“他的”，指爸爸的"
+              ],
+              [
+                "My father's birthday is on August first.",
+                "1st 写成单词 first 也可以"
+              ]
+            ],
+            "e": "常见的错有两个：写成 in August 1st，只说月份时用 in，说到几号要用 on；忘了换人，照抄成 Your father's birthday。",
+            "k": "说生日是哪天：… birthday is on + 月份 + 第几",
+            "w": [
+              [
+                "birthday",
+                "n.",
+                "生日"
+              ],
+              [
+                "August",
+                "n.",
+                "八月"
+              ],
+              [
+                "first",
+                "num.",
+                "第一（可以写成 1st）"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -2618,7 +3103,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问学科喜好的原因（Why do you like ...?）",
-          "stemZh": "——______？\n——因为我觉得它很有趣。"
+          "stemZh": "——______？\n——因为我觉得它很有趣。",
+          "sit": {
+            "en": "Why do you like geography?",
+            "zh": "你为什么喜欢地理？",
+            "see": "图里是一本地理书，旁边有一张笑脸。",
+            "ask": "回答是 Because I think it is fun（因为我觉得它很有趣）。Because（因为）说的是原因，所以空格要用 Why（为什么）来问。\n图里是地理书和笑脸，说明喜欢地理。回答里的 it（它）指的就是地理。\n回答用的是 think（觉得），是一般现在时，所以问句用 do。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "Why 是“为什么”，问原因。回答用 Because（因为），正好对得上。"
+              ],
+              [
+                "do you",
+                "你",
+                "回答说 I（我），所以问的是 you（你）。变成问句时，you 前面要加 do。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 do，动词用原形。"
+              ],
+              [
+                "geography",
+                "地理",
+                "geography 是“地理”这门课。课程的名字前面不加 the。"
+              ]
+            ],
+            "e": "不要漏掉 do，写成 Why you like geography? 另外 geography 容易拼错，可以分成 geo、gra、phy 三段来记。",
+            "k": "问喜欢的原因：Why do you like + 喜欢的东西?",
+            "w": [
+              [
+                "geography",
+                "n.",
+                "地理"
+              ],
+              [
+                "why",
+                "adv.",
+                "为什么"
+              ],
+              [
+                "because",
+                "conj.",
+                "因为"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -2631,7 +3163,49 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 情态动词 can 表达能力（play the + 西洋乐器）",
-          "stemZh": "——他们会做什么？\n——______。"
+          "stemZh": "——他们会做什么？\n——______。",
+          "sit": {
+            "en": "They can play the violin.",
+            "zh": "他们会拉小提琴。",
+            "see": "图里有三个人，每个人都在拉小提琴。",
+            "ask": "问句是 What can they do?（他们会做什么？）问的是会做的事。看图可以知道：他们会拉小提琴。\n问句用了 can（会），所以回答也用 can，后面接动词原形。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）指图里的三个人，问句里用的也是 they。"
+              ],
+              [
+                "can",
+                "会",
+                "can 是“会、能”。不管主语是谁，can 都不变。"
+              ],
+              [
+                "play",
+                "拉",
+                "play 后面接乐器，是“演奏”，这里就是“拉”。前面有 can，所以用原形 play。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "e": "不要漏掉 the，写成 They can play violin。球类前面不加 the（play football 踢足球），乐器前面要加 the。",
+            "k": "会演奏某种乐器：can play the + 乐器",
+            "w": [
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "violin",
+                "n.",
+                "小提琴"
+              ]
+            ]
+          }
         }
       ]
     },
