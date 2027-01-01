@@ -46,7 +46,7 @@
   function zoneHTML(p) {
     const m = p.m, wide = m && m.w / m.h >= 1.2;
     const txt = `<div class="xf-zt">
-      ${p.z ? `${p.l ? "<h4>四周到哪里</h4>" : ""}${paras(p.z)}` : ""}${p.l ? `<h4>${p.z ? esc(p.lh || "里面的小区和街巷") : "学区范围"}</h4>${rowsHTML(p.l)}` : ""}
+      ${p.z ? `${p.l ? `<h4>${/的学生/.test(p.z) ? "收哪些学生" : "四周到哪里"}</h4>` : ""}${paras(p.z)}` : ""}${p.l ? `<h4>${p.z ? esc(p.lh || "里面的小区和街巷") : "学区范围"}</h4>${rowsHTML(p.l)}` : ""}
       ${p.x ? `<h4>图上标出的小区和街巷</h4><p>${esc(p.x)}</p>` : ""}
       ${p.no ? `<p class="xf-zno"><b>不算在内：</b>学区里的${esc(p.no)}，不在招生范围里。</p>` : ""}
       ${p.note ? `<p>${esc(p.note)}</p>` : ""}
@@ -189,7 +189,7 @@
             <li><b>对口小学</b><span>地址在哪所小学的学区里，就上哪所小学。</span></li>
             <li><b>对口初中</b><span>小学毕业，直接升进对口的初中，不考试。</span></li>
           </ol>
-          <p class="xf-p">所以买学区房，要看的是<b>小学的学区</b>，不是初中的地址。章丘区的城区是例外，初中也看住在哪里。</p></div></section>
+          <p class="xf-p">所以买学区房，要看的是<b>小学的学区</b>，不是初中的地址。章丘区的城区是例外，初中也看住在哪里。长清区的实验小学、石麟小学，也要看房子在哪里。</p></div></section>
         <section class="xf-sec"><h2>查一查对口</h2><div>
           <div class="search sc-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
             <input type="search" id="rxQ" value="${esc(G.q)}" placeholder="输入小学、小区或路名" autocomplete="off" aria-label="输入小学、小区或路名" />
