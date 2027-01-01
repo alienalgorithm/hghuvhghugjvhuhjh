@@ -347,7 +347,7 @@
         <div><dt>拿到以后</dt><dd>高三寒假到大学参加考试，一般考语文、数学、英语或者小语种，还有面试。大学录取了，才算保送成功；没有录取，照常参加高考。</dd></div>
         <div><dt>读什么专业</dt><dd>从 2024 年起，北京外国语大学、上海外国语大学、外交学院还有少量英语专业的名额，别的大学都读小语种专业。入学以后，不能转到外语以外的专业。</dd></div>
         <div><dt>没学过小语种</dt><dd>也可以。高中学英语，照样能拿保送名额，小语种到大学再从零学起。</dd></div>
-        <div><dt>适合谁</dt><dd>语文、数学、英语都好，也愿意在大学读小语种的孩子。想读计算机、电子、医学的，走高考更合适。</dd></div>
+        <div><dt>适合谁</dt><dd>语文、数学、英语都好，也愿意在大学读小语种的学生。想读计算机、电子、医学的，走高考更合适。</dd></div>
       </dl></div></section>`;
   }
 
@@ -380,7 +380,7 @@
         <section class="xf-sec"><h2>统招分数线</h2><div>
           ${has ? `<div class="xf-3y">${years.map((y) => { const v = s[`y${y}`], g = GUIDE[`y${y}`]; return `<div><i>${y} 年</i><b>${v != null ? v : "—"}</b><span>${v == null ? "暂无相关信息" : (!normal ? "满分 810" : v === g ? `和普高线 ${g} 一样` : `比普高线 ${g} ${v > g ? "高" : "低"} ${Math.abs(v - g)} 分`)}</span></div>`; }).join("")}</div>` : `<p class="xf-p">这所学校的分数线，暂无相关信息。2026 年全市的普高线是 ${GUIDE.y2026} 分。</p>`}
           ${sc.scoreNote || sc.rank2026 ? `<p class="xf-note">${sc.rank2026 && s.y2026 ? `${s.y2026} 分，在全市排第 <b>${sc.rank2026}</b> 名。` : ""}${esc(sc.scoreNote)}</p>` : ""}
-          ${normal ? `<p class="xf-links"><a href="#/schools/path?senior=${encodeURIComponent(sc.id)}">看孩子的分数够不够 →</a></p>` : ""}
+          ${normal ? `<p class="xf-links"><a href="#/schools/path?senior=${encodeURIComponent(sc.id)}">看分数够不够 →</a></p>` : ""}
         </div></section>
         <section class="xf-sec"><h2>怎么招生</h2><div>${dl([
       sc.admission ? ["招哪些学生", esc(sc.admission)] : null,
@@ -528,12 +528,12 @@
         </div></div></section>
       ${want ? `<section class="xf-sec"><h2>想上${esc(target.shortName || target.name)}</h2><div>${want}</div></section>` : ""}
       <section class="xf-sec"><h2>还有两条路</h2><div><dl class="xf-dl">
-        <div><dt>指标生</dt><dd>统招之前先录的一批：用高中分给自己初中的名额，只和本校同学比分数，录上了就不用再参加统招。${q ? `${esc(junior.shortName || junior.name)} 2026 年有 <b>${q}</b> 个名额。` : ""}<a href="#/schools/quota${junior ? `?s=${encodeURIComponent(junior.id)}` : ""}">${q ? "看是哪些高中给的" : "查孩子的初中有几个名额"} →</a></dd></div>
+        <div><dt>指标生</dt><dd>统招之前先录的一批：用高中分给自己初中的名额，只和本校同学比分数，录上了就不用再参加统招。${q ? `${esc(junior.shortName || junior.name)} 2026 年有 <b>${q}</b> 个名额。` : ""}<a href="#/schools/quota${junior ? `?s=${encodeURIComponent(junior.id)}` : ""}">${q ? "看是哪些高中给的" : "查自己的初中有几个名额"} →</a></dd></div>
         <div><dt>综合评价招生</dt><dd>12 所高中 5 月先考一次，录上了就不用参加中考，没录上照常考。<a href="#/zongping">看报名条件和考法 →</a></dd></div>
       </dl></div></section>`;
   }
 
-  // 下拉框里的分数线，跟着孩子所在的区走
+  // 下拉框里的分数线，跟着学生所在的区走
   function seniorOpts() {
     const H = getHelpers(), zone = zoneForJunior(PATH.juniorId && H ? H.juniorById(PATH.juniorId) : null);
     return LIST.slice().sort((a, b) => scoreSortVal(b) - scoreSortVal(a)).map((h) => {
@@ -546,7 +546,7 @@
     const H = getHelpers(), js = H ? H.juniorList() : [];
     const opt = (v, t, on) => `<option value="${esc(v)}"${on ? " selected" : ""}>${esc(t)}</option>`;
     el.innerHTML = `${topTabsHTML("path")}
-      <header class="xf-h"><h1>孩子的分数，能上哪所高中</h1><p>填一个总分就能看。用最近一次模拟考试的分数，满分 660。</p></header>
+      <header class="xf-h"><h1>中考分数，能上哪所高中</h1><p>填一个总分就能看。用最近一次模拟考试的分数，满分 660。</p></header>
       <section class="panel xf-form">
         <div class="xf-f is-score"><label for="pathScoreNum">总分</label><div><input type="number" inputmode="numeric" id="pathScoreNum" min="300" max="660" value="${esc(PATH.score)}" /><input type="range" id="pathScoreRange" min="320" max="645" step="1" value="${esc(PATH.score)}" aria-label="拖动改总分" /></div></div>
         <div class="xf-f"><label for="pathJunior">在哪所初中<small>可以不选</small></label><select id="pathJunior" class="sel hs-sel">${opt("", "不选", !PATH.juniorId)}${DISTRICTS.map((d) => `<optgroup label="${d}">${js.filter((j) => j.district === d).map((j) => opt(j.id, j.shortName || j.name, j.id === PATH.juniorId)).join("")}</optgroup>`).join("")}</select></div>
@@ -556,7 +556,7 @@
           <p class="xf-note">物理卷面分乘 0.9，化学卷面分乘 0.6，再加起来。</p></details>
       </section>
       <div class="panel xf-sheet" id="hsPathOut">${renderPathOutputHTML()}</div>`;
-    document.title = "孩子的分数能上哪所高中 - 济南学府 - 济南本地题库";
+    document.title = "中考分数能上哪所高中 - 济南学府 - 济南本地题库";
   }
 
   function syncSubInputsDOM() {
@@ -600,7 +600,7 @@
         <section class="xf-sec"><h2>什么时候做什么</h2><div>
           ${when([
       ["初二 6 月", "考生物、地理", "只给等级，不算进 660 分。想报综合评价招生，这两科很重要。"],
-      ["初三 4 月", "体育考试、一模", "体育 60 分，算进中考总分。一模成绩可以看出孩子在本校大概排第几。"],
+      ["初三 4 月", "体育考试、一模", "体育 60 分，算进中考总分。一模成绩可以看出自己在本校大概排第几。"],
       ["初三 5 月", "综合评价招生", "5 月 7 日看各高中的招生简章，11 日—12 日网上报名，16 日—17 日笔试和面试。"],
       ["初三 6 月", "中考", "6 月中旬考试。报艺体特长生的学生，6 月底参加高中的专业测试。"],
       ["7 月上旬", "出分数，填指标生", "6 月底公布每所初中分到的名额。7 月 9 日—10 日填第一批：指标生、特长生。"],
@@ -618,7 +618,7 @@
   // ==================== 供初中详情页调用的双向衔接卡 ====================
   function juniorBridgeCardHTML(junior) {
     const linked = LIST.filter((h) => arr(h.linkedJuniorIds).includes(junior.id)), zone = zoneForJunior(junior);
-    return `<h3>分数线</h3><p class="xf-p">2026 年普高线是 <b>${GUIDE.y2026}</b> 分（满分 660 分），到了才能报公办高中。${zone === "市区统招" ? "" : `${esc(junior.district)}的公办高中主要招本区学生。`}<a href="#/schools/path?junior=${encodeURIComponent(junior.id)}">看孩子的分数能上哪些高中 →</a></p>
+    return `<h3>分数线</h3><p class="xf-p">2026 年普高线是 <b>${GUIDE.y2026}</b> 分（满分 660 分），到了才能报公办高中。${zone === "市区统招" ? "" : `${esc(junior.district)}的公办高中主要招本区学生。`}<a href="#/schools/path?junior=${encodeURIComponent(junior.id)}">看多少分能上哪些高中 →</a></p>
       ${linked.length ? `<h3>有联系的高中</h3><ul class="xf-names">${linked.map((h) => `<li><a href="#/schools/hs/${esc(h.id)}">${esc(h.shortName || h.name)}</a>${h.scores && h.scores.y2026 ? `<small>${h.scores.y2026} 分</small>` : ""}</li>`).join("")}</ul>` : ""}`;
   }
 
@@ -739,7 +739,7 @@
       }
     }
     if (!RAW) {
-      el.innerHTML = `<div class="page-t"><div><h1>${{ path: "孩子的分数，能上哪所高中", policy: "中考政策" }[mode] || "济南的高中"}</h1><p>正在打开…</p></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `<div class="page-t"><div><h1>${{ path: "中考分数，能上哪所高中", policy: "中考政策" }[mode] || "济南的高中"}</h1><p>正在打开…</p></div></div><div class="x-load"><i></i></div>`;
       try { await ensureLoaded(); } catch {
         el.innerHTML = `<div class="page-t"><h1>济南的高中</h1></div><div class="empty"><h3>高中的资料没有打开</h3><p>请检查网络，再刷新一次。</p><a class="btn btn-primary" href="#/schools">看初中</a></div>`;
         return;
