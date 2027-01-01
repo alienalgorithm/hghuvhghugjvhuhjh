@@ -1,0 +1,43 @@
+{
+"id": "jn-9-eng-a-tianqiao-mid-2023",
+"clips": [
+{
+"kind": "s",
+"key": "f2ea44e7",
+"text": "Bob . Dear Bob.",
+"ps": "bˈɑb . dˈɪɹ bˈɑb .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.111,
+"asr": [
+"Bob's Dear Bob.",
+"Bob's Dear Bob."
+],
+"said": "b ɑː b z d iː b ɑː b",
+"diff": [
+[
+"bˈɑb",
+2,
+"+",
+"z",
+-0.1
+]
+],
+"weak": 0.1,
+"bad": [],
+"dur": 1.25,
+"peak": -7.2,
+"level": -22.0,
+"head": -59.4,
+"tail": -83.5,
+"floor": -101.4,
+"pause": 0.04,
+"click": 26.2,
+"blip": 0
+}
+],
+"alt": {
+"s:f2ea44e7": "L0"
+}
+}
