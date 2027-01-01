@@ -2459,7 +2459,7 @@
     root.innerHTML = `
       <div class="x-bar"><div class="x-wrap">
         ${S.vocabReturn
-          ? `<button type="button" class="vb-bar-ret" data-vb-return="1" title="${S.vocabReturn.fromReview ? "返回背单词继续当前词卡" : "返回单词本并定位到该单词"}">${ICO.back}<span>${S.vocabReturn.fromReview ? "返回背词" : "返回单词本"}「${escapeHTML(S.vocabReturn.word)}」</span></button>`
+          ? `<button type="button" class="vb-bar-ret" data-vb-return="1" title="${S.vocabReturn.fromReview ? "回去接着背" : "回单词本"}">${ICO.back}<span>${S.vocabReturn.fromReview ? "返回背词" : "返回单词本"}「${escapeHTML(S.vocabReturn.word)}」</span></button>`
           : `<button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>`}
         <div class="x-bar-t"><b>${escapeHTML(paper.shortTitle || paper.title)}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
         ${time}
@@ -3150,8 +3150,8 @@
     pill.className = "vb-ret-pill";
     pill.setAttribute("role", "region");
     pill.setAttribute("aria-label", "返回单词本");
-    pill.innerHTML = `<span class="vb-rp-txt"><span class="hide-m">正在</span>溯源 <b>${escapeHTML(ctx.word)}</b><span class="hide-m"> 的真题出处</span></span>
-      <button type="button" class="btn btn-primary btn-xs" data-vb-rp-go>${ctx.fromReview ? "← 返回继续背词" : "← 返回单词本该词"}</button>
+    pill.innerHTML = `<span class="vb-rp-txt">正在看 <b>${escapeHTML(ctx.word)}</b><span class="hide-m"> 在原卷里的位置</span></span>
+      <button type="button" class="btn btn-primary btn-xs" data-vb-rp-go>${ctx.fromReview ? "回去接着背" : "回单词本"}</button>
       <button type="button" class="vb-rp-x" data-vb-rp-x aria-label="留在本卷" title="留在本卷做题">${ICO.x}</button>`;
     pill.addEventListener("click", (e) => {
       if (e.target.closest("[data-vb-rp-go]")) { returnToVocabNow(); return; }
@@ -3231,9 +3231,10 @@
     const sec = secIdx >= 0 ? paper.sections[secIdx] : null;
     if (sec) {
       if (sec.type === "writing") engineState.openEssaySections.add(sec.id);
-      else if (hasTranslation(sec)) engineState.transMode[sec.id] = "on";
-      else if (sec.handout) engineState.peekedHandouts.add(sec.id);
-      if (o.qNum) engineState.openQuestionKeys.add(qKey(sec.id, o.qNum));
+      else if (hasTranslation(sec) && !o.plain) engineState.transMode[sec.id] = "on";
+      else if (sec.handout && !o.plain) engineState.peekedHandouts.add(sec.id);
+      if (o.qNum && !o.plain) engineState.openQuestionKeys.add(qKey(sec.id, o.qNum));
+      if (!sentenceEn && o.tx >= 0 && (sec.translation || [])[o.tx]) sentenceEn = String(sec.translation[o.tx].en).replace(/\[\[\d+\|([^\]]+?)\]\]/g, "$1").replace(/<\/?u>|\*\*/g, "");
     }
     renderExamWorkspace();
     if (retCtx) showVocabReturnPill(retCtx);
