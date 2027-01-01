@@ -271,6 +271,7 @@ def spell_out(s):
     s = re.sub(r"\((\d{3})\)\s*(?=\d{3}-\d{4}\b)", lambda m: say_digits(m.group(1)) + ", ", s)   # (480) 892-5874
     s = re.sub(r"(?<=[A-Za-z][:：] )\+?(\d{6})(?=;| ·|$)", lambda m: say_digits(m.group(1)), s)     # Phone: 458822;
     s = re.sub(r"\b(\d{3})\s*[-–—]\s*(\d{3}) BC\b", lambda m: year_words(m.group(1)) + " to " + year_words(m.group(2)) + " BC", s)   # (287-212 BC)
+    s = re.sub(r"(?i)(?<=number\? )(\W*It(?: is|'s) )(\d{3})(\d{3})\b", lambda m: m.group(1) + say_digits(m.group(2)) + ", " + say_digits(m.group(3)), s)   # ID card number? —It is 623785.
     d = "|".join(sorted(DAYS, key=len, reverse=True)); mo = "|".join(sorted(MONTHS, key=len, reverse=True)); full = "(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day"
     s = re.sub(rf"\b({d})\.?\s*—\s*({d})\b\.?", lambda m: DAYS[m.group(1)] + " to " + DAYS[m.group(2)] + ",", s)   # Mon.—Sat. 10 a.m.
     s = re.sub(rf"\b({full})\s*[-–—]\s*(?={full}\b)", r"\1 to ", s)                 # Monday—Friday
@@ -394,7 +395,7 @@ QUESTION = re.compile(r"^((?:How (?:much|many|old|high|long|far|often|tall|big|h
 PAIRS = [("for one thing", "for another"), ("for one thing", "for another thing"), ("on one hand", "on the other hand"), ("on the one hand", "on the other hand"), ("at some times", "at other times"), ("some", "others"),
          ("one", "the other"), ("the more", "the more")]                      # one ... the other ...: only the fixed words are read
 FULL_FORMS = {"do it yourself", "telephone", "maximum", "have been to"}        # DIY (do it yourself): the bracket is a second way to say it
-PEOPLE = [(r"^(tell|ask|thank|remind|praise|help|invite|blame|cheer|turn to) something(?= (?:about|for|of|with|to|round|up|on|out)\b)", r"\1 somebody"), (r"^(pay|allow|expect) something(?= to do\b)", r"\1 somebody"),
+PEOPLE = [(r"^(talk to) something(?= about\b)", r"\1 somebody"), (r"^(tell|ask|thank|remind|praise|help|invite|blame|cheer|turn to) something(?= (?:about|for|of|with|to|round|up|on|out)\b)", r"\1 somebody"), (r"^(pay|allow|expect) something(?= to do\b)", r"\1 somebody"),
           (r"^(share something with|introduce something to) something$", r"\1 somebody"), (r"^(look|join) something(?= in (?:the eye|something))", r"\1 somebody"), (r"^keep something doing$", "keep somebody doing"),
           (r"^send something(?= to the hospital)", "send somebody"), (r"^call something(?= for help)", "call somebody"), (r"^let something down", "let somebody down"), (r"^(order|show) something around", r"\1 somebody around"),
           (r"^give something a lesson", "give somebody a lesson"), (r"^lead something to something", "lead somebody to something"), (r"^what something look like", "what something looks like")]   # "tell ... about ...": the first slot is a person
