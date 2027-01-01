@@ -25,7 +25,7 @@ src.juniors.forEach((j) => {
 });
 if (bad.length) { console.error(bad.join("\n")); process.exit(1); }
 const out = { year: src.year, total: src.total, got: src.got,
-  highs: src.highs.map((h) => { const s = hBy.get(h.id); return { id: h.id, n: h.n, all: h.all, plan: h.plan, got: h.got, avg: h.avg, line: (s && s.scores && s.scores.y2026) || null }; }),
+  highs: src.highs.map((h) => { const s = hBy.get(h.id); return { id: h.id, n: h.n, all: h.all, plan: h.plan, got: h.got, avg: h.avg, line: (s && ((s.lines || {})["市区统招"] || (s.scores || {}).y2026)) || null }; }),
   juniors: src.juniors.map((j) => ({ id: j.id, n: j.n, d: j.d, v: j.v })) };
 fs.writeFileSync(path.join(root, "data/quota.js"), `window.QC_QUOTA=${JSON.stringify(out)};\n`);
 console.log(`${out.juniors.length} 所初中 × ${out.highs.length} 所高中，合计 ${all} 个名额，和官方一致`);

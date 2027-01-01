@@ -13,9 +13,6 @@
   const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区"];
   const URBAN_DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区"];
   const OUTER_DISTRICTS = ["章丘区", "长清区"];
-  const TIERS = ["泉城领航", "区域名校", "口碑强校", "特色学府", "区域骨干"];
-  const TIER_RANK = { "泉城领航": 1, "区域名校": 2, "口碑强校": 3, "特色学府": 4, "区域骨干": 5 };
-  const TIER_CLS = { "泉城领航": "t1", "区域名校": "t2", "口碑强校": "t3", "特色学府": "t4", "区域骨干": "t5" };
   const DIST_SLUG = {
     "历下区": "lixia", "市中区": "shizhong", "槐荫区": "huaiyin", "天桥区": "tianqiao",
     "历城区": "licheng", "高新区": "gaoxin", "章丘区": "zhangqiu", "长清区": "changqing"
@@ -27,8 +24,8 @@
   const DISTRICT_FALLBACK = { "起步区": ["天桥区", "济阳区", "济南市统考"], "南部山区": ["历城区", "济南市统考"] };
 
   const S = {
-    stage: "junior", q: "", district: "", tier: "", nature: "", board: "", primary: "", onlyPapers: false,
-    sort: "heat", n: PAGE, map3d: true, mapScope: "all", focusId: "", view: "list", cmp: []
+    stage: "junior", q: "", district: "", nature: "", board: "", primary: "", onlyPapers: false, more: false,
+    sort: "district", n: PAGE, map3d: true, mapScope: "all", focusId: "", view: "list", cmp: []
   };
   const CMP_MAX = 3;
   const canBoard = (sc) => /寄宿/.test(sc.boarding || "");
@@ -137,20 +134,7 @@
     return `https://map.baidu.com/search/${encodeURIComponent(`济南市${sc.district}${sc.name}`)}/`;
   }
 
-  function coordBadge(acc) {
-    if (acc === "exact") return '<span class="sc-acc is-exact">位置已核对</span>';
-    if (acc === "area") return '<span class="sc-acc is-area">大概位置</span>';
-    return '<span class="sc-acc">只知道在哪个区</span>';
-  }
 
-  function starsHTML(stars) {
-    const v = Math.max(0, Math.min(5, Number(stars) || 0));
-    const full = Math.floor(v), half = v - full >= 0.25 ? 1 : 0, empty = 5 - full - half;
-    const sFull = '<svg viewBox="0 0 20 20" width="14" height="14" class="sc-st-f" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L10 14.62 4.9 17.3l.97-5.68L1.75 7.6l5.7-.83z"/></svg>';
-    const sHalf = '<svg viewBox="0 0 20 20" width="14" height="14" class="sc-st-h" aria-hidden="true"><defs><linearGradient id="scHalf"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="var(--line2)"/></linearGradient></defs><path fill="url(#scHalf)" d="M10 1.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L10 14.62 4.9 17.3l.97-5.68L1.75 7.6l5.7-.83z"/></svg>';
-    const sEmpty = '<svg viewBox="0 0 20 20" width="14" height="14" class="sc-st-e" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.55 5.17 5.7.83-4.12 4.02.97 5.68L10 14.62 4.9 17.3l.97-5.68L1.75 7.6l5.7-.83z"/></svg>';
-    return `<span class="sc-stars" aria-label="${v} 星">${sFull.repeat(full)}${half ? sHalf : ""}${sEmpty.repeat(empty)}</span>`;
-  }
 
   function cleanTitle(p) {
     return C && E ? C.typo(E.cleanPaperTitle(p.title)) : (p.title || "");
@@ -164,7 +148,7 @@
   function buildSearchHay(sc) {
     return [
       sc.name, sc.shortName, ...(sc.aliases || []), sc.district, (sc.district || "").replace(/[区县]$/, ""),
-      sc.subArea, sc.nature, sc.system, sc.group, sc.tier, sc.address, ...(sc.campuses || []),
+      sc.subArea, sc.nature, sc.system, sc.group, sc.address, ...(sc.campuses || []),
       ...(sc.tags || []), ...(sc.honors || []), sc.summary, sc.boarding, hasPrimary(sc) ? "有小学部" : "只有初中"
     ].filter(Boolean).join(" ").toLowerCase();
   }
@@ -188,7 +172,6 @@
 
   function pass(sc, skip) {
     if (skip !== "district" && S.district && sc.district !== S.district) return false;
-    if (skip !== "tier" && S.tier && sc.tier !== S.tier) return false;
     if (skip !== "nature" && S.nature && sc.nature !== S.nature) return false;
     if (skip !== "board" && S.board && canBoard(sc) !== (S.board === "yes")) return false;
     if (skip !== "primary" && S.primary && hasPrimary(sc) !== (S.primary === "yes")) return false;
@@ -203,16 +186,14 @@
   function filtered() {
     const l = stagePool().filter((x) => pass(x));
     return l.sort((a, b) => {
-      if (S.sort === "tier") {
-        return (TIER_RANK[a.tier] || 9) - (TIER_RANK[b.tier] || 9) || (b.heat || 0) - (a.heat || 0) || a.name.localeCompare(b.name, "zh");
-      }
+      if (S.sort === "name") return a.name.localeCompare(b.name, "zh");
       if (S.sort === "papers") {
         return schoolPapersOf(b).length - schoolPapersOf(a).length || (b.heat || 0) - (a.heat || 0) || a.name.localeCompare(b.name, "zh");
       }
       if (S.sort === "district") {
         return DISTRICTS.indexOf(a.district) - DISTRICTS.indexOf(b.district) || (b.heat || 0) - (a.heat || 0) || a.name.localeCompare(b.name, "zh");
       }
-      return (b.heat || 0) - (a.heat || 0) || (TIER_RANK[a.tier] || 9) - (TIER_RANK[b.tier] || 9) || a.name.localeCompare(b.name, "zh");
+      return (b.heat || 0) - (a.heat || 0) || a.name.localeCompare(b.name, "zh");
     });
   }
 
@@ -446,31 +427,23 @@
   function atlasInfoHTML() {
     const sc = S.focusId ? BY_ID.get(S.focusId) : null;
     if (sc) {
-      return `<div class="sc-mi is-school">
-        <div class="sc-mi-h"><h3><a href="#/schools/${esc(sc.id)}">${esc(sc.name)}</a></h3><button type="button" class="sc-spot-x" data-sc-unfocus aria-label="取消选中这所学校">${E.ICO.x}</button></div>
-        <p>${[sc.nature, sc.system, sc.boarding].filter(Boolean).map(esc).join(" · ")}</p>
-        <p class="sc-mi-ad">${coordBadge(sc.coordAccuracy)}<span>${esc(sc.address || sc.district)}</span></p>
-        ${sc.placeNote ? `<p>${esc(sc.placeNote)}</p>` : ""}
-        <div class="sc-spot-acts">
-          <a class="btn btn-primary btn-sm" href="#/schools/${esc(sc.id)}">看学校档案</a>
-          <a class="btn btn-sm" href="${esc(amapUrl(sc))}" target="_blank" rel="noopener noreferrer">高德地图 ↗</a>
-          <a class="btn btn-sm" href="${esc(baiduMapUrl(sc))}" target="_blank" rel="noopener noreferrer">百度地图 ↗</a>
-        </div>
+      return `<div class="xf-mi">
+        <div class="xf-mi-h"><h3><a href="#/schools/${esc(sc.id)}">${esc(sc.name)}</a></h3><button type="button" class="sc-spot-x" data-sc-unfocus aria-label="取消选中这所学校">${E.ICO.x}</button></div>
+        <p>${factLine(sc)}</p>
+        <p>${esc(sc.address || sc.district)}</p>
+        <p class="xf-links"><a href="#/schools/${esc(sc.id)}">看这所学校 →</a><a href="${esc(amapUrl(sc))}" target="_blank" rel="noopener noreferrer">高德地图 ↗</a><a href="${esc(baiduMapUrl(sc))}" target="_blank" rel="noopener noreferrer">百度地图 ↗</a></p>
       </div>`;
     }
     if (S.district) {
       const l = stagePool().filter((x) => x.district === S.district), dp = districtPapersOf(S.district);
       const n = (f) => l.filter(f).length;
-      return `<div class="sc-mi">
-        <div class="sc-mi-n">
-          <span><b>${n((x) => x.nature === "公办")}</b>公办</span><span><b>${n((x) => x.nature === "民办")}</b>民办</span>
-          <span><b>${n(canBoard)}</b>能寄宿</span><span><b>${n(hasPrimary)}</b>有小学部</span>
-        </div>
+      return `<div class="xf-mi">
+        <p>公办 <b>${n((x) => x.nature === "公办")}</b> 所，民办 <b>${n((x) => x.nature === "民办")}</b> 所；能寄宿 <b>${n(canBoard)}</b> 所，有小学部 <b>${n(hasPrimary)}</b> 所。</p>
         ${DISTRICT_NOTE[S.district] ? `<p>${esc(DISTRICT_NOTE[S.district])}</p>` : ""}
-        <div class="sc-spot-acts"><a class="btn btn-sm" href="#/?d=${encodeURIComponent(dp.queryDist)}">做${esc(dp.label)}真题（${dp.papers.length} 套）</a></div>
+        <p class="xf-links"><a href="#/?d=${encodeURIComponent(dp.queryDist)}">做${esc(dp.label)}的真题（${dp.papers.length} 套）→</a></p>
       </div>`;
     }
-    return `<div class="sc-mi"><p>${S.mapScope === "urban" ? "点一个圆点，看是哪所学校；点一个区，放大看这个区的全部学校。" : "点一个区，地图放大，列表也只留这个区的学校。"}</p></div>`;
+    return `<div class="xf-mi"><p>${S.mapScope === "urban" ? "点一个圆点，看是哪所学校。" : "点一个区，只看这个区的学校。"}</p></div>`;
   }
 
   function atlasPanelHTML() {
@@ -479,101 +452,74 @@
     return `<aside class="sc-side" id="scAtlas" aria-label="济南初中地图"><div class="panel sc-mp">
       <div class="sc-mp-bar">
         ${mapDist()
-    ? `<button type="button" class="sc-mp-back" data-map-scope="all">← 八个区</button><b>${esc(mapDist())}</b>`
-    : `<div class="sc-view-seg" role="group" aria-label="地图范围">${seg(S.mapScope === "all", 'data-map-scope="all"', "八个区")}${seg(S.mapScope === "urban", 'data-map-scope="urban"', "主城六区")}</div>`}
-        <div class="sc-view-seg" role="group" aria-label="地图样式">${seg(S.map3d, 'data-map-3d="1"', "立体")}${seg(!S.map3d, 'data-map-3d="0"', "平面")}</div>
+    ? `<b>${esc(mapDist())}</b><button type="button" class="sc-mp-back" data-map-scope="all">看八个区</button>`
+    : `<b>学校在哪里</b><div class="sc-view-seg" role="group" aria-label="地图范围">${seg(S.mapScope === "all", 'data-map-scope="all"', "八个区")}${seg(S.mapScope === "urban", 'data-map-scope="urban"', "主城六区")}</div>`}
       </div>
       <div class="sc-mp-box" id="scMapBox"></div>
-      <div class="sc-mp-key"><span><i class="k-ok"></i>位置已核对</span><span><i class="k-area"></i>大概位置</span></div>
       <div id="scMapInfo">${atlasInfoHTML()}</div>
+      <p class="xf-key"><span><i class="k-ok"></i>准确位置</span><span><i></i>大概位置</span></p>
     </div></aside>`;
   }
 
-  function disclaimerHTML() {
-    return `<p class="zb-sub"><a href="#/schools/policy?to=zbs">什么是指标生，谁能报？→</a></p>
-    <aside class="sc-note" aria-label="数据说明">
-      <b>客观说明与口径声明</b>
-      <p>本栏目资料整理自济南市及各区县教体局公开学校名录、济南市教育招生考试院公开招生政策与学校公开简介，地图按区县行政区划绘制，力求严谨准确；没有核对到确切位置的学校，地图上用空心圆点标出大概位置。依据国家义务教育阶段相关规定，公办初中不对外公布官方“升学率百分比”，本站坚持不杜撰未经核实的数据；“综合关注度”综合反映公开检索热度、办学历史积淀、教育集团背景与家长社区关注度，<b>不代表教育主管部门官方排名或办学优劣评定</b>。每所学校各有办学特色与育人优势，择校与备考请结合当年官方划片公告与孩子个性特点综合考量。</p>
-    </aside>`;
+
+  // 一句话基本情况：用“·”连成一行，换行时不会留下单独的点
+  const factLine = (sc, withDist) => [withDist ? sc.district : "", sc.nature, sc.system, sc.boarding].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join(" · ");
+  const altName = (sc) => (sc.shortName && !sc.name.includes(sc.shortName) ? sc.shortName : "");
+
+  // 列表里的一行
+  function rowHTML(sc, withDist) {
+    const n = schoolPapersOf(sc).length, way = ADM.shortOf(sc.id), inCmp = S.cmp.includes(sc.id);
+    return `<li class="xf-row${S.focusId === sc.id ? " is-focused" : ""}" data-sc-card="${esc(sc.id)}">
+      <div class="xf-row-m">
+        <h3><a href="#/schools/${esc(sc.id)}">${esc(sc.name)}</a>${altName(sc) ? `<small>${esc(altName(sc))}</small>` : ""}</h3>
+        <p class="xf-meta">${factLine(sc, withDist)}</p>
+        ${way ? `<p class="xf-way"><b>怎么进</b>${esc(way)}</p>` : (sc.summary ? `<p class="xf-sum">${esc(sc.summary)}</p>` : "")}
+      </div>
+      <div class="xf-row-r">${n ? `<span>本校真题 ${n} 套</span>` : ""}<button type="button" class="xf-cmp${inCmp ? " on" : ""}" data-sc-cmp="${esc(sc.id)}" aria-pressed="${inCmp}">${inCmp ? "已选" : "对比"}</button></div>
+    </li>`;
   }
 
-  const ICO_PIN = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>';
+  // 学校页最后的“别的学校”：只放名字
+  const nameGrid = (l, href) => `<ul class="xf-names">${l.map((x) => `<li><a href="${href || "#/schools/"}${esc(x.id)}">${esc(altName(x) || x.name)}</a></li>`).join("")}</ul>`;
 
-  // plain：放在档案页、高中页里时，不带“地图”“对比”两个按钮
-  function cardHTML(sc, plain) {
-    const sp = schoolPapersOf(sc);
-    const showShort = sc.shortName && sc.shortName !== sc.name && !sc.name.endsWith(sc.shortName);
-    const isFocused = !plain && S.focusId === sc.id, inCmp = S.cmp.includes(sc.id);
-    const meta = [sc.district, sc.nature, sc.system, sc.boarding].filter(Boolean);
-    return `<article class="sc-card${isFocused ? " is-focused" : ""}" data-sc-card="${esc(sc.id)}">
-      <div class="sc-card-top">
-        <h3><a href="#/schools/${esc(sc.id)}">${esc(sc.name)}</a>${showShort ? `<small>${esc(sc.shortName)}</small>` : ""}</h3>
-        <span class="sc-tier ${TIER_CLS[sc.tier] || "t5"}">${esc(sc.tier || "区域骨干")}</span>
-      </div>
-      <div class="sc-meta">${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</div>
-      ${sc.summary ? `<p class="sc-sum">${esc(sc.summary)}</p>` : ""}
-      ${ADM.shortOf(sc.id) ? `<p class="sc-way"><b>怎么进</b>${esc(ADM.shortOf(sc.id))}</p>` : ""}
-      <div class="sc-card-f">
-        <span class="sc-hot" title="家长关注度，不是官方排名">关注度 <b>${esc(sc.heat || 70)}</b></span>
-        ${sp.length ? `<span class="sc-pbadge is-school">本校真题 ${sp.length} 套</span>` : ""}
-        ${plain ? "" : `<span class="sc-card-b">
-          ${GEO ? `<button type="button" class="sc-loc-btn${isFocused ? " on" : ""}" data-sc-locate="${esc(sc.id)}" aria-label="在地图上看${esc(sc.shortName || sc.name)}">${ICO_PIN}地图</button>` : ""}
-          <button type="button" class="sc-loc-btn${inCmp ? " on" : ""}" data-sc-cmp="${esc(sc.id)}" aria-pressed="${inCmp}">${inCmp ? "已选" : "对比"}</button>
-        </span>`}
-      </div>
-    </article>`;
-  }
-
+  const MORE_KEYS = ["nature", "board", "primary"];
   function filtersHTML() {
     const pool = stagePool();
-    const has = { nature: (x, v) => x.nature === v, tier: (x, v) => x.tier === v, district: (x, v) => x.district === v, board: (x, v) => canBoard(x) === (v === "yes"), primary: (x, v) => hasPrimary(x) === (v === "yes") };
-    const cnt = (k, v) => pool.filter((x) => pass(x, k) && has[k](x, v)).length;
-    const btn = (k, v, label) => {
-      const n = v ? cnt(k, v) : 0;
-      return `<button type="button" class="${S[k] === v ? "on" : !v || n ? "" : "none"}" data-sf="${k}" data-sv="${esc(v)}" aria-pressed="${S[k] === v}">${esc(label)}${v ? ` <i>${n}</i>` : ""}</button>`;
-    };
-    const papers = pool.filter((x) => pass(x, "onlyPapers") && schoolPapersOf(x).length > 0).length;
-    return `<div class="filters sc-filters" id="scFilters">
-      <div class="frow"><span>区县</span><div class="fopts" role="group" aria-label="按区县筛选">
-        ${btn("district", "", "全部")}${DISTRICTS.filter((d) => pool.some((x) => x.district === d)).map((d) => btn("district", d, d)).join("")}
-      </div></div>
-      <div class="frow"><span>条件</span><div class="fopts" role="group" aria-label="按学校条件筛选，可以同时选几个">
-        ${btn("nature", "公办", "公办")}${btn("nature", "民办", "民办")}<em></em>${btn("board", "yes", "能寄宿")}${btn("board", "no", "只走读")}<em></em>${btn("primary", "yes", "有小学部")}${btn("primary", "no", "只有初中")}<em></em>
-        <button type="button" class="${S.onlyPapers ? "on" : ""}" data-sc-onlyp aria-pressed="${S.onlyPapers}">有本校真题 <i>${papers}</i></button>
-      </div></div>
-      <div class="frow"><span>梯度</span><div class="fopts" role="group" aria-label="按梯度筛选">
-        ${btn("tier", "", "全部")}${TIERS.map((t) => btn("tier", t, t)).join("")}
-      </div></div>
+    const btn = (k, v, label) => `<button type="button" class="${S[k] === v ? "on" : ""}" data-sf="${k}" data-sv="${esc(v)}" aria-pressed="${S[k] === v}">${esc(label)}</button>`;
+    const row = (t, h) => `<div class="xf-fr"><span>${t}</span><div>${h}</div></div>`;
+    const sort = (v, t) => `<button type="button" class="${S.sort === v ? "on" : ""}" data-sc-sort="${v}" aria-pressed="${S.sort === v}">${t}</button>`;
+    const used = MORE_KEYS.filter((k) => S[k]).length + (S.onlyPapers ? 1 : 0) + (S.sort !== "district" ? 1 : 0);
+    return `<div class="xf-filter" id="scFilters">
+      <div class="xf-ds" role="group" aria-label="选一个区">
+        ${btn("district", "", "全部")}${DISTRICTS.filter((d) => pool.some((x) => x.district === d)).map((d) => btn("district", d, d.replace(/区$/, ""))).join("")}
+        <button type="button" class="xf-more${S.more ? " is-open" : ""}${used ? " has" : ""}" data-sc-morebtn aria-expanded="${S.more}">筛选${used ? ` ${used}` : ""}</button>
+      </div>
+      ${S.more ? `<div class="xf-fp">
+        ${row("公办民办", btn("nature", "公办", "公办") + btn("nature", "民办", "民办"))}
+        ${row("住校", btn("board", "yes", "能住校") + btn("board", "no", "只走读"))}
+        ${row("小学部", btn("primary", "yes", "有小学部") + btn("primary", "no", "只有初中"))}
+        ${row("真题", `<button type="button" class="${S.onlyPapers ? "on" : ""}" data-sc-onlyp aria-pressed="${S.onlyPapers}">有本校真题</button>`)}
+        ${row("排列", sort("district", "按区") + sort("papers", "本校真题多的在前") + sort("name", "按校名"))}
+      </div>` : ""}
     </div>`;
   }
 
   function listBodyHTML() {
     const list = filtered();
-    const any = S.q.trim() || S.district || S.tier || S.nature || S.board || S.primary || S.onlyPapers;
-    if (!list.length) {
-      return `<div class="lhead"><span>没有符合条件的学校</span></div>
-        <div class="empty"><h3>没有找到匹配的学校</h3><p>可以少选几个条件，或者换学校简称、区县、教育集团再搜。</p><button type="button" class="btn btn-primary" data-sc-reset>清空条件</button></div>`;
-    }
+    const any = S.q.trim() || S.district || S.nature || S.board || S.primary || S.onlyPapers;
+    if (!list.length) return `<div class="empty"><h3>没有符合条件的学校</h3><p>少选一个条件，或者换个更短的词再搜。</p><button type="button" class="btn btn-primary" data-sc-reset>清空条件</button></div>`;
     const shown = list.slice(0, S.n);
-    let body = "";
-    if (S.sort === "district" && !S.district) {
-      const groups = [];
-      shown.forEach((sc) => {
-        if (!groups.length || groups[groups.length - 1].d !== sc.district) groups.push({ d: sc.district, l: [] });
-        groups[groups.length - 1].l.push(sc);
-      });
-      body = groups.map((g) => `<div class="sc-group"><h2 class="month">${esc(g.d)} · ${list.filter((x) => x.district === g.d).length} 所</h2><div class="sc-grid">${g.l.map((x) => cardHTML(x)).join("")}</div></div>`).join("");
-    } else {
-      body = `<div class="sc-grid">${shown.map((x) => cardHTML(x)).join("")}</div>`;
-    }
-    const opt = (v, t) => `<option value="${v}"${S.sort === v ? " selected" : ""}>${t}</option>`;
-    return `<div class="lhead">
-        <span>共 <b>${list.length}</b> 所${any ? '<button type="button" class="btn-link" data-sc-reset>清空条件</button>' : ""}</span>
-        <div class="sc-view-seg sc-vt" role="group" aria-label="列表或地图"><button type="button" class="${S.view === "list" ? "on" : ""}" data-sc-view="list">列表</button><button type="button" class="${S.view === "map" ? "on" : ""}" data-sc-view="map">地图</button></div>
-        <select data-sc-sort aria-label="排序方式">${opt("heat", "关注度从高到低")}${opt("tier", "按梯度")}${opt("papers", "本校真题最多")}${opt("district", "按区县分组")}</select>
+    const group = S.sort === "district" && !S.district && !S.q.trim();
+    const ul = (l) => `<ul class="xf-list panel">${l.map((x) => rowHTML(x, !group && !S.district)).join("")}</ul>`;
+    const body = group
+      ? DISTRICTS.filter((d) => shown.some((x) => x.district === d)).map((d) => `<h2 class="xf-gh">${esc(d)}<small>${list.filter((x) => x.district === d).length} 所</small></h2>${ul(shown.filter((x) => x.district === d))}`).join("")
+      : ul(shown);
+    return `<div class="xf-lh">
+        <span>${S.district && !S.q.trim() ? esc(S.district) : "共"} <b>${list.length}</b> 所${any ? '<button type="button" class="btn-link" data-sc-reset>清空条件</button>' : ""}</span>
+        ${GEO ? `<div class="sc-view-seg sc-vt" role="group" aria-label="列表或地图"><button type="button" class="${S.view === "list" ? "on" : ""}" data-sc-view="list">列表</button><button type="button" class="${S.view === "map" ? "on" : ""}" data-sc-view="map">地图</button></div>` : ""}
       </div>
       ${body}
-      ${list.length > S.n ? `<div class="more"><button type="button" class="btn btn-lg" data-sc-more>再看 ${Math.min(PAGE, list.length - S.n)} 所（还剩 ${list.length - S.n} 所）</button></div>` : ""}`;
+      ${list.length > S.n ? `<div class="more"><button type="button" class="btn btn-lg" data-sc-more>再看 ${Math.min(PAGE, list.length - S.n)} 所</button></div>` : ""}`;
   }
 
   // ==================== 学校对比 ====================
@@ -588,14 +534,15 @@
   function cmpTableHTML() {
     const l = S.cmp.map((id) => BY_ID.get(id)).filter(Boolean);
     const rows = [
-      ["区县", (x) => x.district], ["公办民办", (x) => x.nature], ["学制", (x) => x.system],
-      ["小学部", (x) => (hasPrimary(x) ? "有" : "没有")], ["寄宿", (x) => x.boarding], ["教育集团", (x) => x.group],
-      ["建校", (x) => x.founded], ["地址", (x) => x.address], ["怎么进", (x) => ADM.lineOf(x.id)],
-      ["本校真题", (x) => { const n = schoolPapersOf(x).length; return n ? `${n} 套` : "暂无"; }], ["关注度", (x) => x.heat]
-    ];
+      ["在哪个区", (x) => x.district], ["公办民办", (x) => x.nature], ["学制", (x) => x.system],
+      ["小学部", (x) => (hasPrimary(x) ? "有" : "没有")], ["住校", (x) => x.boarding], ["怎么进", (x) => ADM.lineOf(x.id)],
+      ["教育集团", (x) => x.group], ["建校", (x) => x.founded], ["地址", (x) => x.address],
+      ["指标生名额", (x) => { const n = ZB && ZB.ready() ? ZB.sumOf(x.id) : 0; return n ? `${n} 个（2026 年）` : ""; }],
+      ["本校真题", (x) => { const n = schoolPapersOf(x).length; return n ? `${n} 套` : ""; }]
+    ].filter(([, f]) => l.some((x) => f(x)));
     return `<table class="sc-cmpt"><thead><tr><th scope="col"><span class="sr-only">项目</span></th>${l.map((x) => `<th scope="col"><a href="#/schools/${esc(x.id)}">${esc(x.shortName || x.name)}</a></th>`).join("")}</tr></thead>
       <tbody>${rows.map(([k, f]) => {
-    const v = l.map((x) => String(f(x) || "未查到"));
+    const v = l.map((x) => String(f(x) || "暂无相关信息"));
     const diff = new Set(v).size > 1 && !["地址", "怎么进"].includes(k);
     return `<tr${diff ? ' class="is-diff"' : ""}><th scope="row">${k}</th>${v.map((t) => `<td>${esc(t)}</td>`).join("")}</tr>`;
   }).join("")}</tbody></table>`;
@@ -608,7 +555,7 @@
       S.cmp.push(id);
     }
     rootEl.querySelector("#scCmp").innerHTML = cmpBarHTML();
-    rootEl.querySelectorAll(".sc-card [data-sc-cmp]").forEach((b) => {
+    rootEl.querySelectorAll(".xf-row [data-sc-cmp]").forEach((b) => {
       const on = S.cmp.includes(b.dataset.scCmp);
       b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.textContent = on ? "已选" : "对比";
     });
@@ -630,158 +577,83 @@
   function renderList(el) {
     const all = LIST.filter((x) => (x.stage || "junior") === "junior");
     const pub = all.filter((x) => x.nature === "公办").length;
-    const ids = new Set();
-    all.forEach((x) => schoolPapersOf(x).forEach((p) => ids.add(p.id)));
-    const tabs = window.QCHighSchools ? window.QCHighSchools.topTabsHTML("junior") : "";
-    el.innerHTML = `<div class="page-t sc-page-t">
-        <div>
-          <h1>济南初中学府</h1>
-          <p>八个区共 <b>${all.length}</b> 所初中：公办 <b>${pub}</b> 所，民办 <b>${all.length - pub}</b> 所；能直接找到本校真题 <b>${ids.size}</b> 套。</p>
-        </div>
-        ${tabs}
-      </div>
+    el.innerHTML = `${window.QCHighSchools ? window.QCHighSchools.topTabsHTML("junior") : ""}
+      <header class="xf-h"><h1>济南的初中</h1><p>八个区 ${all.length} 所：公办 ${pub} 所，民办 ${all.length - pub} 所。点学校名，看怎么进、学校情况和真题。</p></header>
       <div class="sc-split" id="scSplit" data-view="${S.view}">
         <div class="sc-main">
-      <div class="search sc-search">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input type="search" id="scQ" value="${esc(S.q)}" placeholder="搜校名、小学、小区、路名，如：燕山 / 经十一路小学 / 领秀城" autocomplete="off" enterkeyhint="search" aria-label="搜索济南学校" />
-        <button type="button" class="x-ic ${S.q ? "" : "hidden"}" data-sc-clearq aria-label="清空搜索">${E.ICO.x}</button>
-      </div>
-      ${filtersHTML()}
-        <div id="scList">${listBodyHTML()}</div>
+          <div class="search sc-search">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input type="search" id="scQ" value="${esc(S.q)}" placeholder="搜学校、小学、小区或路名" autocomplete="off" enterkeyhint="search" aria-label="搜索济南的初中" />
+            <button type="button" class="x-ic ${S.q ? "" : "hidden"}" data-sc-clearq aria-label="清空搜索">${E.ICO.x}</button>
+          </div>
+          ${filtersHTML()}
+          <div id="scList">${listBodyHTML()}</div>
         </div>
         ${atlasPanelHTML()}
       </div>
       <div id="scCmp">${cmpBarHTML()}</div>
-      ${disclaimerHTML()}`;
+      <p class="xf-foot">学校情况和招生规定每年都可能变，报名以前请再问一次学校或区教育部门。</p>`;
+    document.title = "济南的初中 - 济南学府 - 济南本地题库";
     mountMap(el.querySelector("#scMapBox"), mapOpts);
   }
 
-  function paperMiniRow(p) {
-    const qCnt = (p.n && p.n[0]) || (C ? C.getPaperMetaCounts(p).qCount : 0);
-    return `<li class="prow s-${esc(p.subject)}">
-      <span class="subj">${esc(p.subject)}</span>
-      <div>
-        <h3><a href="#/p/${esc(p.id)}">${esc(cleanTitle(p))}</a></h3>
-        <p class="meta"><span>${esc(p.grade || "")}</span><span>${qCnt} 题</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}</p>
-      </div>
-      <div class="pst"><a class="btn btn-sm" href="#/p/${esc(p.id)}">开始做题</a></div>
-    </li>`;
-  }
+  const paperRows = (l) => `<ul class="xf-papers">${l.map((p) => `<li><a href="#/p/${esc(p.id)}"><b>${esc(p.subject)}</b><span>${esc(cleanTitle(p))}</span></a></li>`).join("")}</ul>`;
 
   const miniOpts = (sc) => ({ pool: [], focus: sc, mini: true, map3d: S.map3d, label: `${sc.name}的位置` });
 
   function renderDetail(el, id) {
     const sc = BY_ID.get(id);
     if (!sc) {
-      el.innerHTML = `<div class="sc-crumb"><a href="#/schools">← 返回济南学府</a></div>
-        <div class="empty"><h3>没有找到这所学校</h3><p>学校档案可能已更新或链接有误，可以返回列表重新查找。</p><a class="btn btn-primary" href="#/schools">浏览全部济南学府</a></div>`;
+      el.innerHTML = `<nav class="xf-crumb"><a href="#/schools">← 济南的初中</a></nav>
+        <div class="empty"><h3>没有找到这所学校</h3><p>可以回到列表，按名字再找一次。</p><a class="btn btn-primary" href="#/schools">看全部初中</a></div>`;
       return;
     }
-    const sp = schoolPapersOf(sc);
-    const dp = districtPapersOf(sc.district);
-    const tierCls = TIER_CLS[sc.tier] || "t5";
-    const url = safeUrl(sc.website);
-    const siblings = stagePool().filter((x) => x.district === sc.district && x.id !== sc.id).sort((a, b) => (b.heat || 0) - (a.heat || 0)).slice(0, 4);
-
-    const facts = [
-      ["所在位置", `${sc.district}${sc.subArea ? ` · ${sc.subArea}` : ""}`],
-      ["公办民办", sc.nature || "公办"],
-      ["学制", `${sc.system || "初级中学"}${hasPrimary(sc) ? "（有小学部）" : ""}`],
-      sc.boarding ? ["走读寄宿", sc.boarding] : null,
-      sc.founded ? ["建校时间", sc.founded] : null,
-      sc.group ? ["教育集团", sc.group] : null,
-      (sc.campuses && sc.campuses.length > 1) ? ["校区", sc.campuses.join("、")] : null,
-      sc.wechat ? ["公众号", sc.wechat] : null,
-      url ? ["学校网站", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, "").replace(/\/$/, ""))} ↗</a>`, true] : null
+    const sp = schoolPapersOf(sc), dp = districtPapersOf(sc.district), url = safeUrl(sc.website);
+    const others = stagePool().filter((x) => x.district === sc.district && x.id !== sc.id).sort((a, b) => (b.heat || 0) - (a.heat || 0));
+    const alias = [...new Set([sc.shortName, ...(sc.aliases || [])].filter((x) => x && x !== sc.name))].slice(0, 4);
+    const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>`;
+    const rows = [
+      sc.features ? ["特色", esc(sc.features)] : null,
+      (sc.honors && sc.honors.length) ? ["荣誉", sc.honors.map(esc).join("、")] : null,
+      sc.group ? ["教育集团", esc(sc.group)] : null,
+      (sc.campuses && sc.campuses.length > 1) ? ["校区", sc.campuses.map(esc).join("、")] : null,
+      ["地址", `${esc(sc.address || `济南市${sc.district}`)}${sc.placeNote ? `<br>${esc(sc.placeNote)}` : ""}<span class="xf-links">${ext(amapUrl(sc), "高德地图")}${ext(baiduMapUrl(sc), "百度地图")}</span>`],
+      sc.wechat ? ["公众号", esc(sc.wechat)] : null,
+      url ? ["网站", ext(url, url.replace(/^https?:\/\//, "").replace(/\/$/, ""))] : null
     ].filter(Boolean);
-    const more = [
-      sc.features ? ["办学特色", `<p>${esc(sc.features)}</p>`] : null,
-      (sc.honors && sc.honors.length) ? ["学校荣誉", `<div class="sc-honors">${sc.honors.map((h) => `<span>${esc(h)}</span>`).join("")}</div>`] : null
-    ].filter(Boolean);
+    const zb = ZB && ZB.ready() ? ZB.sectionHTML(sc) : "";
+    const distLink = `#/?d=${encodeURIComponent(dp.queryDist)}`;
 
-    const qLinkSchool = sp.length ? `#/?q=${encodeURIComponent(bestPaperQuery(sc, sp))}` : "";
-    const qLinkDist = `#/?d=${encodeURIComponent(dp.queryDist)}`;
-
-    el.innerHTML = `<nav class="sc-crumb" aria-label="面包屑">
-        <a href="#/schools">← 返回济南学府</a>
-        <span>/</span>
-        <a href="#/schools?d=${encodeURIComponent(sc.district)}">${esc(sc.district)}初中学府</a>
-      </nav>
-      <section class="panel sc-hero">
-        <div class="sc-hero-grid">
-          <div class="sc-hero-main">
-            <div class="sc-hero-badges">
-              <span class="sc-tier ${tierCls}">${esc(sc.tier || "区域骨干")}</span>
-              <span class="sc-pill">${esc(sc.district)}</span>
-              <span class="sc-pill">${esc(sc.nature || "公办")}</span>
-              ${sc.system ? `<span class="sc-pill">${esc(sc.system)}</span>` : ""}
-            </div>
+    el.innerHTML = `<nav class="xf-crumb" aria-label="返回"><a href="#/schools?d=${encodeURIComponent(sc.district)}">← ${esc(sc.district)}的初中</a></nav>
+      <article class="panel xf-sheet">
+        <header class="xf-hero">
+          <div>
             <h1>${esc(sc.name)}</h1>
-            ${(sc.aliases && sc.aliases.length) || (sc.shortName && sc.shortName !== sc.name) ? `<p class="sc-hero-alias">也叫：${esc([...new Set([sc.shortName, ...(sc.aliases || [])].filter((x) => x && x !== sc.name))].join("、"))}</p>` : ""}
-            ${sc.summary ? `<p class="sc-hero-sum">${esc(sc.summary)}</p>` : ""}
-            <div class="sc-hero-heat">
-              <div class="sc-heat-row"><span class="sc-heat-val">家长关注度 <b>${esc(sc.heat || 70)}</b> / 100</span><small>不是官方排名</small></div>
-              <div class="sc-heat-bar is-lg"><i style="width:${Math.max(0, Math.min(100, Number(sc.heat) || 70))}%"></i></div>
-            </div>
-            <div class="sc-hero-acts">
-              ${sp.length ? `<a class="btn btn-primary" href="${qLinkSchool}">刷本校真题（${sp.length} 套）</a>` : ""}
-              <a class="btn ${sp.length ? "" : "btn-primary"}" href="${qLinkDist}">刷${esc(dp.label)}真题（${dp.papers.length} 套）</a>
-            </div>
+            <p class="xf-facts">${factLine(sc, true)}${sc.founded ? ` · <span>${esc(/年/.test(sc.founded) ? sc.founded : `${sc.founded}年`)}建校</span>` : ""}</p>
+            ${sc.summary ? `<p class="xf-lead">${esc(sc.summary)}</p>` : ""}
+            ${alias.length ? `<p class="xf-alias">也叫：${esc(alias.join("、"))}</p>` : ""}
           </div>
-          ${GEO ? `<div class="sc-hero-map">
-            <div class="sc-hero-map-bar">
-              <span>${coordBadge(sc.coordAccuracy)}</span>
-              <div class="sc-view-seg" role="group" aria-label="视角切换">
-                <button type="button" class="${S.map3d ? "on" : ""}" data-map-3d="1">立体</button>
-                <button type="button" class="${!S.map3d ? "on" : ""}" data-map-3d="0">平面</button>
-              </div>
-            </div>
-            <div class="sc-mini-box" id="scMiniMap"></div>
-            <div class="sc-hero-map-f">
-              <p>${esc(sc.address || `济南市${sc.district}${sc.subArea ? ` · ${sc.subArea}` : ""}`)}</p>
-              ${sc.placeNote ? `<p class="sc-hero-note">${esc(sc.placeNote)}</p>` : ""}
-              <div class="sc-hero-map-links">
-                <a class="btn btn-sm" href="${esc(amapUrl(sc))}" target="_blank" rel="noopener noreferrer">高德地图 ↗</a>
-                <a class="btn btn-sm" href="${esc(baiduMapUrl(sc))}" target="_blank" rel="noopener noreferrer">百度地图 ↗</a>
-              </div>
-            </div>
-          </div>` : ""}
-        </div>
-      </section>
-
-      ${ADM.sectionHTML(sc)}
-      <section class="panel sc-sec sc-file">
-        <h2>学校档案</h2>
-        <dl class="sc-kv">${facts.map(([k, v, raw]) => `<div><dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd></div>`).join("")}</dl>
-        ${more.map(([k, v]) => `<div class="sc-file-r"><h3>${k}</h3>${v}</div>`).join("")}
-      </section>
-
-      ${ZB && ZB.ready() ? ZB.sectionHTML(sc) : ""}
-      <div id="scJuniorBridge"></div>
-
-      ${sp.length ? `<section class="sc-papers-sec">
-        <div class="sc-sec-top"><h2 class="sec-h">本校历年真题<small>${sp.length} 套</small></h2><a class="btn-link" href="${qLinkSchool}">在题库中筛选全部 →</a></div>
-        <ul class="plist">${sp.slice(0, 8).map(paperMiniRow).join("")}</ul>
-      </section>` : ""}
-
-      ${dp.papers.length ? `<section class="sc-papers-sec">
-        <div class="sc-sec-top"><h2 class="sec-h">${esc(dp.label)}统考与区级真题<small>${dp.papers.length} 套</small></h2><a class="btn-link" href="${qLinkDist}">查看本区全部 ${dp.papers.length} 套真题 →</a></div>
-        <ul class="plist">${dp.papers.slice(0, 6).map(paperMiniRow).join("")}</ul>
-      </section>` : ""}
-
-      ${siblings.length ? `<section class="sc-papers-sec">
-        <div class="sc-sec-top"><h2 class="sec-h">${esc(sc.district)}的其他初中</h2><a class="btn-link" href="#/schools?d=${encodeURIComponent(sc.district)}">查看${esc(sc.district)}全部学校 →</a></div>
-        <div class="sc-grid">${siblings.map((x) => cardHTML(x, true)).join("")}</div>
-      </section>` : ""}
-
-      ${disclaimerHTML()}`;
+          ${GEO ? '<div class="xf-map" id="scMiniMap"></div>' : ""}
+        </header>
+        ${ADM.sectionHTML(sc)}
+        <section class="xf-sec"><h2>学校情况</h2><div><dl class="xf-dl">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div></section>
+        <section class="xf-sec"><h2>初三考高中</h2><div>${zb}<div id="scJuniorBridge"></div></div></section>
+        <div id="scFls"></div>
+        <section class="xf-sec"><h2>真题</h2><div>
+          ${sp.length ? `<h3>本校真题<small>${sp.length} 套</small></h3>${paperRows(sp.slice(0, 6))}${sp.length > 6 ? `<p class="xf-links"><a href="#/?q=${encodeURIComponent(bestPaperQuery(sc, sp))}">看全部 ${sp.length} 套 →</a></p>` : ""}` : ""}
+          ${dp.papers.length ? `<h3>${esc(dp.label)}统考真题<small>${dp.papers.length} 套</small></h3>${sp.length ? "" : paperRows(dp.papers.slice(0, 5))}<p class="xf-links"><a href="${distLink}">看全部 ${dp.papers.length} 套 →</a></p>` : ""}
+        </div></section>
+        ${others.length ? `<section class="xf-sec"><h2>${esc(sc.district)}的其他初中</h2><div>${nameGrid(others.slice(0, 12))}<p class="xf-links"><a href="#/schools?d=${encodeURIComponent(sc.district)}">看${esc(sc.district)}全部 ${others.length + 1} 所 →</a></p></div></section>` : ""}
+      </article>
+      <p class="xf-foot">学校情况和招生规定每年都可能变，报名以前请再问一次学校或区教育部门。</p>`;
     document.title = `${sc.name} - 济南学府 - 济南本地题库`;
     mountMap(el.querySelector("#scMiniMap"), () => miniOpts(sc));
     if (window.QCHighSchools) {
       window.QCHighSchools.ensureLoaded().then(() => {
         const box = el.querySelector("#scJuniorBridge");
-        if (box && curId === sc.id) box.innerHTML = window.QCHighSchools.juniorBridgeCardHTML(sc);
+        if (!box || curId !== sc.id) return;
+        box.innerHTML = window.QCHighSchools.juniorBridgeCardHTML(sc);
+        el.querySelector("#scFls").outerHTML = window.QCHighSchools.flsHTML(sc.id);
       }).catch(() => {});
     }
   }
@@ -804,10 +676,7 @@
     if (!keepFilters) {
       const f = rootEl.querySelector("#scFilters");
       if (f) {
-        const pos = [...f.querySelectorAll(".fopts")].map((x) => x.scrollLeft);
         f.outerHTML = filtersHTML();
-        const nf = rootEl.querySelector("#scFilters");
-        if (nf) nf.querySelectorAll(".fopts").forEach((x, i) => { x.scrollLeft = pos[i] || 0; });
       }
     }
     const l = rootEl.querySelector("#scList");
@@ -823,19 +692,11 @@
     if (v === "map") paintMap(sp.querySelector("#scMapBox"), mapOpts());
   }
 
-  function focusSchoolOnAtlas(id, fromCard) {
+  function focusSchoolOnAtlas(id) {
     if (!BY_ID.has(id)) return;
     S.focusId = id;
-    const phone = fromCard && matchMedia("(max-width: 1080px)").matches;
-    if (phone) setView("map");
     refreshAtlas();
-    rootEl.querySelectorAll("[data-sc-card]").forEach((c) => {
-      const on = c.dataset.scCard === id, b = c.querySelector("[data-sc-locate]");
-      c.classList.toggle("is-focused", on);
-      if (b) b.classList.toggle("on", on);
-    });
-    const a = phone && rootEl.querySelector("#scList");
-    if (a) a.scrollIntoView({ block: "start" });
+    rootEl.querySelectorAll("[data-sc-card]").forEach((c) => c.classList.toggle("is-focused", c.dataset.scCard === id));
   }
 
   function bindEvents() {
@@ -867,26 +728,13 @@
       const dot = id && rootEl.querySelector(`#scMapBox [data-map-pin="${CSS.escape(id)}"], #scMapBox [data-id="${CSS.escape(id)}"]`);
       if (dot) { dot.classList.add("is-hot"); if (dot.nextSibling) dot.parentNode.appendChild(dot); }
     });
-    document.addEventListener("change", (e) => {
-      if (e.target && e.target.matches("[data-sc-sort]")) {
-        S.sort = e.target.value; S.n = PAGE;
-        refreshListOnly(true);
-      }
-    });
     document.addEventListener("click", (e) => {
       if (!rootEl || !rootEl.contains(e.target)) return;
-      if (activeSub) {
-        const locBtn = e.target.closest("button[data-sc-locate]");
-        if (locBtn) {
-          e.preventDefault(); e.stopPropagation();
-          location.hash = `#/schools/${encodeURIComponent(locBtn.dataset.scLocate)}`;
-        }
-        return;
-      }
+      if (activeSub) return;
       const pinEl = e.target.closest("[data-map-pin]");
       if (pinEl && !curId) {
         e.preventDefault();
-        S.focusId === pinEl.dataset.mapPin ? (S.focusId = "", refreshListOnly(true)) : focusSchoolOnAtlas(pinEl.dataset.mapPin, false);
+        S.focusId === pinEl.dataset.mapPin ? (S.focusId = "", refreshListOnly(true)) : focusSchoolOnAtlas(pinEl.dataset.mapPin);
         return;
       }
       const distEl = e.target.closest("[data-map-dist]");
@@ -902,23 +750,11 @@
       const b = e.target.closest("button");
       if (!b) return;
       const d = b.dataset;
-      if ("scStage" in d) { S.stage = d.scStage; S.n = PAGE; renderList(rootEl); return; }
-      if ("map3d" in d) {
-        S.map3d = d.map3d === "1";
-        if (curId) {
-          rootEl.querySelectorAll("[data-map-3d]").forEach((x) => x.classList.toggle("on", (x.dataset.map3d === "1") === S.map3d));
-          paintMap(rootEl.querySelector("#scMiniMap"), miniOpts(BY_ID.get(curId)));
-        } else refreshAtlas();
-        return;
-      }
+      if ("scSort" in d) { S.sort = d.scSort; S.n = PAGE; refreshListOnly(false); return; }
+      if ("scMorebtn" in d) { S.more = !S.more; refreshListOnly(false); return; }
       if ("mapScope" in d) {
         S.district = ""; S.focusId = ""; S.mapScope = d.mapScope; S.n = PAGE;
         refreshListOnly(false); return;
-      }
-      if ("scLocate" in d) {
-        e.preventDefault(); e.stopPropagation();
-        if (curId) { location.hash = `#/schools/${encodeURIComponent(d.scLocate)}`; return; }
-        focusSchoolOnAtlas(d.scLocate, true); return;
       }
       if ("scUnfocus" in d) { S.focusId = ""; refreshListOnly(true); return; }
       if ("sf" in d) {
@@ -929,7 +765,7 @@
       }
       if ("scOnlyp" in d) { S.onlyPapers = !S.onlyPapers; S.n = PAGE; refreshListOnly(false); return; }
       if ("scReset" in d) {
-        Object.assign(S, { q: "", district: "", tier: "", nature: "", board: "", primary: "", onlyPapers: false, focusId: "", mapScope: "all", n: PAGE });
+        Object.assign(S, { q: "", district: "", nature: "", board: "", primary: "", onlyPapers: false, focusId: "", mapScope: "all", n: PAGE });
         const inp = rootEl.querySelector("#scQ"); if (inp) inp.value = "";
         const clr = rootEl.querySelector("[data-sc-clearq]"); if (clr) clr.classList.add("hidden");
         refreshListOnly(false); return;
@@ -965,7 +801,6 @@
       const p = new URLSearchParams(queryStr);
       if (p.has("d")) { S.district = p.get("d") || ""; S.focusId = ""; }
       if (p.has("q")) S.q = p.get("q") || "";
-      if (p.has("t")) S.tier = p.get("t") || "";
       if (p.has("n")) S.nature = p.get("n") || "";
       if (p.has("b")) S.board = p.get("b") || "";
       S.n = PAGE;
@@ -1017,16 +852,15 @@
       schoolPoint,
       mountMap,
       paintMap,
-      starsHTML,
       amapUrl,
       baiduMapUrl,
-      coordBadge,
       safeUrl,
       juniorList: () => LIST.filter((x) => (x.stage || "junior") === "junior"),
       juniorById: (id) => BY_ID.get(id),
       byId: (id) => BY_ID.get(id),
       juniorCount: () => LIST.filter((x) => (x.stage || "junior") === "junior").length,
-      juniorCardHTML: (x) => cardHTML(x, true)
+      factLine,
+      nameGrid
     }
   };
 })();

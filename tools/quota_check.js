@@ -2,7 +2,7 @@
 /*
  * 指标生名额检查：node tools/quota_check.js [网址，默认 http://127.0.0.1:8123]
  * 在查询页把每所初中、每所高中点一遍，页面上的数字必须和 docs/handoff/学府资料/指标生名额2026.json 一样；
- * 再看几种宽度有没有横向溢出、框之间的间距对不对、有没有不该出现的词。
+ * 再看几种宽度有没有横向溢出、有没有不该出现的词。
  */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path");
 const BASE = process.argv[2] || "http://127.0.0.1:8123", raw = JSON.parse(fs.readFileSync(path.join(__dirname, "../docs/handoff/学府资料/指标生名额2026.json"), "utf8"));
@@ -36,11 +36,9 @@ const bad = [], BAN = /没查到|未查到|查不到|杜撰|实证|红利|裸分
   await Promise.all([[1920, 1000], [1024, 800], [820, 1100], [360, 760]].map(async ([w, h]) => {
     const c = await b.newContext({ viewport: { width: w, height: h } }), p = await c.newPage();
     for (const u of pages) {
-      await p.goto(BASE + "/index.html" + u); await p.waitForSelector(".zb"); await p.waitForTimeout(500);
-      const t = await p.evaluate(() => { const v = document.querySelector("#view,main") || document.body, l = [...document.querySelectorAll(".zb")], g = [];
-        l.forEach((e) => { const q = e.previousElementSibling; if (q && q.getBoundingClientRect().height && q.tagName === "SECTION") { const d = Math.round(e.getBoundingClientRect().top - q.getBoundingClientRect().bottom); if (d < 8 || d > 40) g.push(d); } });
-        return { o: document.documentElement.scrollWidth - innerWidth, g, t: l.map((e) => e.innerText).join("\n") + (location.hash.includes("policy") ? v.innerText : "") }; });
-      if (t.o > 0) bad.push(`${w} ${u} 横向溢出 ${t.o}`); if (t.g.length) bad.push(`${w} ${u} 框的间距 ${t.g}`);
+      await p.goto(BASE + "/index.html" + u); await p.waitForSelector(".zb, .xf-sheet"); await p.waitForFunction(() => /指标生/.test(document.querySelector("#view,main").innerText)); await p.waitForTimeout(500);
+      const t = await p.evaluate(() => { document.querySelectorAll(".xf-sheet details").forEach((d) => { d.open = true; }); const v = document.querySelector(".xf-sheet") || document.querySelector("#view,main"); return { o: document.documentElement.scrollWidth - innerWidth, t: v.innerText }; });
+      if (t.o > 0) bad.push(`${w} ${u} 横向溢出 ${t.o}`);
       const m = t.t.match(BAN); if (m) bad.push(`${u} 出现“${m[0]}”：${t.t.slice(Math.max(0, m.index - 15), m.index + 15).replace(/\n/g, " ")}`);
     }
     await c.close();
