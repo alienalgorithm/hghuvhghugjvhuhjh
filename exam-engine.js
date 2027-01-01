@@ -2379,6 +2379,8 @@
   }
 
   // ==================== 交卷后的报告 ====================
+  // 每种题得了多少分，差的在前；一道没做的排最后，不算成最该补的
+  const byWeak = (rows) => { const l = [...rows.values()].sort((a, b) => (b.did > 0) - (a.did > 0) || (a.did ? a.ok / a.did - b.ok / b.did : 0) || b.n - a.n); return [l, l.filter((x) => x.ok < x.did).slice(0, 3)]; };
   function renderReport(paper, stats) {
     const T = window.QCTopics;
     const rows = new Map();
@@ -2391,12 +2393,11 @@
         if (r.pending) return;
         if (!r.answered) blank++;
         const t = T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title);
-        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0, first: null }).get(t);
-        x.n++; if (r.correct) x.ok++; else if (!x.first) x.first = `${sec.id}::${qKey(sec.id, q.num)}`;
+        const x = rows.get(t) || rows.set(t, { t, n: 0, did: 0, ok: 0, first: null }).get(t);
+        x.n++; if (r.answered) x.did++; if (r.correct) x.ok++; else if (r.answered && !x.first) x.first = `${sec.id}::${qKey(sec.id, q.num)}`;
       });
     });
-    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
-    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const [list, weak] = byWeak(rows);
     const wrong = stats.gradable - stats.correct;
     const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
@@ -2413,8 +2414,8 @@
           </div>
         </div>
         ${list.length > 1 ? `<div class="x-rep-g">
-          <div><h3>${paper.subject === "英语" || paper.subject === "语文" ? "各题型得分" : "各知识点得分"}</h3><ul class="x-bars">${list.map((x) => `<li><span>${escapeHTML(x.t)}</span><i class="${x.ok === x.n ? "ok" : x.ok / x.n < 0.6 ? "low" : ""}"><u style="width:${Math.max(3, Math.round((x.ok / x.n) * 100))}%"></u></i><b>${x.ok}/${x.n}</b></li>`).join("")}</ul></div>
-          ${weak.length ? `<div><h3>最该补的${weak.length > 1 ? ` ${weak.length} 项` : "一项"}</h3><ol class="x-weak">${weak.map((x) => `<li><div><b>${escapeHTML(x.t)}</b><span>${x.n} 题对了 ${x.ok} 题</span></div><div class="x-weak-a">${x.first ? `<button type="button" class="x-link" data-sheet-jump="${escapeHTML(x.first)}">看错题</button>` : ""}${canDrill(x.t) ? `<button type="button" class="btn btn-sm" data-drill="${escapeHTML(x.t)}">练同类题</button>` : ""}</div></li>`).join("")}</ol></div>` : ""}
+          <div><h3>${paper.subject === "英语" || paper.subject === "语文" ? "各题型得分" : "各知识点得分"}</h3><ul class="x-bars">${list.map((x) => `<li class="${x.did ? "" : "is-no"}"><span>${escapeHTML(x.t)}</span><i class="${x.ok === x.n ? "ok" : x.did && x.ok / x.did < 0.6 ? "low" : ""}"><u style="width:${x.did ? Math.max(3, Math.round((x.ok / x.n) * 100)) : 0}%"></u></i><b>${x.did ? `${x.ok}/${x.n}` : "没做"}</b></li>`).join("")}</ul></div>
+          ${weak.length ? `<div><h3>最该补的${weak.length > 1 ? ` ${weak.length} 项` : "一项"}</h3><ol class="x-weak">${weak.map((x) => `<li><div><b>${escapeHTML(x.t)}</b><span>${x.did < x.n ? `一共 ${x.n} 题，做了 ${x.did} 题，对了 ${x.ok} 题` : `${x.n} 题对了 ${x.ok} 题`}</span></div><div class="x-weak-a">${x.first ? `<button type="button" class="x-link" data-sheet-jump="${escapeHTML(x.first)}">看错题</button>` : ""}${canDrill(x.t) ? `<button type="button" class="btn btn-sm" data-drill="${escapeHTML(x.t)}">练同类题</button>` : ""}</div></li>`).join("")}</ol></div>` : ""}
         </div>` : ""}
       </section>`;
   }
@@ -3053,12 +3054,11 @@
         const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
         if (r.pending) return;
         const t = q._zjTopic || (T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title));
-        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0 }).get(t);
-        x.n++; if (r.correct) x.ok++;
+        const x = rows.get(t) || rows.set(t, { t, n: 0, did: 0, ok: 0 }).get(t);
+        x.n++; if (r.answered) x.did++; if (r.correct) x.ok++;
       });
     });
-    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
-    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const [list, weak] = byWeak(rows);
     const usedMin = Math.max(1, Math.round(engineState.elapsedSec / 60));
     window.QCShare.openPosterModal({
       title: nameOf(paper),
@@ -3068,7 +3068,7 @@
       correct: stats.correct,
       gradable: stats.gradable,
       usedMin,
-      bars: list,
+      bars: list.filter((x) => x.did), // 没做的不画
       weak
     });
   }
