@@ -2350,6 +2350,465 @@
   },
   {
    "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "although",
+   "pos": "conj.",
+   "key": "although",
+   "text": "although.",
+   "ps": "ɔlðˈO .",
+   "file": "audio/w/although.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "since",
+   "pos": "conj.",
+   "key": "since",
+   "text": "since.",
+   "ps": "sˈɪns .",
+   "file": "audio/w/since.opus"
+  },
+  {
+   "kind": "w",
+   "w": "accept",
+   "pos": "v.",
+   "key": "accept",
+   "text": "accept.",
+   "ps": "æksˈɛpt .",
+   "file": "audio/w/accept.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take",
+   "pos": "v.",
+   "key": "take",
+   "text": "take.",
+   "ps": "tˈAk .",
+   "file": "audio/w/take.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bring",
+   "pos": "v.",
+   "key": "bring",
+   "text": "bring.",
+   "ps": "bɹˈɪŋ .",
+   "file": "audio/w/bring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "myself",
+   "pos": "pron.",
+   "key": "myself",
+   "text": "myself.",
+   "ps": "mIsˈɛlf .",
+   "file": "audio/w/myself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "you",
+   "pos": "pron.",
+   "key": "you",
+   "text": "you.",
+   "ps": "jˈu .",
+   "file": "audio/w/you.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "pron.",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˈɛm .",
+   "file": "audio/w/them.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ourselves",
+   "pos": "pron.",
+   "key": "ourselves",
+   "text": "ourselves.",
+   "ps": "Wɹsˈɛlvz .",
+   "file": "audio/w/ourselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sayings",
+   "pos": "n.",
+   "key": "sayings",
+   "text": "sayings.",
+   "ps": "sˈAɪŋz .",
+   "file": "audio/w/sayings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ways",
+   "pos": "n.",
+   "key": "ways",
+   "text": "ways.",
+   "ps": "wˈAz .",
+   "file": "audio/w/ways.opus"
+  },
+  {
+   "kind": "w",
+   "w": "notices",
+   "pos": "n.",
+   "key": "notices",
+   "text": "notices.",
+   "ps": "nˈOTəsᵻz .",
+   "file": "audio/w/notices.opus"
+  },
+  {
+   "kind": "w",
+   "w": "menus",
+   "pos": "n.",
+   "key": "menus",
+   "text": "menus.",
+   "ps": "mˈɛnjuz .",
+   "file": "audio/w/menus.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meaning",
+   "pos": "n.",
+   "key": "meaning",
+   "text": "meaning.",
+   "ps": "mˈinɪŋ .",
+   "file": "audio/w/meaning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "truth",
+   "pos": "n.",
+   "key": "truth",
+   "text": "truth.",
+   "ps": "tɹˈuθ .",
+   "file": "audio/w/truth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "problem",
+   "pos": "n.",
+   "key": "problem",
+   "text": "problem.",
+   "ps": "pɹˈɑbləm .",
+   "file": "audio/w/problem.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spend",
+   "pos": "v.",
+   "key": "spend",
+   "text": "spend.",
+   "ps": "spˈɛnd .",
+   "file": "audio/w/spend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pay",
+   "pos": "v.",
+   "key": "pay",
+   "text": "pay.",
+   "ps": "pˈA .",
+   "file": "audio/w/pay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cost",
+   "pos": "v.",
+   "key": "cost",
+   "text": "cost.",
+   "ps": "kˈɔst .",
+   "file": "audio/w/cost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for example",
+   "pos": "phr.",
+   "key": "for-example",
+   "text": "for example.",
+   "ps": "fɔɹ ɪɡzˈæmpəl .",
+   "file": "audio/w/for-example.opus"
+  },
+  {
+   "kind": "w",
+   "w": "weak",
+   "pos": "adj.",
+   "key": "weak",
+   "text": "weak.",
+   "ps": "wˈik .",
+   "file": "audio/w/weak.opus"
+  },
+  {
+   "kind": "w",
+   "w": "usual",
+   "pos": "adj.",
+   "key": "usual",
+   "text": "usual.",
+   "ps": "jˈuʒəwəl .",
+   "file": "audio/w/usual.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wild",
+   "pos": "adj.",
+   "key": "wild",
+   "text": "wild.",
+   "ps": "wˈIld .",
+   "file": "audio/w/wild.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quiet",
+   "pos": "adj.",
+   "key": "quiet",
+   "text": "quiet.",
+   "ps": "kwˈIət .",
+   "file": "audio/w/quiet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "strict",
+   "pos": "adj.",
+   "key": "strict",
+   "text": "strict.",
+   "ps": "stɹˈɪkt .",
+   "file": "audio/w/strict.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shy",
+   "pos": "adj.",
+   "key": "shy",
+   "text": "shy.",
+   "ps": "ʃˈI .",
+   "file": "audio/w/shy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "remember",
+   "pos": "v.",
+   "key": "remember",
+   "text": "remember.",
+   "ps": "ɹəmˈɛmbəɹ .",
+   "file": "audio/w/remember.opus"
+  },
+  {
+   "kind": "w",
+   "w": "remind",
+   "pos": "v.",
+   "key": "remind",
+   "text": "remind.",
+   "ps": "ɹəmˈInd .",
+   "file": "audio/w/remind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forget",
+   "pos": "v.",
+   "key": "forget",
+   "text": "forget.",
+   "ps": "fəɹɡˈɛt .",
+   "file": "audio/w/forget.opus"
+  },
+  {
+   "kind": "w",
+   "w": "warn",
+   "pos": "v.",
+   "key": "warn",
+   "text": "warn.",
+   "ps": "wˈɔɹn .",
+   "file": "audio/w/warn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Mostly",
+   "pos": "adv.",
+   "key": "mostly~60179059",
+   "text": "Mostly.",
+   "ps": "mˈOstli .",
+   "file": "audio/w/mostly~60179059.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Secondly",
+   "pos": "adv.",
+   "key": "secondly~6ade564e",
+   "text": "Secondly.",
+   "ps": "sˈɛkəndli .",
+   "file": "audio/w/secondly~6ade564e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Suddenly",
+   "pos": "adv.",
+   "key": "suddenly~a7be3711",
+   "text": "Suddenly.",
+   "ps": "sˈʌdᵊnli .",
+   "file": "audio/w/suddenly~a7be3711.opus"
+  },
+  {
+   "kind": "w",
+   "w": "their",
+   "pos": "pron.",
+   "key": "their",
+   "text": "their.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/their.opus"
+  },
+  {
+   "kind": "w",
+   "w": "your",
+   "pos": "pron.",
+   "key": "your",
+   "text": "your.",
+   "ps": "jˈʊɹ .",
+   "file": "audio/w/your.opus"
+  },
+  {
+   "kind": "w",
+   "w": "my",
+   "pos": "pron.",
+   "key": "my",
+   "text": "my.",
+   "ps": "mˈI .",
+   "file": "audio/w/my.opus"
+  },
+  {
+   "kind": "w",
+   "w": "her",
+   "pos": "pron.",
+   "key": "her",
+   "text": "her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her.opus"
+  },
+  {
+   "kind": "w",
+   "w": "camping",
+   "pos": "n.",
+   "key": "camping",
+   "text": "camping.",
+   "ps": "kˈæmpɪŋ .",
+   "file": "audio/w/camping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hiking",
+   "pos": "n.",
+   "key": "hiking",
+   "text": "hiking.",
+   "ps": "hˈIkɪŋ .",
+   "file": "audio/w/hiking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shopping",
+   "pos": "n.",
+   "key": "shopping",
+   "text": "shopping.",
+   "ps": "ʃˈɑpɪŋ .",
+   "file": "audio/w/shopping.opus"
+  },
+  {
+   "kind": "w",
+   "w": "swimming",
+   "pos": "n.",
+   "key": "swimming",
+   "text": "swimming.",
+   "ps": "swˈɪmɪŋ .",
+   "file": "audio/w/swimming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quickly",
+   "pos": "adv.",
+   "key": "quickly",
+   "text": "quickly.",
+   "ps": "kwˈɪkli .",
+   "file": "audio/w/quickly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hardly",
+   "pos": "adv.",
+   "key": "hardly",
+   "text": "hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavily",
+   "pos": "adv.",
+   "key": "heavily",
+   "text": "heavily.",
+   "ps": "hˈɛvəli .",
+   "file": "audio/w/heavily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just",
+   "pos": "adv.",
+   "key": "just",
+   "text": "just.",
+   "ps": "ʤˈʌst .",
+   "file": "audio/w/just.opus"
+  },
+  {
+   "kind": "w",
+   "w": "about",
+   "pos": "prep.",
+   "key": "about",
+   "text": "about.",
+   "ps": "əbˈWt .",
+   "file": "audio/w/about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "around",
+   "pos": "prep.",
+   "key": "around",
+   "text": "around.",
+   "ps": "əɹˈWnd .",
+   "file": "audio/w/around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for",
+   "pos": "prep.",
+   "key": "for",
+   "text": "for.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without",
+   "pos": "prep.",
+   "key": "without",
+   "text": "without.",
+   "ps": "wɪðˈWt .",
+   "file": "audio/w/without.opus"
+  },
+  {
+   "kind": "w",
    "w": "sweep",
    "pos": "v.",
    "key": "sweep",
@@ -3814,6 +4273,546 @@
    "text": "Finally, making a clear study plan saves time and keeps us calm.",
    "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/a08b49ce.opus",
    "ps": "fˈInᵊli , mˈAkɪŋ ɐ klˈɪɹ stˈʌdi plˈæn sˈAvz tˈIm ænd kˈips ˌʌs kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many people want more money, but money cannot buy real happiness.",
+   "key": "16979ef9",
+   "text": "Many people want more money, but money cannot buy real happiness.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/16979ef9.opus",
+   "ps": "mˈɛni pˈipᵊl wˈɑnt mˈɔɹ mˈʌni , bˌʌt mˈʌni kənˈɑt bˈI ɹˈiᵊl hˈæpinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We still enjoyed the trip although the weather was a bit cold.",
+   "key": "04e9918f",
+   "text": "We still enjoyed the trip although the weather was a bit cold.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/04e9918f.opus",
+   "ps": "wˌi stˈɪl ɪnʤˈYd ðə tɹˈɪp ɔlðˈO ðə wˈɛðəɹ wʌz ɐ bˈɪt kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I enjoy walking in the park, and my friend likes running.",
+   "key": "bd8c364a",
+   "text": "I enjoy walking in the park, and my friend likes running.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/bd8c364a.opus",
+   "ps": "ˌI ɪnʤˈY wˈɔkɪŋ ɪn ðə pˈɑɹk , ænd mI fɹˈɛnd lˈIks ɹˈʌnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Since everyone felt tired, we stopped to take a short break.",
+   "key": "f7ee9014",
+   "text": "Since everyone felt tired, we stopped to take a short break.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/f7ee9014.opus",
+   "ps": "sˈɪns ˈɛvɹiwən fˈɛlt tˈIəɹd , wi stˈɑpt tə tˈAk ɐ ʃˈɔɹt bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should accept small changes in life with a warm smile.",
+   "key": "41bd4b3d",
+   "text": "We should accept small changes in life with a warm smile.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/41bd4b3d.opus",
+   "ps": "wˌi ʃˌʊd æksˈɛpt smˈɔl ʧˈAnʤᵻz ɪn lˈIf wɪð ɐ wˈɔɹm smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We don't take heavy bags when we walk in the park.",
+   "key": "d858d82d",
+   "text": "We don't take heavy bags when we walk in the park.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/d858d82d.opus",
+   "ps": "wˌi dˈOnt tˈAk hˈɛvi bˈæɡz wˌɛn wi wˈɔk ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Kind words from friends can bring warmth to a cold day.",
+   "key": "51587a1e",
+   "text": "Kind words from friends can bring warmth to a cold day.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/51587a1e.opus",
+   "ps": "kˈInd wˈɜɹdz fɹʌm fɹˈɛndz kæn bɹˈɪŋ wˈɔɹmθ tə ɐ kˈOld dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can carry this basket of apples to my grandma's house.",
+   "key": "946492a4",
+   "text": "I can carry this basket of apples to my grandma's house.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/946492a4.opus",
+   "ps": "ˌI kæn kˈɛɹi ðɪs bˈæskət ʌv ˈæpᵊlz tə mI ɡɹˈændmˌɑz hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I bought a nice warm scarf for myself before winter came.",
+   "key": "4dfd5f38",
+   "text": "I bought a nice warm scarf for myself before winter came.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/4dfd5f38.opus",
+   "ps": "ˌI bˈɔt ɐ nˈIs wˈɔɹm skˈɑɹf fɔɹ mIsˈɛlf bəfˈɔɹ wˈɪntəɹ kˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We are all proud of you for trying your best.",
+   "key": "51cd1b7d",
+   "text": "We are all proud of you for trying your best.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/51cd1b7d.opus",
+   "ps": "wˌi ɑɹ ˈɔl pɹˈWd ʌv ju fɔɹ tɹˈIɪŋ jʊɹ bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We shared our fresh apples with them after the basketball game.",
+   "key": "644b6335",
+   "text": "We shared our fresh apples with them after the basketball game.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/644b6335.opus",
+   "ps": "wˌi ʃˈɛɹd ˌWəɹ fɹˈɛʃ ˈæpᵊlz wɪð ðˌɛm ˈæftəɹ ðə bˈæskətbˌɔl ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should believe in ourselves when we face difficulties in life.",
+   "key": "5884ed80",
+   "text": "We should believe in ourselves when we face difficulties in life.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/5884ed80.opus",
+   "ps": "wˌi ʃˌʊd bəlˈiv ɪn Wɹsˈɛlvz wˌɛn wi fˈAs dˈɪfəkəltiz ɪn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher shared a few famous sayings about friendship in class.",
+   "key": "831801f2",
+   "text": "Our teacher shared a few famous sayings about friendship in class.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/831801f2.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ ʃˈɛɹd ɐ fjˈu fˈAməs sˈAɪŋz əbˈWt fɹˈɛndʃˌɪp ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are a few easy ways to stay happy every day.",
+   "key": "839e1c31",
+   "text": "There are a few easy ways to stay happy every day.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/839e1c31.opus",
+   "ps": "ðˌɛɹ ɑɹ ɐ fjˈu ˈizi wˈAz tə stˈA hˈæpi ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are a few new notices on the classroom wall today.",
+   "key": "5c694083",
+   "text": "There are a few new notices on the classroom wall today.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/5c694083.opus",
+   "ps": "ðˌɛɹ ɑɹ ɐ fjˈu nˈu nˈOTəsᵻz ˌɔn ðə klˈæsɹˌum wˈɔl tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The waiter brought a few menus to our table right away.",
+   "key": "7d853bf7",
+   "text": "The waiter brought a few menus to our table right away.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/7d853bf7.opus",
+   "ps": "ðə wˈATəɹ bɹˈɔt ɐ fjˈu mˈɛnjuz tʊ ˌWəɹ tˈAbᵊl ɹˈIt əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The secret of staying healthy is good sleep and daily exercise.",
+   "key": "cbc769ad",
+   "text": "The secret of staying healthy is good sleep and daily exercise.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/cbc769ad.opus",
+   "ps": "ðə sˈikɹət ʌv stˈAɪŋ hˈɛlθi ɪz ɡˈʊd slˈip ænd dˈAli ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The meaning of this word is easy for students to understand.",
+   "key": "9c820a9c",
+   "text": "The meaning of this word is easy for students to understand.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/9c820a9c.opus",
+   "ps": "ðə mˈinɪŋ ʌv ðɪs wˈɜɹd ɪz ˈizi fɔɹ stˈudᵊnts tʊ ˌʌndəɹstˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We finally learned the truth about the lost schoolbag after class.",
+   "key": "e7cfb35d",
+   "text": "We finally learned the truth about the lost schoolbag after class.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/e7cfb35d.opus",
+   "ps": "wˌi fˈInᵊli lˈɜɹnd ðə tɹˈuθ əbˈWt ðə lˈɔst skˈulbæɡ ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The main problem with this plan is that we need more time.",
+   "key": "53d5e7bc",
+   "text": "The main problem with this plan is that we need more time.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/53d5e7bc.opus",
+   "ps": "ðə mˈAn pɹˈɑbləm wɪð ðɪs plˈæn ɪz ðæt wi nˈid mˈɔɹ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Short walks after dinner take twenty minutes and help us relax.",
+   "key": "03d004c2",
+   "text": "Short walks after dinner take twenty minutes and help us relax.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/03d004c2.opus",
+   "ps": "ʃˈɔɹt wˈɔks ˈæftəɹ dˈɪnəɹ tˈAk twˈɛnti mˈɪnəts ænd hˈɛlp ˌʌs ɹəlˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often spend an hour playing basketball after school on Fridays.",
+   "key": "d6762976",
+   "text": "We often spend an hour playing basketball after school on Fridays.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/d6762976.opus",
+   "ps": "wˌi ˈɔfᵊn spˈɛnd ɐn ˈWəɹ plˈAɪŋ bˈæskətbˌɔl ˈæftəɹ skˈul ˌɔn fɹˈIdˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students pay ten yuan for a warm lunch at our school.",
+   "key": "11f510d3",
+   "text": "Students pay ten yuan for a warm lunch at our school.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/11f510d3.opus",
+   "ps": "stˈudᵊnts pˈA tˈɛn juˈɑn fɔɹ ɐ wˈɔɹm lˈʌnʧ æt ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Good running shoes usually cost a lot of money in stores.",
+   "key": "04baf257",
+   "text": "Good running shoes usually cost a lot of money in stores.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/04baf257.opus",
+   "ps": "ɡˈʊd ɹˈʌnɪŋ ʃˈuz jˈuʒəwəli kˈɔst ɐ lˈɑt ʌv mˈʌni ɪn stˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can help at home; for example, you can sweep the floor.",
+   "key": "ef3542ad",
+   "text": "You can help at home; for example, you can sweep the floor.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/ef3542ad.opus",
+   "ps": "jˌu kæn hˈɛlp æt hˈOm ; fɔɹ ɪɡzˈæmpəl , ju kæn swˈip ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I like simple hobbies such as drawing pictures and planting flowers.",
+   "key": "7b355fa1",
+   "text": "I like simple hobbies such as drawing pictures and planting flowers.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/7b355fa1.opus",
+   "ps": "ˌI lˈIk sˈɪmpəl hˈɑbiz sˈʌʧ æz dɹˈɔɪŋ pˈɪkʧəɹz ænd plˈæntɪŋ flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She felt tired after work, but she still smiled at everyone.",
+   "key": "eff33c4a",
+   "text": "She felt tired after work, but she still smiled at everyone.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/eff33c4a.opus",
+   "ps": "ʃˌi fˈɛlt tˈIəɹd ˈæftəɹ wˈɜɹk , bˌʌt ʃi stˈɪl smˈIld æt ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We cleaned the classroom and watered the plants by the window.",
+   "key": "33453d43",
+   "text": "We cleaned the classroom and watered the plants by the window.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/33453d43.opus",
+   "ps": "wˌi klˈind ðə klˈæsɹˌum ænd wˈɔTəɹd ðə plˈænts bI ðə wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The weak dog slowly drank some warm water from the bowl.",
+   "key": "51bc96b1",
+   "text": "The weak dog slowly drank some warm water from the bowl.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/51bc96b1.opus",
+   "ps": "ðə wˈik dˈɔɡ slˈOli dɹˈæŋk sˌʌm wˈɔɹm wˈɔTəɹ fɹʌm ðə bˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I took my usual seat near the window in class today.",
+   "key": "29217cf1",
+   "text": "I took my usual seat near the window in class today.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/29217cf1.opus",
+   "ps": "ˌI tˈʊk mI jˈuʒəwəl sˈit nˌɪɹ ðə wˈɪndO ɪn klˈæs tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We saw some wild ducks swimming across the quiet blue lake.",
+   "key": "d489e36e",
+   "text": "We saw some wild ducks swimming across the quiet blue lake.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/d489e36e.opus",
+   "ps": "wˌi sˈɔ sˌʌm wˈIld dˈʌks swˈɪmɪŋ əkɹˈɔs ðə kwˈIət blˈu lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She often shares her happy moments with her two close friends.",
+   "key": "fa9be3e1",
+   "text": "She often shares her happy moments with her two close friends.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/fa9be3e1.opus",
+   "ps": "ʃˌi ˈɔfᵊn ʃˈɛɹz hɜɹ hˈæpi mˈOmᵊnts wɪð hɜɹ tˈu klˈOs fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandpa is still very active and walks in the park daily.",
+   "key": "0aeea06e",
+   "text": "My grandpa is still very active and walks in the park daily.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/0aeea06e.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ ɪz stˈɪl vˈɛɹi ˈæktɪv ænd wˈɔks ɪn ðə pˈɑɹk dˈAli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The room is very quiet so we can finish our homework.",
+   "key": "b32fcd88",
+   "text": "The room is very quiet so we can finish our homework.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/b32fcd88.opus",
+   "ps": "ðə ɹˈum ɪz vˈɛɹi kwˈIət sˌO wi kæn fˈɪnəʃ ˌWəɹ hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our math teacher is strict because she wants us to improve.",
+   "key": "557bd600",
+   "text": "Our math teacher is strict because she wants us to improve.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/557bd600.opus",
+   "ps": "ˌWəɹ mˈæθ tˈiʧəɹ ɪz stɹˈɪkt bəkˈʌz ʃi wˈɑnts ˌʌs tʊ ɪmpɹˈuv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy was shy when he met his new classmates.",
+   "key": "d985c002",
+   "text": "The little boy was shy when he met his new classmates.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/d985c002.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wʌz ʃˈI wˌɛn hi mˈɛt hɪz nˈu klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can still remember every happy trip with my good friends.",
+   "key": "4eca3f8d",
+   "text": "I can still remember every happy trip with my good friends.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/4eca3f8d.opus",
+   "ps": "ˌI kæn stˈɪl ɹəmˈɛmbəɹ ˈɛvəɹi hˈæpi tɹˈɪp wɪð mI ɡˈʊd fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A short note on the desk can remind you to drink water.",
+   "key": "57ef2815",
+   "text": "A short note on the desk can remind you to drink water.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/57ef2815.opus",
+   "ps": "ɐ ʃˈɔɹt nˈOt ˌɔn ðə dˈɛsk kæn ɹəmˈInd ju tə dɹˈɪŋk wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can easily forget your worries when you play with friends.",
+   "key": "5c2e95c4",
+   "text": "You can easily forget your worries when you play with friends.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/5c2e95c4.opus",
+   "ps": "jˌu kæn ˈizᵊli fəɹɡˈɛt jʊɹ wˈɜɹiz wˌɛn ju plˈA wɪð fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The sign on the wall can warn people about wet floors.",
+   "key": "2cf66b04",
+   "text": "The sign on the wall can warn people about wet floors.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/2cf66b04.opus",
+   "ps": "ðə sˈIn ˌɔn ðə wˈɔl kæn wˈɔɹn pˈipᵊl əbˈWt wˈɛt flˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mostly, students come to this quiet library to prepare for tests.",
+   "key": "073e3efd",
+   "text": "Mostly, students come to this quiet library to prepare for tests.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/073e3efd.opus",
+   "ps": "mˈOstli , stˈudᵊnts kˈʌm tə ðɪs kwˈIət lˈIbɹˌɛɹi tə pɹipˈɛɹ fɔɹ tˈɛsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Secondly, getting enough sleep every night helps you stay full of energy.",
+   "key": "a9571fcc",
+   "text": "Secondly, getting enough sleep every night helps you stay full of energy.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/a9571fcc.opus",
+   "ps": "sˈɛkəndli , ɡˈɛTɪŋ ɪnˈʌf slˈip ˈɛvəɹi nˈIt hˈɛlps ju stˈA fˈʊl ʌv ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Finally, remember to thank everyone who helped you along the way.",
+   "key": "d7a2b31b",
+   "text": "Finally, remember to thank everyone who helped you along the way.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/d7a2b31b.opus",
+   "ps": "fˈInᵊli , ɹəmˈɛmbəɹ tə θˈæŋk ˈɛvɹiwən hˌu hˈɛlpt ju əlˈɔŋ ðə wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, heavy rain began to fall while we were walking home.",
+   "key": "018d0005",
+   "text": "Suddenly, heavy rain began to fall while we were walking home.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/018d0005.opus",
+   "ps": "sˈʌdᵊnli , hˈɛvi ɹˈAn bəɡˈæn tə fˈɔl wˌIl wi wɜɹ wˈɔkɪŋ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The students used their free time to clean the neighborhood park.",
+   "key": "0e053029",
+   "text": "The students used their free time to clean the neighborhood park.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/0e053029.opus",
+   "ps": "ðə stˈudᵊnts jˈuzd ðɛɹ fɹˈi tˈIm tə klˈin ðə nˈAbəɹhˌʊd pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please put your math notebooks on the teacher's desk before class.",
+   "key": "e66e1217",
+   "text": "Please put your math notebooks on the teacher's desk before class.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/e66e1217.opus",
+   "ps": "plˈiz pˌʊt jʊɹ mˈæθ nˈOtbˌʊks ˌɔn ðə tˈiʧəɹz dˈɛsk bəfˈɔɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I finished my homework early so I could help Mom cook.",
+   "key": "665bcffb",
+   "text": "I finished my homework early so I could help Mom cook.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/665bcffb.opus",
+   "ps": "ˌI fˈɪnəʃt mI hˈOmwˌɜɹk ˈɜɹli sˌO ˌI kʊd hˈɛlp mˈɑm kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She gave her old storybooks to the children in the village.",
+   "key": "74e09a5a",
+   "text": "She gave her old storybooks to the children in the village.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/74e09a5a.opus",
+   "ps": "ʃˌi ɡˈAv hɜɹ ˈOld stˈɔɹibˌʊks tə ðə ʧˈɪldɹᵊn ɪn ðə vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My family plans to go camping near the lake next weekend.",
+   "key": "dcbc83a9",
+   "text": "My family plans to go camping near the lake next weekend.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/dcbc83a9.opus",
+   "ps": "mˌI fˈæmᵊli plˈænz tə ɡˌO kˈæmpɪŋ nˌɪɹ ðə lˈAk nˈɛkst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often go hiking in the green hills on sunny Sundays.",
+   "key": "a97287ad",
+   "text": "We often go hiking in the green hills on sunny Sundays.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/a97287ad.opus",
+   "ps": "wˌi ˈɔfᵊn ɡˌO hˈIkɪŋ ɪn ðə ɡɹˈin hˈɪlz ˌɔn sˈʌni sˈʌndˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother and I go shopping for fresh fruit every Saturday.",
+   "key": "258e8677",
+   "text": "My mother and I go shopping for fresh fruit every Saturday.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/258e8677.opus",
+   "ps": "mˌI mˈʌðəɹ ænd ˌI ɡˌO ʃˈɑpɪŋ fɔɹ fɹˈɛʃ fɹˈut ˈɛvəɹi sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many kids love to go swimming in the pool during summer.",
+   "key": "083cad81",
+   "text": "Many kids love to go swimming in the pool during summer.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/083cad81.opus",
+   "ps": "mˈɛni kˈɪdz lˈʌv tə ɡˌO swˈɪmɪŋ ɪn ðə pˈul dˈʊɹɪŋ sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She quickly finished her math homework and went out to play.",
+   "key": "deb9cad8",
+   "text": "She quickly finished her math homework and went out to play.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/deb9cad8.opus",
+   "ps": "ʃˌi kwˈɪkli fˈɪnəʃt hɜɹ mˈæθ hˈOmwˌɜɹk ænd wˈɛnt ˈWt tə plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He hardly watches TV on school nights because he loves reading.",
+   "key": "f13d3d7b",
+   "text": "He hardly watches TV on school nights because he loves reading.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/f13d3d7b.opus",
+   "ps": "hˌi hˈɑɹdli wˈɑʧᵻz tˌivˈi ˌɔn skˈul nˈIts bəkˈʌz hi lˈʌvz ɹˈidɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother breathed heavily after running three laps around the playground.",
+   "key": "e3d83470",
+   "text": "My brother breathed heavily after running three laps around the playground.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/e3d83470.opus",
+   "ps": "mˌI bɹˈʌðəɹ bɹˈiðd hˈɛvəli ˈæftəɹ ɹˈʌnɪŋ θɹˈi lˈæps əɹˈWnd ðə plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can just say hello and make your new classmate smile.",
+   "key": "ef30b40a",
+   "text": "You can just say hello and make your new classmate smile.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/ef30b40a.opus",
+   "ps": "jˌu kæn ʤˈʌst sˈA həlˈO ænd mˌAk jʊɹ nˈu klˈæsmˌAt smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My friend told me a lovely story about his kind grandmother.",
+   "key": "59176fb5",
+   "text": "My friend told me a lovely story about his kind grandmother.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/59176fb5.opus",
+   "ps": "mˌI fɹˈɛnd tˈOld mˌi ɐ lˈʌvli stˈɔɹi əbˈWt hɪz kˈInd ɡɹˈændmˌʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Kind people and small joys are always around you in life.",
+   "key": "d99b9993",
+   "text": "Kind people and small joys are always around you in life.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/d99b9993.opus",
+   "ps": "kˈInd pˈipᵊl ænd smˈɔl ʤˈYz ɑɹ ˈɔlwˌAz əɹˈWnd ju ɪn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We prepared a small birthday gift for our kind English teacher.",
+   "key": "1fa7c344",
+   "text": "We prepared a small birthday gift for our kind English teacher.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/1fa7c344.opus",
+   "ps": "wˌi pɹipˈɛɹd ɐ smˈɔl bˈɜɹθdˌA ɡˈɪft fɔɹ ˌWəɹ kˈInd ˈɪŋɡlɪʃ tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We cannot live a happy life without love and good friends.",
+   "key": "7fccc332",
+   "text": "We cannot live a happy life without love and good friends.",
+   "file": "audio/s/jn-9-eng-a-gangcheng-fin-2026/7fccc332.opus",
+   "ps": "wˌi kənˈɑt lˈɪv ɐ hˈæpi lˈIf wɪðˈWt lˈʌv ænd ɡˈʊd fɹˈɛndz ."
   },
   {
    "kind": "s",

@@ -226,8 +226,8 @@
    "w": "share ... with ...",
    "pos": "phr.",
    "key": "share-with~0703dad0",
-   "text": "share something with something.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "text": "share something with somebody.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
    "file": "audio/w/share-with~0703dad0.opus"
   },
   {
@@ -1507,6 +1507,510 @@
    "text": "take action.",
    "ps": "tˈAk ˈækʃən .",
    "file": "audio/w/take-action.opus"
+  },
+  {
+   "kind": "w",
+   "w": "noise",
+   "pos": "n.",
+   "key": "noise",
+   "text": "noise.",
+   "ps": "nˈYz .",
+   "file": "audio/w/noise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "voice",
+   "pos": "n.",
+   "key": "voice",
+   "text": "voice.",
+   "ps": "vˈYs .",
+   "file": "audio/w/voice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "music",
+   "pos": "n.",
+   "key": "music",
+   "text": "music.",
+   "ps": "mjˈuzɪk .",
+   "file": "audio/w/music.opus"
+  },
+  {
+   "kind": "w",
+   "w": "result",
+   "pos": "n.",
+   "key": "result",
+   "text": "result.",
+   "ps": "ɹəzˈʌlt .",
+   "file": "audio/w/result.opus"
+  },
+  {
+   "kind": "w",
+   "w": "toy",
+   "pos": "n.",
+   "key": "toy",
+   "text": "toy.",
+   "ps": "tˈY .",
+   "file": "audio/w/toy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "book",
+   "pos": "n.",
+   "key": "book",
+   "text": "book.",
+   "ps": "bˈʊk .",
+   "file": "audio/w/book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wallet",
+   "pos": "n.",
+   "key": "wallet",
+   "text": "wallet.",
+   "ps": "wˈɑlət .",
+   "file": "audio/w/wallet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in",
+   "pos": "prep.",
+   "key": "in",
+   "text": "in.",
+   "ps": "ˈɪn .",
+   "file": "audio/w/in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "prep.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˈɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "near",
+   "pos": "prep.",
+   "key": "near",
+   "text": "near.",
+   "ps": "nˈɪɹ .",
+   "file": "audio/w/near.opus"
+  },
+  {
+   "kind": "w",
+   "w": "beside",
+   "pos": "prep.",
+   "key": "beside",
+   "text": "beside.",
+   "ps": "bəsˈId .",
+   "file": "audio/w/beside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rich",
+   "pos": "adj.",
+   "key": "rich",
+   "text": "rich.",
+   "ps": "ɹˈɪʧ .",
+   "file": "audio/w/rich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lost",
+   "pos": "adj.",
+   "key": "lost",
+   "text": "lost.",
+   "ps": "lˈɔst .",
+   "file": "audio/w/lost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talented",
+   "pos": "adj.",
+   "key": "talented",
+   "text": "talented.",
+   "ps": "tˈæləntᵻd .",
+   "file": "audio/w/talented.opus"
+  },
+  {
+   "kind": "w",
+   "w": "honest",
+   "pos": "adj.",
+   "key": "honest",
+   "text": "honest.",
+   "ps": "ˈɑnəst .",
+   "file": "audio/w/honest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tool",
+   "pos": "n.",
+   "key": "tool",
+   "text": "tool.",
+   "ps": "tˈul .",
+   "file": "audio/w/tool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "note",
+   "pos": "n.",
+   "key": "note",
+   "text": "note.",
+   "ps": "nˈOt .",
+   "file": "audio/w/note.opus"
+  },
+  {
+   "kind": "w",
+   "w": "page",
+   "pos": "n.",
+   "key": "page",
+   "text": "page.",
+   "ps": "pˈAʤ .",
+   "file": "audio/w/page.opus"
+  },
+  {
+   "kind": "w",
+   "w": "record",
+   "pos": "n.",
+   "key": "record_n",
+   "text": "record.",
+   "ps": "ɹˈɛkəɹd .",
+   "file": "audio/w/record_n.opus"
+  },
+  {
+   "kind": "w",
+   "w": "box",
+   "pos": "n.",
+   "key": "box",
+   "text": "box.",
+   "ps": "bˈɑks .",
+   "file": "audio/w/box.opus"
+  },
+  {
+   "kind": "w",
+   "w": "door",
+   "pos": "n.",
+   "key": "door",
+   "text": "door.",
+   "ps": "dˈɔɹ .",
+   "file": "audio/w/door.opus"
+  },
+  {
+   "kind": "w",
+   "w": "window",
+   "pos": "n.",
+   "key": "window",
+   "text": "window.",
+   "ps": "wˈɪndO .",
+   "file": "audio/w/window.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dictionary",
+   "pos": "n.",
+   "key": "dictionary",
+   "text": "dictionary.",
+   "ps": "dˈɪkʃənˌɛɹi .",
+   "file": "audio/w/dictionary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "buy",
+   "pos": "v.",
+   "key": "buy",
+   "text": "buy.",
+   "ps": "bˈI .",
+   "file": "audio/w/buy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw",
+   "pos": "v.",
+   "key": "draw",
+   "text": "draw.",
+   "ps": "dɹˈɔ .",
+   "file": "audio/w/draw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "use",
+   "pos": "v.",
+   "key": "use_v",
+   "text": "use.",
+   "ps": "jˈuz .",
+   "file": "audio/w/use_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quickly",
+   "pos": "adv.",
+   "key": "quickly",
+   "text": "quickly.",
+   "ps": "kwˈɪkli .",
+   "file": "audio/w/quickly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "suddenly",
+   "pos": "adv.",
+   "key": "suddenly",
+   "text": "suddenly.",
+   "ps": "sˈʌdᵊnli .",
+   "file": "audio/w/suddenly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "certainly",
+   "pos": "adv.",
+   "key": "certainly",
+   "text": "certainly.",
+   "ps": "sˈɜɹtᵊnli .",
+   "file": "audio/w/certainly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "when",
+   "pos": "adv.",
+   "key": "when",
+   "text": "when.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how",
+   "pos": "adv.",
+   "key": "how",
+   "text": "how.",
+   "ps": "hˈW .",
+   "file": "audio/w/how.opus"
+  },
+  {
+   "kind": "w",
+   "w": "why",
+   "pos": "adv.",
+   "key": "why",
+   "text": "why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why.opus"
+  },
+  {
+   "kind": "w",
+   "w": "which",
+   "pos": "pron.",
+   "key": "which",
+   "text": "which.",
+   "ps": "wˈɪʧ .",
+   "file": "audio/w/which.opus"
+  },
+  {
+   "kind": "w",
+   "w": "broken",
+   "pos": "v.",
+   "key": "broken",
+   "text": "broken.",
+   "ps": "bɹˈOkən .",
+   "file": "audio/w/broken.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dropped",
+   "pos": "v.",
+   "key": "dropped",
+   "text": "dropped.",
+   "ps": "dɹˈɑpt .",
+   "file": "audio/w/dropped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forgotten",
+   "pos": "v.",
+   "key": "forgotten",
+   "text": "forgotten.",
+   "ps": "fəɹɡˈɑtᵊn .",
+   "file": "audio/w/forgotten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "borrowed",
+   "pos": "v.",
+   "key": "borrowed",
+   "text": "borrowed.",
+   "ps": "bˈɑɹOd .",
+   "file": "audio/w/borrowed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "everything",
+   "pos": "pron.",
+   "key": "everything",
+   "text": "everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything.opus"
+  },
+  {
+   "kind": "w",
+   "w": "something",
+   "pos": "pron.",
+   "key": "something",
+   "text": "something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nothing",
+   "pos": "pron.",
+   "key": "nothing",
+   "text": "nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "anything",
+   "pos": "pron.",
+   "key": "anything",
+   "text": "anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything.opus"
+  },
+  {
+   "kind": "w",
+   "w": "explained",
+   "pos": "v.",
+   "key": "explained",
+   "text": "explained.",
+   "ps": "ɪksplˈAnd .",
+   "file": "audio/w/explained.opus"
+  },
+  {
+   "kind": "w",
+   "w": "asked",
+   "pos": "v.",
+   "key": "asked",
+   "text": "asked.",
+   "ps": "ˈæskt .",
+   "file": "audio/w/asked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "smiled",
+   "pos": "v.",
+   "key": "smiled",
+   "text": "smiled.",
+   "ps": "smˈIld .",
+   "file": "audio/w/smiled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "agreed",
+   "pos": "v.",
+   "key": "agreed",
+   "text": "agreed.",
+   "ps": "əɡɹˈid .",
+   "file": "audio/w/agreed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Eat",
+   "pos": "v.",
+   "key": "eat~d17325c5",
+   "text": "Eat.",
+   "ps": "ˈit .",
+   "file": "audio/w/eat~d17325c5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "See",
+   "pos": "v.",
+   "key": "see~17b183e0",
+   "text": "See.",
+   "ps": "sˈi .",
+   "file": "audio/w/see~17b183e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Make",
+   "pos": "v.",
+   "key": "make~486bedcf",
+   "text": "Make.",
+   "ps": "mˈAk .",
+   "file": "audio/w/make~486bedcf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dirty",
+   "pos": "adj.",
+   "key": "dirty",
+   "text": "dirty.",
+   "ps": "dˈɜɹTi .",
+   "file": "audio/w/dirty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quiet",
+   "pos": "adj.",
+   "key": "quiet",
+   "text": "quiet.",
+   "ps": "kwˈIət .",
+   "file": "audio/w/quiet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bright",
+   "pos": "adj.",
+   "key": "bright",
+   "text": "bright.",
+   "ps": "bɹˈIt .",
+   "file": "audio/w/bright.opus"
+  },
+  {
+   "kind": "w",
+   "w": "perfect",
+   "pos": "adj.",
+   "key": "perfect",
+   "text": "perfect.",
+   "ps": "pˈɜɹfəkt .",
+   "file": "audio/w/perfect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "adj.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "awful",
+   "pos": "adj.",
+   "key": "awful",
+   "text": "awful.",
+   "ps": "ˈɔfᵊl .",
+   "file": "audio/w/awful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unusual",
+   "pos": "adj.",
+   "key": "unusual",
+   "text": "unusual.",
+   "ps": "ˌʌnjˈuʒəwəl .",
+   "file": "audio/w/unusual.opus"
   },
   {
    "kind": "w",
@@ -3190,6 +3694,546 @@
    "text": "Let's take action now and care for our eyes together!",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/c345f5a5.opus",
    "ps": "lˈɛts tˈAk ˈækʃən nˈW ænd kˈɛɹ fɔɹ ˌWəɹ ˈIz təɡˈɛðəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The loud noise from the street woke me up early.",
+   "key": "3f68cb24",
+   "text": "The loud noise from the street woke me up early.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/3f68cb24.opus",
+   "ps": "ðə lˈWd nˈYz fɹʌm ðə stɹˈit wˈOk mˌi ˌʌp ˈɜɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our music teacher has a warm and gentle voice.",
+   "key": "e7c2e936",
+   "text": "Our music teacher has a warm and gentle voice.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/e7c2e936.opus",
+   "ps": "ˌWəɹ mjˈuzɪk tˈiʧəɹ hæz ɐ wˈɔɹm ænd ʤˈɛntəl vˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Soft music often helps me relax after a busy day.",
+   "key": "29c57ccc",
+   "text": "Soft music often helps me relax after a busy day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/29c57ccc.opus",
+   "ps": "sˈɔft mjˈuzɪk ˈɔfᵊn hˈɛlps mˌi ɹəlˈæks ˈæftəɹ ɐ bˈɪzi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom was very happy with his math exam result.",
+   "key": "d2bcac9c",
+   "text": "Tom was very happy with his math exam result.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/d2bcac9c.opus",
+   "ps": "tˈɑm wʌz vˈɛɹi hˈæpi wɪð hɪz mˈæθ ɪɡzˈæm ɹəzˈʌlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little brother took his favorite toy to bed.",
+   "key": "feb193ba",
+   "text": "My little brother took his favorite toy to bed.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/feb193ba.opus",
+   "ps": "mˌI lˈɪTᵊl bɹˈʌðəɹ tˈʊk hɪz fˈAvəɹət tˈY tə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She borrowed an interesting science book from the school library.",
+   "key": "3b225c39",
+   "text": "She borrowed an interesting science book from the school library.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/3b225c39.opus",
+   "ps": "ʃˌi bˈɑɹOd ɐn ˈɪntɹəstɪŋ sˈIəns bˈʊk fɹʌm ðə skˈul lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Dad checked his watch before leaving for the train station.",
+   "key": "5bd53f89",
+   "text": "Dad checked his watch before leaving for the train station.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/5bd53f89.opus",
+   "ps": "dˈæd ʧˈɛkt hɪz wˈɑʧ bəfˈɔɹ lˈivɪŋ fɔɹ ðə tɹˈAn stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He kept his bus card inside a small black wallet.",
+   "key": "890ce048",
+   "text": "He kept his bus card inside a small black wallet.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/890ce048.opus",
+   "ps": "hˌi kˈɛpt hɪz bˈʌs kˈɑɹd ɪnsˈId ɐ smˈɔl blˈæk wˈɑlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are some fresh apples in the kitchen basket.",
+   "key": "bc9db1ce",
+   "text": "There are some fresh apples in the kitchen basket.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/bc9db1ce.opus",
+   "ps": "ðˌɛɹ ɑɹ sˌʌm fɹˈɛʃ ˈæpᵊlz ɪn ðə kˈɪʧᵊn bˈæskət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please put the clean cups on the dining table.",
+   "key": "446caaf4",
+   "text": "Please put the clean cups on the dining table.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/446caaf4.opus",
+   "ps": "plˈiz pˌʊt ðə klˈin kˈʌps ˌɔn ðə dˈInɪŋ tˈAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A small bookstore opened near our school last month.",
+   "key": "1e7c4fc6",
+   "text": "A small bookstore opened near our school last month.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/1e7c4fc6.opus",
+   "ps": "ɐ smˈɔl bˈʊkstˌɔɹ ˈOpᵊnd nˌɪɹ ˌWəɹ skˈul lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cat likes to sleep beside the warm window.",
+   "key": "5e22bb3f",
+   "text": "My cat likes to sleep beside the warm window.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/5e22bb3f.opus",
+   "ps": "mˌI kˈæt lˈIks tə slˈip bəsˈId ðə wˈɔɹm wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The kind old man was rich, yet he lived simply.",
+   "key": "58360f1b",
+   "text": "The kind old man was rich, yet he lived simply.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/58360f1b.opus",
+   "ps": "ðə kˈInd ˈOld mˈæn wʌz ɹˈɪʧ , jˈɛt hi lˈɪvd sˈɪmpli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy got lost in the crowded market.",
+   "key": "f086606c",
+   "text": "The little boy got lost in the crowded market.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/f086606c.opus",
+   "ps": "ðə lˈɪTᵊl bˈY ɡɑt lˈɔst ɪn ðə kɹˈWdᵻd mˈɑɹkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Emma is really talented in drawing animals and flowers.",
+   "key": "3bf23928",
+   "text": "Emma is really talented in drawing animals and flowers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/3bf23928.opus",
+   "ps": "ˈɛmə ɪz ɹˈiᵊli tˈæləntᵻd ɪn dɹˈɔɪŋ ˈænəmᵊlz ænd flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone trusts David because he is always honest.",
+   "key": "3d31eafe",
+   "text": "Everyone trusts David because he is always honest.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/3d31eafe.opus",
+   "ps": "ˈɛvɹiwən tɹˈʌsts dˈAvəd bəkˈʌz hi ɪz ˈɔlwˌAz ˈɑnəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A hammer is a basic tool for simple home repairs.",
+   "key": "207dd1b7",
+   "text": "A hammer is a basic tool for simple home repairs.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/207dd1b7.opus",
+   "ps": "ɐ hˈæməɹ ɪz ɐ bˈAsɪk tˈul fɔɹ sˈɪmpəl hˈOm ɹəpˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She wrote a helpful note beside the difficult English word.",
+   "key": "a0272898",
+   "text": "She wrote a helpful note beside the difficult English word.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/a0272898.opus",
+   "ps": "ʃˌi ɹˈOt ɐ hˈɛlpfᵊl nˈOt bəsˈId ðə dˈɪfəkəlt ˈɪŋɡlɪʃ wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please turn to the next page and read the story.",
+   "key": "4699f5e9",
+   "text": "Please turn to the next page and read the story.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/4699f5e9.opus",
+   "ps": "plˈiz tˈɜɹn tə ðə nˈɛkst pˈAʤ ænd ɹˈid ðə stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The nurse kept a clear record of the boy's temperature.",
+   "key": "f0cbf8e4",
+   "text": "The nurse kept a clear record of the boy's temperature.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/f0cbf8e4.opus",
+   "ps": "ðə nˈɜɹs kˈɛpt ɐ klˈɪɹ ɹˈɛkəɹd ʌv ðə bˈYz tˈɛmpɹəʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa keeps old photos in a wooden box upstairs.",
+   "key": "afadf88a",
+   "text": "Grandpa keeps old photos in a wooden box upstairs.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/afadf88a.opus",
+   "ps": "ɡɹˈændpˌɑ kˈips ˈOld fˈOTˌOz ɪn ɐ wˈʊdᵊn bˈɑks ˌʌpstˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please close the front door gently when you leave.",
+   "key": "e7d17910",
+   "text": "Please close the front door gently when you leave.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/e7d17910.opus",
+   "ps": "plˈiz klˈOz ðə fɹˈʌnt dˈɔɹ ʤˈɛntli wˌɛn ju lˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cool morning air came in through the open window.",
+   "key": "c276b93f",
+   "text": "Cool morning air came in through the open window.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/c276b93f.opus",
+   "ps": "kˈul mˈɔɹnɪŋ ˈɛɹ kˈAm ˈɪn θɹu ði ˈOpᵊn wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I use a pocket dictionary when I read English stories.",
+   "key": "59041a0c",
+   "text": "I use a pocket dictionary when I read English stories.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/59041a0c.opus",
+   "ps": "ˌI jˈuz ɐ pˈɑkət dˈɪkʃənˌɛɹi wˌɛn ˌI ɹˈid ˈɪŋɡlɪʃ stˈɔɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We need to buy fresh milk on our way home.",
+   "key": "f926c6f6",
+   "text": "We need to buy fresh milk on our way home.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/f926c6f6.opus",
+   "ps": "wˌi nˈid tə bˈI fɹˈɛʃ mˈɪlk ˌɔn ˌWəɹ wˈA hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lucy likes to draw bright sunflowers in her art notebook.",
+   "key": "bcd40897",
+   "text": "Lucy likes to draw bright sunflowers in her art notebook.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/bcd40897.opus",
+   "ps": "lˈusi lˈIks tə dɹˈɔ bɹˈIt sˈʌnflˌWəɹz ɪn hɜɹ ˈɑɹt nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can use this map to find the nearest subway station.",
+   "key": "01772af5",
+   "text": "You can use this map to find the nearest subway station.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/01772af5.opus",
+   "ps": "jˌu kæn jˈuz ðɪs mˈæp tə fˈInd ðə nˈɪɹᵻst sˈʌbwˌA stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Uncle Ben taught me how to repair my old bicycle.",
+   "key": "0e5fc05e",
+   "text": "Uncle Ben taught me how to repair my old bicycle.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/0e5fc05e.opus",
+   "ps": "ˈʌŋkəl bˈɛn tˈɔt mˌi hˌW tə ɹəpˈɛɹ mI ˈOld bˈIsəkəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dark clouds moved quickly across the summer sky.",
+   "key": "3634ae7f",
+   "text": "The dark clouds moved quickly across the summer sky.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/3634ae7f.opus",
+   "ps": "ðə dˈɑɹk klˈWdz mˈuvd kwˈɪkli əkɹˈɔs ðə sˈʌməɹ skˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The lights in the quiet hall suddenly went out.",
+   "key": "2b713a16",
+   "text": "The lights in the quiet hall suddenly went out.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/2b713a16.opus",
+   "ps": "ðə lˈIts ɪn ðə kwˈIət hˈɔl sˈʌdᵊnli wˈɛnt ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She folded the paper crane carefully so it stayed neat.",
+   "key": "2aaca0b9",
+   "text": "She folded the paper crane carefully so it stayed neat.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/2aaca0b9.opus",
+   "ps": "ʃˌi fˈOldᵻd ðə pˈApəɹ kɹˈAn kˈɛɹfᵊli sˌO ɪt stˈAd nˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Hard work will certainly bring better grades this term.",
+   "key": "b328e1d0",
+   "text": "Hard work will certainly bring better grades this term.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/b328e1d0.opus",
+   "ps": "hˈɑɹd wˈɜɹk wɪl sˈɜɹtᵊnli bɹˈɪŋ bˈɛTəɹ ɡɹˈAdz ðɪs tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you know when the school bus arrives tomorrow?",
+   "key": "2ade5129",
+   "text": "Do you know when the school bus arrives tomorrow?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/2ade5129.opus",
+   "ps": "dˈu ju nˈO wˌɛn ðə skˈul bˈʌs əɹˈIvz təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandpa showed me how this old clock works.",
+   "key": "01a4577b",
+   "text": "My grandpa showed me how this old clock works.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/01a4577b.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ ʃˈOd mˌi hˌW ðɪs ˈOld klˈɑk wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody could explain why the classroom window was open.",
+   "key": "e2214469",
+   "text": "Nobody could explain why the classroom window was open.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/e2214469.opus",
+   "ps": "nˈObˌɑdi kʊd ɪksplˈAn wˌI ðə klˈæsɹˌum wˈɪndO wʌz ˈOpᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Both hats look nice, so tell me which you prefer.",
+   "key": "12730e1f",
+   "text": "Both hats look nice, so tell me which you prefer.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/12730e1f.opus",
+   "ps": "bˈOθ hˈæts lˈʊk nˈIs , sˌO tˈɛl mˌi wˌɪʧ ju pɹifˈɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He felt sorry because he had broken his friend's cup.",
+   "key": "8a0a7429",
+   "text": "He felt sorry because he had broken his friend's cup.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/8a0a7429.opus",
+   "ps": "hˌi fˈɛlt sˈɔɹi bəkˈʌz hi hæd bɹˈOkən hɪz fɹˈɛndz kˈʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She realized she had dropped her keys near the gate.",
+   "key": "14562be9",
+   "text": "She realized she had dropped her keys near the gate.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/14562be9.opus",
+   "ps": "ʃˌi ɹˈiəlˌIzd ʃi hæd dɹˈɑpt hɜɹ kˈiz nˌɪɹ ðə ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Jack went back because he had forgotten his math notebook.",
+   "key": "8a8f0d34",
+   "text": "Jack went back because he had forgotten his math notebook.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/8a8f0d34.opus",
+   "ps": "ʤˈæk wˈɛnt bˈæk bəkˈʌz hi hæd fəɹɡˈɑtᵊn hɪz mˈæθ nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Maya returned the umbrella she had borrowed from her neighbor.",
+   "key": "609d59e5",
+   "text": "Maya returned the umbrella she had borrowed from her neighbor.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/609d59e5.opus",
+   "ps": "mˈIə ɹətˈɜɹnd ði ˌʌmbɹˈɛlə ʃi hæd bˈɑɹOd fɹʌm hɜɹ nˈAbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before the camping trip, we checked that everything was ready.",
+   "key": "1f0ca972",
+   "text": "Before the camping trip, we checked that everything was ready.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/1f0ca972.opus",
+   "ps": "bəfˈɔɹ ðə kˈæmpɪŋ tɹˈɪp , wi ʧˈɛkt ðæt ˈɛvəɹiθˌɪŋ wʌz ɹˈɛdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She found something shining under the sofa this morning.",
+   "key": "c78bf8f5",
+   "text": "She found something shining under the sofa this morning.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/c78bf8f5.opus",
+   "ps": "ʃˌi fˈWnd sˈʌmθˌɪŋ ʃˈInɪŋ ˈʌndəɹ ðə sˈOfə ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He tapped the broken screen twice, but nothing happened.",
+   "key": "d87d5d3b",
+   "text": "He tapped the broken screen twice, but nothing happened.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/d87d5d3b.opus",
+   "ps": "hˌi tˈæpt ðə bɹˈOkən skɹˈin twˈIs , bˌʌt nˈʌθɪŋ hˈæpənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can ask me if you need anything for art class.",
+   "key": "0112a1d1",
+   "text": "You can ask me if you need anything for art class.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/0112a1d1.opus",
+   "ps": "jˌu kæn ˈæsk mˌi ɪf ju nˈid ˈɛniθˌɪŋ fɔɹ ˈɑɹt klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The teacher patiently explained the math steps to our class.",
+   "key": "157db145",
+   "text": "The teacher patiently explained the math steps to our class.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/157db145.opus",
+   "ps": "ðə tˈiʧəɹ pˈAʃᵊntli ɪksplˈAnd ðə mˈæθ stˈɛps tʊ ˌWəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A polite tourist asked me the way to the park.",
+   "key": "3161f5a9",
+   "text": "A polite tourist asked me the way to the park.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/3161f5a9.opus",
+   "ps": "ɐ pəlˈIt tˈʊɹɪst ˈæskt mˌi ðə wˈA tə ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lily smiled proudly when her little plant grew a flower.",
+   "key": "24cd4eb7",
+   "text": "Lily smiled proudly when her little plant grew a flower.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/24cd4eb7.opus",
+   "ps": "lˈɪli smˈIld pɹˈWdli wˌɛn hɜɹ lˈɪTᵊl plˈænt ɡɹˈu ɐ flˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All of us agreed to meet at the library gate.",
+   "key": "c1da877d",
+   "text": "All of us agreed to meet at the library gate.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/c1da877d.opus",
+   "ps": "ˈɔl ʌv ˌʌs əɡɹˈid tə mˈit æt ðə lˈIbɹˌɛɹi ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We usually eat warm noodles together on cold winter mornings.",
+   "key": "d9947cee",
+   "text": "We usually eat warm noodles together on cold winter mornings.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/d9947cee.opus",
+   "ps": "wˌi jˈuʒəwəli ˈit wˈɔɹm nˈudᵊlz təɡˈɛðəɹ ˌɔn kˈOld wˈɪntəɹ mˈɔɹnɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "From our balcony, you can see the tall city tower.",
+   "key": "4ca5925b",
+   "text": "From our balcony, you can see the tall city tower.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/4ca5925b.opus",
+   "ps": "fɹˌʌm ˌWəɹ bˈælkəni , ju kæn sˈi ðə tˈɔl sˈɪTi tˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cousin can make paper boats very fast by hand.",
+   "key": "5e2bc669",
+   "text": "My cousin can make paper boats very fast by hand.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/5e2bc669.opus",
+   "ps": "mˌI kˈʌzᵊn kæn mˌAk pˈApəɹ bˈOts vˈɛɹi fˈæst bI hˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Did you notice the fresh paint on the hallway wall?",
+   "key": "1be14611",
+   "text": "Did you notice the fresh paint on the hallway wall?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/1be14611.opus",
+   "ps": "dˈɪd ju nˈOTəs ðə fɹˈɛʃ pˈAnt ˌɔn ðə hˈɔlwˌA wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please wash your dirty shoes before coming into the room.",
+   "key": "836d941f",
+   "text": "Please wash your dirty shoes before coming into the room.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/836d941f.opus",
+   "ps": "plˈiz wˈɔʃ jʊɹ dˈɜɹTi ʃˈuz bəfˈɔɹ kˈʌmɪŋ ˈɪntu ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The reading room stays quiet so everyone can focus well.",
+   "key": "1138c5da",
+   "text": "The reading room stays quiet so everyone can focus well.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/1138c5da.opus",
+   "ps": "ðə ɹˈidɪŋ ɹˈum stˈAz kwˈIət sˌO ˈɛvɹiwən kæn fˈOkəs wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sunlight makes our classroom look bright and welcoming every morning.",
+   "key": "cc6d71e1",
+   "text": "Sunlight makes our classroom look bright and welcoming every morning.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/cc6d71e1.opus",
+   "ps": "sˈʌnlˌIt mˌAks ˌWəɹ klˈæsɹˌum lˈʊk bɹˈIt ænd wˈɛlkəmɪŋ ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This sunny Saturday is a perfect day for flying kites.",
+   "key": "5625f36f",
+   "text": "This sunny Saturday is a perfect day for flying kites.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/5625f36f.opus",
+   "ps": "ðˌɪs sˈʌni sˈæTəɹdˌA ɪz ɐ pˈɜɹfəkt dˈA fɔɹ flˈIɪŋ kˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sharing housework with parents is a really good habit.",
+   "key": "05a48022",
+   "text": "Sharing housework with parents is a really good habit.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/05a48022.opus",
+   "ps": "ʃˈɛɹɪŋ hˈWswˌɜɹk wɪð pˈɛɹᵊnts ɪz ɐ ɹˈiᵊli ɡˈʊd hˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We stayed home all Sunday because of the awful storm.",
+   "key": "75dc5985",
+   "text": "We stayed home all Sunday because of the awful storm.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/75dc5985.opus",
+   "ps": "wˌi stˈAd hˈOm ˈɔl sˈʌndˌA bəkˈʌz ʌv ði ˈɔfᵊl stˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Walking in the quiet park feels like a relaxing break.",
+   "key": "13e2b5da",
+   "text": "Walking in the quiet park feels like a relaxing break.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/13e2b5da.opus",
+   "ps": "wˈɔkɪŋ ɪn ðə kwˈIət pˈɑɹk fˈilz lˈIk ɐ ɹəlˈæksɪŋ bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The museum showed an unusual painting made of colorful leaves.",
+   "key": "9ecebd8e",
+   "text": "The museum showed an unusual painting made of colorful leaves.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock3-2024/9ecebd8e.opus",
+   "ps": "ðə mjuzˈiəm ʃˈOd ɐn ˌʌnjˈuʒəwəl pˈAntɪŋ mˌAd ʌv kˈʌləɹfᵊl lˈivz ."
   },
   {
    "kind": "s",

@@ -1152,8 +1152,8 @@
    "w": "send ... to the hospital",
    "pos": "",
    "key": "send-to-the-hospital~22efa451",
-   "text": "send something to the hospital.",
-   "ps": "sˈɛnd sˈʌmθˌɪŋ tə ðə hˈɑspˌɪTᵊl .",
+   "text": "send somebody to the hospital.",
+   "ps": "sˈɛnd sˈʌmbədi tə ðə hˈɑspˌɪTᵊl .",
    "file": "audio/w/send-to-the-hospital~22efa451.opus"
   },
   {
@@ -1290,6 +1290,537 @@
    "text": "traditional culture.",
    "ps": "tɹədˈɪʃᵊnəl kˈʌlʧəɹ .",
    "file": "audio/w/traditional-culture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old",
+   "pos": "adj.",
+   "key": "old",
+   "text": "old.",
+   "ps": "ˈOld .",
+   "file": "audio/w/old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "small",
+   "pos": "adj.",
+   "key": "small",
+   "text": "small.",
+   "ps": "smˈɔl .",
+   "file": "audio/w/small.opus"
+  },
+  {
+   "kind": "w",
+   "w": "white",
+   "pos": "adj.",
+   "key": "white",
+   "text": "white.",
+   "ps": "wˈIt .",
+   "file": "audio/w/white.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy",
+   "pos": "adj.",
+   "key": "heavy",
+   "text": "heavy.",
+   "ps": "hˈɛvi .",
+   "file": "audio/w/heavy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cleaned up",
+   "pos": "v. phr.",
+   "key": "cleaned-up",
+   "text": "cleaned up.",
+   "ps": "klˈind ˌʌp .",
+   "file": "audio/w/cleaned-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "took down",
+   "pos": "v. phr.",
+   "key": "took-down",
+   "text": "took down.",
+   "ps": "tˈʊk dˌWn .",
+   "file": "audio/w/took-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climbed up",
+   "pos": "v. phr.",
+   "key": "climbed-up",
+   "text": "climbed up.",
+   "ps": "klˈImd ˌʌp .",
+   "file": "audio/w/climbed-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "died down",
+   "pos": "v. phr.",
+   "key": "died-down",
+   "text": "died down.",
+   "ps": "dˈId dˌWn .",
+   "file": "audio/w/died-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Because",
+   "pos": "conj.",
+   "key": "because~6c4d03fb",
+   "text": "Because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because~6c4d03fb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Or",
+   "pos": "conj.",
+   "key": "or~5ce477a4",
+   "text": "Or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or~5ce477a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "After",
+   "pos": "conj.",
+   "key": "after~a7dd3a69",
+   "text": "After.",
+   "ps": "ˈæftəɹ .",
+   "file": "audio/w/after~a7dd3a69.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shouted",
+   "pos": "v.",
+   "key": "shouted",
+   "text": "shouted.",
+   "ps": "ʃˈWTᵻd .",
+   "file": "audio/w/shouted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "laughed",
+   "pos": "v.",
+   "key": "laughed",
+   "text": "laughed.",
+   "ps": "lˈæft .",
+   "file": "audio/w/laughed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheered",
+   "pos": "v.",
+   "key": "cheered",
+   "text": "cheered.",
+   "ps": "ʧˈɪɹd .",
+   "file": "audio/w/cheered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ran",
+   "pos": "v.",
+   "key": "ran",
+   "text": "ran.",
+   "ps": "ɹˈæn .",
+   "file": "audio/w/ran.opus"
+  },
+  {
+   "kind": "w",
+   "w": "a",
+   "pos": "art.",
+   "key": "a",
+   "text": "a.",
+   "ps": "ˈA",
+   "file": "audio/w/a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "an",
+   "pos": "art.",
+   "key": "an",
+   "text": "an.",
+   "ps": "ˈæn .",
+   "file": "audio/w/an.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the",
+   "pos": "art.",
+   "key": "the",
+   "text": "the.",
+   "ps": "ðˈʌ .",
+   "file": "audio/w/the.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cake",
+   "pos": "n.",
+   "key": "cake",
+   "text": "cake.",
+   "ps": "kˈAk .",
+   "file": "audio/w/cake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "deal",
+   "pos": "n.",
+   "key": "deal",
+   "text": "deal.",
+   "ps": "dˈil .",
+   "file": "audio/w/deal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ball",
+   "pos": "n.",
+   "key": "ball",
+   "text": "ball.",
+   "ps": "bˈɔl .",
+   "file": "audio/w/ball.opus"
+  },
+  {
+   "kind": "w",
+   "w": "idea",
+   "pos": "n.",
+   "key": "idea",
+   "text": "idea.",
+   "ps": "Idˈiə .",
+   "file": "audio/w/idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixing up",
+   "pos": "v. phr.",
+   "key": "fixing-up",
+   "text": "fixing up.",
+   "ps": "fˈɪksɪŋ ˌʌp .",
+   "file": "audio/w/fixing-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "looking up",
+   "pos": "v. phr.",
+   "key": "looking-up",
+   "text": "looking up.",
+   "ps": "lˈʊkɪŋ ˌʌp .",
+   "file": "audio/w/looking-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cutting out",
+   "pos": "v. phr.",
+   "key": "cutting-out",
+   "text": "cutting out.",
+   "ps": "kˈʌTɪŋ ˈWt .",
+   "file": "audio/w/cutting-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coming out",
+   "pos": "v. phr.",
+   "key": "coming-out",
+   "text": "coming out.",
+   "ps": "kˈʌmɪŋ ˈWt .",
+   "file": "audio/w/coming-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "never",
+   "pos": "adv.",
+   "key": "never",
+   "text": "never.",
+   "ps": "nˈɛvəɹ .",
+   "file": "audio/w/never.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first",
+   "pos": "adv.",
+   "key": "first",
+   "text": "first.",
+   "ps": "fˈɜɹst .",
+   "file": "audio/w/first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ever",
+   "pos": "adv.",
+   "key": "ever",
+   "text": "ever.",
+   "ps": "ˈɛvəɹ .",
+   "file": "audio/w/ever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "again",
+   "pos": "adv.",
+   "key": "again",
+   "text": "again.",
+   "ps": "əɡˈɛn .",
+   "file": "audio/w/again.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It",
+   "pos": "pron.",
+   "key": "it~46e8d230",
+   "text": "It.",
+   "ps": "ˈɪt .",
+   "file": "audio/w/it~46e8d230.opus"
+  },
+  {
+   "kind": "w",
+   "w": "She",
+   "pos": "pron.",
+   "key": "she~4bb89181",
+   "text": "She.",
+   "ps": "ʃˈi .",
+   "file": "audio/w/she~4bb89181.opus"
+  },
+  {
+   "kind": "w",
+   "w": "He",
+   "pos": "pron.",
+   "key": "he~5beb31d6",
+   "text": "He.",
+   "ps": "hˈi .",
+   "file": "audio/w/he~5beb31d6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "They",
+   "pos": "pron.",
+   "key": "they~584f211f",
+   "text": "They.",
+   "ps": "ðˈA .",
+   "file": "audio/w/they~584f211f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "still",
+   "pos": "adv.",
+   "key": "still",
+   "text": "still.",
+   "ps": "stˈɪl .",
+   "file": "audio/w/still.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forward",
+   "pos": "adv.",
+   "key": "forward",
+   "text": "forward.",
+   "ps": "fˈɔɹwəɹd .",
+   "file": "audio/w/forward.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outside",
+   "pos": "adv.",
+   "key": "outside",
+   "text": "outside.",
+   "ps": "ˌWtsˈId .",
+   "file": "audio/w/outside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inside",
+   "pos": "adv.",
+   "key": "inside",
+   "text": "inside.",
+   "ps": "ɪnsˈId .",
+   "file": "audio/w/inside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "although",
+   "pos": "conj.",
+   "key": "although",
+   "text": "although.",
+   "ps": "ɔlðˈO .",
+   "file": "audio/w/although.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colder",
+   "pos": "adj.",
+   "key": "colder",
+   "text": "colder.",
+   "ps": "kˈOldəɹ .",
+   "file": "audio/w/colder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "better",
+   "pos": "adj.",
+   "key": "better",
+   "text": "better.",
+   "ps": "bˈɛTəɹ .",
+   "file": "audio/w/better.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worse",
+   "pos": "adj.",
+   "key": "worse",
+   "text": "worse.",
+   "ps": "wˈɜɹs .",
+   "file": "audio/w/worse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadder",
+   "pos": "adj.",
+   "key": "sadder",
+   "text": "sadder.",
+   "ps": "sˈædəɹ .",
+   "file": "audio/w/sadder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easily",
+   "pos": "adv.",
+   "key": "easily",
+   "text": "easily.",
+   "ps": "ˈizᵊli .",
+   "file": "audio/w/easily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quietly",
+   "pos": "adv.",
+   "key": "quietly",
+   "text": "quietly.",
+   "ps": "kwˈIətli .",
+   "file": "audio/w/quietly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "slowly",
+   "pos": "adv.",
+   "key": "slowly",
+   "text": "slowly.",
+   "ps": "slˈOli .",
+   "file": "audio/w/slowly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angry",
+   "pos": "adj.",
+   "key": "angry",
+   "text": "angry.",
+   "ps": "ˈæŋɡɹi .",
+   "file": "audio/w/angry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happy",
+   "pos": "adj.",
+   "key": "happy",
+   "text": "happy.",
+   "ps": "hˈæpi .",
+   "file": "audio/w/happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "boring",
+   "pos": "adj.",
+   "key": "boring",
+   "text": "boring.",
+   "ps": "bˈɔɹɪŋ .",
+   "file": "audio/w/boring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "funny",
+   "pos": "adj.",
+   "key": "funny",
+   "text": "funny.",
+   "ps": "fˈʌni .",
+   "file": "audio/w/funny.opus"
+  },
+  {
+   "kind": "w",
+   "w": "love",
+   "pos": "v.",
+   "key": "love",
+   "text": "love.",
+   "ps": "lˈʌv .",
+   "file": "audio/w/love.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make",
+   "pos": "v.",
+   "key": "make",
+   "text": "make.",
+   "ps": "mˈAk .",
+   "file": "audio/w/make.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dislike",
+   "pos": "v.",
+   "key": "dislike",
+   "text": "dislike.",
+   "ps": "dɪslˈIk .",
+   "file": "audio/w/dislike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "miss",
+   "pos": "v.",
+   "key": "miss",
+   "text": "miss.",
+   "ps": "mˈɪs .",
+   "file": "audio/w/miss.opus"
   },
   {
    "kind": "w",
@@ -2649,6 +3180,546 @@
    "text": "Taking part in this activity was truly unforgettable. I made many American friends, helped them know China better, and felt deeply proud of my country. I hope our friendship will last forever.",
    "file": "audio/s/jn-8-eng-b-lixia-mid-2024/105e53ab.opus",
    "ps": "tˈAkɪŋ pˈɑɹt ɪn ðɪs æktˈɪvəTi wʌz tɹˈuli ˌʌnfəɹɡˈɛTəbᵊl . ˌI mˌAd mˈɛni əmˈɛɹəkᵊn fɹˈɛndz , hˈɛlpt ðˌɛm nˈO ʧˈInə bˈɛTəɹ , ænd fˈɛlt dˈipli pɹˈWd ʌv mI kˈʌntɹi . ˌI hˈOp ˌWəɹ fɹˈɛndʃˌɪp wɪl lˈæst fəɹˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That wooden sled is too old for us to use.",
+   "key": "2f760580",
+   "text": "That wooden sled is too old for us to use.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/2f760580.opus",
+   "ps": "ðˈæt wˈʊdᵊn slˈɛd ɪz tˈu ˈOld fɔɹ ˌʌs tə jˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This winter coat is too small for my younger brother.",
+   "key": "ccdf4626",
+   "text": "This winter coat is too small for my younger brother.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/ccdf4626.opus",
+   "ps": "ðˌɪs wˈɪntəɹ kˈOt ɪz tˈu smˈɔl fɔɹ mI jˈʌŋɡəɹ bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We saw a white rabbit running across the snowy yard.",
+   "key": "4df01759",
+   "text": "We saw a white rabbit running across the snowy yard.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/4df01759.opus",
+   "ps": "wˌi sˈɔ ɐ wˈIt ɹˈæbət ɹˈʌnɪŋ əkɹˈɔs ðə snˈOi jˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The box of winter clothes is too heavy for me.",
+   "key": "95db7dfb",
+   "text": "The box of winter clothes is too heavy for me.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/95db7dfb.opus",
+   "ps": "ðə bˈɑks ʌv wˈɪntəɹ klˈOðz ɪz tˈu hˈɛvi fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sam cleaned up the kitchen after dinner with his sister.",
+   "key": "022b2aa6",
+   "text": "Sam cleaned up the kitchen after dinner with his sister.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/022b2aa6.opus",
+   "ps": "sˈæm klˈind ˌʌp ðə kˈɪʧᵊn ˈæftəɹ dˈɪnəɹ wɪð hɪz sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Workers took down the old wooden house near the park.",
+   "key": "81aa58d2",
+   "text": "Workers took down the old wooden house near the park.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/81aa58d2.opus",
+   "ps": "wˈɜɹkəɹz tˈʊk dˌWn ði ˈOld wˈʊdᵊn hˈWs nˌɪɹ ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy climbed up the small hill behind his house.",
+   "key": "541f66a4",
+   "text": "The little boy climbed up the small hill behind his house.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/541f66a4.opus",
+   "ps": "ðə lˈɪTᵊl bˈY klˈImd ˌʌp ðə smˈɔl hˈɪl bəhˈInd hɪz hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The strong cold wind finally died down late at night.",
+   "key": "ff8b3f5d",
+   "text": "The strong cold wind finally died down late at night.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/ff8b3f5d.opus",
+   "ps": "ðə stɹˈɔŋ kˈOld wˈɪnd fˈInᵊli dˈId dˌWn lˈAt æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Because it snowed heavily, we stayed home all day.",
+   "key": "861a6132",
+   "text": "Because it snowed heavily, we stayed home all day.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/861a6132.opus",
+   "ps": "bəkˈʌz ɪt snˈOd hˈɛvəli , wi stˈAd hˈOm ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Wear your gloves outside, or your hands will get cold.",
+   "key": "429a2274",
+   "text": "Wear your gloves outside, or your hands will get cold.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/429a2274.opus",
+   "ps": "wˈɛɹ jʊɹ ɡlˈʌvz ˌWtsˈId , ɔɹ jʊɹ hˈændz wɪl ɡɛt kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before the sun went down, we finished our big snowman.",
+   "key": "af2d05da",
+   "text": "Before the sun went down, we finished our big snowman.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/af2d05da.opus",
+   "ps": "bəfˈɔɹ ðə sˈʌn wˈɛnt dˌWn , wi fˈɪnəʃt ˌWəɹ bˈɪɡ snˈOmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After the snow stopped, the children ran out to play.",
+   "key": "c28a2de8",
+   "text": "After the snow stopped, the children ran out to play.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/c28a2de8.opus",
+   "ps": "ˈæftəɹ ðə snˈO stˈɑpt , ðə ʧˈɪldɹᵊn ɹˈæn ˈWt tə plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mom shouted to us from the kitchen when dinner was ready.",
+   "key": "83b4e04a",
+   "text": "Mom shouted to us from the kitchen when dinner was ready.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/83b4e04a.opus",
+   "ps": "mˈɑm ʃˈWTᵻd tʊ ˌʌs fɹʌm ðə kˈɪʧᵊn wˌɛn dˈɪnəɹ wʌz ɹˈɛdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone laughed when the little dog slipped on the snow.",
+   "key": "34a65839",
+   "text": "Everyone laughed when the little dog slipped on the snow.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/34a65839.opus",
+   "ps": "ˈɛvɹiwən lˈæft wˌɛn ðə lˈɪTᵊl dˈɔɡ slˈɪpt ˌɔn ðə snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children cheered when they saw the heavy snow outside.",
+   "key": "f5c96b9e",
+   "text": "The children cheered when they saw the heavy snow outside.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/f5c96b9e.opus",
+   "ps": "ðə ʧˈɪldɹᵊn ʧˈɪɹd wˌɛn ðA sˈɔ ðə hˈɛvi snˈO ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom ran home quickly because it started to snow hard.",
+   "key": "547fec5e",
+   "text": "Tom ran home quickly because it started to snow hard.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/547fec5e.opus",
+   "ps": "tˈɑm ɹˈæn hˈOm kwˈɪkli bəkˈʌz ɪt stˈɑɹTᵻd tə snˈO hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sam wanted to build a big snowman in the yard.",
+   "key": "58cd5286",
+   "text": "Sam wanted to build a big snowman in the yard.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/58cd5286.opus",
+   "ps": "sˈæm wˈɑntᵻd tə bˈɪld ɐ bˈɪɡ snˈOmˌæn ɪn ðə jˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother gave me an orange after we played outside.",
+   "key": "3eeac369",
+   "text": "My brother gave me an orange after we played outside.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/3eeac369.opus",
+   "ps": "mˌI bɹˈʌðəɹ ɡˈAv mˌi ɐn ˈɔɹᵊnʤ ˈæftəɹ wi plˈAd ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please close the window because cold wind is blowing in.",
+   "key": "57386a7f",
+   "text": "Please close the window because cold wind is blowing in.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/57386a7f.opus",
+   "ps": "plˈiz klˈOz ðə wˈɪndO bəkˈʌz kˈOld wˈɪnd ɪz blˈOɪŋ ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We had dinner together after playing outside in the snow.",
+   "key": "73618828",
+   "text": "We had dinner together after playing outside in the snow.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/73618828.opus",
+   "ps": "wˌi hæd dˈɪnəɹ təɡˈɛðəɹ ˈæftəɹ plˈAɪŋ ˌWtsˈId ɪn ðə snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mom made a warm chocolate cake for our family tonight.",
+   "key": "dc370b7f",
+   "text": "Mom made a warm chocolate cake for our family tonight.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/dc370b7f.opus",
+   "ps": "mˈɑm mˌAd ɐ wˈɔɹm ʧˈɑkᵊlət kˈAk fɔɹ ˌWəɹ fˈæmᵊli tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Making a small mistake is not a big deal for kids.",
+   "key": "12648b40",
+   "text": "Making a small mistake is not a big deal for kids.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/12648b40.opus",
+   "ps": "mˈAkɪŋ ɐ smˈɔl məstˈAk ɪz nˌɑt ɐ bˈɪɡ dˈil fɔɹ kˈɪdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children played with a red ball in the park.",
+   "key": "00c4ce93",
+   "text": "The children played with a red ball in the park.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/00c4ce93.opus",
+   "ps": "ðə ʧˈɪldɹᵊn plˈAd wɪð ɐ ɹˈɛd bˈɔl ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That sounds like a really good idea for our weekend.",
+   "key": "e4076937",
+   "text": "That sounds like a really good idea for our weekend.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/e4076937.opus",
+   "ps": "ðˈæt sˈWndz lˈIk ɐ ɹˈiᵊli ɡˈʊd Idˈiə fɔɹ ˌWəɹ wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Dad was fixing up my broken sled in the yard.",
+   "key": "7a675c26",
+   "text": "Dad was fixing up my broken sled in the yard.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/7a675c26.opus",
+   "ps": "dˈæd wʌz fˈɪksɪŋ ˌʌp mI bɹˈOkən slˈɛd ɪn ðə jˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was looking up a new word in the dictionary.",
+   "key": "360d5455",
+   "text": "She was looking up a new word in the dictionary.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/360d5455.opus",
+   "ps": "ʃˌi wʌz lˈʊkɪŋ ˌʌp ɐ nˈu wˈɜɹd ɪn ðə dˈɪkʃənˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Amy was cutting out paper stars for her little sister.",
+   "key": "f7115532",
+   "text": "Amy was cutting out paper stars for her little sister.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/f7115532.opus",
+   "ps": "ˈAmi wʌz kˈʌTɪŋ ˈWt pˈApəɹ stˈɑɹz fɔɹ hɜɹ lˈɪTᵊl sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The warm sun was coming out from behind the clouds.",
+   "key": "458a3816",
+   "text": "The warm sun was coming out from behind the clouds.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/458a3816.opus",
+   "ps": "ðə wˈɔɹm sˈʌn wʌz kˈʌmɪŋ ˈWt fɹʌm bəhˈInd ðə klˈWdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little sister never goes outside without her warm hat.",
+   "key": "0f01e747",
+   "text": "My little sister never goes outside without her warm hat.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/0f01e747.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ nˈɛvəɹ ɡˈOz ˌWtsˈId wɪðˈWt hɜɹ wˈɔɹm hˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She first learned to skate when she was five years old.",
+   "key": "9f7f1345",
+   "text": "She first learned to skate when she was five years old.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/9f7f1345.opus",
+   "ps": "ʃˌi fˈɜɹst lˈɜɹnd tə skˈAt wˌɛn ʃi wʌz fˈIv jˈɪɹz ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Have you ever made a snow pony in your yard?",
+   "key": "91d5b1d8",
+   "text": "Have you ever made a snow pony in your yard?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/91d5b1d8.opus",
+   "ps": "hˌæv ju ˈɛvəɹ mˌAd ɐ snˈO pˈOni ɪn jʊɹ jˈɑɹd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The snowman fell down, so they built it again together.",
+   "key": "df9ab5ff",
+   "text": "The snowman fell down, so they built it again together.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/df9ab5ff.opus",
+   "ps": "ðə snˈOmˌæn fˈɛl dˌWn , sˌO ðA bˈɪlt ɪt əɡˈɛn təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It fell off the table and broke into small pieces.",
+   "key": "4b7d253f",
+   "text": "It fell off the table and broke into small pieces.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/4b7d253f.opus",
+   "ps": "ˌɪt fˈɛl ˈɔf ðə tˈAbᵊl ænd bɹˈOk ˈɪntu smˈɔl pˈisᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She put on her warm gloves before going outside to play.",
+   "key": "23c08514",
+   "text": "She put on her warm gloves before going outside to play.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/23c08514.opus",
+   "ps": "ʃˌi pˌʊt ˌɔn hɜɹ wˈɔɹm ɡlˈʌvz bəfˈɔɹ ɡˈOɪŋ ˌWtsˈId tə plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He made three big snowballs to build a tall snowman.",
+   "key": "370a95a8",
+   "text": "He made three big snowballs to build a tall snowman.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/370a95a8.opus",
+   "ps": "hˌi mˌAd θɹˈi bˈɪɡ snˈObˌɔlz tə bˈɪld ɐ tˈɔl snˈOmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They worked together all afternoon to finish the huge snowman.",
+   "key": "7226de65",
+   "text": "They worked together all afternoon to finish the huge snowman.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/7226de65.opus",
+   "ps": "ðˌA wˈɜɹkt təɡˈɛðəɹ ˈɔl ˌæftəɹnˈun tə fˈɪnəʃ ðə hjˈuʤ snˈOmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is still snowing outside, so we cannot ride bikes.",
+   "key": "bdb733ff",
+   "text": "It is still snowing outside, so we cannot ride bikes.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/bdb733ff.opus",
+   "ps": "ˌɪt ɪz stˈɪl snˈOɪŋ ˌWtsˈId , sˌO wi kənˈɑt ɹˈId bˈIks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children walked slowly forward through the deep white snow.",
+   "key": "539bba0a",
+   "text": "The children walked slowly forward through the deep white snow.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/539bba0a.opus",
+   "ps": "ðə ʧˈɪldɹᵊn wˈɔkt slˈOli fˈɔɹwəɹd θɹu ðə dˈip wˈIt snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children love to play outside after a heavy snowfall.",
+   "key": "1795489d",
+   "text": "The children love to play outside after a heavy snowfall.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/1795489d.opus",
+   "ps": "ðə ʧˈɪldɹᵊn lˈʌv tə plˈA ˌWtsˈId ˈæftəɹ ɐ hˈɛvi snˈOfˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The wind grew colder, so my sister stayed inside watching TV.",
+   "key": "8e6f9261",
+   "text": "The wind grew colder, so my sister stayed inside watching TV.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/8e6f9261.opus",
+   "ps": "ðə wˈɪnd ɡɹˈu kˈOldəɹ , sˌO mI sˈɪstəɹ stˈAd ɪnsˈId wˈɑʧɪŋ tˌivˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can wear my warm scarf if you feel cold.",
+   "key": "68067afb",
+   "text": "You can wear my warm scarf if you feel cold.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/68067afb.opus",
+   "ps": "jˌu kæn wˈɛɹ mI wˈɔɹm skˈɑɹf ɪf ju fˈil kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sam stayed outside to play although it was very cold.",
+   "key": "5d73a120",
+   "text": "Sam stayed outside to play although it was very cold.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/5d73a120.opus",
+   "ps": "sˈæm stˈAd ˌWtsˈId tə plˈA ɔlðˈO ɪt wʌz vˈɛɹi kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I wanted to play longer, but Mom called me home.",
+   "key": "6e1b862b",
+   "text": "I wanted to play longer, but Mom called me home.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/6e1b862b.opus",
+   "ps": "ˌI wˈɑntᵻd tə plˈA lˈɔŋɡəɹ , bˌʌt mˈɑm kˈɔld mˌi hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My gloves were wet, so I went home to dry them.",
+   "key": "3abdc35c",
+   "text": "My gloves were wet, so I went home to dry them.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/3abdc35c.opus",
+   "ps": "mˌI ɡlˈʌvz wɜɹ wˈɛt , sˌO ˌI wˈɛnt hˈOm tə dɹˈI ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should wear thicker coats on a colder winter day.",
+   "key": "0c4675fd",
+   "text": "We should wear thicker coats on a colder winter day.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/0c4675fd.opus",
+   "ps": "wˌi ʃˌʊd wˈɛɹ θˈɪkəɹ kˈOts ˌɔn ɐ kˈOldəɹ wˈɪntəɹ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Making a snow pony was a better idea for Becky.",
+   "key": "7af51672",
+   "text": "Making a snow pony was a better idea for Becky.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/7af51672.opus",
+   "ps": "mˈAkɪŋ ɐ snˈO pˈOni wʌz ɐ bˈɛTəɹ Idˈiə fɔɹ bˈɛki ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That heavy snowstorm brought even worse weather to our town.",
+   "key": "4595b977",
+   "text": "That heavy snowstorm brought even worse weather to our town.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/4595b977.opus",
+   "ps": "ðˈæt hˈɛvi snˈOstˌɔɹm bɹˈɔt ˈivən wˈɜɹs wˈɛðəɹ tʊ ˌWəɹ tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody wanted to hear a sadder ending to the story.",
+   "key": "88a753c8",
+   "text": "Nobody wanted to hear a sadder ending to the story.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/88a753c8.opus",
+   "ps": "nˈObˌɑdi wˈɑntᵻd tə hˈɪɹ ɐ sˈædəɹ ˈɛndɪŋ tə ðə stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Frozen snow is very hard and does not break easily.",
+   "key": "aa4d17a0",
+   "text": "Frozen snow is very hard and does not break easily.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/aa4d17a0.opus",
+   "ps": "fɹˈOzən snˈO ɪz vˈɛɹi hˈɑɹd ænd dˈʌz nˌɑt bɹˈAk ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children sat quietly by the warm fire after playing.",
+   "key": "707cac0d",
+   "text": "The children sat quietly by the warm fire after playing.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/707cac0d.opus",
+   "ps": "ðə ʧˈɪldɹᵊn sˈæt kwˈIətli bI ðə wˈɔɹm fˈIəɹ ˈæftəɹ plˈAɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We walked slowly on the icy street to stay safe.",
+   "key": "f6382c04",
+   "text": "We walked slowly on the icy street to stay safe.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/f6382c04.opus",
+   "ps": "wˌi wˈɔkt slˈOli ˌɔn ði ˈIsi stɹˈit tə stˈA sˈAf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She checked her homework carefully before going out to play.",
+   "key": "437d99aa",
+   "text": "She checked her homework carefully before going out to play.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/437d99aa.opus",
+   "ps": "ʃˌi ʧˈɛkt hɜɹ hˈOmwˌɜɹk kˈɛɹfᵊli bəfˈɔɹ ɡˈOɪŋ ˈWt tə plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He gave his little brother an angry look after that.",
+   "key": "52cfc76d",
+   "text": "He gave his little brother an angry look after that.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/52cfc76d.opus",
+   "ps": "hˌi ɡˈAv hɪz lˈɪTᵊl bɹˈʌðəɹ ɐn ˈæŋɡɹi lˈʊk ˈæftəɹ ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The girl gave her brother a happy smile this morning.",
+   "key": "ae8b758d",
+   "text": "The girl gave her brother a happy smile this morning.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/ae8b758d.opus",
+   "ps": "ðə ɡˈɜɹl ɡˈAv hɜɹ bɹˈʌðəɹ ɐ hˈæpi smˈIl ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched a boring movie on television during the snowstorm.",
+   "key": "cd49306e",
+   "text": "We watched a boring movie on television during the snowstorm.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/cd49306e.opus",
+   "ps": "wˌi wˈɑʧt ɐ bˈɔɹɪŋ mˈuvi ˌɔn tˈɛləvˌɪʒən dˈʊɹɪŋ ðə snˈOstˌɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister made a funny snowman with two carrot ears.",
+   "key": "6dc0cb5c",
+   "text": "My sister made a funny snowman with two carrot ears.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/6dc0cb5c.opus",
+   "ps": "mˌI sˈɪstəɹ mˌAd ɐ fˈʌni snˈOmˌæn wɪð tˈu kˈɛɹət ˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little sister will love this warm hat very much.",
+   "key": "808e76b8",
+   "text": "My little sister will love this warm hat very much.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/808e76b8.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ wɪl lˈʌv ðɪs wˈɔɹm hˈæt vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can make a small snow house in the garden.",
+   "key": "44d6a173",
+   "text": "We can make a small snow house in the garden.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/44d6a173.opus",
+   "ps": "wˌi kæn mˌAk ɐ smˈɔl snˈO hˈWs ɪn ðə ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some young children might dislike the cold wind in winter.",
+   "key": "87e80793",
+   "text": "Some young children might dislike the cold wind in winter.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/87e80793.opus",
+   "ps": "sˌʌm jˈʌŋ ʧˈɪldɹᵊn mˌIt dɪslˈIk ðə kˈOld wˈɪnd ɪn wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I will really miss these happy snowy days with my family.",
+   "key": "6f94694d",
+   "text": "I will really miss these happy snowy days with my family.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2024/6f94694d.opus",
+   "ps": "ˌI wɪl ɹˈiᵊli mˈɪs ðiz hˈæpi snˈOi dˈAz wɪð mI fˈæmᵊli ."
   },
   {
    "kind": "s",

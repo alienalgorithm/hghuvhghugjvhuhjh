@@ -613,8 +613,8 @@
    "w": "help ... out",
    "pos": "phr.",
    "key": "help-out~4c855768",
-   "text": "help something out.",
-   "ps": "hˈɛlp sˈʌmθˌɪŋ ˈWt .",
+   "text": "help somebody out.",
+   "ps": "hˈɛlp sˈʌmbədi ˈWt .",
    "file": "audio/w/help-out~4c855768.opus"
   },
   {
@@ -1027,8 +1027,8 @@
    "w": "cheer ... up",
    "pos": "phr.",
    "key": "cheer-up~dfde6f59",
-   "text": "cheer something up.",
-   "ps": "ʧˈɪɹ sˈʌmθˌɪŋ ˌʌp .",
+   "text": "cheer somebody up.",
+   "ps": "ʧˈɪɹ sˈʌmbədi ˌʌp .",
    "file": "audio/w/cheer-up~dfde6f59.opus"
   },
   {
@@ -1147,6 +1147,510 @@
    "text": "sense of social responsibility.",
    "ps": "sˈɛns ʌv sˈOʃᵊl ɹəspˌɑnsəbˈɪləTi .",
    "file": "audio/w/sense-of-social-responsibility.opus"
+  },
+  {
+   "kind": "w",
+   "w": "arriving",
+   "pos": "v.",
+   "key": "arriving",
+   "text": "arriving.",
+   "ps": "əɹˈIvɪŋ .",
+   "file": "audio/w/arriving.opus"
+  },
+  {
+   "kind": "w",
+   "w": "riding",
+   "pos": "v.",
+   "key": "riding",
+   "text": "riding.",
+   "ps": "ɹˈIdɪŋ .",
+   "file": "audio/w/riding.opus"
+  },
+  {
+   "kind": "w",
+   "w": "running",
+   "pos": "v.",
+   "key": "running",
+   "text": "running.",
+   "ps": "ɹˈʌnɪŋ .",
+   "file": "audio/w/running.opus"
+  },
+  {
+   "kind": "w",
+   "w": "falling",
+   "pos": "v.",
+   "key": "falling",
+   "text": "falling.",
+   "ps": "fˈɔlɪŋ .",
+   "file": "audio/w/falling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hard",
+   "pos": "adj.",
+   "key": "hard",
+   "text": "hard.",
+   "ps": "hˈɑɹd .",
+   "file": "audio/w/hard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quiet",
+   "pos": "adj.",
+   "key": "quiet",
+   "text": "quiet.",
+   "ps": "kwˈIət .",
+   "file": "audio/w/quiet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy",
+   "pos": "adj.",
+   "key": "easy",
+   "text": "easy.",
+   "ps": "ˈizi .",
+   "file": "audio/w/easy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cold",
+   "pos": "adj.",
+   "key": "cold",
+   "text": "cold.",
+   "ps": "kˈOld .",
+   "file": "audio/w/cold.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hardly",
+   "pos": "adv.",
+   "key": "hardly",
+   "text": "hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happily",
+   "pos": "adv.",
+   "key": "happily",
+   "text": "happily.",
+   "ps": "hˈæpəli .",
+   "file": "audio/w/happily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quickly",
+   "pos": "adv.",
+   "key": "quickly",
+   "text": "quickly.",
+   "ps": "kwˈɪkli .",
+   "file": "audio/w/quickly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give up",
+   "pos": "v. phr.",
+   "key": "give-up",
+   "text": "give up.",
+   "ps": "ɡˈɪv ˌʌp .",
+   "file": "audio/w/give-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "move on",
+   "pos": "v. phr.",
+   "key": "move-on",
+   "text": "move on.",
+   "ps": "mˈuv ˌɔn .",
+   "file": "audio/w/move-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up",
+   "pos": "v. phr.",
+   "key": "get-up",
+   "text": "get up.",
+   "ps": "ɡɛt ˈʌp .",
+   "file": "audio/w/get-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "depend on",
+   "pos": "v. phr.",
+   "key": "depend-on",
+   "text": "depend on.",
+   "ps": "dəpˈɛnd ˌɔn .",
+   "file": "audio/w/depend-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "although",
+   "pos": "conj.",
+   "key": "although",
+   "text": "although.",
+   "ps": "ɔlðˈO .",
+   "file": "audio/w/although.opus"
+  },
+  {
+   "kind": "w",
+   "w": "used",
+   "pos": "v.",
+   "key": "used",
+   "text": "used.",
+   "ps": "jˈuzd .",
+   "file": "audio/w/used.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lost",
+   "pos": "v.",
+   "key": "lost",
+   "text": "lost.",
+   "ps": "lˈɔst .",
+   "file": "audio/w/lost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "picked",
+   "pos": "v.",
+   "key": "picked",
+   "text": "picked.",
+   "ps": "pˈɪkt .",
+   "file": "audio/w/picked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "threw",
+   "pos": "v.",
+   "key": "threw",
+   "text": "threw.",
+   "ps": "θɹˈu .",
+   "file": "audio/w/threw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pressure",
+   "pos": "n.",
+   "key": "pressure",
+   "text": "pressure.",
+   "ps": "pɹˈɛʃəɹ .",
+   "file": "audio/w/pressure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "team",
+   "pos": "n.",
+   "key": "team",
+   "text": "team.",
+   "ps": "tˈim .",
+   "file": "audio/w/team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "control",
+   "pos": "n.",
+   "key": "control",
+   "text": "control.",
+   "ps": "kəntɹˈOl .",
+   "file": "audio/w/control.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "n.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in",
+   "pos": "prep.",
+   "key": "in",
+   "text": "in.",
+   "ps": "ˈɪn .",
+   "file": "audio/w/in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from",
+   "pos": "prep.",
+   "key": "from",
+   "text": "from.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "about",
+   "pos": "prep.",
+   "key": "about",
+   "text": "about.",
+   "ps": "əbˈWt .",
+   "file": "audio/w/about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "across",
+   "pos": "prep.",
+   "key": "across",
+   "text": "across.",
+   "ps": "əkɹˈɔs .",
+   "file": "audio/w/across.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happy",
+   "pos": "adj.",
+   "key": "happy",
+   "text": "happy.",
+   "ps": "hˈæpi .",
+   "file": "audio/w/happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angry",
+   "pos": "adj.",
+   "key": "angry",
+   "text": "angry.",
+   "ps": "ˈæŋɡɹi .",
+   "file": "audio/w/angry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excited",
+   "pos": "adj.",
+   "key": "excited",
+   "text": "excited.",
+   "ps": "ɪksˈITᵻd .",
+   "file": "audio/w/excited.opus"
+  },
+  {
+   "kind": "w",
+   "w": "told",
+   "pos": "v.",
+   "key": "told",
+   "text": "told.",
+   "ps": "tˈOld .",
+   "file": "audio/w/told.opus"
+  },
+  {
+   "kind": "w",
+   "w": "laughed",
+   "pos": "v.",
+   "key": "laughed",
+   "text": "laughed.",
+   "ps": "lˈæft .",
+   "file": "audio/w/laughed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "said",
+   "pos": "v.",
+   "key": "said",
+   "text": "said.",
+   "ps": "sˈɛd .",
+   "file": "audio/w/said.opus"
+  },
+  {
+   "kind": "w",
+   "w": "called",
+   "pos": "v.",
+   "key": "called",
+   "text": "called.",
+   "ps": "kˈɔld .",
+   "file": "audio/w/called.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wet",
+   "pos": "adj.",
+   "key": "wet",
+   "text": "wet.",
+   "ps": "wˈɛt .",
+   "file": "audio/w/wet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open",
+   "pos": "adj.",
+   "key": "open",
+   "text": "open.",
+   "ps": "ˈOpᵊn .",
+   "file": "audio/w/open.opus"
+  },
+  {
+   "kind": "w",
+   "w": "blind",
+   "pos": "adj.",
+   "key": "blind",
+   "text": "blind.",
+   "ps": "blˈInd .",
+   "file": "audio/w/blind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closed",
+   "pos": "adj.",
+   "key": "closed",
+   "text": "closed.",
+   "ps": "klˈOzd .",
+   "file": "audio/w/closed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competed",
+   "pos": "v.",
+   "key": "competed",
+   "text": "competed.",
+   "ps": "kəmpˈiTᵻd .",
+   "file": "audio/w/competed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finished",
+   "pos": "v.",
+   "key": "finished",
+   "text": "finished.",
+   "ps": "fˈɪnəʃt .",
+   "file": "audio/w/finished.opus"
+  },
+  {
+   "kind": "w",
+   "w": "changed",
+   "pos": "v.",
+   "key": "changed",
+   "text": "changed.",
+   "ps": "ʧˈAnʤd .",
+   "file": "audio/w/changed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stopped",
+   "pos": "v.",
+   "key": "stopped",
+   "text": "stopped.",
+   "ps": "stˈɑpt .",
+   "file": "audio/w/stopped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "predict",
+   "pos": "v.",
+   "key": "predict",
+   "text": "predict.",
+   "ps": "pɹidˈɪkt .",
+   "file": "audio/w/predict.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wonder",
+   "pos": "v.",
+   "key": "wonder",
+   "text": "wonder.",
+   "ps": "wˈʌndəɹ .",
+   "file": "audio/w/wonder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "difference",
+   "pos": "n.",
+   "key": "difference",
+   "text": "difference.",
+   "ps": "dˈɪfəɹəns .",
+   "file": "audio/w/difference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "independence",
+   "pos": "n.",
+   "key": "independence",
+   "text": "independence.",
+   "ps": "ˌɪndəpˈɛndᵊns .",
+   "file": "audio/w/independence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "importance",
+   "pos": "n.",
+   "key": "importance",
+   "text": "importance.",
+   "ps": "ɪmpˈɔɹtᵊns .",
+   "file": "audio/w/importance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "silence",
+   "pos": "n.",
+   "key": "silence",
+   "text": "silence.",
+   "ps": "sˈIləns .",
+   "file": "audio/w/silence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "When",
+   "pos": "conj.",
+   "key": "when~021e3a39",
+   "text": "When.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when~021e3a39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "If",
+   "pos": "conj.",
+   "key": "if~38e8bc26",
+   "text": "If.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if~38e8bc26.opus"
   },
   {
    "kind": "w",
@@ -1533,7 +2037,7 @@
    "key": "1b41fe27",
    "text": "Students at his school often learn by role-playing in first aid classes.",
    "file": "audio/s/jn-8-eng-b-changqing-mid-2024/1b41fe27.opus",
-   "ps": "stˈudᵊnts æt hɪz skˈul ˈɔfᵊn lˈɜɹn bI ɹˌOlplˈAɪŋ ɪn fˈɜɹst ˈAd klˈæsᵻz ."
+   "ps": "stˈudᵊnts æt hˈɪz skˈul ˈɔfᵊn lˈɜɹn bI ɹˌOlplˈAɪŋ ɪn fˈɜɹst ˈAd klˈæsᵻz ."
   },
   {
    "kind": "s",
@@ -2524,6 +3028,546 @@
    "text": "It not only helps me learn new skills and improve my communication ability, but also builds my sense of social responsibility and brings me joy.",
    "file": "audio/s/jn-8-eng-b-changqing-mid-2024/bddbc3ab.opus",
    "ps": "ˌɪt nˌɑt ˈOnli hˈɛlps mˌi lˈɜɹn nˈu skˈɪlz ænd ɪmpɹˈuv mI kəmjˌunəkˈAʃən əbˈɪləTi , bˌʌt ˈɔlsO bˈɪldz mI sˈɛns ʌv sˈOʃᵊl ɹəspˌɑnsəbˈɪləTi ænd bɹˈɪŋz mˌi ʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school bus is arriving at the park gate right now.",
+   "key": "6210b2d6",
+   "text": "Our school bus is arriving at the park gate right now.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/6210b2d6.opus",
+   "ps": "ˌWəɹ skˈul bˈʌs ɪz əɹˈIvɪŋ æt ðə pˈɑɹk ɡˈAt ɹˈIt nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Two boys were riding their bikes along the quiet river path.",
+   "key": "641e5a87",
+   "text": "Two boys were riding their bikes along the quiet river path.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/641e5a87.opus",
+   "ps": "tˈu bˈYz wɜɹ ɹˈIdɪŋ ðɛɹ bˈIks əlˈɔŋ ðə kwˈIət ɹˈɪvəɹ pˈæθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Clear water was running down the rocks into a small pool.",
+   "key": "1207d4e2",
+   "text": "Clear water was running down the rocks into a small pool.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/1207d4e2.opus",
+   "ps": "klˈɪɹ wˈɔTəɹ wʌz ɹˈʌnɪŋ dˌWn ðə ɹˈɑks ˈɪntu ɐ smˈɔl pˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Yellow leaves were falling slowly onto the wet grass below.",
+   "key": "fb03be2d",
+   "text": "Yellow leaves were falling slowly onto the wet grass below.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/fb03be2d.opus",
+   "ps": "jˈɛlO lˈivz wɜɹ fˈɔlɪŋ slˈOli ˈɑntˌu ðə wˈɛt ɡɹˈæs bəlˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is hard for young kids to climb up the wet hill.",
+   "key": "3eb6b42e",
+   "text": "It is hard for young kids to climb up the wet hill.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/3eb6b42e.opus",
+   "ps": "ˌɪt ɪz hˈɑɹd fɔɹ jˈʌŋ kˈɪdz tə klˈIm ˌʌp ðə wˈɛt hˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The forest was very quiet except for the sound of birds.",
+   "key": "ef0f6cdb",
+   "text": "The forest was very quiet except for the sound of birds.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/ef0f6cdb.opus",
+   "ps": "ðə fˈɔɹəst wʌz vˈɛɹi kwˈIət ɪksˈɛpt fɔɹ ðə sˈWnd ʌv bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This math problem is easy enough for everyone in our class.",
+   "key": "edddbde9",
+   "text": "This math problem is easy enough for everyone in our class.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/edddbde9.opus",
+   "ps": "ðˌɪs mˈæθ pɹˈɑbləm ɪz ˈizi ɪnˈʌf fɔɹ ˈɛvɹiwən ɪn ˌWəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The mountain wind was very cold after the sun went down.",
+   "key": "6f22e0b5",
+   "text": "The mountain wind was very cold after the sun went down.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/6f22e0b5.opus",
+   "ps": "ðə mˈWntᵊn wˈɪnd wʌz vˈɛɹi kˈOld ˈæftəɹ ðə sˈʌn wˈɛnt dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I hardly knew anyone when I first arrived at the camp.",
+   "key": "dbccc148",
+   "text": "I hardly knew anyone when I first arrived at the camp.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/dbccc148.opus",
+   "ps": "ˌI hˈɑɹdli nˈu ˈɛniwˌʌn wˌɛn ˌI fˈɜɹst əɹˈIvd æt ðə kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please cross the wet bridge carefully so you will not fall.",
+   "key": "05bffca1",
+   "text": "Please cross the wet bridge carefully so you will not fall.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/05bffca1.opus",
+   "ps": "plˈiz kɹˈɔs ðə wˈɛt bɹˈɪʤ kˈɛɹfᵊli sˌO ju wɪl nˌɑt fˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children laughed and played happily beside the clear stream.",
+   "key": "b4201b7e",
+   "text": "The children laughed and played happily beside the clear stream.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/b4201b7e.opus",
+   "ps": "ðə ʧˈɪldɹᵊn lˈæft ænd plˈAd hˈæpəli bəsˈId ðə klˈɪɹ stɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We packed our bags quickly before the heavy rain started.",
+   "key": "38c88654",
+   "text": "We packed our bags quickly before the heavy rain started.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/38c88654.opus",
+   "ps": "wˌi pˈækt ˌWəɹ bˈæɡz kwˈɪkli bəfˈɔɹ ðə hˈɛvi ɹˈAn stˈɑɹTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She felt very tired, but she refused to give up halfway.",
+   "key": "b2a04f12",
+   "text": "She felt very tired, but she refused to give up halfway.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/b2a04f12.opus",
+   "ps": "ʃˌi fˈɛlt vˈɛɹi tˈIəɹd , bˌʌt ʃi ɹəfjˈuzd tə ɡˈɪv ˌʌp hˌæfwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After a short rest by the river, we decided to move on.",
+   "key": "27ba12c1",
+   "text": "After a short rest by the river, we decided to move on.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/27ba12c1.opus",
+   "ps": "ˈæftəɹ ɐ ʃˈɔɹt ɹˈɛst bI ðə ɹˈɪvəɹ , wi dəsˈIdᵻd tə mˈuv ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I had to get up at six to catch the morning bus.",
+   "key": "d823bd8b",
+   "text": "I had to get up at six to catch the morning bus.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/d823bd8b.opus",
+   "ps": "ˌI hæd tə ɡɛt ˌʌp æt sˈɪks tə kˈæʧ ðə mˈɔɹnɪŋ bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should try not to depend on others too much.",
+   "key": "7a2476a2",
+   "text": "We should try not to depend on others too much.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/7a2476a2.opus",
+   "ps": "wˌi ʃˌʊd tɹˈI nˌɑt tə dəpˈɛnd ˌɔn ˈʌðəɹz tˈu mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We stayed inside the tent because the wind was blowing hard.",
+   "key": "a12afb92",
+   "text": "We stayed inside the tent because the wind was blowing hard.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/a12afb92.opus",
+   "ps": "wˌi stˈAd ɪnsˈId ðə tˈɛnt bəkˈʌz ðə wˈɪnd wʌz blˈOɪŋ hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The trail was very long, so we brought plenty of water.",
+   "key": "3d0e4b9e",
+   "text": "The trail was very long, so we brought plenty of water.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/3d0e4b9e.opus",
+   "ps": "ðə tɹˈAl wʌz vˈɛɹi lˈɔŋ , sˌO wi bɹˈɔt plˈɛnti ʌv wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The mountain was very high, but we reached the top together.",
+   "key": "028d027d",
+   "text": "The mountain was very high, but we reached the top together.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/028d027d.opus",
+   "ps": "ðə mˈWntᵊn wʌz vˈɛɹi hˈI , bˌʌt wi ɹˈiʧt ðə tˈɑp təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He kept running to the finish line, although his legs hurt.",
+   "key": "0cd6ea04",
+   "text": "He kept running to the finish line, although his legs hurt.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/0cd6ea04.opus",
+   "ps": "hˌi kˈɛpt ɹˈʌnɪŋ tə ðə fˈɪnəʃ lˈIn , ɔlðˈO hɪz lˈɛɡz hˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I used a wooden stick to help me climb the hill.",
+   "key": "65eb0be3",
+   "text": "I used a wooden stick to help me climb the hill.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/65eb0be3.opus",
+   "ps": "ˌI jˈuzd ɐ wˈʊdᵊn stˈɪk tə hˈɛlp mˌi klˈIm ðə hˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My friend slipped on the icy steps and lost his balance.",
+   "key": "dbd6cc0d",
+   "text": "My friend slipped on the icy steps and lost his balance.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/dbd6cc0d.opus",
+   "ps": "mˌI fɹˈɛnd slˈɪpt ˌɔn ði ˈIsi stˈɛps ænd lˈɔst hɪz bˈæləns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister picked some wild flowers beside the quiet river path.",
+   "key": "151e465d",
+   "text": "My sister picked some wild flowers beside the quiet river path.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/151e465d.opus",
+   "ps": "mˌI sˈɪstəɹ pˈɪkt sˌʌm wˈIld flˈWəɹz bəsˈId ðə kwˈIət ɹˈɪvəɹ pˈæθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Jack threw a flat stone across the calm lake water.",
+   "key": "5ba2320c",
+   "text": "Jack threw a flat stone across the calm lake water.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/5ba2320c.opus",
+   "ps": "ʤˈæk θɹˈu ɐ flˈæt stˈOn əkɹˈɔs ðə kˈɑm lˈAk wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Too much pressure from exams made the boy feel worried.",
+   "key": "16b49b13",
+   "text": "Too much pressure from exams made the boy feel worried.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/16b49b13.opus",
+   "ps": "tˈu mˈʌʧ pɹˈɛʃəɹ fɹʌm ɪɡzˈæmz mˌAd ðə bˈY fˈil wˈɜɹid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our team worked together and finished the hike before dark.",
+   "key": "fcafb436",
+   "text": "Our team worked together and finished the hike before dark.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/fcafb436.opus",
+   "ps": "ˌWəɹ tˈim wˈɜɹkt təɡˈɛðəɹ ænd fˈɪnəʃt ðə hˈIk bəfˈɔɹ dˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The driver kept the bus under control on the icy road.",
+   "key": "53aeaae9",
+   "text": "The driver kept the bus under control on the icy road.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/53aeaae9.opus",
+   "ps": "ðə dɹˈIvəɹ kˈɛpt ðə bˈʌs ˈʌndəɹ kəntɹˈOl ˌɔn ði ˈIsi ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With the help of our guide, we found the right path.",
+   "key": "5da5d206",
+   "text": "With the help of our guide, we found the right path.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/5da5d206.opus",
+   "ps": "wˌɪð ðə hˈɛlp ʌv ˌWəɹ ɡˈId , wi fˈWnd ðə ɹˈIt pˈæθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Several colorful fish were swimming slowly in the clear pond.",
+   "key": "228348d5",
+   "text": "Several colorful fish were swimming slowly in the clear pond.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/228348d5.opus",
+   "ps": "sˈɛvəɹəl kˈʌləɹfᵊl fˈɪʃ wɜɹ swˈɪmɪŋ slˈOli ɪn ðə klˈɪɹ pˈɑnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The brave boy jumped from the wooden bridge into the river.",
+   "key": "c238d5c8",
+   "text": "The brave boy jumped from the wooden bridge into the river.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/c238d5c8.opus",
+   "ps": "ðə bɹˈAv bˈY ʤˈʌmpt fɹʌm ðə wˈʊdᵊn bɹˈɪʤ ˈɪntu ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our guide told us an exciting story about this famous waterfall.",
+   "key": "6c55f7fd",
+   "text": "Our guide told us an exciting story about this famous waterfall.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/6c55f7fd.opus",
+   "ps": "ˌWəɹ ɡˈId tˈOld ˌʌs ɐn ɪksˈITɪŋ stˈɔɹi əbˈWt ðɪs fˈAməs wˈɔTəɹfˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A small boat moved slowly across the wide lake at sunset.",
+   "key": "fad7b93f",
+   "text": "A small boat moved slowly across the wide lake at sunset.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/fad7b93f.opus",
+   "ps": "ɐ smˈɔl bˈOt mˈuvd slˈOli əkɹˈɔs ðə wˈId lˈAk æt sˈʌnsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone was happy when we finally saw the beautiful waterfall.",
+   "key": "0d9062e3",
+   "text": "Everyone was happy when we finally saw the beautiful waterfall.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/0d9062e3.opus",
+   "ps": "ˈɛvɹiwən wʌz hˈæpi wˌɛn wi fˈInᵊli sˈɔ ðə bjˈuTəfəl wˈɔTəɹfˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother was angry because I forgot to bring my raincoat.",
+   "key": "c164d360",
+   "text": "My mother was angry because I forgot to bring my raincoat.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/c164d360.opus",
+   "ps": "mˌI mˈʌðəɹ wʌz ˈæŋɡɹi bəkˈʌz ˌI fəɹɡˈɑt tə bɹˈɪŋ mI ɹˈAnkˌOt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy was scared when he heard thunder at night.",
+   "key": "c5df493b",
+   "text": "The little boy was scared when he heard thunder at night.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/c5df493b.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wʌz skˈɛɹd wˌɛn hi hˈɜɹd θˈʌndəɹ æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We were all excited about our summer trip to the mountains.",
+   "key": "ffd95514",
+   "text": "We were all excited about our summer trip to the mountains.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/ffd95514.opus",
+   "ps": "wˌi wɜɹ ˈɔl ɪksˈITᵻd əbˈWt ˌWəɹ sˈʌməɹ tɹˈɪp tə ðə mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our coach told us to stay together during the river hike.",
+   "key": "8b8a8747",
+   "text": "Our coach told us to stay together during the river hike.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/8b8a8747.opus",
+   "ps": "ˌWəɹ kˈOʧ tˈOld ˌʌs tə stˈA təɡˈɛðəɹ dˈʊɹɪŋ ðə ɹˈɪvəɹ hˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone laughed when our guide told a funny story at camp.",
+   "key": "a457ffc7",
+   "text": "Everyone laughed when our guide told a funny story at camp.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/a457ffc7.opus",
+   "ps": "ˈɛvɹiwən lˈæft wˌɛn ˌWəɹ ɡˈId tˈOld ɐ fˈʌni stˈɔɹi æt kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My best friend said to me, \"Let's take a short break.\"",
+   "key": "d1f25d27",
+   "text": "My best friend said to me, \"Let's take a short break.\"",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/d1f25d27.opus",
+   "ps": "mˌI bˈɛst fɹˈɛnd sˈɛd tə mˌi , “ lˈɛts tˈAk ɐ ʃˈɔɹt bɹˈAk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I called my dad as soon as we arrived at camp.",
+   "key": "17d4f216",
+   "text": "I called my dad as soon as we arrived at camp.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/17d4f216.opus",
+   "ps": "ˌI kˈɔld mI dˈæd æz sˈun æz wi əɹˈIvd æt kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He stood by the river with his hair still wet.",
+   "key": "68221281",
+   "text": "He stood by the river with his hair still wet.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/68221281.opus",
+   "ps": "hˌi stˈʊd bI ðə ɹˈɪvəɹ wɪð hɪz hˈɛɹ stˈɪl wˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She lay on the grass with her eyes open, watching the clouds.",
+   "key": "5f718734",
+   "text": "She lay on the grass with her eyes open, watching the clouds.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/5f718734.opus",
+   "ps": "ʃˌi lˈA ˌɔn ðə ɡɹˈæs wɪð hɜɹ ˈIz ˈOpᵊn , wˈɑʧɪŋ ðə klˈWdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The kind guide dog helps the blind man cross busy streets.",
+   "key": "63c0718d",
+   "text": "The kind guide dog helps the blind man cross busy streets.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/63c0718d.opus",
+   "ps": "ðə kˈInd ɡˈId dˈɔɡ hˈɛlps ðə blˈInd mˈæn kɹˈɔs bˈɪzi stɹˈits ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He sat quietly under the tree with his eyes closed.",
+   "key": "ef6b6064",
+   "text": "He sat quietly under the tree with his eyes closed.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/ef6b6064.opus",
+   "ps": "hˌi sˈæt kwˈIətli ˈʌndəɹ ðə tɹˈi wɪð hɪz ˈIz klˈOzd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Two teams from different schools competed hard for the gold medal.",
+   "key": "bbe47e8c",
+   "text": "Two teams from different schools competed hard for the gold medal.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/bbe47e8c.opus",
+   "ps": "tˈu tˈimz fɹʌm dˈɪfəɹənt skˈulz kəmpˈiTᵻd hˈɑɹd fɔɹ ðə ɡˈOld mˈɛdᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We walked for three hours and finally finished the mountain trip.",
+   "key": "96c24fae",
+   "text": "We walked for three hours and finally finished the mountain trip.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/96c24fae.opus",
+   "ps": "wˌi wˈɔkt fɔɹ θɹˈi ˈWəɹz ænd fˈInᵊli fˈɪnəʃt ðə mˈWntᵊn tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The sudden heavy rain changed our plan for the weekend hike.",
+   "key": "d4567d0d",
+   "text": "The sudden heavy rain changed our plan for the weekend hike.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/d4567d0d.opus",
+   "ps": "ðə sˈʌdᵊn hˈɛvi ɹˈAn ʧˈAnʤd ˌWəɹ plˈæn fɔɹ ðə wˈikˌɛnd hˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The driver stopped the bus near the park gate at noon.",
+   "key": "0eb862cd",
+   "text": "The driver stopped the bus near the park gate at noon.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/0eb862cd.opus",
+   "ps": "ðə dɹˈIvəɹ stˈɑpt ðə bˈʌs nˌɪɹ ðə pˈɑɹk ɡˈAt æt nˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "No one can easily predict the mountain weather in summer.",
+   "key": "8669be0c",
+   "text": "No one can easily predict the mountain weather in summer.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/8669be0c.opus",
+   "ps": "nˈO wˈʌn kæn ˈizᵊli pɹidˈɪkt ðə mˈWntᵊn wˈɛðəɹ ɪn sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That hard hike made me realize how strong I really was.",
+   "key": "d91927f7",
+   "text": "That hard hike made me realize how strong I really was.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/d91927f7.opus",
+   "ps": "ðˈæt hˈɑɹd hˈIk mˌAd mˌi ɹˈiəlˌIz hˌW stɹˈɔŋ ˌI ɹˈiᵊli wʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The strange sound made me wonder what was behind the tree.",
+   "key": "d8bf70e9",
+   "text": "The strange sound made me wonder what was behind the tree.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/d8bf70e9.opus",
+   "ps": "ðə stɹˈAnʤ sˈWnd mˌAd mˌi wˈʌndəɹ wˌʌt wʌz bəhˈInd ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His honest advice made me trust him much more than before.",
+   "key": "8887e663",
+   "text": "His honest advice made me trust him much more than before.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/8887e663.opus",
+   "ps": "hˌɪz ˈɑnəst ədvˈIs mˌAd mˌi tɹˈʌst hˌɪm mˈʌʧ mˈɔɹ ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you tell the difference between these two mountain plants?",
+   "key": "0b4d84e8",
+   "text": "Can you tell the difference between these two mountain plants?",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/0b4d84e8.opus",
+   "ps": "kˌæn ju tˈɛl ðə dˈɪfəɹəns bətwˈin ðiz tˈu mˈWntᵊn plˈænts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Living at camp for a week taught me real independence.",
+   "key": "f9f73ef7",
+   "text": "Living at camp for a week taught me real independence.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/f9f73ef7.opus",
+   "ps": "lˈɪvɪŋ æt kˈæmp fɔɹ ɐ wˈik tˈɔt mˌi ɹˈiᵊl ˌɪndəpˈɛndᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher often talks about the importance of daily exercise.",
+   "key": "7e18f49c",
+   "text": "Our teacher often talks about the importance of daily exercise.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/7e18f49c.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ ˈɔfᵊn tˈɔks əbˈWt ði ɪmpˈɔɹtᵊns ʌv dˈAli ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody spoke a word, and the silence lasted five minutes.",
+   "key": "24f7da1c",
+   "text": "Nobody spoke a word, and the silence lasted five minutes.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/24f7da1c.opus",
+   "ps": "nˈObˌɑdi spˈOk ɐ wˈɜɹd , ænd ðə sˈIləns lˈæstᵻd fˈIv mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When we reached the top, the morning sun was shining brightly.",
+   "key": "63a95fb0",
+   "text": "When we reached the top, the morning sun was shining brightly.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/63a95fb0.opus",
+   "ps": "wˌɛn wi ɹˈiʧt ðə tˈɑp , ðə mˈɔɹnɪŋ sˈʌn wʌz ʃˈInɪŋ bɹˈItli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before you start a hike, check your shoes and water bottle.",
+   "key": "17f06426",
+   "text": "Before you start a hike, check your shoes and water bottle.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/17f06426.opus",
+   "ps": "bəfˈɔɹ ju stˈɑɹt ɐ hˈIk , ʧˈɛk jʊɹ ʃˈuz ænd wˈɔTəɹ bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although the river was cold, nobody wanted to turn back.",
+   "key": "14885cbc",
+   "text": "Although the river was cold, nobody wanted to turn back.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/14885cbc.opus",
+   "ps": "ɔlðˈO ðə ɹˈɪvəɹ wʌz kˈOld , nˈObˌɑdi wˈɑntᵻd tə tˈɜɹn bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If we work hard together, we can climb that high mountain.",
+   "key": "1952a871",
+   "text": "If we work hard together, we can climb that high mountain.",
+   "file": "audio/s/jn-8-eng-b-changqing-mid-2024/1952a871.opus",
+   "ps": "ˌɪf wi wˈɜɹk hˈɑɹd təɡˈɛðəɹ , wi kæn klˈIm ðˈæt hˈI mˈWntᵊn ."
   },
   {
    "kind": "s",

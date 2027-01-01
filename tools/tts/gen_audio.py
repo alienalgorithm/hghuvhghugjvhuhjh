@@ -206,6 +206,8 @@ PER = r"(person|people|day|night|hour|month|year|week|kg|ticket|time|piece|bottl
 HEADINGS = ["Welcome to China's Art Museum", "Flying kites", "Enjoying flowers", "Healthy school lunch", "A big farm", "No littering", "Say no to drawing",
             "Just look with your eyes", "No fire in forests", "Be a nice person"]     # headings that stand in one line with the first sentence of the paragraph
 SPECIAL_S = {   # whole sentences no general rule can read well
+    "One day, you will live alone.": "One day you will live alone.",                      # the comma always leaves a small hiss
+    "The rains stopped, and the three had to drink some seawater.": "The rains stopped and the three had to drink some seawater.",
     "• 1 banana • 1/2 apple • 3 strawberries • 3/4 cup of milk • 4 ice cubes":
         "one banana, half an apple, three strawberries, three quarters of a cup of milk, and four ice cubes",
     "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)²":

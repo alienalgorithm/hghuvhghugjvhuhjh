@@ -1269,8 +1269,8 @@
    "w": "share ... with",
    "pos": "phr.",
    "key": "share-with~66ef2b16",
-   "text": "share something with something.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "text": "share something with somebody.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
    "file": "audio/w/share-with~66ef2b16.opus"
   },
   {
@@ -1419,6 +1419,501 @@
   },
   {
    "kind": "w",
+   "w": "excited",
+   "pos": "adj.",
+   "key": "excited",
+   "text": "excited.",
+   "ps": "ɪksˈITᵻd .",
+   "file": "audio/w/excited.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relaxed",
+   "pos": "adj.",
+   "key": "relaxed",
+   "text": "relaxed.",
+   "ps": "ɹəlˈækst .",
+   "file": "audio/w/relaxed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hungry",
+   "pos": "adj.",
+   "key": "hungry",
+   "text": "hungry.",
+   "ps": "hˈʌŋɡɹi .",
+   "file": "audio/w/hungry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "math",
+   "pos": "n.",
+   "key": "math",
+   "text": "math.",
+   "ps": "mˈæθ .",
+   "file": "audio/w/math.opus"
+  },
+  {
+   "kind": "w",
+   "w": "history",
+   "pos": "n.",
+   "key": "history",
+   "text": "history.",
+   "ps": "hˈɪstəɹi .",
+   "file": "audio/w/history.opus"
+  },
+  {
+   "kind": "w",
+   "w": "science",
+   "pos": "n.",
+   "key": "science",
+   "text": "science.",
+   "ps": "sˈIəns .",
+   "file": "audio/w/science.opus"
+  },
+  {
+   "kind": "w",
+   "w": "music",
+   "pos": "n.",
+   "key": "music",
+   "text": "music.",
+   "ps": "mjˈuzɪk .",
+   "file": "audio/w/music.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cleaner",
+   "pos": "adj.",
+   "key": "cleaner",
+   "text": "cleaner.",
+   "ps": "klˈinəɹ .",
+   "file": "audio/w/cleaner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dirtier",
+   "pos": "adj.",
+   "key": "dirtier",
+   "text": "dirtier.",
+   "ps": "dˈɜɹTiəɹ .",
+   "file": "audio/w/dirtier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "friendlier",
+   "pos": "adj.",
+   "key": "friendlier",
+   "text": "friendlier.",
+   "ps": "fɹˈɛndliəɹ .",
+   "file": "audio/w/friendlier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prettier",
+   "pos": "adj.",
+   "key": "prettier",
+   "text": "prettier.",
+   "ps": "pɹˈɪTiəɹ .",
+   "file": "audio/w/prettier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up",
+   "pos": "v. phr.",
+   "key": "make-up",
+   "text": "make up.",
+   "ps": "mˌAk ˈʌp .",
+   "file": "audio/w/make-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ask about",
+   "pos": "v. phr.",
+   "key": "ask-about",
+   "text": "ask about.",
+   "ps": "ˈæsk əbˈWt .",
+   "file": "audio/w/ask-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wait for",
+   "pos": "v. phr.",
+   "key": "wait-for",
+   "text": "wait for.",
+   "ps": "wˈAt fɔɹ .",
+   "file": "audio/w/wait-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think of",
+   "pos": "v. phr.",
+   "key": "think-of",
+   "text": "think of.",
+   "ps": "θˈɪŋk ʌv .",
+   "file": "audio/w/think-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nothing",
+   "pos": "pron.",
+   "key": "nothing",
+   "text": "nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "something",
+   "pos": "pron.",
+   "key": "something",
+   "text": "something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something.opus"
+  },
+  {
+   "kind": "w",
+   "w": "everything",
+   "pos": "pron.",
+   "key": "everything",
+   "text": "everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything.opus"
+  },
+  {
+   "kind": "w",
+   "w": "anything",
+   "pos": "pron.",
+   "key": "anything",
+   "text": "anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything.opus"
+  },
+  {
+   "kind": "w",
+   "w": "story",
+   "pos": "n.",
+   "key": "story",
+   "text": "story.",
+   "ps": "stˈɔɹi .",
+   "file": "audio/w/story.opus"
+  },
+  {
+   "kind": "w",
+   "w": "news",
+   "pos": "n.",
+   "key": "news",
+   "text": "news.",
+   "ps": "nˈuz .",
+   "file": "audio/w/news.opus"
+  },
+  {
+   "kind": "w",
+   "w": "diary",
+   "pos": "n.",
+   "key": "diary",
+   "text": "diary.",
+   "ps": "dˈIəɹi .",
+   "file": "audio/w/diary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fact",
+   "pos": "n.",
+   "key": "fact",
+   "text": "fact.",
+   "ps": "fˈækt .",
+   "file": "audio/w/fact.opus"
+  },
+  {
+   "kind": "w",
+   "w": "full",
+   "pos": "adj.",
+   "key": "full",
+   "text": "full.",
+   "ps": "fˈʊl .",
+   "file": "audio/w/full.opus"
+  },
+  {
+   "kind": "w",
+   "w": "boring",
+   "pos": "adj.",
+   "key": "boring",
+   "text": "boring.",
+   "ps": "bˈɔɹɪŋ .",
+   "file": "audio/w/boring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "far",
+   "pos": "adj.",
+   "key": "far",
+   "text": "far.",
+   "ps": "fˈɑɹ .",
+   "file": "audio/w/far.opus"
+  },
+  {
+   "kind": "w",
+   "w": "poor",
+   "pos": "adj.",
+   "key": "poor",
+   "text": "poor.",
+   "ps": "pˈʊɹ .",
+   "file": "audio/w/poor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interested",
+   "pos": "adj.",
+   "key": "interested",
+   "text": "interested.",
+   "ps": "ˈɪntɹəstᵻd .",
+   "file": "audio/w/interested.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sad",
+   "pos": "adj.",
+   "key": "sad",
+   "text": "sad.",
+   "ps": "sˈæd .",
+   "file": "audio/w/sad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sorry",
+   "pos": "adj.",
+   "key": "sorry",
+   "text": "sorry.",
+   "ps": "sˈɔɹi .",
+   "file": "audio/w/sorry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep",
+   "pos": "v.",
+   "key": "keep",
+   "text": "keep.",
+   "ps": "kˈip .",
+   "file": "audio/w/keep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "touch",
+   "pos": "v.",
+   "key": "touch",
+   "text": "touch.",
+   "ps": "tˈʌʧ .",
+   "file": "audio/w/touch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "break",
+   "pos": "v.",
+   "key": "break",
+   "text": "break.",
+   "ps": "bɹˈAk .",
+   "file": "audio/w/break.opus"
+  },
+  {
+   "kind": "w",
+   "w": "watch",
+   "pos": "v.",
+   "key": "watch",
+   "text": "watch.",
+   "ps": "wˈɑʧ .",
+   "file": "audio/w/watch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stop",
+   "pos": "v.",
+   "key": "stop",
+   "text": "stop.",
+   "ps": "stˈɑp .",
+   "file": "audio/w/stop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "v.",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hear",
+   "pos": "v.",
+   "key": "hear",
+   "text": "hear.",
+   "ps": "hˈɪɹ .",
+   "file": "audio/w/hear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as",
+   "pos": "conj.",
+   "key": "as",
+   "text": "as.",
+   "ps": "ˈæz .",
+   "file": "audio/w/as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "adj.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "short",
+   "pos": "adj.",
+   "key": "short",
+   "text": "short.",
+   "ps": "ʃˈɔɹt .",
+   "file": "audio/w/short.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hard",
+   "pos": "adj.",
+   "key": "hard",
+   "text": "hard.",
+   "ps": "hˈɑɹd .",
+   "file": "audio/w/hard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "special",
+   "pos": "adj.",
+   "key": "special",
+   "text": "special.",
+   "ps": "spˈɛʃᵊl .",
+   "file": "audio/w/special.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from",
+   "pos": "prep.",
+   "key": "from",
+   "text": "from.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to",
+   "pos": "prep.",
+   "key": "to",
+   "text": "to.",
+   "ps": "tˈu .",
+   "file": "audio/w/to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "into",
+   "pos": "prep.",
+   "key": "into",
+   "text": "into.",
+   "ps": "ˈɪntu .",
+   "file": "audio/w/into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "with",
+   "pos": "prep.",
+   "key": "with",
+   "text": "with.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "beautifully",
+   "pos": "adv.",
+   "key": "beautifully",
+   "text": "beautifully.",
+   "ps": "bjˈuTəfəli .",
+   "file": "audio/w/beautifully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clearly",
+   "pos": "adv.",
+   "key": "clearly",
+   "text": "clearly.",
+   "ps": "klˈɪɹli .",
+   "file": "audio/w/clearly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "successfully",
+   "pos": "adv.",
+   "key": "successfully",
+   "text": "successfully.",
+   "ps": "səksˈɛsfəli .",
+   "file": "audio/w/successfully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shows",
+   "pos": "n.",
+   "key": "shows",
+   "text": "shows.",
+   "ps": "ʃˈOz .",
+   "file": "audio/w/shows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competitions",
+   "pos": "n.",
+   "key": "competitions",
+   "text": "competitions.",
+   "ps": "kˌɑmpətˈɪʃənz .",
+   "file": "audio/w/competitions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mirrors",
+   "pos": "n.",
+   "key": "mirrors",
+   "text": "mirrors.",
+   "ps": "mˈɪɹəɹz .",
+   "file": "audio/w/mirrors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ways",
+   "pos": "n.",
+   "key": "ways",
+   "text": "ways.",
+   "ps": "wˈAz .",
+   "file": "audio/w/ways.opus"
+  },
+  {
+   "kind": "w",
    "w": "umbrella",
    "pos": "n.",
    "key": "umbrella",
@@ -1515,15 +2010,6 @@
    "text": "supermarket.",
    "ps": "sˈupəɹmˌɑɹkət .",
    "file": "audio/w/supermarket.opus"
-  },
-  {
-   "kind": "w",
-   "w": "think of",
-   "pos": "v. phr.",
-   "key": "think-of",
-   "text": "think of.",
-   "ps": "θˈɪŋk ʌv .",
-   "file": "audio/w/think-of.opus"
   },
   {
    "kind": "w",
@@ -3342,6 +3828,546 @@
    "text": "Watching a movie on a huge screen makes me feel part of the story, and discussing it with friends afterward brings me great joy.",
    "file": "audio/s/jn-8-eng-a-lixia-mid-2024/3535610c.opus",
    "ps": "wˈɑʧɪŋ ɐ mˈuvi ˌɔn ɐ hjˈuʤ skɹˈin mˌAks mˌi fˈil pˈɑɹt ʌv ðə stˈɔɹi , ænd dɪskˈʌsɪŋ ɪt wɪð fɹˈɛndz ˈæftəɹwəɹd bɹˈɪŋz mˌi ɡɹˈAt ʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom felt unhappy because his favorite tree in the yard died.",
+   "key": "a96ec2c7",
+   "text": "Tom felt unhappy because his favorite tree in the yard died.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/a96ec2c7.opus",
+   "ps": "tˈɑm fˈɛlt ˌʌnhˈæpi bəkˈʌz hɪz fˈAvəɹət tɹˈi ɪn ðə jˈɑɹd dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The students were excited when they saw dolphins near the boat.",
+   "key": "26bd8e02",
+   "text": "The students were excited when they saw dolphins near the boat.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/26bd8e02.opus",
+   "ps": "ðə stˈudᵊnts wɜɹ ɪksˈITᵻd wˌɛn ðA sˈɔ dˈɑlfənz nˌɪɹ ðə bˈOt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After a quiet walk on the beach, she felt very relaxed.",
+   "key": "509b5148",
+   "text": "After a quiet walk on the beach, she felt very relaxed.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/509b5148.opus",
+   "ps": "ˈæftəɹ ɐ kwˈIət wˈɔk ˌɔn ðə bˈiʧ , ʃi fˈɛlt vˈɛɹi ɹəlˈækst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After walking along the shore for hours, the boy was hungry.",
+   "key": "82c5bb22",
+   "text": "After walking along the shore for hours, the boy was hungry.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/82c5bb22.opus",
+   "ps": "ˈæftəɹ wˈɔkɪŋ əlˈɔŋ ðə ʃˈɔɹ fɔɹ ˈWəɹz , ðə bˈY wʌz hˈʌŋɡɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our math teacher showed us an easy way to check answers.",
+   "key": "714aedab",
+   "text": "Our math teacher showed us an easy way to check answers.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/714aedab.opus",
+   "ps": "ˌWəɹ mˈæθ tˈiʧəɹ ʃˈOd ˌʌs ɐn ˈizi wˈA tə ʧˈɛk ˈænsəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched a short video during our history class this morning.",
+   "key": "37fc45aa",
+   "text": "We watched a short video during our history class this morning.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/37fc45aa.opus",
+   "ps": "wˌi wˈɑʧt ɐ ʃˈɔɹt vˈɪdiO dˈʊɹɪŋ ˌWəɹ hˈɪstəɹi klˈæs ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We planted small green beans in our science class last Friday.",
+   "key": "a6d12974",
+   "text": "We planted small green beans in our science class last Friday.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/a6d12974.opus",
+   "ps": "wˌi plˈæntᵻd smˈɔl ɡɹˈin bˈinz ɪn ˌWəɹ sˈIəns klˈæs lˈæst fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every student learned a new folk song in the music lesson.",
+   "key": "4a108baf",
+   "text": "Every student learned a new folk song in the music lesson.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/4a108baf.opus",
+   "ps": "ˈɛvəɹi stˈudᵊnt lˈɜɹnd ɐ nˈu fˈOk sˈɔŋ ɪn ðə mjˈuzɪk lˈɛsən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small river near our village became cleaner after we picked up trash.",
+   "key": "ddfafd2d",
+   "text": "The small river near our village became cleaner after we picked up trash.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/ddfafd2d.opus",
+   "ps": "ðə smˈɔl ɹˈɪvəɹ nˌɪɹ ˌWəɹ vˈɪlɪʤ bəkˈAm klˈinəɹ ˈæftəɹ wi pˈɪkt ˌʌp tɹˈæʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The beach got dirtier when people left plastic bags on it.",
+   "key": "35ba1e7f",
+   "text": "The beach got dirtier when people left plastic bags on it.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/35ba1e7f.opus",
+   "ps": "ðə bˈiʧ ɡɑt dˈɜɹTiəɹ wˌɛn pˈipᵊl lˈɛft plˈæstɪk bˈæɡz ˌɔn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My new neighbor became friendlier after we talked in the park.",
+   "key": "cb7db999",
+   "text": "My new neighbor became friendlier after we talked in the park.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/cb7db999.opus",
+   "ps": "mˌI nˈu nˈAbəɹ bəkˈAm fɹˈɛndliəɹ ˈæftəɹ wi tˈɔkt ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school garden looks prettier now with all the yellow flowers.",
+   "key": "f7413e8f",
+   "text": "Our school garden looks prettier now with all the yellow flowers.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/f7413e8f.opus",
+   "ps": "ˌWəɹ skˈul ɡˈɑɹdən lˈʊks pɹˈɪTiəɹ nˈW wɪð ˈɔl ðə jˈɛlO flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young boy tried to make up an excuse for arriving late.",
+   "key": "322d51eb",
+   "text": "The young boy tried to make up an excuse for arriving late.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/322d51eb.opus",
+   "ps": "ðə jˈʌŋ bˈY tɹˈId tə mˌAk ˌʌp ɐn ɪkskjˈus fɔɹ əɹˈIvɪŋ lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I called the park office to ask about the weekend cleanup.",
+   "key": "8131fbf9",
+   "text": "I called the park office to ask about the weekend cleanup.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/8131fbf9.opus",
+   "ps": "ˌI kˈɔld ðə pˈɑɹk ˈɔfəs tʊ ˈæsk əbˈWt ðə wˈikˌɛnd klˈinˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We stood at the school gate to wait for our classmates.",
+   "key": "1c5d3d58",
+   "text": "We stood at the school gate to wait for our classmates.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/1c5d3d58.opus",
+   "ps": "wˌi stˈʊd æt ðə skˈul ɡˈAt tə wˈAt fɔɹ ˌWəɹ klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our class tried to think of a plan to save water.",
+   "key": "5a19ea00",
+   "text": "Our class tried to think of a plan to save water.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/5a19ea00.opus",
+   "ps": "ˌWəɹ klˈæs tɹˈId tə θˈɪŋk ʌv ɐ plˈæn tə sˈAv wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is nothing strange about his plan to help stray dogs.",
+   "key": "dc696674",
+   "text": "There is nothing strange about his plan to help stray dogs.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/dc696674.opus",
+   "ps": "ðˌɛɹ ɪz nˈʌθɪŋ stɹˈAnʤ əbˈWt hɪz plˈæn tə hˈɛlp stɹˈA dˈɔɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I saw something moving slowly near the rocks by the sea.",
+   "key": "d59d0f9d",
+   "text": "I saw something moving slowly near the rocks by the sea.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/d59d0f9d.opus",
+   "ps": "ˌI sˈɔ sˈʌmθˌɪŋ mˈuvɪŋ slˈOli nˌɪɹ ðə ɹˈɑks bI ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everything in the small seaside village looks clean and quiet today.",
+   "key": "4611cbd4",
+   "text": "Everything in the small seaside village looks clean and quiet today.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/4611cbd4.opus",
+   "ps": "ˈɛvəɹiθˌɪŋ ɪn ðə smˈɔl sˈisˌId vˈɪlɪʤ lˈʊks klˈin ænd kwˈIət tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We did not leave anything behind on the beach after our picnic.",
+   "key": "cc0e80a9",
+   "text": "We did not leave anything behind on the beach after our picnic.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/cc0e80a9.opus",
+   "ps": "wˌi dˈɪd nˌɑt lˈiv ˈɛniθˌɪŋ bəhˈInd ˌɔn ðə bˈiʧ ˈæftəɹ ˌWəɹ pˈɪknˌɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandmother likes to tell me a story before I sleep.",
+   "key": "3f84c569",
+   "text": "My grandmother likes to tell me a story before I sleep.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/3f84c569.opus",
+   "ps": "mˌI ɡɹˈændmˌʌðəɹ lˈIks tə tˈɛl mˌi ɐ stˈɔɹi bəfˈɔɹ ˌI slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched some interesting news about sea animals on TV last night.",
+   "key": "566d8944",
+   "text": "We watched some interesting news about sea animals on TV last night.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/566d8944.opus",
+   "ps": "wˌi wˈɑʧt sˌʌm ˈɪntɹəstɪŋ nˈuz əbˈWt sˈi ˈænəmᵊlz ˌɔn tˌivˈi lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister keeps a diary to remember every happy school day.",
+   "key": "e14d79c2",
+   "text": "My sister keeps a diary to remember every happy school day.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/e14d79c2.opus",
+   "ps": "mˌI sˈɪstəɹ kˈips ɐ dˈIəɹi tə ɹəmˈɛmbəɹ ˈɛvəɹi hˈæpi skˈul dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every student in our class knows this simple fact about water.",
+   "key": "be4cec54",
+   "text": "Every student in our class knows this simple fact about water.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/be4cec54.opus",
+   "ps": "ˈɛvəɹi stˈudᵊnt ɪn ˌWəɹ klˈæs nˈOz ðɪs sˈɪmpəl fˈækt əbˈWt wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small wooden basket was full of fresh red apples.",
+   "key": "ddf04a46",
+   "text": "The small wooden basket was full of fresh red apples.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/ddf04a46.opus",
+   "ps": "ðə smˈɔl wˈʊdᵊn bˈæskət wʌz fˈʊl ʌv fɹˈɛʃ ɹˈɛd ˈæpᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The long rainy afternoon was boring without any good books to read.",
+   "key": "3637523b",
+   "text": "The long rainy afternoon was boring without any good books to read.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/3637523b.opus",
+   "ps": "ðə lˈɔŋ ɹˈAni ˌæftəɹnˈun wʌz bˈɔɹɪŋ wɪðˈWt ˈɛni ɡˈʊd bˈʊks tə ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was too far for us to walk to the mountain village.",
+   "key": "6766acc6",
+   "text": "It was too far for us to walk to the mountain village.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/6766acc6.opus",
+   "ps": "ˌɪt wʌz tˈu fˈɑɹ fɔɹ ˌʌs tə wˈɔk tə ðə mˈWntᵊn vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The family was too poor to buy a warm winter coat.",
+   "key": "1d9df1b8",
+   "text": "The family was too poor to buy a warm winter coat.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/1d9df1b8.opus",
+   "ps": "ðə fˈæmᵊli wʌz tˈu pˈʊɹ tə bˈI ɐ wˈɔɹm wˈɪntəɹ kˈOt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My younger brother is very interested in reading books about nature.",
+   "key": "c7fd87a4",
+   "text": "My younger brother is very interested in reading books about nature.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/c7fd87a4.opus",
+   "ps": "mˌI jˈʌŋɡəɹ bɹˈʌðəɹ ɪz vˈɛɹi ˈɪntɹəstᵻd ɪn ɹˈidɪŋ bˈʊks əbˈWt nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We were surprised to see snow falling in late April.",
+   "key": "99dc66ce",
+   "text": "We were surprised to see snow falling in late April.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/99dc66ce.opus",
+   "ps": "wˌi wɜɹ səɹpɹˈIzd tə sˈi snˈO fˈɔlɪŋ ɪn lˈAt ˈApɹəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl was sad to hear that her pet bird was sick.",
+   "key": "e10f312b",
+   "text": "The little girl was sad to hear that her pet bird was sick.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/e10f312b.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl wʌz sˈæd tə hˈɪɹ ðæt hɜɹ pˈɛt bˈɜɹd wʌz sˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I am very sorry to be late for our morning meeting.",
+   "key": "9e2b7f7f",
+   "text": "I am very sorry to be late for our morning meeting.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/9e2b7f7f.opus",
+   "ps": "ˌI ɐm vˈɛɹi sˈɔɹi tə bi lˈAt fɔɹ ˌWəɹ mˈɔɹnɪŋ mˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone should keep the classroom clean after school every day.",
+   "key": "e4058f26",
+   "text": "Everyone should keep the classroom clean after school every day.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/e4058f26.opus",
+   "ps": "ˈɛvɹiwən ʃˌʊd kˈip ðə klˈæsɹˌum klˈin ˈæftəɹ skˈul ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Visitors must not touch the old paintings in the city museum.",
+   "key": "c5e48bbf",
+   "text": "Visitors must not touch the old paintings in the city museum.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/c5e48bbf.opus",
+   "ps": "vˈɪzəTəɹz mˈʌst nˌɑt tˈʌʧ ði ˈOld pˈAntɪŋz ɪn ðə sˈɪTi mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A heavy stone can easily break the thin window glass.",
+   "key": "24ee8522",
+   "text": "A heavy stone can easily break the thin window glass.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/24ee8522.opus",
+   "ps": "ɐ hˈɛvi stˈOn kæn ˈizᵊli bɹˈAk ðə θˈɪn wˈɪndO ɡlˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Small actions in daily life can save many wild sea animals.",
+   "key": "be311941",
+   "text": "Small actions in daily life can save many wild sea animals.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/be311941.opus",
+   "ps": "smˈɔl ˈækʃənz ɪn dˈAli lˈIf kæn sˈAv mˈɛni wˈIld sˈi ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father didn't watch the football game on TV last night.",
+   "key": "aa7b0c7f",
+   "text": "My father didn't watch the football game on TV last night.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/aa7b0c7f.opus",
+   "ps": "mˌI fˈɑðəɹ dˈɪdᵊnt wˈɑʧ ðə fˈʊtbˌɔl ɡˈAm ˌɔn tˌivˈi lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It started to rain, but the workers didn't stop at all.",
+   "key": "723bd7f9",
+   "text": "It started to rain, but the workers didn't stop at all.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/723bd7f9.opus",
+   "ps": "ˌɪt stˈɑɹTᵻd tə ɹˈAn , bˌʌt ðə wˈɜɹkəɹz dˈɪdᵊnt stˈɑp æt ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle didn't work yesterday because he had a bad cold.",
+   "key": "31ede727",
+   "text": "My uncle didn't work yesterday because he had a bad cold.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/31ede727.opus",
+   "ps": "mˌI ˈʌŋkəl dˈɪdᵊnt wˈɜɹk jˈɛstəɹdˌA bəkˈʌz hi hæd ɐ bˈæd kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was listening to music and didn't hear the phone ring.",
+   "key": "5b621a4d",
+   "text": "She was listening to music and didn't hear the phone ring.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/5b621a4d.opus",
+   "ps": "ʃˌi wʌz lˈɪsənɪŋ tə mjˈuzɪk ænd dˈɪdᵊnt hˈɪɹ ðə fˈOn ɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We will clean the park tomorrow if the weather is sunny.",
+   "key": "5cdffb91",
+   "text": "We will clean the park tomorrow if the weather is sunny.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/5cdffb91.opus",
+   "ps": "wˌi wɪl klˈin ðə pˈɑɹk təmˈɑɹO ɪf ðə wˈɛðəɹ ɪz sˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy smiled because he helped three small starfish reach the sea.",
+   "key": "382513ff",
+   "text": "The boy smiled because he helped three small starfish reach the sea.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/382513ff.opus",
+   "ps": "ðə bˈY smˈIld bəkˈʌz hi hˈɛlpt θɹˈi smˈɔl stˈɑɹfˌɪʃ ɹˈiʧ ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although the task was hard, the students never gave up trying.",
+   "key": "5a41d753",
+   "text": "Although the task was hard, the students never gave up trying.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/5a41d753.opus",
+   "ps": "ɔlðˈO ðə tˈæsk wʌz hˈɑɹd , ðə stˈudᵊnts nˈɛvəɹ ɡˈAv ˌʌp tɹˈIɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We stayed indoors as heavy rain began to fall outside.",
+   "key": "bc812aa6",
+   "text": "We stayed indoors as heavy rain began to fall outside.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/bc812aa6.opus",
+   "ps": "wˌi stˈAd ˈɪndˌɔɹz æz hˈɛvi ɹˈAn bəɡˈæn tə fˈɔl ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Picking up litter in the park is a very good habit.",
+   "key": "875e9931",
+   "text": "Picking up litter in the park is a very good habit.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/875e9931.opus",
+   "ps": "pˈɪkɪŋ ˌʌp lˈɪTəɹ ɪn ðə pˈɑɹk ɪz ɐ vˈɛɹi ɡˈʊd hˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We took a short rest under the tree after planting flowers.",
+   "key": "90e47be5",
+   "text": "We took a short rest under the tree after planting flowers.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/90e47be5.opus",
+   "ps": "wˌi tˈʊk ɐ ʃˈɔɹt ɹˈɛst ˈʌndəɹ ðə tɹˈi ˈæftəɹ plˈæntɪŋ flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Saving all the animals alone is a very hard job.",
+   "key": "7b9825cc",
+   "text": "Saving all the animals alone is a very hard job.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/7b9825cc.opus",
+   "ps": "sˈAvɪŋ ˈɔl ði ˈænəmᵊlz əlˈOn ɪz ɐ vˈɛɹi hˈɑɹd ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother made a special cake for my fourteenth birthday.",
+   "key": "5e031b2d",
+   "text": "My mother made a special cake for my fourteenth birthday.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/5e031b2d.opus",
+   "ps": "mˌI mˈʌðəɹ mˌAd ɐ spˈɛʃᵊl kˈAk fɔɹ mI fˌɔɹtˈinθ bˈɜɹθdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We walked home together from the train station before dark.",
+   "key": "e7349f2e",
+   "text": "We walked home together from the train station before dark.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/e7349f2e.opus",
+   "ps": "wˌi wˈɔkt hˈOm təɡˈɛðəɹ fɹʌm ðə tɹˈAn stˈAʃən bəfˈɔɹ dˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We took a green bus to the beach early this morning.",
+   "key": "1c8c325a",
+   "text": "We took a green bus to the beach early this morning.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/1c8c325a.opus",
+   "ps": "wˌi tˈʊk ɐ ɡɹˈin bˈʌs tə ðə bˈiʧ ˈɜɹli ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little dog ran happily into the warm living room.",
+   "key": "d006b02a",
+   "text": "The little dog ran happily into the warm living room.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/d006b02a.opus",
+   "ps": "ðə lˈɪTᵊl dˈɔɡ ɹˈæn hˈæpəli ˈɪntu ðə wˈɔɹm lˈɪvɪŋ ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy shared his lunch with a hungry cat outside.",
+   "key": "7abcea4e",
+   "text": "The boy shared his lunch with a hungry cat outside.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/7abcea4e.opus",
+   "ps": "ðə bˈY ʃˈɛɹd hɪz lˈʌnʧ wɪð ɐ hˈʌŋɡɹi kˈæt ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The stars shone beautifully in the clear night sky above us.",
+   "key": "f23e5f61",
+   "text": "The stars shone beautifully in the clear night sky above us.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/f23e5f61.opus",
+   "ps": "ðə stˈɑɹz ʃˈOn bjˈuTəfəli ɪn ðə klˈɪɹ nˈIt skˈI əbˈʌv ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy sat quietly in the library and read his book.",
+   "key": "6bb21112",
+   "text": "The boy sat quietly in the library and read his book.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/6bb21112.opus",
+   "ps": "ðə bˈY sˈæt kwˈIətli ɪn ðə lˈIbɹˌɛɹi ænd ɹˈɛd hɪz bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher explained the new rule clearly to every student.",
+   "key": "733e34e1",
+   "text": "Our teacher explained the new rule clearly to every student.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/733e34e1.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ ɪksplˈAnd ðə nˈu ɹˈul klˈɪɹli tʊ ˈɛvəɹi stˈudᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The team successfully planted fifty young trees along the road.",
+   "key": "0666cc8f",
+   "text": "The team successfully planted fifty young trees along the road.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/0666cc8f.opus",
+   "ps": "ðə tˈim səksˈɛsfəli plˈæntᵻd fˈɪfti jˈʌŋ tɹˈiz əlˈɔŋ ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents enjoy watching nature shows on TV every Sunday.",
+   "key": "e5f87a8f",
+   "text": "My parents enjoy watching nature shows on TV every Sunday.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/e5f87a8f.opus",
+   "ps": "mˌI pˈɛɹᵊnts ɪnʤˈY wˈɑʧɪŋ nˈAʧəɹ ʃˈOz ˌɔn tˌivˈi ˈɛvəɹi sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school holds fun sports competitions every spring and autumn.",
+   "key": "6619b266",
+   "text": "Our school holds fun sports competitions every spring and autumn.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/6619b266.opus",
+   "ps": "ˌWəɹ skˈul hˈOldz fˈʌn spˈɔɹts kˌɑmpətˈɪʃənz ˈɛvəɹi spɹˈɪŋ ænd ˈɔTəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are two big mirrors on the wall of the dance room.",
+   "key": "16cc15cd",
+   "text": "There are two big mirrors on the wall of the dance room.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/16cc15cd.opus",
+   "ps": "ðˌɛɹ ɑɹ tˈu bˈɪɡ mˈɪɹəɹz ˌɔn ðə wˈɔl ʌv ðə dˈæns ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We found three simple ways to save electricity at home.",
+   "key": "7a36d23a",
+   "text": "We found three simple ways to save electricity at home.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/7a36d23a.opus",
+   "ps": "wˌi fˈWnd θɹˈi sˈɪmpəl wˈAz tə sˈAv əlˌɛktɹˈɪsəTi æt hˈOm ."
   },
   {
    "kind": "s",

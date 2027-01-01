@@ -352,8 +352,8 @@
    "w": "ask ... for help",
    "pos": "phr.",
    "key": "ask-for-help~7c29ceae",
-   "text": "ask something for help.",
-   "ps": "ˈæsk sˈʌmθˌɪŋ fɔɹ hˈɛlp .",
+   "text": "ask somebody for help.",
+   "ps": "ˈæsk sˈʌmbədi fɔɹ hˈɛlp .",
    "file": "audio/w/ask-for-help~7c29ceae.opus"
   },
   {
@@ -1402,6 +1402,492 @@
   },
   {
    "kind": "w",
+   "w": "trip",
+   "pos": "n.",
+   "key": "trip",
+   "text": "trip.",
+   "ps": "tɹˈɪp .",
+   "file": "audio/w/trip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "park",
+   "pos": "n.",
+   "key": "park",
+   "text": "park.",
+   "ps": "pˈɑɹk .",
+   "file": "audio/w/park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bed",
+   "pos": "n.",
+   "key": "bed",
+   "text": "bed.",
+   "ps": "bˈɛd .",
+   "file": "audio/w/bed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school",
+   "pos": "n.",
+   "key": "school",
+   "text": "school.",
+   "ps": "skˈul .",
+   "file": "audio/w/school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "buy",
+   "pos": "v.",
+   "key": "buy",
+   "text": "buy.",
+   "ps": "bˈI .",
+   "file": "audio/w/buy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sell",
+   "pos": "v.",
+   "key": "sell",
+   "text": "sell.",
+   "ps": "sˈɛl .",
+   "file": "audio/w/sell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play",
+   "pos": "v.",
+   "key": "play",
+   "text": "play.",
+   "ps": "plˈA .",
+   "file": "audio/w/play.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find",
+   "pos": "v.",
+   "key": "find",
+   "text": "find.",
+   "ps": "fˈInd .",
+   "file": "audio/w/find.opus"
+  },
+  {
+   "kind": "w",
+   "w": "helps",
+   "pos": "v.",
+   "key": "helps",
+   "text": "helps.",
+   "ps": "hˈɛlps .",
+   "file": "audio/w/helps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talks",
+   "pos": "v.",
+   "key": "talks",
+   "text": "talks.",
+   "ps": "tˈɔks .",
+   "file": "audio/w/talks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "takes",
+   "pos": "v.",
+   "key": "takes",
+   "text": "takes.",
+   "ps": "tˈAks .",
+   "file": "audio/w/takes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "asks",
+   "pos": "v.",
+   "key": "asks",
+   "text": "asks.",
+   "ps": "ˈæsks .",
+   "file": "audio/w/asks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lessons",
+   "pos": "n.",
+   "key": "lessons",
+   "text": "lessons.",
+   "ps": "lˈɛsənz .",
+   "file": "audio/w/lessons.opus"
+  },
+  {
+   "kind": "w",
+   "w": "things",
+   "pos": "n.",
+   "key": "things",
+   "text": "things.",
+   "ps": "θˈɪŋz .",
+   "file": "audio/w/things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "classes",
+   "pos": "n.",
+   "key": "classes",
+   "text": "classes.",
+   "ps": "klˈæsᵻz .",
+   "file": "audio/w/classes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "subjects",
+   "pos": "n.",
+   "key": "subjects",
+   "text": "subjects.",
+   "ps": "sˈʌbʤɛkts .",
+   "file": "audio/w/subjects.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tidy",
+   "pos": "adj.",
+   "key": "tidy",
+   "text": "tidy.",
+   "ps": "tˈIdi .",
+   "file": "audio/w/tidy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happy",
+   "pos": "adj.",
+   "key": "happy",
+   "text": "happy.",
+   "ps": "hˈæpi .",
+   "file": "audio/w/happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy",
+   "pos": "adj.",
+   "key": "healthy",
+   "text": "healthy.",
+   "ps": "hˈɛlθi .",
+   "file": "audio/w/healthy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "need",
+   "pos": "v.",
+   "key": "need",
+   "text": "need.",
+   "ps": "nˈid .",
+   "file": "audio/w/need.opus"
+  },
+  {
+   "kind": "w",
+   "w": "want",
+   "pos": "v.",
+   "key": "want",
+   "text": "want.",
+   "ps": "wˈɑnt .",
+   "file": "audio/w/want.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see",
+   "pos": "v.",
+   "key": "see",
+   "text": "see.",
+   "ps": "sˈi .",
+   "file": "audio/w/see.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how",
+   "pos": "adv.",
+   "key": "how",
+   "text": "how.",
+   "ps": "hˈW .",
+   "file": "audio/w/how.opus"
+  },
+  {
+   "kind": "w",
+   "w": "where",
+   "pos": "adv.",
+   "key": "where",
+   "text": "where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where.opus"
+  },
+  {
+   "kind": "w",
+   "w": "what",
+   "pos": "pron.",
+   "key": "what",
+   "text": "what.",
+   "ps": "wˈʌt .",
+   "file": "audio/w/what.opus"
+  },
+  {
+   "kind": "w",
+   "w": "who",
+   "pos": "pron.",
+   "key": "who",
+   "text": "who.",
+   "ps": "hˈu .",
+   "file": "audio/w/who.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "or",
+   "pos": "conj.",
+   "key": "or",
+   "text": "or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "books",
+   "pos": "n.",
+   "key": "books",
+   "text": "books.",
+   "ps": "bˈʊks .",
+   "file": "audio/w/books.opus"
+  },
+  {
+   "kind": "w",
+   "w": "games",
+   "pos": "n.",
+   "key": "games",
+   "text": "games.",
+   "ps": "ɡˈAmz .",
+   "file": "audio/w/games.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cards",
+   "pos": "n.",
+   "key": "cards",
+   "text": "cards.",
+   "ps": "kˈɑɹdz .",
+   "file": "audio/w/cards.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Well",
+   "pos": "int.",
+   "key": "well~74e1ca29",
+   "text": "Well.",
+   "ps": "wˈɛl .",
+   "file": "audio/w/well~74e1ca29.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Right",
+   "pos": "adj.",
+   "key": "right~1e9e9f85",
+   "text": "Right.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/right~1e9e9f85.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Sure",
+   "pos": "adv.",
+   "key": "sure~9f2975a0",
+   "text": "Sure.",
+   "ps": "ʃˈʊɹ .",
+   "file": "audio/w/sure~9f2975a0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Really",
+   "pos": "adv.",
+   "key": "really~df2c6ece",
+   "text": "Really.",
+   "ps": "ɹˈiᵊli .",
+   "file": "audio/w/really~df2c6ece.opus"
+  },
+  {
+   "kind": "w",
+   "w": "When",
+   "pos": "adv.",
+   "key": "when~021e3a39",
+   "text": "When.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when~021e3a39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Why",
+   "pos": "adv.",
+   "key": "why~7b8038d9",
+   "text": "Why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why~7b8038d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "can",
+   "pos": "modal v.",
+   "key": "can",
+   "text": "can.",
+   "ps": "kˈæn .",
+   "file": "audio/w/can.opus"
+  },
+  {
+   "kind": "w",
+   "w": "must",
+   "pos": "modal v.",
+   "key": "must",
+   "text": "must.",
+   "ps": "mˈʌst .",
+   "file": "audio/w/must.opus"
+  },
+  {
+   "kind": "w",
+   "w": "need",
+   "pos": "modal v.",
+   "key": "need",
+   "text": "need.",
+   "ps": "nˈid .",
+   "file": "audio/w/need.opus"
+  },
+  {
+   "kind": "w",
+   "w": "will",
+   "pos": "aux.",
+   "key": "will",
+   "text": "will.",
+   "ps": "wˈɪl .",
+   "file": "audio/w/will.opus"
+  },
+  {
+   "kind": "w",
+   "w": "test",
+   "pos": "n.",
+   "key": "test",
+   "text": "test.",
+   "ps": "tˈɛst .",
+   "file": "audio/w/test.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time",
+   "pos": "n.",
+   "key": "time",
+   "text": "time.",
+   "ps": "tˈIm .",
+   "file": "audio/w/time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look",
+   "pos": "n.",
+   "key": "look",
+   "text": "look.",
+   "ps": "lˈʊk .",
+   "file": "audio/w/look.opus"
+  },
+  {
+   "kind": "w",
+   "w": "day",
+   "pos": "n.",
+   "key": "day",
+   "text": "day.",
+   "ps": "dˈA .",
+   "file": "audio/w/day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have",
+   "pos": "v.",
+   "key": "have",
+   "text": "have.",
+   "ps": "hˈæv .",
+   "file": "audio/w/have.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get",
+   "pos": "v.",
+   "key": "get",
+   "text": "get.",
+   "ps": "ɡˈɛt .",
+   "file": "audio/w/get.opus"
+  },
+  {
+   "kind": "w",
+   "w": "call",
+   "pos": "v.",
+   "key": "call",
+   "text": "call.",
+   "ps": "kˈɔl .",
+   "file": "audio/w/call.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "v.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "like",
+   "pos": "v.",
+   "key": "like",
+   "text": "like.",
+   "ps": "lˈIk .",
+   "file": "audio/w/like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take",
+   "pos": "v.",
+   "key": "take",
+   "text": "take.",
+   "ps": "tˈAk .",
+   "file": "audio/w/take.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think",
+   "pos": "v.",
+   "key": "think",
+   "text": "think.",
+   "ps": "θˈɪŋk .",
+   "file": "audio/w/think.opus"
+  },
+  {
+   "kind": "w",
    "w": "the",
    "pos": "",
    "key": "the",
@@ -1548,15 +2034,6 @@
    "kind": "w",
    "w": "really",
    "pos": "",
-   "key": "really",
-   "text": "really.",
-   "ps": "ɹˈiᵊli .",
-   "file": "audio/w/really.opus"
-  },
-  {
-   "kind": "w",
-   "w": "really",
-   "pos": "adv.",
    "key": "really",
    "text": "really.",
    "ps": "ɹˈiᵊli .",
@@ -3154,6 +3631,546 @@
    "text": "Li Ming.",
    "file": "audio/s/jn-7-eng-a-changqing-mid-2025/4840e8b3.opus",
    "ps": "lˈi mˈiŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My family plans to take a short trip next Sunday.",
+   "key": "11419ea6",
+   "text": "My family plans to take a short trip next Sunday.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/11419ea6.opus",
+   "ps": "mˌI fˈæmᵊli plˈænz tə tˈAk ɐ ʃˈɔɹt tɹˈɪp nˈɛkst sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often take a walk in the park after dinner.",
+   "key": "34c04e54",
+   "text": "We often take a walk in the park after dinner.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/34c04e54.opus",
+   "ps": "wˌi ˈɔfᵊn tˈAk ɐ wˈɔk ɪn ðə pˈɑɹk ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister stays in bed and reads books on Sunday.",
+   "key": "88d4f8b6",
+   "text": "My sister stays in bed and reads books on Sunday.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/88d4f8b6.opus",
+   "ps": "mˌI sˈɪstəɹ stˈAz ɪn bˈɛd ænd ɹˈidz bˈʊks ˌɔn sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother walks to school with his best friend every morning.",
+   "key": "8c935ea9",
+   "text": "My brother walks to school with his best friend every morning.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/8c935ea9.opus",
+   "ps": "mˌI bɹˈʌðəɹ wˈɔks tə skˈul wɪð hɪz bˈɛst fɹˈɛnd ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I want to buy a new storybook for my cousin.",
+   "key": "5d128b5c",
+   "text": "I want to buy a new storybook for my cousin.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/5d128b5c.opus",
+   "ps": "ˌI wˈɑnt tə bˈI ɐ nˈu stˈɔɹibˌʊk fɔɹ mI kˈʌzᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle wants to sell his old bike this Sunday.",
+   "key": "49621e44",
+   "text": "My uncle wants to sell his old bike this Sunday.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/49621e44.opus",
+   "ps": "mˌI ˈʌŋkəl wˈɑnts tə sˈɛl hɪz ˈOld bˈIk ðɪs sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom likes to play ball games with his friends outside.",
+   "key": "0a806c0c",
+   "text": "Tom likes to play ball games with his friends outside.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/0a806c0c.opus",
+   "ps": "tˈɑm lˈIks tə plˈA bˈɔl ɡˈAmz wɪð hɪz fɹˈɛndz ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I need to find my blue notebook before class starts.",
+   "key": "a4c7e897",
+   "text": "I need to find my blue notebook before class starts.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/a4c7e897.opus",
+   "ps": "ˌI nˈid tə fˈInd mI blˈu nˈOtbˌʊk bəfˈɔɹ klˈæs stˈɑɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My elder sister often helps me with my English homework.",
+   "key": "a10e3167",
+   "text": "My elder sister often helps me with my English homework.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/a10e3167.opus",
+   "ps": "mˌI ˈɛldəɹ sˈɪstəɹ ˈɔfᵊn hˈɛlps mˌi wɪð mI ˈɪŋɡlɪʃ hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our Chinese teacher often talks with us in the classroom after class.",
+   "key": "2018234e",
+   "text": "Our Chinese teacher often talks with us in the classroom after class.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/2018234e.opus",
+   "ps": "ˌWəɹ ʧˌInˈiz tˈiʧəɹ ˈɔfᵊn tˈɔks wɪð ˌʌs ɪn ðə klˈæsɹˌum ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father takes my little brother to the park every weekend.",
+   "key": "f7469bc3",
+   "text": "My father takes my little brother to the park every weekend.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/f7469bc3.opus",
+   "ps": "mˌI fˈɑðəɹ tˈAks mI lˈɪTᵊl bɹˈʌðəɹ tə ðə pˈɑɹk ˈɛvəɹi wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother always asks me to clean my room first.",
+   "key": "5db5a184",
+   "text": "My mother always asks me to clean my room first.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/5db5a184.opus",
+   "ps": "mˌI mˈʌðəɹ ˈɔlwˌAz ˈæsks mˌi tə klˈin mI ɹˈum fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We have four interesting lessons every morning at our school.",
+   "key": "a222c8d0",
+   "text": "We have four interesting lessons every morning at our school.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/a222c8d0.opus",
+   "ps": "wˌi hæv fˈɔɹ ˈɪntɹəstɪŋ lˈɛsənz ˈɛvəɹi mˈɔɹnɪŋ æt ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I have many fun things to do on Sunday afternoon.",
+   "key": "db583a4e",
+   "text": "I have many fun things to do on Sunday afternoon.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/db583a4e.opus",
+   "ps": "ˌI hæv mˈɛni fˈʌn θˈɪŋz tə dˈu ˌɔn sˈʌndˌA ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All the classes at my new school start at eight.",
+   "key": "782f513c",
+   "text": "All the classes at my new school start at eight.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/782f513c.opus",
+   "ps": "ˈɔl ðə klˈæsᵻz æt mI nˈu skˈul stˈɑɹt æt ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Chinese and math are my favorite subjects in middle school.",
+   "key": "9ebdb9a4",
+   "text": "Chinese and math are my favorite subjects in middle school.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/9ebdb9a4.opus",
+   "ps": "ʧˌInˈiz ænd mˈæθ ɑɹ mI fˈAvəɹət sˈʌbʤɛkts ɪn mˈɪdᵊl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My bedroom is always clean and tidy on school days.",
+   "key": "95a2aaba",
+   "text": "My bedroom is always clean and tidy on school days.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/95a2aaba.opus",
+   "ps": "mˌI bˈɛdɹˌum ɪz ˈɔlwˌAz klˈin ænd tˈIdi ˌɔn skˈul dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl is very happy to get a new gift.",
+   "key": "ca2f7ba0",
+   "text": "The little girl is very happy to get a new gift.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/ca2f7ba0.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl ɪz vˈɛɹi hˈæpi tə ɡɛt ɐ nˈu ɡˈɪft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Eating fresh vegetables every day helps keep us very healthy.",
+   "key": "33d11d4e",
+   "text": "Eating fresh vegetables every day helps keep us very healthy.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/33d11d4e.opus",
+   "ps": "ˈiTɪŋ fɹˈɛʃ vˈɛʤtəbəlz ˈɛvəɹi dˈA hˈɛlps kˈip ˌʌs vˈɛɹi hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents are usually free at home on Sunday mornings.",
+   "key": "993853ab",
+   "text": "My parents are usually free at home on Sunday mornings.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/993853ab.opus",
+   "ps": "mˌI pˈɛɹᵊnts ɑɹ jˈuʒəwəli fɹˈi æt hˈOm ˌɔn sˈʌndˌA mˈɔɹnɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father does not let me watch TV late at night.",
+   "key": "29b329ec",
+   "text": "My father does not let me watch TV late at night.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/29b329ec.opus",
+   "ps": "mˌI fˈɑðəɹ dˈʌz nˌɑt lˈɛt mˌi wˈɑʧ tˌivˈi lˈAt æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We do not need a big table in this small kitchen.",
+   "key": "76ffb44c",
+   "text": "We do not need a big table in this small kitchen.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/76ffb44c.opus",
+   "ps": "wˌi dˈu nˌɑt nˈid ɐ bˈɪɡ tˈAbᵊl ɪn ðɪs smˈɔl kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you want a cup of warm milk before bed?",
+   "key": "7893de94",
+   "text": "Do you want a cup of warm milk before bed?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/7893de94.opus",
+   "ps": "dˈu ju wˈɑnt ɐ kˈʌp ʌv wˈɔɹm mˈɪlk bəfˈɔɹ bˈɛd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can see two white birds in the tall tree.",
+   "key": "b1de3d43",
+   "text": "I can see two white birds in the tall tree.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/b1de3d43.opus",
+   "ps": "ˌI kæn sˈi tˈu wˈIt bˈɜɹdz ɪn ðə tˈɔl tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you tell me how to make a birthday card?",
+   "key": "fde85b81",
+   "text": "Can you tell me how to make a birthday card?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/fde85b81.opus",
+   "ps": "kˌæn ju tˈɛl mˌi hˌW tə mˌAk ɐ bˈɜɹθdˌA kˈɑɹd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you know where my sister put my red cap?",
+   "key": "d71774d8",
+   "text": "Do you know where my sister put my red cap?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/d71774d8.opus",
+   "ps": "dˈu ju nˈO wˌɛɹ mI sˈɪstəɹ pˌʊt mI ɹˈɛd kˈæp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please write down what you need for the school trip.",
+   "key": "17f30b16",
+   "text": "Please write down what you need for the school trip.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/17f30b16.opus",
+   "ps": "plˈiz ɹˈIt dˌWn wˌʌt ju nˈid fɔɹ ðə skˈul tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I want to know who helps you clean the classroom.",
+   "key": "26d7efae",
+   "text": "I want to know who helps you clean the classroom.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/26d7efae.opus",
+   "ps": "ˌI wˈɑnt tə nˈO hˌu hˈɛlps ju klˈin ðə klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This storybook is short, but it is very fun to read.",
+   "key": "0b162c53",
+   "text": "This storybook is short, but it is very fun to read.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/0b162c53.opus",
+   "ps": "ðˌɪs stˈɔɹibˌʊk ɪz ʃˈɔɹt , bˌʌt ɪt ɪz vˈɛɹi fˈʌn tə ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you want to play football or stay at home today?",
+   "key": "ba9dbd8d",
+   "text": "Do you want to play football or stay at home today?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/ba9dbd8d.opus",
+   "ps": "dˈu ju wˈɑnt tə plˈA fˈʊtbˌɔl ɔɹ stˈA æt hˈOm tədˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our new classroom is big and bright with six large windows.",
+   "key": "8c7b4531",
+   "text": "Our new classroom is big and bright with six large windows.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/8c7b4531.opus",
+   "ps": "ˌWəɹ nˈu klˈæsɹˌum ɪz bˈɪɡ ænd bɹˈIt wɪð sˈɪks lˈɑɹʤ wˈɪndOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is raining outside, so we stay at home and read.",
+   "key": "71d6cfd1",
+   "text": "It is raining outside, so we stay at home and read.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/71d6cfd1.opus",
+   "ps": "ˌɪt ɪz ɹˈAnɪŋ ˌWtsˈId , sˌO wi stˈA æt hˈOm ænd ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister puts all her picture books on the desk.",
+   "key": "26900040",
+   "text": "My sister puts all her picture books on the desk.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/26900040.opus",
+   "ps": "mˌI sˈɪstəɹ pˌʊts ˈɔl hɜɹ pˈɪkʧəɹ bˈʊks ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mom folds our clean clothes and puts them on the bed.",
+   "key": "9512b49b",
+   "text": "Mom folds our clean clothes and puts them on the bed.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/9512b49b.opus",
+   "ps": "mˈɑm fˈOldz ˌWəɹ klˈin klˈOðz ænd pˌʊts ðˌɛm ˌɔn ðə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often play fun word games in our English class.",
+   "key": "264c726e",
+   "text": "We often play fun word games in our English class.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/264c726e.opus",
+   "ps": "wˌi ˈɔfᵊn plˈA fˈʌn wˈɜɹd ɡˈAmz ɪn ˌWəɹ ˈɪŋɡlɪʃ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom puts five red word cards on the classroom desk.",
+   "key": "cd67ace7",
+   "text": "Tom puts five red word cards on the classroom desk.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/cd67ace7.opus",
+   "ps": "tˈɑm pˌʊts fˈIv ɹˈɛd wˈɜɹd kˈɑɹdz ˌɔn ðə klˈæsɹˌum dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Well, I think we should finish our homework first today.",
+   "key": "ff67d429",
+   "text": "Well, I think we should finish our homework first today.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/ff67d429.opus",
+   "ps": "wˈɛl , ˌI θˈɪŋk wi ʃˌʊd fˈɪnəʃ ˌWəɹ hˈOmwˌɜɹk fˈɜɹst tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Right, your answer to this math question is very good.",
+   "key": "2bf00db0",
+   "text": "Right, your answer to this math question is very good.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/2bf00db0.opus",
+   "ps": "ɹˈIt , jʊɹ ˈænsəɹ tə ðɪs mˈæθ kwˈɛsʧᵊn ɪz vˈɛɹi ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sure, I can help you clean the living room now.",
+   "key": "92b8f23d",
+   "text": "Sure, I can help you clean the living room now.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/92b8f23d.opus",
+   "ps": "ʃˈʊɹ , ˌI kæn hˈɛlp ju klˈin ðə lˈɪvɪŋ ɹˈum nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Really? Did you finish all your homework before six o'clock?",
+   "key": "35d76294",
+   "text": "Really? Did you finish all your homework before six o'clock?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/35d76294.opus",
+   "ps": "ɹˈiᵊli ? dˈɪd ju fˈɪnəʃ ˈɔl jʊɹ hˈOmwˌɜɹk bəfˈɔɹ sˈɪks əklˈɑk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When does your brother usually do his homework after school?",
+   "key": "2288f030",
+   "text": "When does your brother usually do his homework after school?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/2288f030.opus",
+   "ps": "wˌɛn dˈʌz jʊɹ bɹˈʌðəɹ jˈuʒəwəli dˈu hɪz hˈOmwˌɜɹk ˈæftəɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Who usually washes the dishes after dinner in your home?",
+   "key": "e921a51a",
+   "text": "Who usually washes the dishes after dinner in your home?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/e921a51a.opus",
+   "ps": "hˌu jˈuʒəwəli wˈɔʃᵻz ðə dˈɪʃᵻz ˈæftəɹ dˈɪnəɹ ɪn jʊɹ hˈOm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "How do you keep your bedroom so clean every week?",
+   "key": "7053202e",
+   "text": "How do you keep your bedroom so clean every week?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/7053202e.opus",
+   "ps": "hˌW dˈu ju kˈip jʊɹ bˈɛdɹˌum sˌO klˈin ˈɛvəɹi wˈik ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Why do you always leave your dirty shoes near the door?",
+   "key": "cb2c5e48",
+   "text": "Why do you always leave your dirty shoes near the door?",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/cb2c5e48.opus",
+   "ps": "wˌI dˈu ju ˈɔlwˌAz lˈiv jʊɹ dˈɜɹTi ʃˈuz nˌɪɹ ðə dˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can read your favorite storybook after you finish your dinner.",
+   "key": "c6efe26a",
+   "text": "You can read your favorite storybook after you finish your dinner.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/c6efe26a.opus",
+   "ps": "jˌu kæn ɹˈid jʊɹ fˈAvəɹət stˈɔɹibˌʊk ˈæftəɹ ju fˈɪnəʃ jʊɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students must listen to their teachers carefully in every class.",
+   "key": "5a61a91c",
+   "text": "Students must listen to their teachers carefully in every class.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/5a61a91c.opus",
+   "ps": "stˈudᵊnts mˈʌst lˈɪsᵊn tə ðɛɹ tˈiʧəɹz kˈɛɹfᵊli ɪn ˈɛvəɹi klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You need not wash all these clothes before lunch today.",
+   "key": "5953adbc",
+   "text": "You need not wash all these clothes before lunch today.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/5953adbc.opus",
+   "ps": "jˌu nˈid nˌɑt wˈɔʃ ˈɔl ðiz klˈOðz bəfˈɔɹ lˈʌnʧ tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I will help my mother make dinner this Sunday evening.",
+   "key": "d4c8cfa6",
+   "text": "I will help my mother make dinner this Sunday evening.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/d4c8cfa6.opus",
+   "ps": "ˌI wɪl hˈɛlp mI mˈʌðəɹ mˌAk dˈɪnəɹ ðɪs sˈʌndˌA ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our class will have an easy English test this Friday.",
+   "key": "62a76a07",
+   "text": "Our class will have an easy English test this Friday.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/62a76a07.opus",
+   "ps": "ˌWəɹ klˈæs wɪl hæv ɐn ˈizi ˈɪŋɡlɪʃ tˈɛst ðɪs fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We had a really good time at Grandma's house yesterday.",
+   "key": "15e5ec3f",
+   "text": "We had a really good time at Grandma's house yesterday.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/15e5ec3f.opus",
+   "ps": "wˌi hæd ɐ ɹˈiᵊli ɡˈʊd tˈIm æt ɡɹˈændmˌɑz hˈWs jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let me have a quick look at your new timetable.",
+   "key": "f3cd2a6e",
+   "text": "Let me have a quick look at your new timetable.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/f3cd2a6e.opus",
+   "ps": "lˈɛt mˌi hæv ɐ kwˈɪk lˈʊk æt jʊɹ nˈu tˈImtˌAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My family had a very busy day at home yesterday.",
+   "key": "37d19576",
+   "text": "My family had a very busy day at home yesterday.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/37d19576.opus",
+   "ps": "mˌI fˈæmᵊli hæd ɐ vˈɛɹi bˈɪzi dˈA æt hˈOm jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every student should have a quiet place to read books.",
+   "key": "ca8a2f3d",
+   "text": "Every student should have a quiet place to read books.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/ca8a2f3d.opus",
+   "ps": "ˈɛvəɹi stˈudᵊnt ʃˌʊd hæv ɐ kwˈIət plˈAs tə ɹˈid bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can get a nice book from the school library.",
+   "key": "9e7dfe31",
+   "text": "You can get a nice book from the school library.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/9e7dfe31.opus",
+   "ps": "jˌu kæn ɡɛt ɐ nˈIs bˈʊk fɹʌm ðə skˈul lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can call me at seven o'clock this Sunday evening.",
+   "key": "d3e14b3e",
+   "text": "You can call me at seven o'clock this Sunday evening.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/d3e14b3e.opus",
+   "ps": "jˌu kæn kˈɔl mˌi æt sˈɛvən əklˈɑk ðɪs sˈʌndˌA ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I should help my father wash the car on weekends.",
+   "key": "f907df49",
+   "text": "I should help my father wash the car on weekends.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/f907df49.opus",
+   "ps": "ˌI ʃˌʊd hˈɛlp mI fˈɑðəɹ wˈɔʃ ðə kˈɑɹ ˌɔn wˈikˌɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I think you will like this interesting new picture book.",
+   "key": "ffd74643",
+   "text": "I think you will like this interesting new picture book.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/ffd74643.opus",
+   "ps": "ˌI θˈɪŋk ju wɪl lˈIk ðɪs ˈɪntɹəstɪŋ nˈu pˈɪkʧəɹ bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I will finish my math homework before eight this evening.",
+   "key": "f75a9ef3",
+   "text": "I will finish my math homework before eight this evening.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/f75a9ef3.opus",
+   "ps": "ˌI wɪl fˈɪnəʃ mI mˈæθ hˈOmwˌɜɹk bəfˈɔɹ ˈAt ðɪs ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please take your umbrella with you on a rainy day.",
+   "key": "a1adad5f",
+   "text": "Please take your umbrella with you on a rainy day.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/a1adad5f.opus",
+   "ps": "plˈiz tˈAk jʊɹ ˌʌmbɹˈɛlə wɪð ju ˌɔn ɐ ɹˈAni dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I always think carefully before I answer a hard question.",
+   "key": "7cf9a912",
+   "text": "I always think carefully before I answer a hard question.",
+   "file": "audio/s/jn-7-eng-a-changqing-mid-2025/7cf9a912.opus",
+   "ps": "ˌI ˈɔlwˌAz θˈɪŋk kˈɛɹfᵊli bəfˈɔɹ ˌI ˈænsəɹ ɐ hˈɑɹd kwˈɛsʧᵊn ."
   },
   {
    "kind": "s",

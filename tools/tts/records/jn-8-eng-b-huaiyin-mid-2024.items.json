@@ -1,8 +1,7 @@
 {
  "id": "jn-8-eng-b-huaiyin-mid-2024",
  "unknown": [
-  "Denzel=dˈɛnzᵊl",
-  "Mishak=mɪshˈæk"
+  "Denzel=dˈɛnzᵊl"
  ],
  "items": [
   {
@@ -1609,6 +1608,474 @@
   },
   {
    "kind": "w",
+   "w": "sick",
+   "pos": "adj.",
+   "key": "sick",
+   "text": "sick.",
+   "ps": "sˈɪk .",
+   "file": "audio/w/sick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tired",
+   "pos": "adj.",
+   "key": "tired",
+   "text": "tired.",
+   "ps": "tˈIəɹd .",
+   "file": "audio/w/tired.opus"
+  },
+  {
+   "kind": "w",
+   "w": "afraid",
+   "pos": "adj.",
+   "key": "afraid",
+   "text": "afraid.",
+   "ps": "əfɹˈAd .",
+   "file": "audio/w/afraid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doctor",
+   "pos": "n.",
+   "key": "doctor",
+   "text": "doctor.",
+   "ps": "dˈɑktəɹ .",
+   "file": "audio/w/doctor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "policeman",
+   "pos": "n.",
+   "key": "policeman",
+   "text": "policeman.",
+   "ps": "pəlˈismᵊn .",
+   "file": "audio/w/policeman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Finally",
+   "pos": "adv.",
+   "key": "finally~ccb51748",
+   "text": "Finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally~ccb51748.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Completely",
+   "pos": "adv.",
+   "key": "completely~26386549",
+   "text": "Completely.",
+   "ps": "kəmplˈitli .",
+   "file": "audio/w/completely~26386549.opus"
+  },
+  {
+   "kind": "w",
+   "w": "buy",
+   "pos": "v.",
+   "key": "buy",
+   "text": "buy.",
+   "ps": "bˈI .",
+   "file": "audio/w/buy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kill",
+   "pos": "v.",
+   "key": "kill",
+   "text": "kill.",
+   "ps": "kˈɪl .",
+   "file": "audio/w/kill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep",
+   "pos": "v.",
+   "key": "keep",
+   "text": "keep.",
+   "ps": "kˈip .",
+   "file": "audio/w/keep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "train",
+   "pos": "v.",
+   "key": "train",
+   "text": "train.",
+   "ps": "tɹˈAn .",
+   "file": "audio/w/train.opus"
+  },
+  {
+   "kind": "w",
+   "w": "food",
+   "pos": "n.",
+   "key": "food",
+   "text": "food.",
+   "ps": "fˈud .",
+   "file": "audio/w/food.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rocks",
+   "pos": "n.",
+   "key": "rocks",
+   "text": "rocks.",
+   "ps": "ɹˈɑks .",
+   "file": "audio/w/rocks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keepers",
+   "pos": "n.",
+   "key": "keepers",
+   "text": "keepers.",
+   "ps": "kˈipəɹz .",
+   "file": "audio/w/keepers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "houses",
+   "pos": "n.",
+   "key": "houses",
+   "text": "houses.",
+   "ps": "hˈWsᵻz .",
+   "file": "audio/w/houses.opus"
+  },
+  {
+   "kind": "w",
+   "w": "us",
+   "pos": "pron.",
+   "key": "us",
+   "text": "us.",
+   "ps": "ˈʌs .",
+   "file": "audio/w/us.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it",
+   "pos": "pron.",
+   "key": "it",
+   "text": "it.",
+   "ps": "ˈɪt .",
+   "file": "audio/w/it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "her",
+   "pos": "pron.",
+   "key": "her",
+   "text": "her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "pron.",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˈɛm .",
+   "file": "audio/w/them.opus"
+  },
+  {
+   "kind": "w",
+   "w": "loses",
+   "pos": "v.",
+   "key": "loses",
+   "text": "loses.",
+   "ps": "lˈuzᵻz .",
+   "file": "audio/w/loses.opus"
+  },
+  {
+   "kind": "w",
+   "w": "helps",
+   "pos": "v.",
+   "key": "helps",
+   "text": "helps.",
+   "ps": "hˈɛlps .",
+   "file": "audio/w/helps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saves",
+   "pos": "v.",
+   "key": "saves",
+   "text": "saves.",
+   "ps": "sˈAvz .",
+   "file": "audio/w/saves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "follows",
+   "pos": "v.",
+   "key": "follows",
+   "text": "follows.",
+   "ps": "fˈɑlOz .",
+   "file": "audio/w/follows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "By",
+   "pos": "prep.",
+   "key": "by~53ddadb4",
+   "text": "By.",
+   "ps": "bˈI .",
+   "file": "audio/w/by~53ddadb4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "For",
+   "pos": "prep.",
+   "key": "for~0f7e1b30",
+   "text": "For.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for~0f7e1b30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "With",
+   "pos": "prep.",
+   "key": "with~8c78dd89",
+   "text": "With.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with~8c78dd89.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interests",
+   "pos": "n.",
+   "key": "interests",
+   "text": "interests.",
+   "ps": "ˈɪntɹəsts .",
+   "file": "audio/w/interests.opus"
+  },
+  {
+   "kind": "w",
+   "w": "homes",
+   "pos": "n.",
+   "key": "homes",
+   "text": "homes.",
+   "ps": "hˈOmz .",
+   "file": "audio/w/homes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "friends",
+   "pos": "n.",
+   "key": "friends",
+   "text": "friends.",
+   "ps": "fɹˈɛndz .",
+   "file": "audio/w/friends.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feelings",
+   "pos": "n.",
+   "key": "feelings",
+   "text": "feelings.",
+   "ps": "fˈilɪŋz .",
+   "file": "audio/w/feelings.opus"
+  },
+  {
+   "kind": "w",
+   "w": "desert",
+   "pos": "n.",
+   "key": "desert",
+   "text": "desert.",
+   "ps": "dˈɛzəɹt .",
+   "file": "audio/w/desert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zoo",
+   "pos": "n.",
+   "key": "zoo",
+   "text": "zoo.",
+   "ps": "zˈu .",
+   "file": "audio/w/zoo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "city",
+   "pos": "n.",
+   "key": "city",
+   "text": "city.",
+   "ps": "sˈɪTi .",
+   "file": "audio/w/city.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unless",
+   "pos": "conj.",
+   "key": "unless",
+   "text": "unless.",
+   "ps": "ənlˈɛs .",
+   "file": "audio/w/unless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "or",
+   "pos": "conj.",
+   "key": "or",
+   "text": "or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or.opus"
+  },
+  {
+   "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy",
+   "pos": "adj.",
+   "key": "easy",
+   "text": "easy.",
+   "ps": "ˈizi .",
+   "file": "audio/w/easy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast",
+   "pos": "adj.",
+   "key": "fast",
+   "text": "fast.",
+   "ps": "fˈæst .",
+   "file": "audio/w/fast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "important",
+   "pos": "adj.",
+   "key": "important",
+   "text": "important.",
+   "ps": "ɪmpˈɔɹtᵊnt .",
+   "file": "audio/w/important.opus"
+  },
+  {
+   "kind": "w",
+   "w": "strange",
+   "pos": "adj.",
+   "key": "strange",
+   "text": "strange.",
+   "ps": "stɹˈAnʤ .",
+   "file": "audio/w/strange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "milk",
+   "pos": "n.",
+   "key": "milk",
+   "text": "milk.",
+   "ps": "mˈɪlk .",
+   "file": "audio/w/milk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fruits",
+   "pos": "n.",
+   "key": "fruits",
+   "text": "fruits.",
+   "ps": "fɹˈuts .",
+   "file": "audio/w/fruits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grass",
+   "pos": "n.",
+   "key": "grass",
+   "text": "grass.",
+   "ps": "ɡɹˈæs .",
+   "file": "audio/w/grass.opus"
+  },
+  {
+   "kind": "w",
+   "w": "leaves",
+   "pos": "n.",
+   "key": "leaves",
+   "text": "leaves.",
+   "ps": "lˈivz .",
+   "file": "audio/w/leaves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "popular",
+   "pos": "adj.",
+   "key": "popular",
+   "text": "popular.",
+   "ps": "pˈɑpjələɹ .",
+   "file": "audio/w/popular.opus"
+  },
+  {
+   "kind": "w",
+   "w": "friendly",
+   "pos": "adj.",
+   "key": "friendly",
+   "text": "friendly.",
+   "ps": "fɹˈɛndli .",
+   "file": "audio/w/friendly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shy",
+   "pos": "adj.",
+   "key": "shy",
+   "text": "shy.",
+   "ps": "ʃˈI .",
+   "file": "audio/w/shy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "v.",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play",
+   "pos": "v.",
+   "key": "play",
+   "text": "play.",
+   "ps": "plˈA .",
+   "file": "audio/w/play.opus"
+  },
+  {
+   "kind": "w",
+   "w": "study",
+   "pos": "v.",
+   "key": "study",
+   "text": "study.",
+   "ps": "stˈʌdi .",
+   "file": "audio/w/study.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sleep",
+   "pos": "v.",
+   "key": "sleep",
+   "text": "sleep.",
+   "ps": "slˈip .",
+   "file": "audio/w/sleep.opus"
+  },
+  {
+   "kind": "w",
    "w": "stomachache",
    "pos": "n.",
    "key": "stomachache",
@@ -2604,7 +3071,7 @@
    "key": "2996e910",
    "text": "Mishak and the Baby Elephants.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/2996e910.opus",
-   "ps": "mɪshˈæk ænd ðə bˈAbi ˈɛləfənts ."
+   "ps": "mˈiʃæk ænd ðə bˈAbi ˈɛləfənts ."
   },
   {
    "kind": "s",
@@ -2613,7 +3080,7 @@
    "key": "ea445923",
    "text": "Mishak rubs his eyes when he prepares warm milk.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/ea445923.opus",
-   "ps": "mɪshˈæk ɹˈʌbz hɪz ˈIz wˌɛn hi pɹipˈɛɹz wˈɔɹm mˈɪlk ."
+   "ps": "mˈiʃæk ɹˈʌbz hɪz ˈIz wˌɛn hi pɹipˈɛɹz wˈɔɹm mˈɪlk ."
   },
   {
    "kind": "s",
@@ -2640,7 +3107,7 @@
    "key": "32bb9424",
    "text": "Mishak sits next to the baby elephant, smiles and makes sure she finishes the breakfast.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/32bb9424.opus",
-   "ps": "mɪshˈæk sˈɪts nˈɛkst tə ðə bˈAbi ˈɛləfənt , smˈIlz ænd mˌAks ʃˈʊɹ ʃi fˈɪnəʃᵻz ðə bɹˈɛkfəst ."
+   "ps": "mˈiʃæk sˈɪts nˈɛkst tə ðə bˈAbi ˈɛləfənt , smˈIlz ænd mˌAks ʃˈʊɹ ʃi fˈɪnəʃᵻz ðə bɹˈɛkfəst ."
   },
   {
    "kind": "s",
@@ -2649,7 +3116,7 @@
    "key": "981b3265",
    "text": "Mishak is a keeper from an elephant rescue center.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/981b3265.opus",
-   "ps": "mɪshˈæk ɪz ɐ kˈipəɹ fɹʌm ɐn ˈɛləfənt ɹˈɛskju sˈɛntəɹ ."
+   "ps": "mˈiʃæk ɪz ɐ kˈipəɹ fɹʌm ɐn ˈɛləfənt ɹˈɛskju sˈɛntəɹ ."
   },
   {
    "kind": "s",
@@ -2820,7 +3287,7 @@
    "key": "575358f9",
    "text": "At bedtime, Mishak has to lie down and sleep with his baby elephant.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/575358f9.opus",
-   "ps": "ˌæt bˈɛdtˌIm , mɪshˈæk hæz tə lˈI dˌWn ænd slˈip wɪð hɪz bˈAbi ˈɛləfənt ."
+   "ps": "ˌæt bˈɛdtˌIm , mˈiʃæk hæz tə lˈI dˌWn ænd slˈip wɪð hɪz bˈAbi ˈɛləfənt ."
   },
   {
    "kind": "s",
@@ -2829,7 +3296,7 @@
    "key": "b58a3c6d",
    "text": "Mishak says that when he leaves the babies, they cry.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/b58a3c6d.opus",
-   "ps": "mɪshˈæk sˈɛz ðæt wˌɛn hi lˈivz ðə bˈAbiz , ðA kɹˈI ."
+   "ps": "mˈiʃæk sˈɛz ðæt wˌɛn hi lˈivz ðə bˈAbiz , ðA kɹˈI ."
   },
   {
    "kind": "s",
@@ -3082,6 +3549,546 @@
    "text": "Helping others makes our world warmer, and I plan to join more volunteer activities in the future.",
    "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/2abb358b.opus",
    "ps": "hˈɛlpɪŋ ˈʌðəɹz mˌAks ˌWəɹ wˈɜɹld wˈɔɹməɹ , ænd ˌI plˈæn tə ʤˈYn mˈɔɹ vˌɑləntˈɪɹ æktˈɪvəTiz ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy felt nervous when he saw the wild elephant.",
+   "key": "193bfec5",
+   "text": "The little boy felt nervous when he saw the wild elephant.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/193bfec5.opus",
+   "ps": "ðə lˈɪTᵊl bˈY fˈɛlt nˈɜɹvəs wˌɛn hi sˈɔ ðə wˈIld ˈɛləfənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The baby elephant was sick and could not eat anything today.",
+   "key": "8d070d66",
+   "text": "The baby elephant was sick and could not eat anything today.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/8d070d66.opus",
+   "ps": "ðə bˈAbi ˈɛləfənt wʌz sˈɪk ænd kʊd nˌɑt ˈit ˈɛniθˌɪŋ tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After looking after the animals all morning, the worker was tired.",
+   "key": "723f298b",
+   "text": "After looking after the animals all morning, the worker was tired.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/723f298b.opus",
+   "ps": "ˈæftəɹ lˈʊkɪŋ ˈæftəɹ ði ˈænəmᵊlz ˈɔl mˈɔɹnɪŋ , ðə wˈɜɹkəɹ wʌz tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shy baby elephant was afraid of the loud noise outside.",
+   "key": "73d8339c",
+   "text": "The shy baby elephant was afraid of the loud noise outside.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/73d8339c.opus",
+   "ps": "ðə ʃˈI bˈAbi ˈɛləfənt wʌz əfɹˈAd ʌv ðə lˈWd nˈYz ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The kind driver stopped his car to let the elephants cross.",
+   "key": "d29fc552",
+   "text": "The kind driver stopped his car to let the elephants cross.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/d29fc552.opus",
+   "ps": "ðə kˈInd dɹˈIvəɹ stˈɑpt hɪz kˈɑɹ tə lˈɛt ði ˈɛləfənts kɹˈɔs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The patient keeper feeds the baby elephants three times a day.",
+   "key": "f401e05a",
+   "text": "The patient keeper feeds the baby elephants three times a day.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/f401e05a.opus",
+   "ps": "ðə pˈAʃənt kˈipəɹ fˈidz ðə bˈAbi ˈɛləfənts θɹˈi tˈImz ɐ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We called a doctor right away when the old dog fell ill.",
+   "key": "a8956350",
+   "text": "We called a doctor right away when the old dog fell ill.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/a8956350.opus",
+   "ps": "wˌi kˈɔld ɐ dˈɑktəɹ ɹˈIt əwˈA wˌɛn ði ˈOld dˈɔɡ fˈɛl ˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A brave policeman helped the lost child find his parents quickly.",
+   "key": "9a7f574f",
+   "text": "A brave policeman helped the lost child find his parents quickly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/9a7f574f.opus",
+   "ps": "ɐ bɹˈAv pəlˈismᵊn hˈɛlpt ðə lˈɔst ʧˈIld fˈInd hɪz pˈɛɹᵊnts kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Unluckily, heavy rain stopped us from visiting the animal rescue center.",
+   "key": "469a6adb",
+   "text": "Unluckily, heavy rain stopped us from visiting the animal rescue center.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/469a6adb.opus",
+   "ps": "ˌʌnlˈʌkəli , hˈɛvi ɹˈAn stˈɑpt ˌʌs fɹʌm vˈɪzɪTɪŋ ði ˈænəmᵊl ɹˈɛskju sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Finally, the baby elephant became strong enough to walk by itself.",
+   "key": "7bdfd3d8",
+   "text": "Finally, the baby elephant became strong enough to walk by itself.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/7bdfd3d8.opus",
+   "ps": "fˈInᵊli , ðə bˈAbi ˈɛləfənt bəkˈAm stɹˈɔŋ ɪnˈʌf tə wˈɔk bI ɪtsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The rescue center completely changed the life of that weak elephant.",
+   "key": "0239aa9c",
+   "text": "The rescue center completely changed the life of that weak elephant.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/0239aa9c.opus",
+   "ps": "ðə ɹˈɛskju sˈɛntəɹ kəmplˈitli ʧˈAnʤd ðə lˈIf ʌv ðˈæt wˈik ˈɛləfənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, a hungry elephant walked out of the tall green trees.",
+   "key": "0b6f9b79",
+   "text": "Suddenly, a hungry elephant walked out of the tall green trees.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/0b6f9b79.opus",
+   "ps": "sˈʌdᵊnli , ɐ hˈʌŋɡɹi ˈɛləfənt wˈɔkt ˈWt ʌv ðə tˈɔl ɡɹˈin tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many visitors buy small elephant toys at the park gift shop.",
+   "key": "faadb2be",
+   "text": "Many visitors buy small elephant toys at the park gift shop.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/faadb2be.opus",
+   "ps": "mˈɛni vˈɪzəTəɹz bˈI smˈɔl ˈɛləfənt tˈYz æt ðə pˈɑɹk ɡˈɪft ʃˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some hunters kill wild animals in the forest for their fur.",
+   "key": "dddda546",
+   "text": "Some hunters kill wild animals in the forest for their fur.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/dddda546.opus",
+   "ps": "sˌʌm hˈʌntəɹz kˈɪl wˈIld ˈænəmᵊlz ɪn ðə fˈɔɹəst fɔɹ ðɛɹ fˈɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some farmers keep sheep and cows on the green hills nearby.",
+   "key": "4c970142",
+   "text": "Some farmers keep sheep and cows on the green hills nearby.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/4c970142.opus",
+   "ps": "sˌʌm fˈɑɹməɹz kˈip ʃˈip ænd kˈWz ˌɔn ðə ɡɹˈin hˈɪlz nˌɪɹbˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Special workers train smart dogs to help blind people cross streets.",
+   "key": "65c0faa7",
+   "text": "Special workers train smart dogs to help blind people cross streets.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/65c0faa7.opus",
+   "ps": "spˈɛʃᵊl wˈɜɹkəɹz tɹˈAn smˈɑɹt dˈɔɡz tə hˈɛlp blˈInd pˈipᵊl kɹˈɔs stɹˈits ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Wild animals often walk a long way to find fresh food.",
+   "key": "7320c1a9",
+   "text": "Wild animals often walk a long way to find fresh food.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/7320c1a9.opus",
+   "ps": "wˈIld ˈænəmᵊlz ˈɔfᵊn wˈɔk ɐ lˈɔŋ wˈA tə fˈInd fɹˈɛʃ fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Big rocks fell down the hill and blocked the narrow road.",
+   "key": "4b71b877",
+   "text": "Big rocks fell down the hill and blocked the narrow road.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/4b71b877.opus",
+   "ps": "bˈɪɡ ɹˈɑks fˈɛl dˌWn ðə hˈɪl ænd blˈɑkt ðə nˈɛɹO ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The friendly keepers always check on the baby elephants at night.",
+   "key": "ea6521e2",
+   "text": "The friendly keepers always check on the baby elephants at night.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/ea6521e2.opus",
+   "ps": "ðə fɹˈɛndli kˈipəɹz ˈɔlwˌAz ʧˈɛk ˌɔn ðə bˈAbi ˈɛləfənts æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "People built many new houses near the edge of the forest.",
+   "key": "8205e205",
+   "text": "People built many new houses near the edge of the forest.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/8205e205.opus",
+   "ps": "pˈipᵊl bˈɪlt mˈɛni nˈu hˈWsᵻz nˌɪɹ ði ˈɛʤ ʌv ðə fˈɔɹəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The guide showed us some photos of wild elephants in Africa.",
+   "key": "46f1768b",
+   "text": "The guide showed us some photos of wild elephants in Africa.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/46f1768b.opus",
+   "ps": "ðə ɡˈId ʃˈOd ˌʌs sˌʌm fˈOTˌOz ʌv wˈIld ˈɛləfənts ɪn ˈæfɹəkə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little elephant dropped the apple and picked it up quickly.",
+   "key": "163b250d",
+   "text": "The little elephant dropped the apple and picked it up quickly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/163b250d.opus",
+   "ps": "ðə lˈɪTᵊl ˈɛləfənt dɹˈɑpt ði ˈæpᵊl ænd pˈɪkt ɪt ˌʌp kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mary is our new classmate, and everyone in class likes her.",
+   "key": "42090c83",
+   "text": "Mary is our new classmate, and everyone in class likes her.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/42090c83.opus",
+   "ps": "mˈɛɹi ɪz ˌWəɹ nˈu klˈæsmˌAt , ænd ˈɛvɹiwən ɪn klˈæs lˈIks hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Wild animals need clean forests, so we should protect them well.",
+   "key": "21b19eb7",
+   "text": "Wild animals need clean forests, so we should protect them well.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/21b19eb7.opus",
+   "ps": "wˈIld ˈænəmᵊlz nˈid klˈin fˈɔɹəsts , sˌO wi ʃˌʊd pɹətˈɛkt ðˌɛm wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A young animal often feels scared if it loses its mother.",
+   "key": "a4b80b5c",
+   "text": "A young animal often feels scared if it loses its mother.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/a4b80b5c.opus",
+   "ps": "ɐ jˈʌŋ ˈænəmᵊl ˈɔfᵊn fˈilz skˈɛɹd ɪf ɪt lˈuzᵻz ɪts mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our neighbor often helps the old people carry heavy shopping bags.",
+   "key": "dce9e2b1",
+   "text": "Our neighbor often helps the old people carry heavy shopping bags.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/dce9e2b1.opus",
+   "ps": "ˌWəɹ nˈAbəɹ ˈɔfᵊn hˈɛlps ði ˈOld pˈipᵊl kˈɛɹi hˈɛvi ʃˈɑpɪŋ bˈæɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This rescue center saves many weak wild animals every year.",
+   "key": "7a100a73",
+   "text": "This rescue center saves many weak wild animals every year.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/7a100a73.opus",
+   "ps": "ðˌɪs ɹˈɛskju sˈɛntəɹ sˈAvz mˈɛni wˈik wˈIld ˈænəmᵊlz ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The baby elephant always follows its mother closely in the forest.",
+   "key": "f77c1113",
+   "text": "The baby elephant always follows its mother closely in the forest.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/f77c1113.opus",
+   "ps": "ðə bˈAbi ˈɛləfənt ˈɔlwˌAz fˈɑlOz ɪts mˈʌðəɹ klˈOsli ɪn ðə fˈɔɹəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "By working together, the villagers saved the lost baby elephant safely.",
+   "key": "23adf548",
+   "text": "By working together, the villagers saved the lost baby elephant safely.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/23adf548.opus",
+   "ps": "bˌI wˈɜɹkɪŋ təɡˈɛðəɹ , ðə vˈɪlɪʤəɹz sˈAvd ðə lˈɔst bˈAbi ˈɛləfənt sˈAfli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "For young elephants, staying close to their mothers is very important.",
+   "key": "dbcc7662",
+   "text": "For young elephants, staying close to their mothers is very important.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/dbcc7662.opus",
+   "ps": "fˌɔɹ jˈʌŋ ˈɛləfənts , stˈAɪŋ klˈOs tə ðɛɹ mˈʌðəɹz ɪz vˈɛɹi ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With the keeper's patient care, the weak elephant stood up again.",
+   "key": "d6ae6f88",
+   "text": "With the keeper's patient care, the weak elephant stood up again.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/d6ae6f88.opus",
+   "ps": "wˌɪð ðə kˈipəɹz pˈAʃənt kˈɛɹ , ðə wˈik ˈɛləfənt stˈʊd ˌʌp əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Without enough clean water and food, wild animals cannot live long.",
+   "key": "c39a7658",
+   "text": "Without enough clean water and food, wild animals cannot live long.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/c39a7658.opus",
+   "ps": "wɪðˈWt ɪnˈʌf klˈin wˈɔTəɹ ænd fˈud , wˈIld ˈænəmᵊlz kənˈɑt lˈɪv lˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister has many interests, such as painting and watching birds.",
+   "key": "84bba510",
+   "text": "My sister has many interests, such as painting and watching birds.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/84bba510.opus",
+   "ps": "mˌI sˈɪstəɹ hæz mˈɛni ˈɪntɹəsts , sˈʌʧ æz pˈAntɪŋ ænd wˈɑʧɪŋ bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cutting down too many trees destroys the homes of wild animals.",
+   "key": "a4273f8b",
+   "text": "Cutting down too many trees destroys the homes of wild animals.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/a4273f8b.opus",
+   "ps": "kˈʌTɪŋ dˌWn tˈu mˈɛni tɹˈiz dəstɹˈYz ðə hˈOmz ʌv wˈIld ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Elephants can still remember their old friends after many years.",
+   "key": "a11f145f",
+   "text": "Elephants can still remember their old friends after many years.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/a11f145f.opus",
+   "ps": "ˈɛləfənts kæn stˈɪl ɹəmˈɛmbəɹ ðɛɹ ˈOld fɹˈɛndz ˈæftəɹ mˈɛni jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Animals also have feelings, so we must always treat them kindly.",
+   "key": "ac8bf34d",
+   "text": "Animals also have feelings, so we must always treat them kindly.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/ac8bf34d.opus",
+   "ps": "ˈænəmᵊlz ˈɔlsO hæv fˈilɪŋz , sˌO wi mˈʌst ˈɔlwˌAz tɹˈit ðˌɛm kˈIndli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Few plants can live in the hot and dry desert.",
+   "key": "6b0647a7",
+   "text": "Few plants can live in the hot and dry desert.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/6b0647a7.opus",
+   "ps": "fjˈu plˈænts kæn lˈɪv ɪn ðə hˈɑt ænd dɹˈI dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The rescued elephant is finally strong enough to return to the wild.",
+   "key": "505f7521",
+   "text": "The rescued elephant is finally strong enough to return to the wild.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/505f7521.opus",
+   "ps": "ðə ɹˈɛskjud ˈɛləfənt ɪz fˈInᵊli stɹˈɔŋ ɪnˈʌf tə ɹətˈɜɹn tə ðə wˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many children love watching pandas and elephants at the city zoo.",
+   "key": "9d2f14eb",
+   "text": "Many children love watching pandas and elephants at the city zoo.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/9d2f14eb.opus",
+   "ps": "mˈɛni ʧˈɪldɹᵊn lˈʌv wˈɑʧɪŋ pˈændəz ænd ˈɛləfənts æt ðə sˈɪTi zˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many people move to the big city to find good jobs.",
+   "key": "35965014",
+   "text": "Many people move to the big city to find good jobs.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/35965014.opus",
+   "ps": "mˈɛni pˈipᵊl mˈuv tə ðə bˈɪɡ sˈɪTi tə fˈInd ɡˈʊd ʤˈɑbz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The baby elephant will not sleep well unless someone stays nearby.",
+   "key": "b924ed1e",
+   "text": "The baby elephant will not sleep well unless someone stays nearby.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/b924ed1e.opus",
+   "ps": "ðə bˈAbi ˈɛləfənt wɪl nˌɑt slˈip wˈɛl ənlˈɛs sˈʌmwˌʌn stˈAz nˌɪɹbˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The work is very tiring, but Mishak still loves his job.",
+   "key": "aa999f48",
+   "text": "The work is very tiring, but Mishak still loves his job.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/aa999f48.opus",
+   "ps": "ðə wˈɜɹk ɪz vˈɛɹi tˈIəɹɪŋ , bˌʌt mˈiʃæk stˈɪl lˈʌvz hɪz ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can read about elephants online or visit a wildlife museum.",
+   "key": "bea6030b",
+   "text": "You can read about elephants online or visit a wildlife museum.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/bea6030b.opus",
+   "ps": "jˌu kæn ɹˈid əbˈWt ˈɛləfənts ˌɑnlˈIn ɔɹ vˈɪzət ɐ wˈIldlˌIf mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The baby elephant cried loudly because it missed its mother very much.",
+   "key": "33c5b45f",
+   "text": "The baby elephant cried loudly because it missed its mother very much.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/33c5b45f.opus",
+   "ps": "ðə bˈAbi ˈɛləfənt kɹˈId lˈWdli bəkˈʌz ɪt mˈɪst ɪts mˈʌðəɹ vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Taking care of a baby elephant is not an easy task.",
+   "key": "c42223a4",
+   "text": "Taking care of a baby elephant is not an easy task.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/c42223a4.opus",
+   "ps": "tˈAkɪŋ kˈɛɹ ʌv ɐ bˈAbi ˈɛləfənt ɪz nˌɑt ɐn ˈizi tˈæsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We took a fast train to visit the wildlife park yesterday.",
+   "key": "11038eea",
+   "text": "We took a fast train to visit the wildlife park yesterday.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/11038eea.opus",
+   "ps": "wˌi tˈʊk ɐ fˈæst tɹˈAn tə vˈɪzət ðə wˈIldlˌIf pˈɑɹk jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Learning how to find clean water is an important life skill.",
+   "key": "41b09539",
+   "text": "Learning how to find clean water is an important life skill.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/41b09539.opus",
+   "ps": "lˈɜɹnɪŋ hˌW tə fˈInd klˈin wˈɔTəɹ ɪz ɐn ɪmpˈɔɹtᵊnt lˈIf skˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The keeper heard a strange sound coming from the dark forest.",
+   "key": "c5360bad",
+   "text": "The keeper heard a strange sound coming from the dark forest.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/c5360bad.opus",
+   "ps": "ðə kˈipəɹ hˈɜɹd ɐ stɹˈAnʤ sˈWnd kˈʌmɪŋ fɹʌm ðə dˈɑɹk fˈɔɹəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The baby elephant drinks warm milk from a big bottle every morning.",
+   "key": "491af43a",
+   "text": "The baby elephant drinks warm milk from a big bottle every morning.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/491af43a.opus",
+   "ps": "ðə bˈAbi ˈɛləfənt dɹˈɪŋks wˈɔɹm mˈɪlk fɹʌm ɐ bˈɪɡ bˈɑTəl ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Elephants enjoy eating sweet fruits like bananas and apples every day.",
+   "key": "a9a3a7ff",
+   "text": "Elephants enjoy eating sweet fruits like bananas and apples every day.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/a9a3a7ff.opus",
+   "ps": "ˈɛləfənts ɪnʤˈY ˈiTɪŋ swˈit fɹˈuts lˈIk bənˈænəz ænd ˈæpᵊlz ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A group of elephants ate fresh green grass near the river.",
+   "key": "b6bc9358",
+   "text": "A group of elephants ate fresh green grass near the river.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/b6bc9358.opus",
+   "ps": "ɐ ɡɹˈup ʌv ˈɛləfənts ˈAt fɹˈɛʃ ɡɹˈin ɡɹˈæs nˌɪɹ ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Giraffes use their long necks to eat fresh leaves from trees.",
+   "key": "c36cecd3",
+   "text": "Giraffes use their long necks to eat fresh leaves from trees.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/c36cecd3.opus",
+   "ps": "ʤəɹˈæfs jˈuz ðɛɹ lˈɔŋ nˈɛks tʊ ˈit fɹˈɛʃ lˈivz fɹʌm tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Doing chores at home helps children become independent at an early age.",
+   "key": "5077e2ae",
+   "text": "Doing chores at home helps children become independent at an early age.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/5077e2ae.opus",
+   "ps": "dˈuɪŋ ʧˈɔɹz æt hˈOm hˈɛlps ʧˈɪldɹᵊn bəkˈʌm ˌɪndəpˈɛndənt æt ɐn ˈɜɹli ˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The true story about Mishak became very popular at our school.",
+   "key": "3ff87ef6",
+   "text": "The true story about Mishak became very popular at our school.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/3ff87ef6.opus",
+   "ps": "ðə tɹˈu stˈɔɹi əbˈWt mˈiʃæk bəkˈAm vˈɛɹi pˈɑpjələɹ æt ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The villagers are very friendly to the visitors from other towns.",
+   "key": "03239450",
+   "text": "The villagers are very friendly to the visitors from other towns.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/03239450.opus",
+   "ps": "ðə vˈɪlɪʤəɹz ɑɹ vˈɛɹi fɹˈɛndli tə ðə vˈɪzəTəɹz fɹʌm ˈʌðəɹ tˈWnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little elephant was a bit shy when meeting new keepers.",
+   "key": "1975fd6c",
+   "text": "The little elephant was a bit shy when meeting new keepers.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/1975fd6c.opus",
+   "ps": "ðə lˈɪTᵊl ˈɛləfənt wʌz ɐ bˈɪt ʃˈI wˌɛn mˈiTɪŋ nˈu kˈipəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many kind volunteers come to the center to work on weekends.",
+   "key": "bd0010b9",
+   "text": "Many kind volunteers come to the center to work on weekends.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/bd0010b9.opus",
+   "ps": "mˈɛni kˈInd vˌɑləntˈɪɹz kˈʌm tə ðə sˈɛntəɹ tə wˈɜɹk ˌɔn wˈikˌɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The happy baby elephants like to play in the cool water.",
+   "key": "dfb1224e",
+   "text": "The happy baby elephants like to play in the cool water.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/dfb1224e.opus",
+   "ps": "ðə hˈæpi bˈAbi ˈɛləfənts lˈIk tə plˈA ɪn ðə kˈul wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students should study hard to learn how to protect wild animals.",
+   "key": "a631cd1e",
+   "text": "Students should study hard to learn how to protect wild animals.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/a631cd1e.opus",
+   "ps": "stˈudᵊnts ʃˌʊd stˈʌdi hˈɑɹd tə lˈɜɹn hˌW tə pɹətˈɛkt wˈIld ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The tired baby elephant could not sleep without its keeper nearby.",
+   "key": "ffe08d73",
+   "text": "The tired baby elephant could not sleep without its keeper nearby.",
+   "file": "audio/s/jn-8-eng-b-huaiyin-mid-2024/ffe08d73.opus",
+   "ps": "ðə tˈIəɹd bˈAbi ˈɛləfənt kʊd nˌɑt slˈip wɪðˈWt ɪts kˈipəɹ nˌɪɹbˈI ."
   },
   {
    "kind": "s",

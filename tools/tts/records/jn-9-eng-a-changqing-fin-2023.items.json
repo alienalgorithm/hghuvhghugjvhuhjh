@@ -6,7 +6,8 @@
   "Clarke=klˈɑɹk",
   "Kevin=kˈɛvɪn",
   "Meghan=mˈɛɡən",
-  "Shackleton=ʃˈækᵊltən"
+  "Shackleton=ʃˈækᵊltən",
+  "hometown=hˈOmtWn"
  ],
  "items": [
   {
@@ -1085,8 +1086,8 @@
    "w": "share ... with ...",
    "pos": "",
    "key": "share-with~0703dad0",
-   "text": "share something with something.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "text": "share something with somebody.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
    "file": "audio/w/share-with~0703dad0.opus"
   },
   {
@@ -1457,6 +1458,528 @@
    "text": "stick to doing something.",
    "ps": "stˈɪk tə dˈuɪŋ sˈʌmθˌɪŋ .",
    "file": "audio/w/stick-to-doing-sth~2e1e5dbc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "smart",
+   "pos": "adj.",
+   "key": "smart",
+   "text": "smart.",
+   "ps": "smˈɑɹt .",
+   "file": "audio/w/smart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kind",
+   "pos": "adj.",
+   "key": "kind",
+   "text": "kind.",
+   "ps": "kˈInd .",
+   "file": "audio/w/kind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "funny",
+   "pos": "adj.",
+   "key": "funny",
+   "text": "funny.",
+   "ps": "fˈʌni .",
+   "file": "audio/w/funny.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lucky",
+   "pos": "adj.",
+   "key": "lucky",
+   "text": "lucky.",
+   "ps": "lˈʌki .",
+   "file": "audio/w/lucky.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gave away",
+   "pos": "v. phr.",
+   "key": "gave-away",
+   "text": "gave away.",
+   "ps": "ɡˈAv əwˈA .",
+   "file": "audio/w/gave-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cut down",
+   "pos": "v. phr.",
+   "key": "cut-down",
+   "text": "cut down.",
+   "ps": "kˈʌt dˌWn .",
+   "file": "audio/w/cut-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make up",
+   "pos": "v. phr.",
+   "key": "make-up",
+   "text": "make up.",
+   "ps": "mˌAk ˈʌp .",
+   "file": "audio/w/make-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "deal with",
+   "pos": "v. phr.",
+   "key": "deal-with",
+   "text": "deal with.",
+   "ps": "dˈil wɪð .",
+   "file": "audio/w/deal-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rich",
+   "pos": "adj.",
+   "key": "rich",
+   "text": "rich.",
+   "ps": "ɹˈɪʧ .",
+   "file": "audio/w/rich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "poor",
+   "pos": "adj.",
+   "key": "poor",
+   "text": "poor.",
+   "ps": "pˈʊɹ .",
+   "file": "audio/w/poor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "busy",
+   "pos": "adj.",
+   "key": "busy",
+   "text": "busy.",
+   "ps": "bˈɪzi .",
+   "file": "audio/w/busy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "serious",
+   "pos": "adj.",
+   "key": "serious",
+   "text": "serious.",
+   "ps": "sˈɪɹiəs .",
+   "file": "audio/w/serious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "myself",
+   "pos": "pron.",
+   "key": "myself",
+   "text": "myself.",
+   "ps": "mIsˈɛlf .",
+   "file": "audio/w/myself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yourself",
+   "pos": "pron.",
+   "key": "yourself",
+   "text": "yourself.",
+   "ps": "jəɹsˈɛlf .",
+   "file": "audio/w/yourself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "himself",
+   "pos": "pron.",
+   "key": "himself",
+   "text": "himself.",
+   "ps": "hɪmsˈɛlf .",
+   "file": "audio/w/himself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "themselves",
+   "pos": "pron.",
+   "key": "themselves",
+   "text": "themselves.",
+   "ps": "ðəmsˈɛlvz .",
+   "file": "audio/w/themselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "artist",
+   "pos": "n.",
+   "key": "artist",
+   "text": "artist.",
+   "ps": "ˈɑɹTɪst .",
+   "file": "audio/w/artist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "musician",
+   "pos": "n.",
+   "key": "musician",
+   "text": "musician.",
+   "ps": "mjuzˈɪʃən .",
+   "file": "audio/w/musician.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worker",
+   "pos": "n.",
+   "key": "worker",
+   "text": "worker.",
+   "ps": "wˈɜɹkəɹ .",
+   "file": "audio/w/worker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doctor",
+   "pos": "n.",
+   "key": "doctor",
+   "text": "doctor.",
+   "ps": "dˈɑktəɹ .",
+   "file": "audio/w/doctor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "weak",
+   "pos": "adj.",
+   "key": "weak",
+   "text": "weak.",
+   "ps": "wˈik .",
+   "file": "audio/w/weak.opus"
+  },
+  {
+   "kind": "w",
+   "w": "strong",
+   "pos": "adj.",
+   "key": "strong",
+   "text": "strong.",
+   "ps": "stɹˈɔŋ .",
+   "file": "audio/w/strong.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavy",
+   "pos": "adj.",
+   "key": "heavy",
+   "text": "heavy.",
+   "ps": "hˈɛvi .",
+   "file": "audio/w/heavy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "energetic",
+   "pos": "adj.",
+   "key": "energetic",
+   "text": "energetic.",
+   "ps": "ˌɛnəɹʤˈɛTɪk .",
+   "file": "audio/w/energetic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "son",
+   "pos": "n.",
+   "key": "son",
+   "text": "son.",
+   "ps": "sˈʌn .",
+   "file": "audio/w/son.opus"
+  },
+  {
+   "kind": "w",
+   "w": "daughter",
+   "pos": "n.",
+   "key": "daughter",
+   "text": "daughter.",
+   "ps": "dˈɔTəɹ .",
+   "file": "audio/w/daughter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "husband",
+   "pos": "n.",
+   "key": "husband",
+   "text": "husband.",
+   "ps": "hˈʌzbᵊnd .",
+   "file": "audio/w/husband.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wife",
+   "pos": "n.",
+   "key": "wife",
+   "text": "wife.",
+   "ps": "wˈIf .",
+   "file": "audio/w/wife.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nervously",
+   "pos": "adv.",
+   "key": "nervously",
+   "text": "nervously.",
+   "ps": "nˈɜɹvəsli .",
+   "file": "audio/w/nervously.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortably",
+   "pos": "adv.",
+   "key": "comfortably",
+   "text": "comfortably.",
+   "ps": "kˈʌmfəɹTəbli .",
+   "file": "audio/w/comfortably.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in",
+   "pos": "prep.",
+   "key": "in",
+   "text": "in.",
+   "ps": "ˈɪn .",
+   "file": "audio/w/in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to",
+   "pos": "prep.",
+   "key": "to",
+   "text": "to.",
+   "ps": "tˈu .",
+   "file": "audio/w/to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for",
+   "pos": "prep.",
+   "key": "for",
+   "text": "for.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "with",
+   "pos": "prep.",
+   "key": "with",
+   "text": "with.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sleepy",
+   "pos": "adj.",
+   "key": "sleepy",
+   "text": "sleepy.",
+   "ps": "slˈipi .",
+   "file": "audio/w/sleepy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tired",
+   "pos": "adj.",
+   "key": "tired",
+   "text": "tired.",
+   "ps": "tˈIəɹd .",
+   "file": "audio/w/tired.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hungry",
+   "pos": "adj.",
+   "key": "hungry",
+   "text": "hungry.",
+   "ps": "hˈʌŋɡɹi .",
+   "file": "audio/w/hungry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thirsty",
+   "pos": "adj.",
+   "key": "thirsty",
+   "text": "thirsty.",
+   "ps": "θˈɜɹsti .",
+   "file": "audio/w/thirsty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "advice",
+   "pos": "n.",
+   "key": "advice",
+   "text": "advice.",
+   "ps": "ədvˈIs .",
+   "file": "audio/w/advice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wishes",
+   "pos": "n.",
+   "key": "wishes",
+   "text": "wishes.",
+   "ps": "wˈɪʃᵻz .",
+   "file": "audio/w/wishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expressions",
+   "pos": "n.",
+   "key": "expressions",
+   "text": "expressions.",
+   "ps": "ɪkspɹˈɛʃənz .",
+   "file": "audio/w/expressions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sorry",
+   "pos": "adj.",
+   "key": "sorry",
+   "text": "sorry.",
+   "ps": "sˈɔɹi .",
+   "file": "audio/w/sorry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goodbye",
+   "pos": "n.",
+   "key": "goodbye",
+   "text": "goodbye.",
+   "ps": "ɡˌʊdbˈI .",
+   "file": "audio/w/goodbye.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hello",
+   "pos": "int.",
+   "key": "hello",
+   "text": "hello.",
+   "ps": "həlˈO .",
+   "file": "audio/w/hello.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks",
+   "pos": "n.",
+   "key": "thanks",
+   "text": "thanks.",
+   "ps": "θˈæŋks .",
+   "file": "audio/w/thanks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "left",
+   "pos": "v.",
+   "key": "left",
+   "text": "left.",
+   "ps": "lˈɛft .",
+   "file": "audio/w/left.opus"
+  },
+  {
+   "kind": "w",
+   "w": "returned",
+   "pos": "v.",
+   "key": "returned",
+   "text": "returned.",
+   "ps": "ɹətˈɜɹnd .",
+   "file": "audio/w/returned.opus"
+  },
+  {
+   "kind": "w",
+   "w": "regretted",
+   "pos": "v.",
+   "key": "regretted",
+   "text": "regretted.",
+   "ps": "ɹəɡɹˈɛTᵻd .",
+   "file": "audio/w/regretted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "suggested",
+   "pos": "v.",
+   "key": "suggested",
+   "text": "suggested.",
+   "ps": "səɡʤˈɛstᵻd .",
+   "file": "audio/w/suggested.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shake",
+   "pos": "v.",
+   "key": "shake",
+   "text": "shake.",
+   "ps": "ʃˈAk .",
+   "file": "audio/w/shake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cut",
+   "pos": "v.",
+   "key": "cut",
+   "text": "cut.",
+   "ps": "kˈʌt .",
+   "file": "audio/w/cut.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open",
+   "pos": "v.",
+   "key": "open",
+   "text": "open.",
+   "ps": "ˈOpᵊn .",
+   "file": "audio/w/open.opus"
+  },
+  {
+   "kind": "w",
+   "w": "close",
+   "pos": "v.",
+   "key": "close_v",
+   "text": "close.",
+   "ps": "klˈOz .",
+   "file": "audio/w/close_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feel",
+   "pos": "v.",
+   "key": "feel",
+   "text": "feel.",
+   "ps": "fˈil .",
+   "file": "audio/w/feel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sound",
+   "pos": "v.",
+   "key": "sound",
+   "text": "sound.",
+   "ps": "sˈWnd .",
+   "file": "audio/w/sound.opus"
+  },
+  {
+   "kind": "w",
+   "w": "smell",
+   "pos": "v.",
+   "key": "smell",
+   "text": "smell.",
+   "ps": "smˈɛl .",
+   "file": "audio/w/smell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste",
+   "pos": "v.",
+   "key": "taste",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste.opus"
   },
   {
    "kind": "w",
@@ -2834,6 +3357,546 @@
    "text": "All in all, those two months were challenging, yet they made me stronger, more responsible, and ready to face whatever lies ahead.",
    "file": "audio/s/jn-9-eng-a-changqing-fin-2023/b748880b.opus",
    "ps": "ˈɔl ˈɪn ˈɔl , ðOz tˈu mˈʌnθs wɜɹ ʧˈælənʤɪŋ , jˈɛt ðA mˌAd mˌi stɹˈɔŋɡəɹ , mˈɔɹ ɹəspˈɑnsəbᵊl , ænd ɹˈɛdi tə fˈAs wəTˈɛvəɹ lˈIz əhˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young boy was very smart and solved the problem quickly.",
+   "key": "e4d0c2b8",
+   "text": "The young boy was very smart and solved the problem quickly.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/e4d0c2b8.opus",
+   "ps": "ðə jˈʌŋ bˈY wʌz vˈɛɹi smˈɑɹt ænd sˈɑlvd ðə pɹˈɑbləm kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our neighbor is very kind and often shares vegetables with us.",
+   "key": "03752926",
+   "text": "Our neighbor is very kind and often shares vegetables with us.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/03752926.opus",
+   "ps": "ˌWəɹ nˈAbəɹ ɪz vˈɛɹi kˈInd ænd ˈɔfᵊn ʃˈɛɹz vˈɛʤtəbəlz wɪð ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old shopkeeper was very funny and always made children laugh.",
+   "key": "08c5384b",
+   "text": "The old shopkeeper was very funny and always made children laugh.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/08c5384b.opus",
+   "ps": "ði ˈOld ʃˈɑpkˌipəɹ wʌz vˈɛɹi fˈʌni ænd ˈɔlwˌAz mˌAd ʧˈɪldɹᵊn lˈæf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We were really lucky to catch the last bus home yesterday.",
+   "key": "61d0fc73",
+   "text": "We were really lucky to catch the last bus home yesterday.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/61d0fc73.opus",
+   "ps": "wˌi wɜɹ ɹˈiᵊli lˈʌki tə kˈæʧ ðə lˈæst bˈʌs hˈOm jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Last winter, my aunt gave away warm coats to poor families.",
+   "key": "f629d793",
+   "text": "Last winter, my aunt gave away warm coats to poor families.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/f629d793.opus",
+   "ps": "lˈæst wˈɪntəɹ , mI ˈænt ɡˈAv əwˈA wˈɔɹm kˈOts tə pˈʊɹ fˈæmᵊliz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The workers cut down two dead trees beside the town road.",
+   "key": "aebe0fad",
+   "text": "The workers cut down two dead trees beside the town road.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/aebe0fad.opus",
+   "ps": "ðə wˈɜɹkəɹz kˈʌt dˌWn tˈu dˈɛd tɹˈiz bəsˈId ðə tˈWn ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some children often make up funny stories to make others laugh.",
+   "key": "860362cb",
+   "text": "Some children often make up funny stories to make others laugh.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/860362cb.opus",
+   "ps": "sˌʌm ʧˈɪldɹᵊn ˈɔfᵊn mˌAk ˌʌp fˈʌni stˈɔɹiz tə mˌAk ˈʌðəɹz lˈæf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Shopkeepers often deal with all kinds of problems in their shops.",
+   "key": "c513c0fd",
+   "text": "Shopkeepers often deal with all kinds of problems in their shops.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/c513c0fd.opus",
+   "ps": "ʃˈɑpkˌipəɹz ˈɔfᵊn dˈil wɪð ˈɔl kˈIndz ʌv pɹˈɑbləmz ɪn ðɛɹ ʃˈɑps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That old businessman was quite rich and owned three big shops.",
+   "key": "3c18d27d",
+   "text": "That old businessman was quite rich and owned three big shops.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/3c18d27d.opus",
+   "ps": "ðˈæt ˈOld bˈɪznəsmˌæn wʌz kwˈIt ɹˈɪʧ ænd ˈOnd θɹˈi bˈɪɡ ʃˈɑps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small family was quite poor and lived in an old house.",
+   "key": "202be3cc",
+   "text": "The small family was quite poor and lived in an old house.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/202be3cc.opus",
+   "ps": "ðə smˈɔl fˈæmᵊli wʌz kwˈIt pˈʊɹ ænd lˈɪvd ɪn ɐn ˈOld hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle is quite busy because his shop opens early every day.",
+   "key": "b0649c00",
+   "text": "My uncle is quite busy because his shop opens early every day.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/b0649c00.opus",
+   "ps": "mˌI ˈʌŋkəl ɪz kwˈIt bˈɪzi bəkˈʌz hɪz ʃˈɑp ˈOpᵊnz ˈɜɹli ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our math teacher looks quite serious, but he actually loves joking.",
+   "key": "16353c35",
+   "text": "Our math teacher looks quite serious, but he actually loves joking.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/16353c35.opus",
+   "ps": "ˌWəɹ mˈæθ tˈiʧəɹ lˈʊks kwˈIt sˈɪɹiəs , bˌʌt hi ˈækʧəwəli lˈʌvz ʤˈOkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I learned how to cook simple meals by myself last summer.",
+   "key": "9f5a10a4",
+   "text": "I learned how to cook simple meals by myself last summer.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/9f5a10a4.opus",
+   "ps": "ˌI lˈɜɹnd hˌW tə kˈʊk sˈɪmpəl mˈilz bI mIsˈɛlf lˈæst sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can fix the broken wooden chair by yourself very easily.",
+   "key": "9f8d0295",
+   "text": "You can fix the broken wooden chair by yourself very easily.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/9f8d0295.opus",
+   "ps": "jˌu kæn fˈɪks ðə bɹˈOkən wˈʊdᵊn ʧˈɛɹ bI jəɹsˈɛlf vˈɛɹi ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy learned to play the guitar by himself at home.",
+   "key": "54c1a1ce",
+   "text": "The boy learned to play the guitar by himself at home.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/54c1a1ce.opus",
+   "ps": "ðə bˈY lˈɜɹnd tə plˈA ðə ɡətˈɑɹ bI hɪmsˈɛlf æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two boys cleaned the whole classroom by themselves after school.",
+   "key": "09fa3095",
+   "text": "The two boys cleaned the whole classroom by themselves after school.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/09fa3095.opus",
+   "ps": "ðə tˈu bˈYz klˈind ðə hˈOl klˈæsɹˌum bI ðəmsˈɛlvz ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister wants to become a famous artist in the future.",
+   "key": "aea0a732",
+   "text": "My sister wants to become a famous artist in the future.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/aea0a732.opus",
+   "ps": "mˌI sˈɪstəɹ wˈɑnts tə bəkˈʌm ɐ fˈAməs ˈɑɹTɪst ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather was a great musician who played the violin well.",
+   "key": "1d633a82",
+   "text": "My grandfather was a great musician who played the violin well.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/1d633a82.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ wʌz ɐ ɡɹˈAt mjuzˈɪʃən hˌu plˈAd ðə vˌIəlˈɪn wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His father is a skilled worker in a local car factory.",
+   "key": "d57ad66f",
+   "text": "His father is a skilled worker in a local car factory.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/d57ad66f.opus",
+   "ps": "hˌɪz fˈɑðəɹ ɪz ɐ skˈɪld wˈɜɹkəɹ ɪn ɐ lˈOkəl kˈɑɹ fˈæktəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She studied medicine hard and became a real doctor last year.",
+   "key": "fbb8938d",
+   "text": "She studied medicine hard and became a real doctor last year.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/fbb8938d.opus",
+   "ps": "ʃˌi stˈʌdid mˈɛdəsᵊn hˈɑɹd ænd bəkˈAm ɐ ɹˈiᵊl dˈɑktəɹ lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After running ten kilometers, the runner felt terribly weak and sat down.",
+   "key": "92736eaa",
+   "text": "After running ten kilometers, the runner felt terribly weak and sat down.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/92736eaa.opus",
+   "ps": "ˈæftəɹ ɹˈʌnɪŋ tˈɛn kəlˈɑməTəɹz , ðə ɹˈʌnəɹ fˈɛlt tˈɛɹəbli wˈik ænd sˈæt dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He exercises every morning, so his body stays very strong and healthy.",
+   "key": "20c59d4d",
+   "text": "He exercises every morning, so his body stays very strong and healthy.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/20c59d4d.opus",
+   "ps": "hˌi ˈɛksəɹsˌIzᵻz ˈɛvəɹi mˈɔɹnɪŋ , sˌO hɪz bˈɑdi stˈAz vˈɛɹi stɹˈɔŋ ænd hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This big box of old books feels too heavy for me.",
+   "key": "cb6bf913",
+   "text": "This big box of old books feels too heavy for me.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/cb6bf913.opus",
+   "ps": "ðˌɪs bˈɪɡ bˈɑks ʌv ˈOld bˈʊks fˈilz tˈu hˈɛvi fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After a good night's sleep, the children felt very energetic again.",
+   "key": "f14a1629",
+   "text": "After a good night's sleep, the children felt very energetic again.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/f14a1629.opus",
+   "ps": "ˈæftəɹ ɐ ɡˈʊd nˈIts slˈip , ðə ʧˈɪldɹᵊn fˈɛlt vˈɛɹi ˌɛnəɹʤˈɛTɪk əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The eldest son helped his mother carry the heavy shopping bag.",
+   "key": "b98a1abb",
+   "text": "The eldest son helped his mother carry the heavy shopping bag.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/b98a1abb.opus",
+   "ps": "ði ˈɛldᵻst sˈʌn hˈɛlpt hɪz mˈʌðəɹ kˈɛɹi ðə hˈɛvi ʃˈɑpɪŋ bˈæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The younger daughter cooked hot soup for her sick mother today.",
+   "key": "b2683686",
+   "text": "The younger daughter cooked hot soup for her sick mother today.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/b2683686.opus",
+   "ps": "ðə jˈʌŋɡəɹ dˈɔTəɹ kˈʊkt hˈɑt sˈup fɔɹ hɜɹ sˈɪk mˈʌðəɹ tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young husband worked hard every day to support his family.",
+   "key": "8b69e24d",
+   "text": "The young husband worked hard every day to support his family.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/8b69e24d.opus",
+   "ps": "ðə jˈʌŋ hˈʌzbᵊnd wˈɜɹkt hˈɑɹd ˈɛvəɹi dˈA tə səpˈɔɹt hɪz fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young wife opened a small flower shop in our town.",
+   "key": "b4725952",
+   "text": "The young wife opened a small flower shop in our town.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/b4725952.opus",
+   "ps": "ðə jˈʌŋ wˈIf ˈOpᵊnd ɐ smˈɔl flˈWəɹ ʃˈɑp ɪn ˌWəɹ tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The students walked into the reading room quietly before class started.",
+   "key": "75714d37",
+   "text": "The students walked into the reading room quietly before class started.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/75714d37.opus",
+   "ps": "ðə stˈudᵊnts wˈɔkt ˈɪntu ðə ɹˈidɪŋ ɹˈum kwˈIətli bəfˈɔɹ klˈæs stˈɑɹTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new student waited nervously outside the headmaster's office this morning.",
+   "key": "d6611fa6",
+   "text": "The new student waited nervously outside the headmaster's office this morning.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/d6611fa6.opus",
+   "ps": "ðə nˈu stˈudᵊnt wˈATᵻd nˈɜɹvəsli ˌWtsˈId ðə hˌɛdmˈæstəɹz ˈɔfəs ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old cat slept comfortably on the warm sofa all afternoon.",
+   "key": "3f8ca876",
+   "text": "The old cat slept comfortably on the warm sofa all afternoon.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/3f8ca876.opus",
+   "ps": "ði ˈOld kˈæt slˈɛpt kˈʌmfəɹTəbli ˌɔn ðə wˈɔɹm sˈOfə ˈɔl ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The nurse checked the sick child's temperature carefully every two hours.",
+   "key": "9ea9729e",
+   "text": "The nurse checked the sick child's temperature carefully every two hours.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/9ea9729e.opus",
+   "ps": "ðə nˈɜɹs ʧˈɛkt ðə sˈɪk ʧˈIldz tˈɛmpɹəʧəɹ kˈɛɹfᵊli ˈɛvəɹi tˈu ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In my opinion, it is meaningful to help people in need.",
+   "key": "0e59ee1d",
+   "text": "In my opinion, it is meaningful to help people in need.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/0e59ee1d.opus",
+   "ps": "ɪn mI əpˈɪnjᵊn , ɪt ɪz mˈinɪŋfᵊl tə hˈɛlp pˈipᵊl ɪn nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "To our surprise, the quiet boy won first prize in math.",
+   "key": "eca12b23",
+   "text": "To our surprise, the quiet boy won first prize in math.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/eca12b23.opus",
+   "ps": "tʊ ˌWəɹ səɹpɹˈIz , ðə kwˈIət bˈY wˈʌn fˈɜɹst pɹˈIz ɪn mˈæθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We bought some fresh fruit for our sick neighbor this morning.",
+   "key": "73b29a49",
+   "text": "We bought some fresh fruit for our sick neighbor this morning.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/73b29a49.opus",
+   "ps": "wˌi bˈɔt sˌʌm fɹˈɛʃ fɹˈut fɔɹ ˌWəɹ sˈɪk nˈAbəɹ ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She opened the small paper bag with a big warm smile.",
+   "key": "885e529a",
+   "text": "She opened the small paper bag with a big warm smile.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/885e529a.opus",
+   "ps": "ʃˌi ˈOpᵊnd ðə smˈɔl pˈApəɹ bˈæɡ wɪð ɐ bˈɪɡ wˈɔɹm smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy was very sleepy after staying up too late.",
+   "key": "43dcda19",
+   "text": "The little boy was very sleepy after staying up too late.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/43dcda19.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wʌz vˈɛɹi slˈipi ˈæftəɹ stˈAɪŋ ˌʌp tˈu lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother was quite tired after working in the shop all day.",
+   "key": "a05717f3",
+   "text": "My mother was quite tired after working in the shop all day.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/a05717f3.opus",
+   "ps": "mˌI mˈʌðəɹ wʌz kwˈIt tˈIəɹd ˈæftəɹ wˈɜɹkɪŋ ɪn ðə ʃˈɑp ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The poor dog was very hungry because it had no food.",
+   "key": "9e087f8b",
+   "text": "The poor dog was very hungry because it had no food.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/9e087f8b.opus",
+   "ps": "ðə pˈʊɹ dˈɔɡ wʌz vˈɛɹi hˈʌŋɡɹi bəkˈʌz ɪt hæd nˈO fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After walking for hours in the hot sun, the traveler was thirsty.",
+   "key": "3828b30f",
+   "text": "After walking for hours in the hot sun, the traveler was thirsty.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/3828b30f.opus",
+   "ps": "ˈæftəɹ wˈɔkɪŋ fɔɹ ˈWəɹz ɪn ðə hˈɑt sˈʌn , ðə tɹˈævᵊləɹ wʌz θˈɜɹsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher always gives us some useful advice before big exams.",
+   "key": "b4254529",
+   "text": "Our teacher always gives us some useful advice before big exams.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/b4254529.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ ˈɔlwˌAz ɡˈɪvz ˌʌs sˌʌm jˈusfᵊl ədvˈIs bəfˈɔɹ bˈɪɡ ɪɡzˈæmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The doctor gave my grandmother some medicine after checking her carefully.",
+   "key": "6c3790c7",
+   "text": "The doctor gave my grandmother some medicine after checking her carefully.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/6c3790c7.opus",
+   "ps": "ðə dˈɑktəɹ ɡˈAv mI ɡɹˈændmˌʌðəɹ sˌʌm mˈɛdəsᵊn ˈæftəɹ ʧˈɛkɪŋ hɜɹ kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We sent some warm wishes to our friends before the holiday.",
+   "key": "6c00b595",
+   "text": "We sent some warm wishes to our friends before the holiday.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/6c00b595.opus",
+   "ps": "wˌi sˈɛnt sˌʌm wˈɔɹm wˈɪʃᵻz tʊ ˌWəɹ fɹˈɛndz bəfˈɔɹ ðə hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We learned some useful expressions from this short English story today.",
+   "key": "6efca461",
+   "text": "We learned some useful expressions from this short English story today.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/6efca461.opus",
+   "ps": "wˌi lˈɜɹnd sˌʌm jˈusfᵊl ɪkspɹˈɛʃənz fɹʌm ðɪs ʃˈɔɹt ˈɪŋɡlɪʃ stˈɔɹi tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy broke the cup and said sorry to his mother.",
+   "key": "9c6cfc13",
+   "text": "The boy broke the cup and said sorry to his mother.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/9c6cfc13.opus",
+   "ps": "ðə bˈY bɹˈOk ðə kˈʌp ænd sˈɛd sˈɔɹi tə hɪz mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before getting on the train, we said goodbye to our grandparents.",
+   "key": "1f551614",
+   "text": "Before getting on the train, we said goodbye to our grandparents.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/1f551614.opus",
+   "ps": "bəfˈɔɹ ɡˈɛTɪŋ ˌɔn ðə tɹˈAn , wi sˈɛd ɡˌʊdbˈI tʊ ˌWəɹ ɡɹˈændpˌɛɹənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The friendly girl smiled and said hello to her new classmates.",
+   "key": "730758db",
+   "text": "The friendly girl smiled and said hello to her new classmates.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/730758db.opus",
+   "ps": "ðə fɹˈɛndli ɡˈɜɹl smˈIld ænd sˈɛd həlˈO tə hɜɹ nˈu klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After receiving the warm coat, he said thanks to the shopkeeper.",
+   "key": "3c2435a1",
+   "text": "After receiving the warm coat, he said thanks to the shopkeeper.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/3c2435a1.opus",
+   "ps": "ˈæftəɹ ɹᵻsˈivɪŋ ðə wˈɔɹm kˈOt , hi sˈɛd θˈæŋks tə ðə ʃˈɑpkˌipəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before the visitors left the town, they thanked the kind people.",
+   "key": "fec049c7",
+   "text": "Before the visitors left the town, they thanked the kind people.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/fec049c7.opus",
+   "ps": "bəfˈɔɹ ðə vˈɪzəTəɹz lˈɛft ðə tˈWn , ðA θˈæŋkt ðə kˈInd pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle returned to his hometown after working abroad for years.",
+   "key": "19072d78",
+   "text": "My uncle returned to his hometown after working abroad for years.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/19072d78.opus",
+   "ps": "mˌI ˈʌŋkəl ɹətˈɜɹnd tə hɪz hˈOmtWn ˈæftəɹ wˈɜɹkɪŋ əbɹˈɔd fɔɹ jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy regretted his mistake and decided to tell the truth.",
+   "key": "09c74f23",
+   "text": "The boy regretted his mistake and decided to tell the truth.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/09c74f23.opus",
+   "ps": "ðə bˈY ɹəɡɹˈɛTᵻd hɪz məstˈAk ænd dəsˈIdᵻd tə tˈɛl ðə tɹˈuθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our monitor suggested holding a book sale for poor children.",
+   "key": "24c4a006",
+   "text": "Our monitor suggested holding a book sale for poor children.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/24c4a006.opus",
+   "ps": "ˌWəɹ mˈɑnəTəɹ səɡʤˈɛstᵻd hˈOldɪŋ ɐ bˈʊk sˈAl fɔɹ pˈʊɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let the baby shake this colorful toy to hear the sound.",
+   "key": "29104b5e",
+   "text": "Let the baby shake this colorful toy to hear the sound.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/29104b5e.opus",
+   "ps": "lˈɛt ðə bˈAbi ʃˈAk ðɪs kˈʌləɹfᵊl tˈY tə hˈɪɹ ðə sˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Don't let the little child cut the paper with sharp scissors.",
+   "key": "de19b8ed",
+   "text": "Don't let the little child cut the paper with sharp scissors.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/de19b8ed.opus",
+   "ps": "dˈOnt lˈɛt ðə lˈɪTᵊl ʧˈIld kˈʌt ðə pˈApəɹ wɪð ʃˈɑɹp sˈɪzəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let your little sister open the birthday box by herself tonight.",
+   "key": "18359db9",
+   "text": "Let your little sister open the birthday box by herself tonight.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/18359db9.opus",
+   "ps": "lˈɛt jʊɹ lˈɪTᵊl sˈɪstəɹ ˈOpᵊn ðə bˈɜɹθdˌA bˈɑks bI həɹsˈɛlf tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let me close the front door before we start our dinner.",
+   "key": "53206f3d",
+   "text": "Let me close the front door before we start our dinner.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/53206f3d.opus",
+   "ps": "lˈɛt mˌi klˈOz ðə fɹˈʌnt dˈɔɹ bəfˈɔɹ wi stˈɑɹt ˌWəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A bowl of hot soup will help you to feel better.",
+   "key": "7ca890ba",
+   "text": "A bowl of hot soup will help you to feel better.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/7ca890ba.opus",
+   "ps": "ɐ bˈOl ʌv hˈɑt sˈup wɪl hˈɛlp ju tə fˈil bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Clear examples can help your speech to sound much more interesting.",
+   "key": "25ac8359",
+   "text": "Clear examples can help your speech to sound much more interesting.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/25ac8359.opus",
+   "ps": "klˈɪɹ ɪɡzˈæmpəlz kæn hˈɛlp jʊɹ spˈiʧ tə sˈWnd mˈʌʧ mˈɔɹ ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Fresh flowers in the room can make the air smell nice.",
+   "key": "c5d4ee01",
+   "text": "Fresh flowers in the room can make the air smell nice.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/c5d4ee01.opus",
+   "ps": "fɹˈɛʃ flˈWəɹz ɪn ðə ɹˈum kæn mˌAk ði ˈɛɹ smˈɛl nˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A little honey will make the warm milk taste much sweeter.",
+   "key": "088a37c1",
+   "text": "A little honey will make the warm milk taste much sweeter.",
+   "file": "audio/s/jn-9-eng-a-changqing-fin-2023/088a37c1.opus",
+   "ps": "ɐ lˈɪTᵊl hˈʌni wɪl mˌAk ðə wˈɔɹm mˈɪlk tˈAst mˈʌʧ swˈiTəɹ ."
   },
   {
    "kind": "s",

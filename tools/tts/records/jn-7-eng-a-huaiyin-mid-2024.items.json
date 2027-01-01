@@ -1223,6 +1223,330 @@
   },
   {
    "kind": "w",
+   "w": "morning",
+   "pos": "n.",
+   "key": "morning",
+   "text": "morning.",
+   "ps": "mˈɔɹnɪŋ .",
+   "file": "audio/w/morning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "afternoon",
+   "pos": "n.",
+   "key": "afternoon",
+   "text": "afternoon.",
+   "ps": "ˌæftəɹnˈun .",
+   "file": "audio/w/afternoon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "noon",
+   "pos": "n.",
+   "key": "noon",
+   "text": "noon.",
+   "ps": "nˈun .",
+   "file": "audio/w/noon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "night",
+   "pos": "n.",
+   "key": "night",
+   "text": "night.",
+   "ps": "nˈIt .",
+   "file": "audio/w/night.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pet",
+   "pos": "n.",
+   "key": "pet",
+   "text": "pet.",
+   "ps": "pˈɛt .",
+   "file": "audio/w/pet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "book",
+   "pos": "n.",
+   "key": "book",
+   "text": "book.",
+   "ps": "bˈʊk .",
+   "file": "audio/w/book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clothes",
+   "pos": "n.",
+   "key": "clothes",
+   "text": "clothes.",
+   "ps": "klˈOðz .",
+   "file": "audio/w/clothes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shoes",
+   "pos": "n.",
+   "key": "shoes",
+   "text": "shoes.",
+   "ps": "ʃˈuz .",
+   "file": "audio/w/shoes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "white",
+   "pos": "adj.",
+   "key": "white",
+   "text": "white.",
+   "ps": "wˈIt .",
+   "file": "audio/w/white.opus"
+  },
+  {
+   "kind": "w",
+   "w": "black",
+   "pos": "adj.",
+   "key": "black",
+   "text": "black.",
+   "ps": "blˈæk .",
+   "file": "audio/w/black.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brown",
+   "pos": "adj.",
+   "key": "brown",
+   "text": "brown.",
+   "ps": "bɹˈWn .",
+   "file": "audio/w/brown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pink",
+   "pos": "adj.",
+   "key": "pink",
+   "text": "pink.",
+   "ps": "pˈɪŋk .",
+   "file": "audio/w/pink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "remembers",
+   "pos": "v.",
+   "key": "remembers",
+   "text": "remembers.",
+   "ps": "ɹəmˈɛmbəɹz .",
+   "file": "audio/w/remembers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "knows",
+   "pos": "v.",
+   "key": "knows",
+   "text": "knows.",
+   "ps": "nˈOz .",
+   "file": "audio/w/knows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "watches",
+   "pos": "v.",
+   "key": "watches",
+   "text": "watches.",
+   "ps": "wˈɑʧᵻz .",
+   "file": "audio/w/watches.opus"
+  },
+  {
+   "kind": "w",
+   "w": "takes",
+   "pos": "v.",
+   "key": "takes",
+   "text": "takes.",
+   "ps": "tˈAks .",
+   "file": "audio/w/takes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "asked",
+   "pos": "v.",
+   "key": "asked",
+   "text": "asked.",
+   "ps": "ˈæskt .",
+   "file": "audio/w/asked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "told",
+   "pos": "v.",
+   "key": "told",
+   "text": "told.",
+   "ps": "tˈOld .",
+   "file": "audio/w/told.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wanted",
+   "pos": "v.",
+   "key": "wanted",
+   "text": "wanted.",
+   "ps": "wˈɑntᵻd .",
+   "file": "audio/w/wanted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "said",
+   "pos": "v.",
+   "key": "said",
+   "text": "said.",
+   "ps": "sˈɛd .",
+   "file": "audio/w/said.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wall",
+   "pos": "n.",
+   "key": "wall",
+   "text": "wall.",
+   "ps": "wˈɔl .",
+   "file": "audio/w/wall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "door",
+   "pos": "n.",
+   "key": "door",
+   "text": "door.",
+   "ps": "dˈɔɹ .",
+   "file": "audio/w/door.opus"
+  },
+  {
+   "kind": "w",
+   "w": "floor",
+   "pos": "n.",
+   "key": "floor",
+   "text": "floor.",
+   "ps": "flˈɔɹ .",
+   "file": "audio/w/floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast",
+   "pos": "adv.",
+   "key": "fast",
+   "text": "fast.",
+   "ps": "fˈæst .",
+   "file": "audio/w/fast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "late",
+   "pos": "adv.",
+   "key": "late",
+   "text": "late.",
+   "ps": "lˈAt .",
+   "file": "audio/w/late.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first",
+   "pos": "adv.",
+   "key": "first",
+   "text": "first.",
+   "ps": "fˈɜɹst .",
+   "file": "audio/w/first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time",
+   "pos": "n.",
+   "key": "time",
+   "text": "time.",
+   "ps": "tˈIm .",
+   "file": "audio/w/time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "age",
+   "pos": "n.",
+   "key": "age",
+   "text": "age.",
+   "ps": "ˈAʤ .",
+   "file": "audio/w/age.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sad",
+   "pos": "adj.",
+   "key": "sad",
+   "text": "sad.",
+   "ps": "sˈæd .",
+   "file": "audio/w/sad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happy",
+   "pos": "adj.",
+   "key": "happy",
+   "text": "happy.",
+   "ps": "hˈæpi .",
+   "file": "audio/w/happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bad",
+   "pos": "adj.",
+   "key": "bad",
+   "text": "bad.",
+   "ps": "bˈæd .",
+   "file": "audio/w/bad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "adj.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sleep with",
+   "pos": "v. phr.",
+   "key": "sleep-with",
+   "text": "sleep with.",
+   "ps": "slˈip wɪð .",
+   "file": "audio/w/sleep-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talk with",
+   "pos": "v. phr.",
+   "key": "talk-with",
+   "text": "talk with.",
+   "ps": "tˈɔk wɪð .",
+   "file": "audio/w/talk-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play with",
+   "pos": "v. phr.",
+   "key": "play-with",
+   "text": "play with.",
+   "ps": "plˈA wɪð .",
+   "file": "audio/w/play-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write with",
+   "pos": "v. phr.",
+   "key": "write-with",
+   "text": "write with.",
+   "ps": "ɹˈIt wɪð .",
+   "file": "audio/w/write-with.opus"
+  },
+  {
+   "kind": "w",
    "w": "ruler",
    "pos": "n.",
    "key": "ruler",
@@ -2822,6 +3146,366 @@
    "text": "I love my life here. Thank you for listening!",
    "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/7f6f2ea8.opus",
    "ps": "ˌI lˈʌv mI lˈIf hˈɪɹ . θˈæŋk ju fɔɹ lˈɪsənɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I walk past the small park near my school every morning.",
+   "key": "a8e5b512",
+   "text": "I walk past the small park near my school every morning.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/a8e5b512.opus",
+   "ps": "ˌI wˈɔk pˈæst ðə smˈɔl pˈɑɹk nˌɪɹ mI skˈul ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She stops by the library to read storybooks every afternoon.",
+   "key": "05d8799a",
+   "text": "She stops by the library to read storybooks every afternoon.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/05d8799a.opus",
+   "ps": "ʃˌi stˈɑps bI ðə lˈIbɹˌɛɹi tə ɹˈid stˈɔɹibˌʊks ˈɛvəɹi ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school dining hall is always very busy at noon.",
+   "key": "6b5dc870",
+   "text": "Our school dining hall is always very busy at noon.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/6b5dc870.opus",
+   "ps": "ˌWəɹ skˈul dˈInɪŋ hˈɔl ɪz ˈɔlwˌAz vˈɛɹi bˈɪzi æt nˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our little dog always stays warm inside the house at night.",
+   "key": "6bdc5663",
+   "text": "Our little dog always stays warm inside the house at night.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/6bdc5663.opus",
+   "ps": "ˌWəɹ lˈɪTᵊl dˈɔɡ ˈɔlwˌAz stˈAz wˈɔɹm ɪnsˈId ðə hˈWs æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a small pet shop near our school gate.",
+   "key": "d75c501d",
+   "text": "There is a small pet shop near our school gate.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/d75c501d.opus",
+   "ps": "ðˌɛɹ ɪz ɐ smˈɔl pˈɛt ʃˈɑp nˌɪɹ ˌWəɹ skˈul ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cousin works in a quiet book shop on Sundays.",
+   "key": "8c7026eb",
+   "text": "My cousin works in a quiet book shop on Sundays.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/8c7026eb.opus",
+   "ps": "mˌI kˈʌzᵊn wˈɜɹks ɪn ɐ kwˈIət bˈʊk ʃˈɑp ˌɔn sˈʌndˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mom and I visited a big clothes shop last weekend.",
+   "key": "535c8cbe",
+   "text": "Mom and I visited a big clothes shop last weekend.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/535c8cbe.opus",
+   "ps": "mˈɑm ænd ˌI vˈɪzɪTᵻd ɐ bˈɪɡ klˈOðz ʃˈɑp lˈæst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little brother left his clean shoes near the door.",
+   "key": "14835bf8",
+   "text": "My little brother left his clean shoes near the door.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/14835bf8.opus",
+   "ps": "mˌI lˈɪTᵊl bɹˈʌðəɹ lˈɛft hɪz klˈin ʃˈuz nˌɪɹ ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A cute white rabbit is eating carrots on the grass.",
+   "key": "deb1edea",
+   "text": "A cute white rabbit is eating carrots on the grass.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/deb1edea.opus",
+   "ps": "ɐ kjˈut wˈIt ɹˈæbət ɪz ˈiTɪŋ kˈɛɹəts ˌɔn ðə ɡɹˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our neighbor has a clever black cat with green eyes.",
+   "key": "326adec9",
+   "text": "Our neighbor has a clever black cat with green eyes.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/326adec9.opus",
+   "ps": "ˌWəɹ nˈAbəɹ hæz ɐ klˈɛvəɹ blˈæk kˈæt wɪð ɡɹˈin ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy wore a warm brown coat to school.",
+   "key": "06505cc9",
+   "text": "The little boy wore a warm brown coat to school.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/06505cc9.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wˈɔɹ ɐ wˈɔɹm bɹˈWn kˈOt tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lisa bought a pretty pink hat for her spring trip.",
+   "key": "a5ef1a7b",
+   "text": "Lisa bought a pretty pink hat for her spring trip.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/a5ef1a7b.opus",
+   "ps": "lˈisə bˈɔt ɐ pɹˈɪTi pˈɪŋk hˈæt fɔɹ hɜɹ spɹˈɪŋ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandpa always remembers the stories from his school days.",
+   "key": "afdfb4ea",
+   "text": "My grandpa always remembers the stories from his school days.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/afdfb4ea.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ ˈɔlwˌAz ɹəmˈɛmbəɹz ðə stˈɔɹiz fɹʌm hɪz skˈul dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom knows the name of every student in our class.",
+   "key": "ac6db3b5",
+   "text": "Tom knows the name of every student in our class.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/ac6db3b5.opus",
+   "ps": "tˈɑm nˈOz ðə nˈAm ʌv ˈɛvəɹi stˈudᵊnt ɪn ˌWəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister often watches the goldfish swim in the bowl.",
+   "key": "a11d8125",
+   "text": "My sister often watches the goldfish swim in the bowl.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/a11d8125.opus",
+   "ps": "mˌI sˈɪstəɹ ˈɔfᵊn wˈɑʧᵻz ðə ɡˈOldfˌɪʃ swˈɪm ɪn ðə bˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My dad usually takes our dog for a walk after dinner.",
+   "key": "ef53451c",
+   "text": "My dad usually takes our dog for a walk after dinner.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/ef53451c.opus",
+   "ps": "mˌI dˈæd jˈuʒəwəli tˈAks ˌWəɹ dˈɔɡ fɔɹ ɐ wˈɔk ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The teacher asked why Peter was late for class today.",
+   "key": "893d327b",
+   "text": "The teacher asked why Peter was late for class today.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/893d327b.opus",
+   "ps": "ðə tˈiʧəɹ ˈæskt wˌI pˈiTəɹ wʌz lˈAt fɔɹ klˈæs tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lily told her mother about the cute puppy at school.",
+   "key": "e02c53a2",
+   "text": "Lily told her mother about the cute puppy at school.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/e02c53a2.opus",
+   "ps": "lˈɪli tˈOld hɜɹ mˈʌðəɹ əbˈWt ðə kjˈut pˈʌpi æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He wanted a warm scarf for the cold winter days.",
+   "key": "bd9d5f0a",
+   "text": "He wanted a warm scarf for the cold winter days.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/bd9d5f0a.opus",
+   "ps": "hˌi wˈɑntᵻd ɐ wˈɔɹm skˈɑɹf fɔɹ ðə kˈOld wˈɪntəɹ dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My friend said goodbye to me at the bus stop.",
+   "key": "b1b5b632",
+   "text": "My friend said goodbye to me at the bus stop.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/b1b5b632.opus",
+   "ps": "mˌI fɹˈɛnd sˈɛd ɡˌʊdbˈI tə mˌi æt ðə bˈʌs stˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a big map of China on our classroom wall.",
+   "key": "3ce11ddc",
+   "text": "There is a big map of China on our classroom wall.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/3ce11ddc.opus",
+   "ps": "ðˌɛɹ ɪz ɐ bˈɪɡ mˈæp ʌv ʧˈInə ˌɔn ˌWəɹ klˈæsɹˌum wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please close the wooden door when you leave the room.",
+   "key": "3cdc065e",
+   "text": "Please close the wooden door when you leave the room.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/3cdc065e.opus",
+   "ps": "plˈiz klˈOz ðə wˈʊdᵊn dˈɔɹ wˌɛn ju lˈiv ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our kitten loves to sleep on the clean living-room floor.",
+   "key": "edbeab2d",
+   "text": "Our kitten loves to sleep on the clean living-room floor.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/edbeab2d.opus",
+   "ps": "ˌWəɹ kˈɪtᵊn lˈʌvz tə slˈip ˌɔn ðə klˈin lˈɪvɪŋɹˌum flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl stood outside the bakery window looking at cakes.",
+   "key": "4254f7d6",
+   "text": "The little girl stood outside the bakery window looking at cakes.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/4254f7d6.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl stˈʊd ˌWtsˈId ðə bˈAkəɹi wˈɪndO lˈʊkɪŋ æt kˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David runs very fast on our school sports day every year.",
+   "key": "0365bfe5",
+   "text": "David runs very fast on our school sports day every year.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/0365bfe5.opus",
+   "ps": "dˈAvəd ɹˈʌnz vˈɛɹi fˈæst ˌɔn ˌWəɹ skˈul spˈɔɹts dˈA ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do not stay up too late on a school night.",
+   "key": "c128d81b",
+   "text": "Do not stay up too late on a school night.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/c128d81b.opus",
+   "ps": "dˈu nˌɑt stˈA ˌʌp tˈu lˈAt ˌɔn ɐ skˈul nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother gets up early to make breakfast for us.",
+   "key": "1f94f03a",
+   "text": "My mother gets up early to make breakfast for us.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/1f94f03a.opus",
+   "ps": "mˌI mˈʌðəɹ ɡɛts ˌʌp ˈɜɹli tə mˌAk bɹˈɛkfəst fɔɹ ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You should finish your homework first, and then watch TV.",
+   "key": "bb2724f8",
+   "text": "You should finish your homework first, and then watch TV.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/bb2724f8.opus",
+   "ps": "jˌu ʃˌʊd fˈɪnəʃ jʊɹ hˈOmwˌɜɹk fˈɜɹst , ænd ðˈɛn wˈɑʧ tˌivˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My aunt gave me a new watch on my birthday.",
+   "key": "4e467b76",
+   "text": "My aunt gave me a new watch on my birthday.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/4e467b76.opus",
+   "ps": "mˌI ˈænt ɡˈAv mˌi ɐ nˈu wˈɑʧ ˌɔn mI bˈɜɹθdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We need more time to finish this easy art project.",
+   "key": "d2a1b6ff",
+   "text": "We need more time to finish this easy art project.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/d2a1b6ff.opus",
+   "ps": "wˌi nˈid mˈɔɹ tˈIm tə fˈɪnəʃ ðɪs ˈizi ˈɑɹt pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Jack is in the same grade as my older brother.",
+   "key": "4946bc3d",
+   "text": "Jack is in the same grade as my older brother.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/4946bc3d.opus",
+   "ps": "ʤˈæk ɪz ɪn ðə sˈAm ɡɹˈAd æz mI ˈOldəɹ bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you guess the age of this tall green tree?",
+   "key": "732e98c5",
+   "text": "Can you guess the age of this tall green tree?",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/732e98c5.opus",
+   "ps": "kˌæn ju ɡˈɛs ði ˈAʤ ʌv ðɪs tˈɔl ɡɹˈin tɹˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy was sad because he lost his favorite pencil.",
+   "key": "337d1e31",
+   "text": "The boy was sad because he lost his favorite pencil.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/337d1e31.opus",
+   "ps": "ðə bˈY wʌz sˈæd bəkˈʌz hi lˈɔst hɪz fˈAvəɹət pˈɛnsᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone felt very happy when the little dog came home.",
+   "key": "19cc72bf",
+   "text": "Everyone felt very happy when the little dog came home.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/19cc72bf.opus",
+   "ps": "ˈɛvɹiwən fˈɛlt vˈɛɹi hˈæpi wˌɛn ðə lˈɪTᵊl dˈɔɡ kˈAm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The weather was very bad, so we stayed at home.",
+   "key": "6819b7f4",
+   "text": "The weather was very bad, so we stayed at home.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/6819b7f4.opus",
+   "ps": "ðə wˈɛðəɹ wʌz vˈɛɹi bˈæd , sˌO wi stˈAd æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This new storybook is really good for seven-year-old children.",
+   "key": "bc8cf788",
+   "text": "This new storybook is really good for seven-year-old children.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/bc8cf788.opus",
+   "ps": "ðˌɪs nˈu stˈɔɹibˌʊk ɪz ɹˈiᵊli ɡˈʊd fɔɹ sˈɛvənjˌɪɹˈOld ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small puppy likes to sleep with its mother at night.",
+   "key": "156e20cb",
+   "text": "The small puppy likes to sleep with its mother at night.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/156e20cb.opus",
+   "ps": "ðə smˈɔl pˈʌpi lˈIks tə slˈip wɪð ɪts mˈʌðəɹ æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often talk with my best friend after math class.",
+   "key": "6266b3dc",
+   "text": "I often talk with my best friend after math class.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/6266b3dc.opus",
+   "ps": "ˌI ˈɔfᵊn tˈɔk wɪð mI bˈɛst fɹˈɛnd ˈæftəɹ mˈæθ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tim loves to play with his pet cat in the yard.",
+   "key": "42b5e058",
+   "text": "Tim loves to play with his pet cat in the yard.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/42b5e058.opus",
+   "ps": "tˈɪm lˈʌvz tə plˈA wɪð hɪz pˈɛt kˈæt ɪn ðə jˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students usually write with a black pen during the exam.",
+   "key": "195833b3",
+   "text": "Students usually write with a black pen during the exam.",
+   "file": "audio/s/jn-7-eng-a-huaiyin-mid-2024/195833b3.opus",
+   "ps": "stˈudᵊnts jˈuʒəwəli ɹˈIt wɪð ɐ blˈæk pˈɛn dˈʊɹɪŋ ði ɪɡzˈæm ."
   },
   {
    "kind": "s",

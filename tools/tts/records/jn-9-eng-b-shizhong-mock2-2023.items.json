@@ -1804,6 +1804,528 @@
   },
   {
    "kind": "w",
+   "w": "action",
+   "pos": "n.",
+   "key": "action",
+   "text": "action.",
+   "ps": "ˈækʃən .",
+   "file": "audio/w/action.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relation",
+   "pos": "n.",
+   "key": "relation",
+   "text": "relation.",
+   "ps": "ɹəlˈAʃən .",
+   "file": "audio/w/relation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "character",
+   "pos": "n.",
+   "key": "character",
+   "text": "character.",
+   "ps": "kˈɛɹəktəɹ .",
+   "file": "audio/w/character.opus"
+  },
+  {
+   "kind": "w",
+   "w": "successful",
+   "pos": "adj.",
+   "key": "successful",
+   "text": "successful.",
+   "ps": "səksˈɛsfᵊl .",
+   "file": "audio/w/successful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interested",
+   "pos": "adj.",
+   "key": "interested",
+   "text": "interested.",
+   "ps": "ˈɪntɹəstᵻd .",
+   "file": "audio/w/interested.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankful",
+   "pos": "adj.",
+   "key": "thankful",
+   "text": "thankful.",
+   "ps": "θˈæŋkfᵊl .",
+   "file": "audio/w/thankful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "embarrassed",
+   "pos": "adj.",
+   "key": "embarrassed",
+   "text": "embarrassed.",
+   "ps": "əmbˈɛɹəst .",
+   "file": "audio/w/embarrassed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "And",
+   "pos": "conj.",
+   "key": "and~71b5ed46",
+   "text": "And.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and~71b5ed46.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Or",
+   "pos": "conj.",
+   "key": "or~5ce477a4",
+   "text": "Or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or~5ce477a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "So",
+   "pos": "conj.",
+   "key": "so~42026237",
+   "text": "So.",
+   "ps": "sˈO .",
+   "file": "audio/w/so~42026237.opus"
+  },
+  {
+   "kind": "w",
+   "w": "But",
+   "pos": "conj.",
+   "key": "but~c5da702c",
+   "text": "But.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but~c5da702c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw",
+   "pos": "v.",
+   "key": "draw",
+   "text": "draw.",
+   "ps": "dɹˈɔ .",
+   "file": "audio/w/draw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "record",
+   "pos": "v.",
+   "key": "record",
+   "text": "record.",
+   "ps": "ɹəkˈɔɹd .",
+   "file": "audio/w/record.opus"
+  },
+  {
+   "kind": "w",
+   "w": "describe",
+   "pos": "v.",
+   "key": "describe",
+   "text": "describe.",
+   "ps": "dəskɹˈIb .",
+   "file": "audio/w/describe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "begin",
+   "pos": "v.",
+   "key": "begin",
+   "text": "begin.",
+   "ps": "bəɡˈɪn .",
+   "file": "audio/w/begin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "As for",
+   "pos": "prep. phr.",
+   "key": "as-for~49788502",
+   "text": "As for.",
+   "ps": "ˈæz fɔɹ .",
+   "file": "audio/w/as-for~49788502.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Such as",
+   "pos": "prep. phr.",
+   "key": "such-as~b05fd576",
+   "text": "Such as.",
+   "ps": "sˈʌʧ æz .",
+   "file": "audio/w/such-as~b05fd576.opus"
+  },
+  {
+   "kind": "w",
+   "w": "More than",
+   "pos": "adv. phr.",
+   "key": "more-than~0d927c6b",
+   "text": "More than.",
+   "ps": "mˈɔɹ ðən .",
+   "file": "audio/w/more-than~0d927c6b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thanks to",
+   "pos": "prep. phr.",
+   "key": "thanks-to~af120a79",
+   "text": "Thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to~af120a79.opus"
+  },
+  {
+   "kind": "w",
+   "w": "joined",
+   "pos": "v.",
+   "key": "joined",
+   "text": "joined.",
+   "ps": "ʤˈYnd .",
+   "file": "audio/w/joined.opus"
+  },
+  {
+   "kind": "w",
+   "w": "refused",
+   "pos": "v.",
+   "key": "refused",
+   "text": "refused.",
+   "ps": "ɹəfjˈuzd .",
+   "file": "audio/w/refused.opus"
+  },
+  {
+   "kind": "w",
+   "w": "attended",
+   "pos": "v.",
+   "key": "attended",
+   "text": "attended.",
+   "ps": "ətˈɛndᵻd .",
+   "file": "audio/w/attended.opus"
+  },
+  {
+   "kind": "w",
+   "w": "missed",
+   "pos": "v.",
+   "key": "missed",
+   "text": "missed.",
+   "ps": "mˈɪst .",
+   "file": "audio/w/missed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "him",
+   "pos": "pron.",
+   "key": "him",
+   "text": "him.",
+   "ps": "hˈɪm .",
+   "file": "audio/w/him.opus"
+  },
+  {
+   "kind": "w",
+   "w": "his",
+   "pos": "pron.",
+   "key": "his",
+   "text": "his.",
+   "ps": "hˈɪz .",
+   "file": "audio/w/his.opus"
+  },
+  {
+   "kind": "w",
+   "w": "himself",
+   "pos": "pron.",
+   "key": "himself",
+   "text": "himself.",
+   "ps": "hɪmsˈɛlf .",
+   "file": "audio/w/himself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "he",
+   "pos": "pron.",
+   "key": "he",
+   "text": "he.",
+   "ps": "hˈi .",
+   "file": "audio/w/he.opus"
+  },
+  {
+   "kind": "w",
+   "w": "difficult",
+   "pos": "adj.",
+   "key": "difficult",
+   "text": "difficult.",
+   "ps": "dˈɪfəkəlt .",
+   "file": "audio/w/difficult.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortable",
+   "pos": "adj.",
+   "key": "comfortable",
+   "text": "comfortable.",
+   "ps": "kˈʌmfəɹTəbᵊl .",
+   "file": "audio/w/comfortable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unforgettable",
+   "pos": "adj.",
+   "key": "unforgettable",
+   "text": "unforgettable.",
+   "ps": "ˌʌnfəɹɡˈɛTəbᵊl .",
+   "file": "audio/w/unforgettable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "independent",
+   "pos": "adj.",
+   "key": "independent",
+   "text": "independent.",
+   "ps": "ˌɪndəpˈɛndənt .",
+   "file": "audio/w/independent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Since",
+   "pos": "conj.",
+   "key": "since~41a6f93d",
+   "text": "Since.",
+   "ps": "sˈɪns .",
+   "file": "audio/w/since~41a6f93d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Until",
+   "pos": "conj.",
+   "key": "until~62eafbef",
+   "text": "Until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until~62eafbef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "When",
+   "pos": "conj.",
+   "key": "when~021e3a39",
+   "text": "When.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when~021e3a39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kids",
+   "pos": "n.",
+   "key": "kids",
+   "text": "kids.",
+   "ps": "kˈɪdz .",
+   "file": "audio/w/kids.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teachers",
+   "pos": "n.",
+   "key": "teachers",
+   "text": "teachers.",
+   "ps": "tˈiʧəɹz .",
+   "file": "audio/w/teachers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dancers",
+   "pos": "n.",
+   "key": "dancers",
+   "text": "dancers.",
+   "ps": "dˈænsəɹz .",
+   "file": "audio/w/dancers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "artists",
+   "pos": "n.",
+   "key": "artists",
+   "text": "artists.",
+   "ps": "ˈɑɹTɪsts .",
+   "file": "audio/w/artists.opus"
+  },
+  {
+   "kind": "w",
+   "w": "learned",
+   "pos": "v.",
+   "key": "learned",
+   "text": "learned.",
+   "ps": "lˈɜɹnd .",
+   "file": "audio/w/learned.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shared",
+   "pos": "v.",
+   "key": "shared",
+   "text": "shared.",
+   "ps": "ʃˈɛɹd .",
+   "file": "audio/w/shared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bought",
+   "pos": "v.",
+   "key": "bought",
+   "text": "bought.",
+   "ps": "bˈɔt .",
+   "file": "audio/w/bought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sold",
+   "pos": "v.",
+   "key": "sold",
+   "text": "sold.",
+   "ps": "sˈOld .",
+   "file": "audio/w/sold.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for",
+   "pos": "prep.",
+   "key": "for",
+   "text": "for.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "about",
+   "pos": "prep.",
+   "key": "about",
+   "text": "about.",
+   "ps": "əbˈWt .",
+   "file": "audio/w/about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "with",
+   "pos": "prep.",
+   "key": "with",
+   "text": "with.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from",
+   "pos": "prep.",
+   "key": "from",
+   "text": "from.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Eastern",
+   "pos": "adj.",
+   "key": "eastern~b0be9fdf",
+   "text": "Eastern.",
+   "ps": "ˈistəɹn .",
+   "file": "audio/w/eastern~b0be9fdf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Western",
+   "pos": "adj.",
+   "key": "western~a2c76b35",
+   "text": "Western.",
+   "ps": "wˈɛstəɹn .",
+   "file": "audio/w/western~a2c76b35.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Southern",
+   "pos": "adj.",
+   "key": "southern~7842f919",
+   "text": "Southern.",
+   "ps": "sˈʌðəɹn .",
+   "file": "audio/w/southern~7842f919.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Northern",
+   "pos": "adj.",
+   "key": "northern~dd4ee0a7",
+   "text": "Northern.",
+   "ps": "nˈɔɹðəɹn .",
+   "file": "audio/w/northern~dd4ee0a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "protection",
+   "pos": "n.",
+   "key": "protection",
+   "text": "protection.",
+   "ps": "pɹətˈɛkʃən .",
+   "file": "audio/w/protection.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pressure",
+   "pos": "n.",
+   "key": "pressure",
+   "text": "pressure.",
+   "ps": "pɹˈɛʃəɹ .",
+   "file": "audio/w/pressure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "praise",
+   "pos": "n.",
+   "key": "praise",
+   "text": "praise.",
+   "ps": "pɹˈAz .",
+   "file": "audio/w/praise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "practice",
+   "pos": "n.",
+   "key": "practice",
+   "text": "practice.",
+   "ps": "pɹˈæktəs .",
+   "file": "audio/w/practice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finally",
+   "pos": "adv.",
+   "key": "finally",
+   "text": "finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "suddenly",
+   "pos": "adv.",
+   "key": "suddenly",
+   "text": "suddenly.",
+   "ps": "sˈʌdᵊnli .",
+   "file": "audio/w/suddenly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "normally",
+   "pos": "adv.",
+   "key": "normally",
+   "text": "normally.",
+   "ps": "nˈɔɹməli .",
+   "file": "audio/w/normally.opus"
+  },
+  {
+   "kind": "w",
    "w": "last name",
    "pos": "n.",
    "key": "last-name",
@@ -2120,10 +2642,10 @@
   {
    "kind": "s",
    "sec": "sec-dialogue",
-   "en": "*(A few minutes later)* Is the size OK?",
-   "key": "586cf69f",
+   "en": "(A few minutes later) Is the size OK?",
+   "key": "2cfe65c1",
    "text": "(A few minutes later) Is the size OK?",
-   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/586cf69f.opus",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2cfe65c1.opus",
    "ps": "( ɐ fjˈu mˈɪnəts lˈATəɹ ) ˌɪz ðə sˈIz ˌOkˈA ?"
   },
   {
@@ -2408,11 +2930,11 @@
   {
    "kind": "s",
    "sec": "sec-read-b",
-   "en": "\"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.",
-   "key": "e621f15e",
-   "text": "\"The number of students in learning the Chinese language at Cairo University is on the blank every year,\" she added.",
-   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e621f15e.opus",
-   "ps": "“ ðə nˈʌmbəɹ ʌv stˈudᵊnts ɪn lˈɜɹnɪŋ ðə ʧˌInˈiz lˈæŋɡwɪʤ æt kˈIɹO jˌunəvˈɜɹsəTi ɪz ˌɔn ðə blˈæŋk ˈɛvəɹi jˈɪɹ , ” ʃi ˈædᵻd ."
+   "en": "\"The number of students in learning the Chinese language at Cairo University is on the rise every year,\" she added.",
+   "key": "0d3238b9",
+   "text": "\"The number of students in learning the Chinese language at Cairo University is on the rise every year,\" she added.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0d3238b9.opus",
+   "ps": "“ ðə nˈʌmbəɹ ʌv stˈudᵊnts ɪn lˈɜɹnɪŋ ðə ʧˌInˈiz lˈæŋɡwɪʤ æt kˈIɹO jˌunəvˈɜɹsəTi ɪz ˌɔn ðə ɹˈIz ˈɛvəɹi jˈɪɹ , ” ʃi ˈædᵻd ."
   },
   {
    "kind": "s",
@@ -3151,6 +3673,546 @@
    "text": "Let's value our family with a grateful heart!",
    "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/9144f681.opus",
    "ps": "lˈɛts vˈælju ˌWəɹ fˈæmᵊli wɪð ɐ ɡɹˈAtfᵊl hˈɑɹt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young dancer gave a wonderful performance on the school stage yesterday.",
+   "key": "09a37247",
+   "text": "The young dancer gave a wonderful performance on the school stage yesterday.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/09a37247.opus",
+   "ps": "ðə jˈʌŋ dˈænsəɹ ɡˈAv ɐ wˈʌndəɹfᵊl pəɹfˈɔɹməns ˌɔn ðə skˈul stˈAʤ jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We must take quick action to keep our school clean and tidy.",
+   "key": "d8b33c36",
+   "text": "We must take quick action to keep our school clean and tidy.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d8b33c36.opus",
+   "ps": "wˌi mˈʌst tˈAk kwˈɪk ˈækʃən tə kˈip ˌWəɹ skˈul klˈin ænd tˈIdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This book talks about the relation between music and daily life.",
+   "key": "8c3012ca",
+   "text": "This book talks about the relation between music and daily life.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/8c3012ca.opus",
+   "ps": "ðˌɪs bˈʊk tˈɔks əbˈWt ðə ɹəlˈAʃən bətwˈin mjˈuzɪk ænd dˈAli lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The main character in this storybook is a brave little boy.",
+   "key": "93e6ce60",
+   "text": "The main character in this storybook is a brave little boy.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/93e6ce60.opus",
+   "ps": "ðə mˈAn kˈɛɹəktəɹ ɪn ðɪs stˈɔɹibˌʊk ɪz ɐ bɹˈAv lˈɪTᵊl bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After years of hard work, she became a very successful writer.",
+   "key": "0314e629",
+   "text": "After years of hard work, she became a very successful writer.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0314e629.opus",
+   "ps": "ˈæftəɹ jˈɪɹz ʌv hˈɑɹd wˈɜɹk , ʃi bəkˈAm ɐ vˈɛɹi səksˈɛsfᵊl ɹˈITəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little sister is very interested in traditional Chinese folk music.",
+   "key": "e19f889a",
+   "text": "My little sister is very interested in traditional Chinese folk music.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e19f889a.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ ɪz vˈɛɹi ˈɪntɹəstᵻd ɪn tɹədˈɪʃᵊnəl ʧˌInˈiz fˈOk mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All the players were deeply thankful for their coach's kind help.",
+   "key": "7f6499b2",
+   "text": "All the players were deeply thankful for their coach's kind help.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/7f6499b2.opus",
+   "ps": "ˈɔl ðə plˈAəɹz wɜɹ dˈipli θˈæŋkfᵊl fɔɹ ðɛɹ kˈOʧᵻz kˈInd hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He felt really embarrassed when he forgot his lines on stage.",
+   "key": "48a756c3",
+   "text": "He felt really embarrassed when he forgot his lines on stage.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/48a756c3.opus",
+   "ps": "hˌi fˈɛlt ɹˈiᵊli əmbˈɛɹəst wˌɛn hi fəɹɡˈɑt hɪz lˈInz ˌɔn stˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She loves painting pictures, and her brother enjoys playing the piano.",
+   "key": "4671ec1b",
+   "text": "She loves painting pictures, and her brother enjoys playing the piano.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/4671ec1b.opus",
+   "ps": "ʃˌi lˈʌvz pˈAntɪŋ pˈɪkʧəɹz , ænd hɜɹ bɹˈʌðəɹ ɪnʤˈYz plˈAɪŋ ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can practice in the hall, or we can go outside.",
+   "key": "f28e890d",
+   "text": "We can practice in the hall, or we can go outside.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/f28e890d.opus",
+   "ps": "wˌi kæn pɹˈæktəs ɪn ðə hˈɔl , ɔɹ wi kæn ɡˌO ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It rained heavily outside, so we decided to stay at home.",
+   "key": "1e78c6c2",
+   "text": "It rained heavily outside, so we decided to stay at home.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1e78c6c2.opus",
+   "ps": "ˌɪt ɹˈAnd hˈɛvəli ˌWtsˈId , sˌO wi dəsˈIdᵻd tə stˈA æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He wanted to play football, but his mother asked him to read.",
+   "key": "eca9c458",
+   "text": "He wanted to play football, but his mother asked him to read.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/eca9c458.opus",
+   "ps": "hˌi wˈɑntᵻd tə plˈA fˈʊtbˌɔl , bˌʌt hɪz mˈʌðəɹ ˈæskt hˌɪm tə ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children like to draw colorful birds in their art class.",
+   "key": "411fb73b",
+   "text": "The children like to draw colorful birds in their art class.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/411fb73b.opus",
+   "ps": "ðə ʧˈɪldɹᵊn lˈIk tə dɹˈɔ kˈʌləɹfᵊl bˈɜɹdz ɪn ðɛɹ ˈɑɹt klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She uses a small notebook to record every dance class carefully.",
+   "key": "5800d1e1",
+   "text": "She uses a small notebook to record every dance class carefully.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/5800d1e1.opus",
+   "ps": "ʃˌi jˈuzᵻz ɐ smˈɔl nˈOtbˌʊk tə ɹəkˈɔɹd ˈɛvəɹi dˈæns klˈæs kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please write a short email to describe your plan for Sunday.",
+   "key": "43e553a8",
+   "text": "Please write a short email to describe your plan for Sunday.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/43e553a8.opus",
+   "ps": "plˈiz ɹˈIt ɐ ʃˈɔɹt ˈimˌAl tə dəskɹˈIb jʊɹ plˈæn fɔɹ sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our dance club will begin a new training course next Monday.",
+   "key": "bde64f34",
+   "text": "Our dance club will begin a new training course next Monday.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/bde64f34.opus",
+   "ps": "ˌWəɹ dˈæns klˈʌb wɪl bəɡˈɪn ɐ nˈu tɹˈAnɪŋ kˈɔɹs nˈɛkst mˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "As for the weekend plan, we will visit the art museum.",
+   "key": "0c27ef6e",
+   "text": "As for the weekend plan, we will visit the art museum.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0c27ef6e.opus",
+   "ps": "ˌæz fɔɹ ðə wˈikˌɛnd plˈæn , wi wɪl vˈɪzət ði ˈɑɹt mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He likes healthy snacks, such as fresh apples and warm milk.",
+   "key": "80ac7f79",
+   "text": "He likes healthy snacks, such as fresh apples and warm milk.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/80ac7f79.opus",
+   "ps": "hˌi lˈIks hˈɛlθi snˈæks , sˈʌʧ æz fɹˈɛʃ ˈæpᵊlz ænd wˈɔɹm mˈɪlk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "More than fifty students joined our school dance club this term.",
+   "key": "d5bdf2ed",
+   "text": "More than fifty students joined our school dance club this term.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d5bdf2ed.opus",
+   "ps": "mˈɔɹ ðən fˈɪfti stˈudᵊnts ʤˈYnd ˌWəɹ skˈul dˈæns klˈʌb ðɪs tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Thanks to her teacher's help, Lucy won first prize in dancing.",
+   "key": "a4ba705f",
+   "text": "Thanks to her teacher's help, Lucy won first prize in dancing.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a4ba705f.opus",
+   "ps": "θˈæŋks tə hɜɹ tˈiʧəɹz hˈɛlp , lˈusi wˈʌn fˈɜɹst pɹˈIz ɪn dˈænsɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cousin joined the school basketball team when he was thirteen.",
+   "key": "7ae804d3",
+   "text": "My cousin joined the school basketball team when he was thirteen.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/7ae804d3.opus",
+   "ps": "mˌI kˈʌzᵊn ʤˈYnd ðə skˈul bˈæskətbˌɔl tˈim wˌɛn hi wʌz θˌɜɹtˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She refused the sweet cake because she was already very full.",
+   "key": "d9a2421e",
+   "text": "She refused the sweet cake because she was already very full.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d9a2421e.opus",
+   "ps": "ʃˌi ɹəfjˈuzd ðə swˈit kˈAk bəkˈʌz ʃi wʌz ˌɔlɹˈɛdi vˈɛɹi fˈʊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Over two hundred parents attended the school music festival last Friday.",
+   "key": "31499ffe",
+   "text": "Over two hundred parents attended the school music festival last Friday.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/31499ffe.opus",
+   "ps": "ˈOvəɹ tˈu hˈʌndɹəd pˈɛɹᵊnts ətˈɛndᵻd ðə skˈul mjˈuzɪk fˈɛstəvᵊl lˈæst fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom missed the early train because he woke up too late.",
+   "key": "da0bea26",
+   "text": "Tom missed the early train because he woke up too late.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/da0bea26.opus",
+   "ps": "tˈɑm mˈɪst ði ˈɜɹli tɹˈAn bəkˈʌz hi wˈOk ˌʌp tˈu lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I met my old friend yesterday and gave him a book.",
+   "key": "013daf47",
+   "text": "I met my old friend yesterday and gave him a book.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/013daf47.opus",
+   "ps": "ˌI mˈɛt mI ˈOld fɹˈɛnd jˈɛstəɹdˌA ænd ɡˈAv hˌɪm ɐ bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Jack always keeps his desk clean before leaving the classroom.",
+   "key": "d3514ec4",
+   "text": "Jack always keeps his desk clean before leaving the classroom.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d3514ec4.opus",
+   "ps": "ʤˈæk ˈɔlwˌAz kˈips hɪz dˈɛsk klˈin bəfˈɔɹ lˈivɪŋ ðə klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The clever boy taught himself how to play the guitar online.",
+   "key": "132f5aad",
+   "text": "The clever boy taught himself how to play the guitar online.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/132f5aad.opus",
+   "ps": "ðə klˈɛvəɹ bˈY tˈɔt hɪmsˈɛlf hˌW tə plˈA ðə ɡətˈɑɹ ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother likes sports, and he runs every morning before breakfast.",
+   "key": "dc73bb81",
+   "text": "My brother likes sports, and he runs every morning before breakfast.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/dc73bb81.opus",
+   "ps": "mˌI bɹˈʌðəɹ lˈIks spˈɔɹts , ænd hi ɹˈʌnz ˈɛvəɹi mˈɔɹnɪŋ bəfˈɔɹ bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That difficult math problem took me twenty minutes to work out.",
+   "key": "bab9bebc",
+   "text": "That difficult math problem took me twenty minutes to work out.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/bab9bebc.opus",
+   "ps": "ðˈæt dˈɪfəkəlt mˈæθ pɹˈɑbləm tˈʊk mˌi twˈɛnti mˈɪnəts tə wˈɜɹk ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She bought a pair of comfortable shoes for her morning run.",
+   "key": "c2a3a173",
+   "text": "She bought a pair of comfortable shoes for her morning run.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/c2a3a173.opus",
+   "ps": "ʃˌi bˈɔt ɐ pˈɛɹ ʌv kˈʌmfəɹTəbᵊl ʃˈuz fɔɹ hɜɹ mˈɔɹnɪŋ ɹˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our summer camp in the mountains was an unforgettable experience.",
+   "key": "92264193",
+   "text": "Our summer camp in the mountains was an unforgettable experience.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/92264193.opus",
+   "ps": "ˌWəɹ sˈʌməɹ kˈæmp ɪn ðə mˈWntᵊnz wʌz ɐn ˌʌnfəɹɡˈɛTəbᵊl ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Living away from home helped her become a more independent person.",
+   "key": "3f95568a",
+   "text": "Living away from home helped her become a more independent person.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/3f95568a.opus",
+   "ps": "lˈɪvɪŋ əwˈA fɹʌm hˈOm hˈɛlpt hɜɹ bəkˈʌm ɐ mˈɔɹ ˌɪndəpˈɛndənt pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Since he moved to Jinan, he has made many good friends.",
+   "key": "9b4f4a27",
+   "text": "Since he moved to Jinan, he has made many good friends.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/9b4f4a27.opus",
+   "ps": "sˈɪns hi mˈuvd tə ʤˌinˈɑn , hi hæz mˌAd mˈɛni ɡˈʊd fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Until the rain stopped, the children waited quietly under the tree.",
+   "key": "f5a310d7",
+   "text": "Until the rain stopped, the children waited quietly under the tree.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/f5a310d7.opus",
+   "ps": "ˌʌntˈɪl ðə ɹˈAn stˈɑpt , ðə ʧˈɪldɹᵊn wˈATᵻd kwˈIətli ˈʌndəɹ ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before we start the dance class, we always warm up first.",
+   "key": "2632045f",
+   "text": "Before we start the dance class, we always warm up first.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2632045f.opus",
+   "ps": "bəfˈɔɹ wi stˈɑɹt ðə dˈæns klˈæs , wi ˈɔlwˌAz wˈɔɹm ˌʌp fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When she danced on stage, everyone in the hall clapped warmly.",
+   "key": "f0f08502",
+   "text": "When she danced on stage, everyone in the hall clapped warmly.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/f0f08502.opus",
+   "ps": "wˌɛn ʃi dˈænst ˌɔn stˈAʤ , ˈɛvɹiwən ɪn ðə hˈɔl klˈæpt wˈɔɹmli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many kids in our neighborhood enjoy flying kites in the park.",
+   "key": "b5789958",
+   "text": "Many kids in our neighborhood enjoy flying kites in the park.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b5789958.opus",
+   "ps": "mˈɛni kˈɪdz ɪn ˌWəɹ nˈAbəɹhˌʊd ɪnʤˈY flˈIɪŋ kˈIts ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teachers always encourage us to ask questions in class.",
+   "key": "ccb286de",
+   "text": "Our teachers always encourage us to ask questions in class.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ccb286de.opus",
+   "ps": "ˌWəɹ tˈiʧəɹz ˈɔlwˌAz ɪnkˈɜɹɪʤ ˌʌs tʊ ˈæsk kwˈɛsʧᵊnz ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dancers practiced for five hours before the evening show.",
+   "key": "351c3848",
+   "text": "The dancers practiced for five hours before the evening show.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/351c3848.opus",
+   "ps": "ðə dˈænsəɹz pɹˈæktəst fɔɹ fˈIv ˈWəɹz bəfˈɔɹ ði ˈivnɪŋ ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Several local artists showed their beautiful paintings at the museum.",
+   "key": "2d87be06",
+   "text": "Several local artists showed their beautiful paintings at the museum.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2d87be06.opus",
+   "ps": "sˈɛvəɹəl lˈOkəl ˈɑɹTɪsts ʃˈOd ðɛɹ bjˈuTəfəl pˈAntɪŋz æt ðə mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She learned how to bake bread from her grandmother last winter.",
+   "key": "93f79037",
+   "text": "She learned how to bake bread from her grandmother last winter.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/93f79037.opus",
+   "ps": "ʃˌi lˈɜɹnd hˌW tə bˈAk bɹˈɛd fɹʌm hɜɹ ɡɹˈændmˌʌðəɹ lˈæst wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He shared some useful study notes with his classmates after class.",
+   "key": "70e9f691",
+   "text": "He shared some useful study notes with his classmates after class.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/70e9f691.opus",
+   "ps": "hˌi ʃˈɛɹd sˌʌm jˈusfᵊl stˈʌdi nˈOts wɪð hɪz klˈæsmˌAts ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father bought a pair of dancing shoes for my sister.",
+   "key": "80ef18e5",
+   "text": "My father bought a pair of dancing shoes for my sister.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/80ef18e5.opus",
+   "ps": "mˌI fˈɑðəɹ bˈɔt ɐ pˈɛɹ ʌv dˈænsɪŋ ʃˈuz fɔɹ mI sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small shop sold fresh fruit to people in the town.",
+   "key": "1d831353",
+   "text": "The small shop sold fresh fruit to people in the town.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1d831353.opus",
+   "ps": "ðə smˈɔl ʃˈɑp sˈOld fɹˈɛʃ fɹˈut tə pˈipᵊl ɪn ðə tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The library provides quiet reading rooms for all students every day.",
+   "key": "51333c96",
+   "text": "The library provides quiet reading rooms for all students every day.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/51333c96.opus",
+   "ps": "ðə lˈIbɹˌɛɹi pɹəvˈIdz kwˈIət ɹˈidɪŋ ɹˈumz fɔɹ ˈɔl stˈudᵊnts ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched a short film about traditional Chinese art this morning.",
+   "key": "2b694244",
+   "text": "We watched a short film about traditional Chinese art this morning.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2b694244.opus",
+   "ps": "wˌi wˈɑʧt ɐ ʃˈɔɹt fˈɪlm əbˈWt tɹədˈɪʃᵊnəl ʧˌInˈiz ˈɑɹt ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She drew a lovely ballet dancer with her new colored pencils.",
+   "key": "4940b1ab",
+   "text": "She drew a lovely ballet dancer with her new colored pencils.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/4940b1ab.opus",
+   "ps": "ʃˌi dɹˈu ɐ lˈʌvli bælˈA dˈænsəɹ wɪð hɜɹ nˈu kˈʌləɹd pˈɛnsᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She received a warm letter from her best friend in Beijing.",
+   "key": "ae658740",
+   "text": "She received a warm letter from her best friend in Beijing.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ae658740.opus",
+   "ps": "ʃˌi ɹəsˈivd ɐ wˈɔɹm lˈɛTəɹ fɹʌm hɜɹ bˈɛst fɹˈɛnd ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tea drinking has a very long history in many Eastern countries.",
+   "key": "2e4e7692",
+   "text": "Tea drinking has a very long history in many Eastern countries.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2e4e7692.opus",
+   "ps": "tˈi dɹˈɪŋkɪŋ hæz ɐ vˈɛɹi lˈɔŋ hˈɪstəɹi ɪn mˈɛni ˈistəɹn kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "More and more Western audiences are falling in love with Peking Opera.",
+   "key": "d434c3ae",
+   "text": "More and more Western audiences are falling in love with Peking Opera.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d434c3ae.opus",
+   "ps": "mˈɔɹ ænd mˈɔɹ wˈɛstəɹn ˈɔdiənsᵻz ɑɹ fˈɔlɪŋ ɪn lˈʌv wɪð pˌikˈɪŋ ˈɑpəɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many visitors travel to Southern China for warm weather in winter.",
+   "key": "7a2fbbe5",
+   "text": "Many visitors travel to Southern China for warm weather in winter.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/7a2fbbe5.opus",
+   "ps": "mˈɛni vˈɪzəTəɹz tɹˈævᵊl tə sˈʌðəɹn ʧˈInə fɔɹ wˈɔɹm wˈɛðəɹ ɪn wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Heavy snow often falls in Northern China during the cold winter.",
+   "key": "6a9552f8",
+   "text": "Heavy snow often falls in Northern China during the cold winter.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6a9552f8.opus",
+   "ps": "hˈɛvi snˈO ˈɔfᵊn fˈɔlz ɪn nˈɔɹðəɹn ʧˈInə dˈʊɹɪŋ ðə kˈOld wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Wild animals need better protection from people around the world.",
+   "key": "d0997e2a",
+   "text": "Wild animals need better protection from people around the world.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d0997e2a.opus",
+   "ps": "wˈIld ˈænəmᵊlz nˈid bˈɛTəɹ pɹətˈɛkʃən fɹʌm pˈipᵊl əɹˈWnd ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Too much study pressure can make students feel tired and worried.",
+   "key": "9687eae9",
+   "text": "Too much study pressure can make students feel tired and worried.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/9687eae9.opus",
+   "ps": "tˈu mˈʌʧ stˈʌdi pɹˈɛʃəɹ kæn mˌAk stˈudᵊnts fˈil tˈIəɹd ænd wˈɜɹid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her honest answer won warm praise from all her teachers today.",
+   "key": "0d518980",
+   "text": "Her honest answer won warm praise from all her teachers today.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0d518980.opus",
+   "ps": "hˌɜɹ ˈɑnəst ˈænsəɹ wˈʌn wˈɔɹm pɹˈAz fɹʌm ˈɔl hɜɹ tˈiʧəɹz tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With daily practice, his piano playing became smooth and full of feeling.",
+   "key": "5e371b02",
+   "text": "With daily practice, his piano playing became smooth and full of feeling.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/5e371b02.opus",
+   "ps": "wˌɪð dˈAli pɹˈæktəs , hɪz piˈænO plˈAɪŋ bəkˈAm smˈuð ænd fˈʊl ʌv fˈilɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After three hours of climbing, we finally reached the mountain top.",
+   "key": "505346ce",
+   "text": "After three hours of climbing, we finally reached the mountain top.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/505346ce.opus",
+   "ps": "ˈæftəɹ θɹˈi ˈWəɹz ʌv klˈImɪŋ , wi fˈInᵊli ɹˈiʧt ðə mˈWntᵊn tˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The bright sky turned dark suddenly before the summer storm came.",
+   "key": "df6e8ed5",
+   "text": "The bright sky turned dark suddenly before the summer storm came.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/df6e8ed5.opus",
+   "ps": "ðə bɹˈIt skˈI tˈɜɹnd dˈɑɹk sˈʌdᵊnli bəfˈɔɹ ðə sˈʌməɹ stˈɔɹm kˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His new dance style was completely different from the old one.",
+   "key": "450cdbb3",
+   "text": "His new dance style was completely different from the old one.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/450cdbb3.opus",
+   "ps": "hˌɪz nˈu dˈæns stˈIl wʌz kəmplˈitli dˈɪfəɹənt fɹʌm ði ˈOld wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school library normally opens at eight o'clock on weekday mornings.",
+   "key": "05dc07e1",
+   "text": "Our school library normally opens at eight o'clock on weekday mornings.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/05dc07e1.opus",
+   "ps": "ˌWəɹ skˈul lˈIbɹˌɛɹi nˈɔɹməli ˈOpᵊnz æt ˈAt əklˈɑk ˌɔn wˈikdˌA mˈɔɹnɪŋz ."
   },
   {
    "kind": "s",

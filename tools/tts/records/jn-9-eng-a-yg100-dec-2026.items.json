@@ -8,7 +8,8 @@
   "Matthew=mˈæθju",
   "Nicole=nɪkˈOl",
   "Peper=pˈɛpəɹ",
-  "biohybrid=bˌIOhˈIbɹɪd"
+  "biohybrid=bˌIOhˈIbɹɪd",
+  "unclearly=ʌŋklˈɪɹli"
  ],
  "items": [
   {
@@ -673,8 +674,8 @@
    "w": "praise ... for ...",
    "pos": "phr.",
    "key": "praise-for~f84e12a6",
-   "text": "praise something for something.",
-   "ps": "pɹˈAz sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
+   "text": "praise somebody for something.",
+   "ps": "pɹˈAz sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
    "file": "audio/w/praise-for~f84e12a6.opus"
   },
   {
@@ -1441,6 +1442,510 @@
    "text": "make great progress.",
    "ps": "mˌAk ɡɹˈAt pɹˈɑɡɹəs .",
    "file": "audio/w/make-great-progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "become",
+   "pos": "v.",
+   "key": "become",
+   "text": "become.",
+   "ps": "bəkˈʌm .",
+   "file": "audio/w/become.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shown",
+   "pos": "v.",
+   "key": "shown",
+   "text": "shown.",
+   "ps": "ʃˈOn .",
+   "file": "audio/w/shown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stopped",
+   "pos": "v.",
+   "key": "stopped",
+   "text": "stopped.",
+   "ps": "stˈɑpt .",
+   "file": "audio/w/stopped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spread",
+   "pos": "v.",
+   "key": "spread",
+   "text": "spread.",
+   "ps": "spɹˈɛd .",
+   "file": "audio/w/spread.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searching",
+   "pos": "v.",
+   "key": "searching",
+   "text": "searching.",
+   "ps": "sˈɜɹʧɪŋ .",
+   "file": "audio/w/searching.opus"
+  },
+  {
+   "kind": "w",
+   "w": "walking",
+   "pos": "v.",
+   "key": "walking",
+   "text": "walking.",
+   "ps": "wˈɔkɪŋ .",
+   "file": "audio/w/walking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "driving",
+   "pos": "v.",
+   "key": "driving",
+   "text": "driving.",
+   "ps": "dɹˈIvɪŋ .",
+   "file": "audio/w/driving.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shouting",
+   "pos": "v.",
+   "key": "shouting",
+   "text": "shouting.",
+   "ps": "ʃˈWTɪŋ .",
+   "file": "audio/w/shouting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jacket",
+   "pos": "n.",
+   "key": "jacket",
+   "text": "jacket.",
+   "ps": "ʤˈækət .",
+   "file": "audio/w/jacket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seat",
+   "pos": "n.",
+   "key": "seat",
+   "text": "seat.",
+   "ps": "sˈit .",
+   "file": "audio/w/seat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "friendship",
+   "pos": "n.",
+   "key": "friendship",
+   "text": "friendship.",
+   "ps": "fɹˈɛndʃˌɪp .",
+   "file": "audio/w/friendship.opus"
+  },
+  {
+   "kind": "w",
+   "w": "song",
+   "pos": "n.",
+   "key": "song",
+   "text": "song.",
+   "ps": "sˈɔŋ .",
+   "file": "audio/w/song.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Until",
+   "pos": "conj.",
+   "key": "until~62eafbef",
+   "text": "Until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until~62eafbef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Unless",
+   "pos": "conj.",
+   "key": "unless~eea4dfe3",
+   "text": "Unless.",
+   "ps": "ənlˈɛs .",
+   "file": "audio/w/unless~eea4dfe3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "When",
+   "pos": "conj.",
+   "key": "when~021e3a39",
+   "text": "When.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when~021e3a39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excited",
+   "pos": "adj.",
+   "key": "excited",
+   "text": "excited.",
+   "ps": "ɪksˈITᵻd .",
+   "file": "audio/w/excited.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pleased",
+   "pos": "adj.",
+   "key": "pleased",
+   "text": "pleased.",
+   "ps": "plˈizd .",
+   "file": "audio/w/pleased.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relaxed",
+   "pos": "adj.",
+   "key": "relaxed",
+   "text": "relaxed.",
+   "ps": "ɹəlˈækst .",
+   "file": "audio/w/relaxed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "secret",
+   "pos": "n.",
+   "key": "secret",
+   "text": "secret.",
+   "ps": "sˈikɹət .",
+   "file": "audio/w/secret.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift",
+   "pos": "n.",
+   "key": "gift",
+   "text": "gift.",
+   "ps": "ɡˈɪft .",
+   "file": "audio/w/gift.opus"
+  },
+  {
+   "kind": "w",
+   "w": "change",
+   "pos": "n.",
+   "key": "change",
+   "text": "change.",
+   "ps": "ʧˈAnʤ .",
+   "file": "audio/w/change.opus"
+  },
+  {
+   "kind": "w",
+   "w": "my",
+   "pos": "pron.",
+   "key": "my",
+   "text": "my.",
+   "ps": "mˈI .",
+   "file": "audio/w/my.opus"
+  },
+  {
+   "kind": "w",
+   "w": "our",
+   "pos": "pron.",
+   "key": "our",
+   "text": "our.",
+   "ps": "ˈWəɹ .",
+   "file": "audio/w/our.opus"
+  },
+  {
+   "kind": "w",
+   "w": "his",
+   "pos": "pron.",
+   "key": "his",
+   "text": "his.",
+   "ps": "hˈɪz .",
+   "file": "audio/w/his.opus"
+  },
+  {
+   "kind": "w",
+   "w": "their",
+   "pos": "pron.",
+   "key": "their",
+   "text": "their.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/their.opus"
+  },
+  {
+   "kind": "w",
+   "w": "uncomfortably",
+   "pos": "adv.",
+   "key": "uncomfortably",
+   "text": "uncomfortably.",
+   "ps": "ˌʌnkˈʌmfəɹTəbli .",
+   "file": "audio/w/uncomfortably.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unclearly",
+   "pos": "adv.",
+   "key": "unclearly",
+   "text": "unclearly.",
+   "ps": "ʌŋklˈɪɹli .",
+   "file": "audio/w/unclearly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unluckily",
+   "pos": "adv.",
+   "key": "unluckily",
+   "text": "unluckily.",
+   "ps": "ˌʌnlˈʌkəli .",
+   "file": "audio/w/unluckily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "simple",
+   "pos": "adj.",
+   "key": "simple",
+   "text": "simple.",
+   "ps": "sˈɪmpəl .",
+   "file": "audio/w/simple.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right",
+   "pos": "adj.",
+   "key": "right",
+   "text": "right.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "silly",
+   "pos": "adj.",
+   "key": "silly",
+   "text": "silly.",
+   "ps": "sˈɪli .",
+   "file": "audio/w/silly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "long",
+   "pos": "adj.",
+   "key": "long",
+   "text": "long.",
+   "ps": "lˈɔŋ .",
+   "file": "audio/w/long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turned down",
+   "pos": "v. phr.",
+   "key": "turned-down",
+   "text": "turned down.",
+   "ps": "tˈɜɹnd dˌWn .",
+   "file": "audio/w/turned-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "looked after",
+   "pos": "v. phr.",
+   "key": "looked-after",
+   "text": "looked after.",
+   "ps": "lˈʊkt ˈæftəɹ .",
+   "file": "audio/w/looked-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "learnt from",
+   "pos": "v. phr.",
+   "key": "learnt-from",
+   "text": "learnt from.",
+   "ps": "lˈɜɹnt fɹʌm .",
+   "file": "audio/w/learnt-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "knew about",
+   "pos": "v. phr.",
+   "key": "knew-about",
+   "text": "knew about.",
+   "ps": "nˈu əbˈWt .",
+   "file": "audio/w/knew-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greet",
+   "pos": "v.",
+   "key": "greet",
+   "text": "greet.",
+   "ps": "ɡɹˈit .",
+   "file": "audio/w/greet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "receive",
+   "pos": "v.",
+   "key": "receive",
+   "text": "receive.",
+   "ps": "ɹəsˈiv .",
+   "file": "audio/w/receive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchange",
+   "pos": "v.",
+   "key": "exchange",
+   "text": "exchange.",
+   "ps": "ɪksʧˈAnʤ .",
+   "file": "audio/w/exchange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one",
+   "pos": "num.",
+   "key": "one",
+   "text": "one.",
+   "ps": "wˈʌn .",
+   "file": "audio/w/one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "two",
+   "pos": "num.",
+   "key": "two",
+   "text": "two.",
+   "ps": "tˈu .",
+   "file": "audio/w/two.opus"
+  },
+  {
+   "kind": "w",
+   "w": "three",
+   "pos": "num.",
+   "key": "three",
+   "text": "three.",
+   "ps": "θɹˈi .",
+   "file": "audio/w/three.opus"
+  },
+  {
+   "kind": "w",
+   "w": "four",
+   "pos": "num.",
+   "key": "four",
+   "text": "four.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/four.opus"
+  },
+  {
+   "kind": "w",
+   "w": "different",
+   "pos": "adj.",
+   "key": "different",
+   "text": "different.",
+   "ps": "dˈɪfəɹənt .",
+   "file": "audio/w/different.opus"
+  },
+  {
+   "kind": "w",
+   "w": "missing",
+   "pos": "adj.",
+   "key": "missing",
+   "text": "missing.",
+   "ps": "mˈɪsɪŋ .",
+   "file": "audio/w/missing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "important",
+   "pos": "adj.",
+   "key": "important",
+   "text": "important.",
+   "ps": "ɪmpˈɔɹtᵊnt .",
+   "file": "audio/w/important.opus"
+  },
+  {
+   "kind": "w",
+   "w": "proud",
+   "pos": "adj.",
+   "key": "proud",
+   "text": "proud.",
+   "ps": "pɹˈWd .",
+   "file": "audio/w/proud.opus"
+  },
+  {
+   "kind": "w",
+   "w": "checked",
+   "pos": "v.",
+   "key": "checked",
+   "text": "checked.",
+   "ps": "ʧˈɛkt .",
+   "file": "audio/w/checked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mailed",
+   "pos": "v.",
+   "key": "mailed",
+   "text": "mailed.",
+   "ps": "mˈAld .",
+   "file": "audio/w/mailed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paid",
+   "pos": "v.",
+   "key": "paid",
+   "text": "paid.",
+   "ps": "pˈAd .",
+   "file": "audio/w/paid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taught",
+   "pos": "v.",
+   "key": "taught",
+   "text": "taught.",
+   "ps": "tˈɔt .",
+   "file": "audio/w/taught.opus"
+  },
+  {
+   "kind": "w",
+   "w": "treat",
+   "pos": "n.",
+   "key": "treat",
+   "text": "treat.",
+   "ps": "tɹˈit .",
+   "file": "audio/w/treat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "answer",
+   "pos": "n.",
+   "key": "answer",
+   "text": "answer.",
+   "ps": "ˈænsəɹ .",
+   "file": "audio/w/answer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "style",
+   "pos": "n.",
+   "key": "style",
+   "text": "style.",
+   "ps": "stˈIl .",
+   "file": "audio/w/style.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turn",
+   "pos": "n.",
+   "key": "turn",
+   "text": "turn.",
+   "ps": "tˈɜɹn .",
+   "file": "audio/w/turn.opus"
   },
   {
    "kind": "w",
@@ -2755,6 +3260,546 @@
    "text": "In my eyes, music is more than just pleasant sounds. It is a faithful friend that heals our sadness, gives us courage, and lights up our journey of growth.",
    "file": "audio/s/jn-9-eng-a-yg100-dec-2026/1663acc6.opus",
    "ps": "ɪn mI ˈIz , mjˈuzɪk ɪz mˈɔɹ ðən ʤˈʌst plˈɛzᵊnt sˈWndz . ˌɪt ɪz ɐ fˈAθfəl fɹˈɛnd ðæt hˈilz ˌWəɹ sˈædnəs , ɡˈɪvz ˌʌs kˈɜɹɪʤ , ænd lˈIts ˌʌp ˌWəɹ ʤˈɜɹni ʌv ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sunday bike rides in the park had become our family tradition.",
+   "key": "bcb1aca1",
+   "text": "Sunday bike rides in the park had become our family tradition.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/bcb1aca1.opus",
+   "ps": "sˈʌndˌA bˈIk ɹˈIdz ɪn ðə pˈɑɹk hæd bəkˈʌm ˌWəɹ fˈæmᵊli tɹədˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My older brother has shown great patience with me since last year.",
+   "key": "243637f3",
+   "text": "My older brother has shown great patience with me since last year.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/243637f3.opus",
+   "ps": "mˌI ˈOldəɹ bɹˈʌðəɹ hæz ʃˈOn ɡɹˈAt pˈAʃəns wɪð mˌi sˈɪns lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The heavy rain had stopped before we drove to the desert.",
+   "key": "17f0a82f",
+   "text": "The heavy rain had stopped before we drove to the desert.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/17f0a82f.opus",
+   "ps": "ðə hˈɛvi ɹˈAn hæd stˈɑpt bəfˈɔɹ wi dɹˈOv tə ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That warm story had spread quickly across our quiet little town.",
+   "key": "cbb3f20f",
+   "text": "That warm story had spread quickly across our quiet little town.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/cbb3f20f.opus",
+   "ps": "ðˈæt wˈɔɹm stˈɔɹi hæd spɹˈɛd kwˈɪkli əkɹˈɔs ˌWəɹ kwˈIət lˈɪTᵊl tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two brothers were searching every corner of the old house together.",
+   "key": "86ad65d9",
+   "text": "The two brothers were searching every corner of the old house together.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/86ad65d9.opus",
+   "ps": "ðə tˈu bɹˈʌðəɹz wɜɹ sˈɜɹʧɪŋ ˈɛvəɹi kˈɔɹnəɹ ʌv ði ˈOld hˈWs təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister and I were walking along the quiet country road together.",
+   "key": "5fbd7e1f",
+   "text": "My sister and I were walking along the quiet country road together.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/5fbd7e1f.opus",
+   "ps": "mˌI sˈɪstəɹ ænd ˌI wɜɹ wˈɔkɪŋ əlˈɔŋ ðə kwˈIət kˈʌntɹi ɹˈOd təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother was driving slowly along the sandy road near the hills.",
+   "key": "58964ea3",
+   "text": "My brother was driving slowly along the sandy road near the hills.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/58964ea3.opus",
+   "ps": "mˌI bɹˈʌðəɹ wʌz dɹˈIvɪŋ slˈOli əlˈɔŋ ðə sˈændi ɹˈOd nˌɪɹ ðə hˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boys were shouting excitedly from the top of the sandy hill.",
+   "key": "846a35d2",
+   "text": "The boys were shouting excitedly from the top of the sandy hill.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/846a35d2.opus",
+   "ps": "ðə bˈYz wɜɹ ʃˈWTɪŋ ɪksˈITədli fɹʌm ðə tˈɑp ʌv ðə sˈændi hˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother gave me his warm jacket on that cold winter evening.",
+   "key": "6c8a3c6a",
+   "text": "My brother gave me his warm jacket on that cold winter evening.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/6c8a3c6a.opus",
+   "ps": "mˌI bɹˈʌðəɹ ɡˈAv mˌi hɪz wˈɔɹm ʤˈækət ˌɔn ðˈæt kˈOld wˈɪntəɹ ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please keep this front seat for my little sister during the trip.",
+   "key": "86e80358",
+   "text": "Please keep this front seat for my little sister during the trip.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/86e80358.opus",
+   "ps": "plˈiz kˈip ðɪs fɹˈʌnt sˈit fɔɹ mI lˈɪTᵊl sˈɪstəɹ dˈʊɹɪŋ ðə tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A close friendship between a brother and sister lasts a whole lifetime.",
+   "key": "3c6e7634",
+   "text": "A close friendship between a brother and sister lasts a whole lifetime.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/3c6e7634.opus",
+   "ps": "ɐ klˈOs fɹˈɛndʃˌɪp bətwˈin ɐ bɹˈʌðəɹ ænd sˈɪstəɹ lˈæsts ɐ hˈOl lˈIftˌIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We sang our favorite song together during the long drive to California.",
+   "key": "1c570cdc",
+   "text": "We sang our favorite song together during the long drive to California.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/1c570cdc.opus",
+   "ps": "wˌi sˈæŋ ˌWəɹ fˈAvəɹət sˈɔŋ təɡˈɛðəɹ dˈʊɹɪŋ ðə lˈɔŋ dɹˈIv tə kˌæləfˈɔɹnjə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before my sister was born, I always played alone in the yard.",
+   "key": "62f2a78a",
+   "text": "Before my sister was born, I always played alone in the yard.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/62f2a78a.opus",
+   "ps": "bəfˈɔɹ mI sˈɪstəɹ wʌz bˈɔɹn , ˌI ˈɔlwˌAz plˈAd əlˈOn ɪn ðə jˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Until I went to college, I always shared a room with my sister.",
+   "key": "af571cdf",
+   "text": "Until I went to college, I always shared a room with my sister.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/af571cdf.opus",
+   "ps": "ˌʌntˈɪl ˌI wˈɛnt tə kˈɑlɪʤ , ˌI ˈɔlwˌAz ʃˈɛɹd ɐ ɹˈum wɪð mI sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Unless we leave right now, we will miss the family dinner tonight.",
+   "key": "0d18912c",
+   "text": "Unless we leave right now, we will miss the family dinner tonight.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/0d18912c.opus",
+   "ps": "ənlˈɛs wi lˈiv ɹˈIt nˈW , wi wɪl mˈɪs ðə fˈæmᵊli dˈɪnəɹ tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When my brother called from university, I felt really happy to hear his voice.",
+   "key": "fc4b88e2",
+   "text": "When my brother called from university, I felt really happy to hear his voice.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/fc4b88e2.opus",
+   "ps": "wˌɛn mI bɹˈʌðəɹ kˈɔld fɹʌm jˌunəvˈɜɹsəTi , ˌI fˈɛlt ɹˈiᵊli hˈæpi tə hˈɪɹ hɪz vˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl was excited about her first trip to the desert.",
+   "key": "9fee202f",
+   "text": "The little girl was excited about her first trip to the desert.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/9fee202f.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl wʌz ɪksˈITᵻd əbˈWt hɜɹ fˈɜɹst tɹˈɪp tə ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He was disappointed when the weekend picnic was canceled because of rain.",
+   "key": "31ef4ab8",
+   "text": "He was disappointed when the weekend picnic was canceled because of rain.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/31ef4ab8.opus",
+   "ps": "hˌi wʌz dˌɪsəpˈYntᵻd wˌɛn ðə wˈikˌɛnd pˈɪknˌɪk wʌz kˈænsəld bəkˈʌz ʌv ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our parents were pleased when they saw us sharing our snacks happily.",
+   "key": "69036662",
+   "text": "Our parents were pleased when they saw us sharing our snacks happily.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/69036662.opus",
+   "ps": "ˌWəɹ pˈɛɹᵊnts wɜɹ plˈizd wˌɛn ðA sˈɔ ˌʌs ʃˈɛɹɪŋ ˌWəɹ snˈæks hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After the long drive home, everyone in the car felt really relaxed.",
+   "key": "9dad3eab",
+   "text": "After the long drive home, everyone in the car felt really relaxed.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/9dad3eab.opus",
+   "ps": "ˈæftəɹ ðə lˈɔŋ dɹˈIv hˈOm , ˈɛvɹiwən ɪn ðə kˈɑɹ fˈɛlt ɹˈiᵊli ɹəlˈækst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister told me a secret about her birthday plan for Mom.",
+   "key": "cac5b393",
+   "text": "My sister told me a secret about her birthday plan for Mom.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/cac5b393.opus",
+   "ps": "mˌI sˈɪstəɹ tˈOld mˌi ɐ sˈikɹət əbˈWt hɜɹ bˈɜɹθdˌA plˈæn fɔɹ mˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I never wanted to be a trouble to my busy older brother.",
+   "key": "1a04812f",
+   "text": "I never wanted to be a trouble to my busy older brother.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/1a04812f.opus",
+   "ps": "ˌI nˈɛvəɹ wˈɑntᵻd tə bi ɐ tɹˈʌbᵊl tə mI bˈɪzi ˈOldəɹ bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother bought a gift for me during his first university term.",
+   "key": "76a816bf",
+   "text": "My brother bought a gift for me during his first university term.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/76a816bf.opus",
+   "ps": "mˌI bɹˈʌðəɹ bˈɔt ɐ ɡˈɪft fɔɹ mˌi dˈʊɹɪŋ hɪz fˈɜɹst jˌunəvˈɜɹsəTi tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Moving to a new city was a big change for our whole family.",
+   "key": "f0290c1c",
+   "text": "Moving to a new city was a big change for our whole family.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/f0290c1c.opus",
+   "ps": "mˈuvɪŋ tə ɐ nˈu sˈɪTi wʌz ɐ bˈɪɡ ʧˈAnʤ fɔɹ ˌWəɹ hˈOl fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I left my warm coat in the back seat after our trip.",
+   "key": "3e879b34",
+   "text": "I left my warm coat in the back seat after our trip.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/3e879b34.opus",
+   "ps": "ˌI lˈɛft mI wˈɔɹm kˈOt ɪn ðə bˈæk sˈit ˈæftəɹ ˌWəɹ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We always share a warm meal at our grandparents' house on Sundays.",
+   "key": "c96d901b",
+   "text": "We always share a warm meal at our grandparents' house on Sundays.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/c96d901b.opus",
+   "ps": "wˌi ˈɔlwˌAz ʃˈɛɹ ɐ wˈɔɹm mˈil æt ˌWəɹ ɡɹˈændpˌɛɹənts hˈWs ˌɔn sˈʌndˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He finally shared his true feelings with everyone at the dinner table.",
+   "key": "79c61f02",
+   "text": "He finally shared his true feelings with everyone at the dinner table.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/79c61f02.opus",
+   "ps": "hˌi fˈInᵊli ʃˈɛɹd hɪz tɹˈu fˈilɪŋz wɪð ˈɛvɹiwən æt ðə dˈɪnəɹ tˈAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two brothers talked quietly in their small room until midnight.",
+   "key": "b149161e",
+   "text": "The two brothers talked quietly in their small room until midnight.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/b149161e.opus",
+   "ps": "ðə tˈu bɹˈʌðəɹz tˈɔkt kwˈIətli ɪn ðɛɹ smˈɔl ɹˈum ˌʌntˈɪl mˈɪdnˌIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My quiet brother unexpectedly sent me a birthday gift from college.",
+   "key": "97759098",
+   "text": "My quiet brother unexpectedly sent me a birthday gift from college.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/97759098.opus",
+   "ps": "mˌI kwˈIət bɹˈʌðəɹ ˌʌnəkspˈɛktədli sˈɛnt mˌi ɐ bˈɜɹθdˌA ɡˈɪft fɹʌm kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The tired boy sat uncomfortably on the hard chair for an hour.",
+   "key": "fec5c097",
+   "text": "The tired boy sat uncomfortably on the hard chair for an hour.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/fec5c097.opus",
+   "ps": "ðə tˈIəɹd bˈY sˈæt ˌʌnkˈʌmfəɹTəbli ˌɔn ðə hˈɑɹd ʧˈɛɹ fɔɹ ɐn ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She spoke so unclearly on the phone that nobody could understand her.",
+   "key": "cb34599c",
+   "text": "She spoke so unclearly on the phone that nobody could understand her.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/cb34599c.opus",
+   "ps": "ʃˌi spˈOk sˌO ʌŋklˈɪɹli ˌɔn ðə fˈOn ðæt nˈObˌɑdi kʊd ˌʌndəɹstˈænd hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We rushed to the station, and unluckily we missed the last bus.",
+   "key": "4305d907",
+   "text": "We rushed to the station, and unluckily we missed the last bus.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/4305d907.opus",
+   "ps": "wˌi ɹˈʌʃt tə ðə stˈAʃən , ænd ˌʌnlˈʌkəli wi mˈɪst ðə lˈæst bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A simple smile from my brother always makes me feel warm inside.",
+   "key": "6bff8d0d",
+   "text": "A simple smile from my brother always makes me feel warm inside.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/6bff8d0d.opus",
+   "ps": "ɐ sˈɪmpəl smˈIl fɹʌm mI bɹˈʌðəɹ ˈɔlwˌAz mˌAks mˌi fˈil wˈɔɹm ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Asking for help early is often the right choice in hard times.",
+   "key": "31049851",
+   "text": "Asking for help early is often the right choice in hard times.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/31049851.opus",
+   "ps": "ˈæskɪŋ fɔɹ hˈɛlp ˈɜɹli ɪz ˈɔfᵊn ðə ɹˈIt ʧˈYs ɪn hˈɑɹd tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He felt sorry for making such a silly mistake before the game.",
+   "key": "32d3268f",
+   "text": "He felt sorry for making such a silly mistake before the game.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/32d3268f.opus",
+   "ps": "hˌi fˈɛlt sˈɔɹi fɔɹ mˈAkɪŋ sˈʌʧ ɐ sˈɪli məstˈAk bəfˈɔɹ ðə ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After a long wait at the station, my brother finally walked out.",
+   "key": "8a7cc4e4",
+   "text": "After a long wait at the station, my brother finally walked out.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/8a7cc4e4.opus",
+   "ps": "ˈæftəɹ ɐ lˈɔŋ wˈAt æt ðə stˈAʃən , mI bɹˈʌðəɹ fˈInᵊli wˈɔkt ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He turned down the party invitation because he wanted to stay home.",
+   "key": "047f7281",
+   "text": "He turned down the party invitation because he wanted to stay home.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/047f7281.opus",
+   "ps": "hˌi tˈɜɹnd dˌWn ðə pˈɑɹTi ˌɪnvətˈAʃən bəkˈʌz hi wˈɑntᵻd tə stˈA hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My big brother always looked after me when our parents worked late.",
+   "key": "04c95689",
+   "text": "My big brother always looked after me when our parents worked late.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/04c95689.opus",
+   "ps": "mˌI bˈɪɡ bɹˈʌðəɹ ˈɔlwˌAz lˈʊkt ˈæftəɹ mˌi wˌɛn ˌWəɹ pˈɛɹᵊnts wˈɜɹkt lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She learnt from her older brother and never gave up easily.",
+   "key": "5ccdbd90",
+   "text": "She learnt from her older brother and never gave up easily.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/5ccdbd90.opus",
+   "ps": "ʃˌi lˈɜɹnt fɹʌm hɜɹ ˈOldəɹ bɹˈʌðəɹ ænd nˈɛvəɹ ɡˈAv ˌʌp ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Only my closest friend knew about my worries before the big test.",
+   "key": "51ce54e5",
+   "text": "Only my closest friend knew about my worries before the big test.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/51ce54e5.opus",
+   "ps": "ˈOnli mI klˈOsɪst fɹˈɛnd nˈu əbˈWt mI wˈɜɹiz bəfˈɔɹ ðə bˈɪɡ tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather stood happily by the front door to greet every guest.",
+   "key": "30149f99",
+   "text": "My grandfather stood happily by the front door to greet every guest.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/30149f99.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ stˈʊd hˈæpəli bI ðə fɹˈʌnt dˈɔɹ tə ɡɹˈit ˈɛvəɹi ɡˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was very happy to receive a warm message from her brother.",
+   "key": "27aae260",
+   "text": "She was very happy to receive a warm message from her brother.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/27aae260.opus",
+   "ps": "ʃˌi wʌz vˈɛɹi hˈæpi tə ɹəsˈiv ɐ wˈɔɹm mˈɛsɪʤ fɹʌm hɜɹ bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All the students were asked to attend the school meeting on Monday.",
+   "key": "cfb17046",
+   "text": "All the students were asked to attend the school meeting on Monday.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/cfb17046.opus",
+   "ps": "ˈɔl ðə stˈudᵊnts wɜɹ ˈæskt tʊ ətˈɛnd ðə skˈul mˈiTɪŋ ˌɔn mˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our classmates like to exchange small gifts before the winter holiday begins.",
+   "key": "04c78473",
+   "text": "Our classmates like to exchange small gifts before the winter holiday begins.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/04c78473.opus",
+   "ps": "ˌWəɹ klˈæsmˌAts lˈIk tʊ ɪksʧˈAnʤ smˈɔl ɡˈɪfts bəfˈɔɹ ðə wˈɪntəɹ hˈɑlədˌA bəɡˈɪnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Only one of us knew the shortest way back to the camp.",
+   "key": "ef58f855",
+   "text": "Only one of us knew the shortest way back to the camp.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/ef58f855.opus",
+   "ps": "ˈOnli wˈʌn ʌv ˌʌs nˈu ðə ʃˈɔɹTᵻst wˈA bˈæk tə ðə kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Just the two of us sat quietly and watched the beautiful sunset.",
+   "key": "ea04b5dd",
+   "text": "Just the two of us sat quietly and watched the beautiful sunset.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/ea04b5dd.opus",
+   "ps": "ʤˈʌst ðə tˈu ʌv ˌʌs sˈæt kwˈIətli ænd wˈɑʧt ðə bjˈuTəfəl sˈʌnsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The three of us took a happy photo outside the college gate.",
+   "key": "595ddde5",
+   "text": "The three of us took a happy photo outside the college gate.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/595ddde5.opus",
+   "ps": "ðə θɹˈi ʌv ˌʌs tˈʊk ɐ hˈæpi fˈOTˌO ˌWtsˈId ðə kˈɑlɪʤ ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The four of us played card games together on that rainy evening.",
+   "key": "71c0c77a",
+   "text": "The four of us played card games together on that rainy evening.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/71c0c77a.opus",
+   "ps": "ðə fˈɔɹ ʌv ˌʌs plˈAd kˈɑɹd ɡˈAmz təɡˈɛðəɹ ˌɔn ðˈæt ɹˈAni ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother looked different after returning from his first year at college.",
+   "key": "9f010781",
+   "text": "My brother looked different after returning from his first year at college.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/9f010781.opus",
+   "ps": "mˌI bɹˈʌðəɹ lˈʊkt dˈɪfəɹənt ˈæftəɹ ɹᵻtˈɜɹnɪŋ fɹʌm hɪz fˈɜɹst jˈɪɹ æt kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We worried a lot when our family dog was missing all afternoon.",
+   "key": "e9ea7037",
+   "text": "We worried a lot when our family dog was missing all afternoon.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/e9ea7037.opus",
+   "ps": "wˌi wˈɜɹid ɐ lˈɑt wˌɛn ˌWəɹ fˈæmᵊli dˈɔɡ wʌz mˈɪsɪŋ ˈɔl ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Honest talk is very important when family members face a hard time.",
+   "key": "cce2bd17",
+   "text": "Honest talk is very important when family members face a hard time.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/cce2bd17.opus",
+   "ps": "ˈɑnəst tˈɔk ɪz vˈɛɹi ɪmpˈɔɹtᵊnt wˌɛn fˈæmᵊli mˈɛmbəɹz fˈAs ɐ hˈɑɹd tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents were proud when my brother helped me through hard times.",
+   "key": "7261359b",
+   "text": "My parents were proud when my brother helped me through hard times.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/7261359b.opus",
+   "ps": "mˌI pˈɛɹᵊnts wɜɹ pɹˈWd wˌɛn mI bɹˈʌðəɹ hˈɛlpt mˌi θɹu hˈɑɹd tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother checked the car doors carefully before driving into the hills.",
+   "key": "d5e57fb0",
+   "text": "My brother checked the car doors carefully before driving into the hills.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/d5e57fb0.opus",
+   "ps": "mˌI bɹˈʌðəɹ ʧˈɛkt ðə kˈɑɹ dˈɔɹz kˈɛɹfᵊli bəfˈɔɹ dɹˈIvɪŋ ˈɪntu ðə hˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I mailed a small birthday card to my brother at his university.",
+   "key": "d7be81d7",
+   "text": "I mailed a small birthday card to my brother at his university.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/d7be81d7.opus",
+   "ps": "ˌI mˈAld ɐ smˈɔl bˈɜɹθdˌA kˈɑɹd tə mI bɹˈʌðəɹ æt hɪz jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother paid the bill for our simple Thanksgiving dinner that evening.",
+   "key": "4894d110",
+   "text": "My brother paid the bill for our simple Thanksgiving dinner that evening.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/4894d110.opus",
+   "ps": "mˌI bɹˈʌðəɹ pˈAd ðə bˈɪl fɔɹ ˌWəɹ sˈɪmpəl θˌæŋksɡˈɪvɪŋ dˈɪnəɹ ðˈæt ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My big brother taught me how to ride a bike last summer.",
+   "key": "6913088e",
+   "text": "My big brother taught me how to ride a bike last summer.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/6913088e.opus",
+   "ps": "mˌI bˈɪɡ bɹˈʌðəɹ tˈɔt mˌi hˌW tə ɹˈId ɐ bˈIk lˈæst sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let's have dinner together tonight, and this meal will be my treat.",
+   "key": "d353da7c",
+   "text": "Let's have dinner together tonight, and this meal will be my treat.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/d353da7c.opus",
+   "ps": "lˈɛts hæv dˈɪnəɹ təɡˈɛðəɹ tənˈIt , ænd ðɪs mˈil wɪl bi mI tɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I gave my answer to the teacher's question in a clear voice.",
+   "key": "df411798",
+   "text": "I gave my answer to the teacher's question in a clear voice.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/df411798.opus",
+   "ps": "ˌI ɡˈAv mI ˈænsəɹ tə ðə tˈiʧəɹz kwˈɛsʧᵊn ɪn ɐ klˈɪɹ vˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother likes simple clothes, and this jacket fits his style.",
+   "key": "08d3cae9",
+   "text": "My brother likes simple clothes, and this jacket fits his style.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/08d3cae9.opus",
+   "ps": "mˌI bɹˈʌðəɹ lˈIks sˈɪmpəl klˈOðz , ænd ðɪs ʤˈækət fˈɪts hɪz stˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After my brother washed the dishes, it was my turn to cook.",
+   "key": "8ae1a444",
+   "text": "After my brother washed the dishes, it was my turn to cook.",
+   "file": "audio/s/jn-9-eng-a-yg100-dec-2026/8ae1a444.opus",
+   "ps": "ˈæftəɹ mI bɹˈʌðəɹ wˈɔʃt ðə dˈɪʃᵻz , ɪt wʌz mI tˈɜɹn tə kˈʊk ."
   },
   {
    "kind": "s",

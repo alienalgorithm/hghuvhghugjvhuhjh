@@ -4,6 +4,8 @@
   "Cathy=kˈæθi",
   "Jerry=ʤˈɛɹi",
   "Katy=kˈATi",
+  "Mia=mˈiə",
+  "Paul=pˈɔl",
   "Payne=pˈAn",
   "Paynes=pˈAnz",
   "Watlington=wˈɑtlɪŋtən",
@@ -565,8 +567,8 @@
    "w": "share ... with ...",
    "pos": "phr.",
    "key": "share-with~0703dad0",
-   "text": "share something with something.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "text": "share something with somebody.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
    "file": "audio/w/share-with~0703dad0.opus"
   },
   {
@@ -1558,6 +1560,492 @@
    "text": "book.",
    "ps": "bˈʊk .",
    "file": "audio/w/book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eraser",
+   "pos": "n.",
+   "key": "eraser",
+   "text": "eraser.",
+   "ps": "əɹˈAsəɹ .",
+   "file": "audio/w/eraser.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolbag",
+   "pos": "n.",
+   "key": "schoolbag",
+   "text": "schoolbag.",
+   "ps": "skˈulbæɡ .",
+   "file": "audio/w/schoolbag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gave up",
+   "pos": "v. phr.",
+   "key": "gave-up",
+   "text": "gave up.",
+   "ps": "ɡˈAv ˌʌp .",
+   "file": "audio/w/gave-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "took out",
+   "pos": "v. phr.",
+   "key": "took-out",
+   "text": "took out.",
+   "ps": "tˈʊk ˈWt .",
+   "file": "audio/w/took-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turned on",
+   "pos": "v. phr.",
+   "key": "turned-on",
+   "text": "turned on.",
+   "ps": "tˈɜɹnd ˌɔn .",
+   "file": "audio/w/turned-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "handed in",
+   "pos": "v. phr.",
+   "key": "handed-in",
+   "text": "handed in.",
+   "ps": "hˈændᵻd ˈɪn .",
+   "file": "audio/w/handed-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feet",
+   "pos": "n.",
+   "key": "feet",
+   "text": "feet.",
+   "ps": "fˈit .",
+   "file": "audio/w/feet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hands",
+   "pos": "n.",
+   "key": "hands",
+   "text": "hands.",
+   "ps": "hˈændz .",
+   "file": "audio/w/hands.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ears",
+   "pos": "n.",
+   "key": "ears",
+   "text": "ears.",
+   "ps": "ˈɪɹz .",
+   "file": "audio/w/ears.opus"
+  },
+  {
+   "kind": "w",
+   "w": "arms",
+   "pos": "n.",
+   "key": "arms",
+   "text": "arms.",
+   "ps": "ˈɑɹmz .",
+   "file": "audio/w/arms.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stopped",
+   "pos": "v.",
+   "key": "stopped",
+   "text": "stopped.",
+   "ps": "stˈɑpt .",
+   "file": "audio/w/stopped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "left",
+   "pos": "v.",
+   "key": "left",
+   "text": "left.",
+   "ps": "lˈɛft .",
+   "file": "audio/w/left.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheered",
+   "pos": "v.",
+   "key": "cheered",
+   "text": "cheered.",
+   "ps": "ʧˈɪɹd .",
+   "file": "audio/w/cheered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "laughed",
+   "pos": "v.",
+   "key": "laughed",
+   "text": "laughed.",
+   "ps": "lˈæft .",
+   "file": "audio/w/laughed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reading",
+   "pos": "n.",
+   "key": "reading",
+   "text": "reading.",
+   "ps": "ɹˈidɪŋ .",
+   "file": "audio/w/reading.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spelling",
+   "pos": "n.",
+   "key": "spelling",
+   "text": "spelling.",
+   "ps": "spˈɛlɪŋ .",
+   "file": "audio/w/spelling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writing",
+   "pos": "n.",
+   "key": "writing",
+   "text": "writing.",
+   "ps": "ɹˈITɪŋ .",
+   "file": "audio/w/writing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "counting",
+   "pos": "n.",
+   "key": "counting",
+   "text": "counting.",
+   "ps": "kˈWntɪŋ .",
+   "file": "audio/w/counting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "courage",
+   "pos": "n.",
+   "key": "courage",
+   "text": "courage.",
+   "ps": "kˈɜɹɪʤ .",
+   "file": "audio/w/courage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "progress",
+   "pos": "n.",
+   "key": "progress",
+   "text": "progress.",
+   "ps": "pɹˈɑɡɹəs .",
+   "file": "audio/w/progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadness",
+   "pos": "n.",
+   "key": "sadness",
+   "text": "sadness.",
+   "ps": "sˈædnəs .",
+   "file": "audio/w/sadness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "into",
+   "pos": "prep.",
+   "key": "into",
+   "text": "into.",
+   "ps": "ˈɪntu .",
+   "file": "audio/w/into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from",
+   "pos": "prep.",
+   "key": "from",
+   "text": "from.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "across",
+   "pos": "prep.",
+   "key": "across",
+   "text": "across.",
+   "ps": "əkɹˈɔs .",
+   "file": "audio/w/across.opus"
+  },
+  {
+   "kind": "w",
+   "w": "with",
+   "pos": "prep.",
+   "key": "with",
+   "text": "with.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "itself",
+   "pos": "pron.",
+   "key": "itself",
+   "text": "itself.",
+   "ps": "ɪtsˈɛlf .",
+   "file": "audio/w/itself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "himself",
+   "pos": "pron.",
+   "key": "himself",
+   "text": "himself.",
+   "ps": "hɪmsˈɛlf .",
+   "file": "audio/w/himself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "themselves",
+   "pos": "pron.",
+   "key": "themselves",
+   "text": "themselves.",
+   "ps": "ðəmsˈɛlvz .",
+   "file": "audio/w/themselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "herself",
+   "pos": "pron.",
+   "key": "herself",
+   "text": "herself.",
+   "ps": "həɹsˈɛlf .",
+   "file": "audio/w/herself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "careful",
+   "pos": "adj.",
+   "key": "careful",
+   "text": "careful.",
+   "ps": "kˈɛɹfᵊl .",
+   "file": "audio/w/careful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "creative",
+   "pos": "adj.",
+   "key": "creative",
+   "text": "creative.",
+   "ps": "kɹiˈATɪv .",
+   "file": "audio/w/creative.opus"
+  },
+  {
+   "kind": "w",
+   "w": "helpful",
+   "pos": "adj.",
+   "key": "helpful",
+   "text": "helpful.",
+   "ps": "hˈɛlpfᵊl .",
+   "file": "audio/w/helpful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "careless",
+   "pos": "adj.",
+   "key": "careless",
+   "text": "careless.",
+   "ps": "kˈɛɹləs .",
+   "file": "audio/w/careless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "everyone",
+   "pos": "pron.",
+   "key": "everyone",
+   "text": "everyone.",
+   "ps": "ˈɛvɹiwən .",
+   "file": "audio/w/everyone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "anyone",
+   "pos": "pron.",
+   "key": "anyone",
+   "text": "anyone.",
+   "ps": "ˈɛniwˌʌn .",
+   "file": "audio/w/anyone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "someone",
+   "pos": "pron.",
+   "key": "someone",
+   "text": "someone.",
+   "ps": "sˈʌmwˌʌn .",
+   "file": "audio/w/someone.opus"
+  },
+  {
+   "kind": "w",
+   "w": "no one",
+   "pos": "pron.",
+   "key": "no-one",
+   "text": "no one.",
+   "ps": "nˈO wˈʌn .",
+   "file": "audio/w/no-one.opus"
+  },
+  {
+   "kind": "w",
+   "w": "more quickly",
+   "pos": "adv.",
+   "key": "more-quickly",
+   "text": "more quickly.",
+   "ps": "mˈɔɹ kwˈɪkli .",
+   "file": "audio/w/more-quickly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "earlier",
+   "pos": "adv.",
+   "key": "earlier",
+   "text": "earlier.",
+   "ps": "ˈɜɹliəɹ .",
+   "file": "audio/w/earlier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "more slowly",
+   "pos": "adv.",
+   "key": "more-slowly",
+   "text": "more slowly.",
+   "ps": "mˈɔɹ slˈOli .",
+   "file": "audio/w/more-slowly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "later",
+   "pos": "adv.",
+   "key": "later",
+   "text": "later.",
+   "ps": "lˈATəɹ .",
+   "file": "audio/w/later.opus"
+  },
+  {
+   "kind": "w",
+   "w": "touch",
+   "pos": "v.",
+   "key": "touch",
+   "text": "touch.",
+   "ps": "tˈʌʧ .",
+   "file": "audio/w/touch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "miss",
+   "pos": "v.",
+   "key": "miss",
+   "text": "miss.",
+   "ps": "mˈɪs .",
+   "file": "audio/w/miss.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meet",
+   "pos": "v.",
+   "key": "meet",
+   "text": "meet.",
+   "ps": "mˈit .",
+   "file": "audio/w/meet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happily",
+   "pos": "adv.",
+   "key": "happily",
+   "text": "happily.",
+   "ps": "hˈæpəli .",
+   "file": "audio/w/happily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "actively",
+   "pos": "adv.",
+   "key": "actively",
+   "text": "actively.",
+   "ps": "ˈæktəvli .",
+   "file": "audio/w/actively.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wisely",
+   "pos": "adv.",
+   "key": "wisely",
+   "text": "wisely.",
+   "ps": "wˈIzli .",
+   "file": "audio/w/wisely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "before",
+   "pos": "prep.",
+   "key": "before",
+   "text": "before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "since",
+   "pos": "conj.",
+   "key": "since",
+   "text": "since.",
+   "ps": "sˈɪns .",
+   "file": "audio/w/since.opus"
+  },
+  {
+   "kind": "w",
+   "w": "until",
+   "pos": "conj.",
+   "key": "until",
+   "text": "until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until.opus"
+  },
+  {
+   "kind": "w",
+   "w": "embarrassed",
+   "pos": "adj.",
+   "key": "embarrassed",
+   "text": "embarrassed.",
+   "ps": "əmbˈɛɹəst .",
+   "file": "audio/w/embarrassed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disappointed",
+   "pos": "adj.",
+   "key": "disappointed",
+   "text": "disappointed.",
+   "ps": "dˌɪsəpˈYntᵻd .",
+   "file": "audio/w/disappointed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfied",
+   "pos": "adj.",
+   "key": "satisfied",
+   "text": "satisfied.",
+   "ps": "sˈæTəsfˌId .",
+   "file": "audio/w/satisfied.opus"
   },
   {
    "kind": "w",
@@ -3214,6 +3702,546 @@
    "text": "I am proud of my family tradition and will pass it on. Thank you!",
    "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/389da01d.opus",
    "ps": "ˌI ɐm pɹˈWd ʌv mI fˈæmᵊli tɹədˈɪʃən ænd wɪl pˈæs ɪt ˌɔn . θˈæŋk ju !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom borrowed a history book from the school library yesterday.",
+   "key": "a585f205",
+   "text": "Tom borrowed a history book from the school library yesterday.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/a585f205.opus",
+   "ps": "tˈɑm bˈɑɹOd ɐ hˈɪstəɹi bˈʊk fɹʌm ðə skˈul lˈIbɹˌɛɹi jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often use my pocket dictionary to look up new words.",
+   "key": "168a3861",
+   "text": "I often use my pocket dictionary to look up new words.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/168a3861.opus",
+   "ps": "ˌI ˈɔfᵊn jˈuz mI pˈɑkət dˈɪkʃənˌɛɹi tə lˈʊk ˌʌp nˈu wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lucy lent me a clean eraser during our math class.",
+   "key": "199a0546",
+   "text": "Lucy lent me a clean eraser during our math class.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/199a0546.opus",
+   "ps": "lˈusi lˈɛnt mˌi ɐ klˈin əɹˈAsəɹ dˈʊɹɪŋ ˌWəɹ mˈæθ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "David put his notebook and lunch into his blue schoolbag.",
+   "key": "38c17a3a",
+   "text": "David put his notebook and lunch into his blue schoolbag.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/38c17a3a.opus",
+   "ps": "dˈAvəd pˌʊt hɪz nˈOtbˌʊk ænd lˈʌnʧ ˈɪntu hɪz blˈu skˈulbæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although the race was hard, Ben never gave up halfway.",
+   "key": "36d78bc4",
+   "text": "Although the race was hard, Ben never gave up halfway.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/36d78bc4.opus",
+   "ps": "ɔlðˈO ðə ɹˈAs wʌz hˈɑɹd , bˈɛn nˈɛvəɹ ɡˈAv ˌʌp hˌæfwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Emma took out a neat notebook before the lesson began.",
+   "key": "f16b49eb",
+   "text": "Emma took out a neat notebook before the lesson began.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f16b49eb.opus",
+   "ps": "ˈɛmə tˈʊk ˈWt ɐ nˈit nˈOtbˌʊk bəfˈɔɹ ðə lˈɛsən bəɡˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa turned on the old radio to listen to the news.",
+   "key": "832dce65",
+   "text": "Grandpa turned on the old radio to listen to the news.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/832dce65.opus",
+   "ps": "ɡɹˈændpˌɑ tˈɜɹnd ˌɔn ði ˈOld ɹˈAdiO tə lˈɪsᵊn tə ðə nˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every student handed in the exam paper before the bell rang.",
+   "key": "40ec5cfd",
+   "text": "Every student handed in the exam paper before the bell rang.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/40ec5cfd.opus",
+   "ps": "ˈɛvəɹi stˈudᵊnt hˈændᵻd ɪn ði ɪɡzˈæm pˈApəɹ bəfˈɔɹ ðə bˈɛl ɹˈæŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After a long walk, my feet hurt and I needed a rest.",
+   "key": "9e73abce",
+   "text": "After a long walk, my feet hurt and I needed a rest.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9e73abce.opus",
+   "ps": "ˈæftəɹ ɐ lˈɔŋ wˈɔk , mI fˈit hˈɜɹt ænd ˌI nˈidᵻd ɐ ɹˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before dinner, the children washed their hands with warm water.",
+   "key": "cedd38fc",
+   "text": "Before dinner, the children washed their hands with warm water.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/cedd38fc.opus",
+   "ps": "bəfˈɔɹ dˈɪnəɹ , ðə ʧˈɪldɹᵊn wˈɔʃt ðɛɹ hˈændz wɪð wˈɔɹm wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little rabbit lifted its long ears at the sound.",
+   "key": "5f301780",
+   "text": "The little rabbit lifted its long ears at the sound.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5f301780.opus",
+   "ps": "ðə lˈɪTᵊl ɹˈæbət lˈɪftᵻd ɪts lˈɔŋ ˈɪɹz æt ðə sˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mom opened her arms wide to welcome me back home.",
+   "key": "c307d0ef",
+   "text": "Mom opened her arms wide to welcome me back home.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c307d0ef.opus",
+   "ps": "mˈɑm ˈOpᵊnd hɜɹ ˈɑɹmz wˈId tə wˈɛlkəm mˌi bˈæk hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The bus stopped right in front of the school gate.",
+   "key": "730829fa",
+   "text": "The bus stopped right in front of the school gate.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/730829fa.opus",
+   "ps": "ðə bˈʌs stˈɑpt ɹˈIt ɪn fɹˈʌnt ʌv ðə skˈul ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We left the classroom quietly after finishing our group project.",
+   "key": "5802d508",
+   "text": "We left the classroom quietly after finishing our group project.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5802d508.opus",
+   "ps": "wˌi lˈɛft ðə klˈæsɹˌum kwˈIətli ˈæftəɹ fˈɪnɪʃɪŋ ˌWəɹ ɡɹˈup pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our classmates cheered loudly when Mia won the English prize.",
+   "key": "2a5d988c",
+   "text": "Our classmates cheered loudly when Mia won the English prize.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2a5d988c.opus",
+   "ps": "ˌWəɹ klˈæsmˌAts ʧˈɪɹd lˈWdli wˌɛn mˈiə wˈʌn ði ˈɪŋɡlɪʃ pɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone laughed at the funny cartoon during our lunch break.",
+   "key": "af86b4be",
+   "text": "Everyone laughed at the funny cartoon during our lunch break.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/af86b4be.opus",
+   "ps": "ˈɛvɹiwən lˈæft æt ðə fˈʌni kɑɹtˈun dˈʊɹɪŋ ˌWəɹ lˈʌnʧ bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Daily reading helps students learn many useful words and phrases.",
+   "key": "bbb719bd",
+   "text": "Daily reading helps students learn many useful words and phrases.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/bbb719bd.opus",
+   "ps": "dˈAli ɹˈidɪŋ hˈɛlps stˈudᵊnts lˈɜɹn mˈɛni jˈusfᵊl wˈɜɹdz ænd fɹˈAzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Anna got full marks for her careful spelling this week.",
+   "key": "c357263c",
+   "text": "Anna got full marks for her careful spelling this week.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c357263c.opus",
+   "ps": "ˈænə ɡɑt fˈʊl mˈɑɹks fɔɹ hɜɹ kˈɛɹfᵊl spˈɛlɪŋ ðɪs wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Clear writing makes your short story much easier to read.",
+   "key": "ac168378",
+   "text": "Clear writing makes your short story much easier to read.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ac168378.opus",
+   "ps": "klˈɪɹ ɹˈITɪŋ mˌAks jʊɹ ʃˈɔɹt stˈɔɹi mˈʌʧ ˈiziəɹ tə ɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Little kids practice counting with bright wooden blocks every morning.",
+   "key": "6f5956fb",
+   "text": "Little kids practice counting with bright wooden blocks every morning.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/6f5956fb.opus",
+   "ps": "lˈɪTᵊl kˈɪdz pɹˈæktəs kˈWntɪŋ wɪð bɹˈIt wˈʊdᵊn blˈɑks ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sam showed great courage when he spoke before the class.",
+   "key": "da3fd0d4",
+   "text": "Sam showed great courage when he spoke before the class.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/da3fd0d4.opus",
+   "ps": "sˈæm ʃˈOd ɡɹˈAt kˈɜɹɪʤ wˌɛn hi spˈOk bəfˈɔɹ ðə klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With daily practice, Leo made steady progress in spoken English.",
+   "key": "2e9fc11c",
+   "text": "With daily practice, Leo made steady progress in spoken English.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2e9fc11c.opus",
+   "ps": "wˌɪð dˈAli pɹˈæktəs , lˈiO mˌAd stˈɛdi pɹˈɑɡɹəs ɪn spˈOkən ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The kids opened the gift box with excitement and smiles.",
+   "key": "360558ca",
+   "text": "The kids opened the gift box with excitement and smiles.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/360558ca.opus",
+   "ps": "ðə kˈɪdz ˈOpᵊnd ðə ɡˈɪft bˈɑks wɪð ɪksˈItmənt ænd smˈIlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We felt deep sadness when our favorite teacher moved away.",
+   "key": "58d7ff64",
+   "text": "We felt deep sadness when our favorite teacher moved away.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/58d7ff64.opus",
+   "ps": "wˌi fˈɛlt dˈip sˈædnəs wˌɛn ˌWəɹ fˈAvəɹət tˈiʧəɹ mˈuvd əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Jack put his new keys into his coat pocket carefully.",
+   "key": "9ee79437",
+   "text": "Jack put his new keys into his coat pocket carefully.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9ee79437.opus",
+   "ps": "ʤˈæk pˌʊt hɪz nˈu kˈiz ˈɪntu hɪz kˈOt pˈɑkət kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sarah took a fresh apple from the red fruit basket.",
+   "key": "452d7732",
+   "text": "Sarah took a fresh apple from the red fruit basket.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/452d7732.opus",
+   "ps": "sˈɛɹə tˈʊk ɐ fɹˈɛʃ ˈæpᵊl fɹʌm ðə ɹˈɛd fɹˈut bˈæskət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little dog ran across the wide yard to us.",
+   "key": "f6c67ca5",
+   "text": "The little dog ran across the wide yard to us.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f6c67ca5.opus",
+   "ps": "ðə lˈɪTᵊl dˈɔɡ ɹˈæn əkɹˈɔs ðə wˈId jˈɑɹd tʊ ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nora shared her colorful crayons with her friendly deskmate today.",
+   "key": "8d989c0f",
+   "text": "Nora shared her colorful crayons with her friendly deskmate today.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8d989c0f.opus",
+   "ps": "nˈɔɹə ʃˈɛɹd hɜɹ kˈʌləɹfᵊl kɹˈAˌɑnz wɪð hɜɹ fɹˈɛndli dˈɛskmˌAt tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The smart cat opened the kitchen door all by itself.",
+   "key": "822ca1e2",
+   "text": "The smart cat opened the kitchen door all by itself.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/822ca1e2.opus",
+   "ps": "ðə smˈɑɹt kˈæt ˈOpᵊnd ðə kˈɪʧᵊn dˈɔɹ ˈɔl bI ɪtsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Peter taught himself to play the guitar during the winter holiday.",
+   "key": "6baf6293",
+   "text": "Peter taught himself to play the guitar during the winter holiday.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/6baf6293.opus",
+   "ps": "pˈiTəɹ tˈɔt hɪmsˈɛlf tə plˈA ðə ɡətˈɑɹ dˈʊɹɪŋ ðə wˈɪntəɹ hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boys cleaned the whole sports field all by themselves.",
+   "key": "35856050",
+   "text": "The boys cleaned the whole sports field all by themselves.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/35856050.opus",
+   "ps": "ðə bˈYz klˈind ðə hˈOl spˈɔɹts fˈild ˈɔl bI ðəmsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grace reminded herself to check every spelling word very carefully.",
+   "key": "85e22ac3",
+   "text": "Grace reminded herself to check every spelling word very carefully.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/85e22ac3.opus",
+   "ps": "ɡɹˈAs ɹəmˈIndᵻd həɹsˈɛlf tə ʧˈɛk ˈɛvəɹi spˈɛlɪŋ wˈɜɹd vˈɛɹi kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please be careful when you write down each new word.",
+   "key": "11b686a1",
+   "text": "Please be careful when you write down each new word.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/11b686a1.opus",
+   "ps": "plˈiz bi kˈɛɹfᵊl wˌɛn ju ɹˈIt dˌWn ˈiʧ nˈu wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our art teacher always praises students for their creative posters.",
+   "key": "4da3a042",
+   "text": "Our art teacher always praises students for their creative posters.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4da3a042.opus",
+   "ps": "ˌWəɹ ˈɑɹt tˈiʧəɹ ˈɔlwˌAz pɹˈAzᵻz stˈudᵊnts fɔɹ ðɛɹ kɹiˈATɪv pˈOstəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The librarian was very helpful when I looked for maps.",
+   "key": "8d810b5e",
+   "text": "The librarian was very helpful when I looked for maps.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8d810b5e.opus",
+   "ps": "ðə lIbɹˈɛɹiən wʌz vˈɛɹi hˈɛlpfᵊl wˌɛn ˌI lˈʊkt fɔɹ mˈæps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One careless spelling mistake cost him a perfect test score.",
+   "key": "71e35c16",
+   "text": "One careless spelling mistake cost him a perfect test score.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/71e35c16.opus",
+   "ps": "wˈʌn kˈɛɹləs spˈɛlɪŋ məstˈAk kˈɔst hˌɪm ɐ pˈɜɹfəkt tˈɛst skˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Almost everyone in our class joined the spring hiking trip.",
+   "key": "ee0fbb71",
+   "text": "Almost everyone in our class joined the spring hiking trip.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ee0fbb71.opus",
+   "ps": "ˈɔlmOst ˈɛvɹiwən ɪn ˌWəɹ klˈæs ʤˈYnd ðə spɹˈɪŋ hˈIkɪŋ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Did you tell anyone about the surprise party for Mom?",
+   "key": "112c58c4",
+   "text": "Did you tell anyone about the surprise party for Mom?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/112c58c4.opus",
+   "ps": "dˈɪd ju tˈɛl ˈɛniwˌʌn əbˈWt ðə səɹpɹˈIz pˈɑɹTi fɔɹ mˈɑm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I heard someone knocking gently on the wooden front door.",
+   "key": "9d934be4",
+   "text": "I heard someone knocking gently on the wooden front door.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9d934be4.opus",
+   "ps": "ˌI hˈɜɹd sˈʌmwˌʌn nˈɑkɪŋ ʤˈɛntli ˌɔn ðə wˈʊdᵊn fɹˈʌnt dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The quiet library was empty, and no one was inside.",
+   "key": "2f1adac4",
+   "text": "The quiet library was empty, and no one was inside.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2f1adac4.opus",
+   "ps": "ðə kwˈIət lˈIbɹˌɛɹi wʌz ˈɛmpti , ænd nˈO wˈʌn wʌz ˈɪnsˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With a clear plan, we finished the task more quickly.",
+   "key": "1cff2ee5",
+   "text": "With a clear plan, we finished the task more quickly.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/1cff2ee5.opus",
+   "ps": "wˌɪð ɐ klˈɪɹ plˈæn , wi fˈɪnəʃt ðə tˈæsk mˈɔɹ kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Ben woke up earlier than usual to catch the bus.",
+   "key": "f19508e1",
+   "text": "Ben woke up earlier than usual to catch the bus.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f19508e1.opus",
+   "ps": "bˈɛn wˈOk ˌʌp ˈɜɹliəɹ ðən jˈuʒəwəl tə kˈæʧ ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old turtle walked more slowly than the little duck.",
+   "key": "b8cb5bff",
+   "text": "The old turtle walked more slowly than the little duck.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b8cb5bff.opus",
+   "ps": "ði ˈOld tˈɜɹTᵊl wˈɔkt mˈɔɹ slˈOli ðən ðə lˈɪTᵊl dˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tina arrived later than her friends because of the heavy rain.",
+   "key": "6fb3fa42",
+   "text": "Tina arrived later than her friends because of the heavy rain.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/6fb3fa42.opus",
+   "ps": "tˈinə əɹˈIvd lˈATəɹ ðən hɜɹ fɹˈɛndz bəkˈʌz ʌv ðə hˈɛvi ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do not touch the wet paint on the park bench.",
+   "key": "6195dc61",
+   "text": "Do not touch the wet paint on the park bench.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/6195dc61.opus",
+   "ps": "dˈu nˌɑt tˈʌʧ ðə wˈɛt pˈAnt ˌɔn ðə pˈɑɹk bˈɛnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Read each line slowly so you will not miss anything.",
+   "key": "ba9f0444",
+   "text": "Read each line slowly so you will not miss anything.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ba9f0444.opus",
+   "ps": "ɹˈid ˈiʧ lˈIn slˈOli sˌO ju wɪl nˌɑt mˈɪs ˈɛniθˌɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We plan to meet our music teacher near the hall.",
+   "key": "fff1eb7b",
+   "text": "We plan to meet our music teacher near the hall.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fff1eb7b.opus",
+   "ps": "wˌi plˈæn tə mˈit ˌWəɹ mjˈuzɪk tˈiʧəɹ nˌɪɹ ðə hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Careful reading helps you catch small mistakes in your paper.",
+   "key": "ff83f891",
+   "text": "Careful reading helps you catch small mistakes in your paper.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ff83f891.opus",
+   "ps": "kˈɛɹfᵊl ɹˈidɪŋ hˈɛlps ju kˈæʧ smˈɔl məstˈAks ɪn jʊɹ pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children played happily together under the tall green trees.",
+   "key": "8cab3907",
+   "text": "The children played happily together under the tall green trees.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8cab3907.opus",
+   "ps": "ðə ʧˈɪldɹᵊn plˈAd hˈæpəli təɡˈɛðəɹ ˈʌndəɹ ðə tˈɔl ɡɹˈin tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lucy always answers questions actively during our English class discussions.",
+   "key": "30663cf6",
+   "text": "Lucy always answers questions actively during our English class discussions.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/30663cf6.opus",
+   "ps": "lˈusi ˈɔlwˌAz ˈænsəɹz kwˈɛsʧᵊnz ˈæktəvli dˈʊɹɪŋ ˌWəɹ ˈɪŋɡlɪʃ klˈæs dəskˈʌʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He sat silently in the corner and read his letter.",
+   "key": "3af6771e",
+   "text": "He sat silently in the corner and read his letter.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3af6771e.opus",
+   "ps": "hˌi sˈæt sˈIləntli ɪn ðə kˈɔɹnəɹ ænd ɹˈɛd hɪz lˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You should spend your pocket money wisely on useful books.",
+   "key": "8c0bd922",
+   "text": "You should spend your pocket money wisely on useful books.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8c0bd922.opus",
+   "ps": "jˌu ʃˌʊd spˈɛnd jʊɹ pˈɑkət mˈʌni wˈIzli ˌɔn jˈusfᵊl bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please tidy your desk carefully before leaving the classroom today.",
+   "key": "750814d2",
+   "text": "Please tidy your desk carefully before leaving the classroom today.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/750814d2.opus",
+   "ps": "plˈiz tˈIdi jʊɹ dˈɛsk kˈɛɹfᵊli bəfˈɔɹ lˈivɪŋ ðə klˈæsɹˌum tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We will play chess indoors if it rains hard tomorrow.",
+   "key": "3def4252",
+   "text": "We will play chess indoors if it rains hard tomorrow.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3def4252.opus",
+   "ps": "wˌi wɪl plˈA ʧˈɛs ˈɪndˌɔɹz ɪf ɪt ɹˈAnz hˈɑɹd təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Paul has practiced the piano every day since he turned eight.",
+   "key": "abb6afe9",
+   "text": "Paul has practiced the piano every day since he turned eight.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/abb6afe9.opus",
+   "ps": "pˈɔl hæz pɹˈæktəst ðə piˈænO ˈɛvəɹi dˈA sˈɪns hi tˈɜɹnd ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Stay inside the school hall until the heavy snow stops.",
+   "key": "ecd88b9c",
+   "text": "Stay inside the school hall until the heavy snow stops.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ecd88b9c.opus",
+   "ps": "stˈA ɪnsˈId ðə skˈul hˈɔl ˌʌntˈɪl ðə hˈɛvi snˈO stˈɑps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tim felt embarrassed when he forgot his lines on stage.",
+   "key": "2ec2b1af",
+   "text": "Tim felt embarrassed when he forgot his lines on stage.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2ec2b1af.opus",
+   "ps": "tˈɪm fˈɛlt əmbˈɛɹəst wˌɛn hi fəɹɡˈɑt hɪz lˈInz ˌɔn stˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mary felt disappointed when the outdoor picnic was called off.",
+   "key": "410fff19",
+   "text": "Mary felt disappointed when the outdoor picnic was called off.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/410fff19.opus",
+   "ps": "mˈɛɹi fˈɛlt dˌɪsəpˈYntᵻd wˌɛn ði ˌWtdˈɔɹ pˈɪknˌɪk wʌz kˈɔld ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mike felt surprised to find a birthday card inside his desk.",
+   "key": "fe0d7a5c",
+   "text": "Mike felt surprised to find a birthday card inside his desk.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fe0d7a5c.opus",
+   "ps": "mˈIk fˈɛlt səɹpɹˈIzd tə fˈInd ɐ bˈɜɹθdˌA kˈɑɹd ɪnsˈId hɪz dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The coach was satisfied with our steady progress in swimming.",
+   "key": "82a1f264",
+   "text": "The coach was satisfied with our steady progress in swimming.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/82a1f264.opus",
+   "ps": "ðə kˈOʧ wʌz sˈæTəsfˌId wɪð ˌWəɹ stˈɛdi pɹˈɑɡɹəs ɪn swˈɪmɪŋ ."
   },
   {
    "kind": "s",

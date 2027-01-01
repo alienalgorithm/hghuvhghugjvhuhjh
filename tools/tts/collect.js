@@ -5,7 +5,7 @@
 const fs = require('fs'), path = require('path'), cp = require('child_process');
 const ROOT = path.resolve(__dirname, '..', '..'), H = __dirname, take = process.argv.includes('--take'), OUT = 'origin/claude/audio-out', RUN = 'origin/claude/audio-run';
 const git = (args, o = {}) => cp.execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 30, ...o });
-git(['fetch', '-q', 'origin', ...['claude/audio-run', 'claude/audio-out'].map((b) => `+refs/heads/${b}:refs/remotes/origin/${b}`)]);
+git(['fetch', '-q', '--no-filter', 'origin', ...['claude/audio-run', 'claude/audio-out'].map((b) => `+refs/heads/${b}:refs/remotes/origin/${b}`)]);
 const tree = new Map(git(['ls-tree', '-r', OUT]).split('\n').filter(Boolean).map((l) => { const [a, f] = l.split('\t'); return [f.replace(/^"|"$/g, ''), a.split(' ')[2]]; }));
 // 一次取出很多文件
 const blobs = (files) => { const out = new Map(); if (!files.length) return out; const b = cp.execFileSync('git', ['cat-file', '--batch'], { cwd: ROOT, input: files.map((f) => tree.get(f)).join('\n') + '\n', maxBuffer: 1 << 30 });

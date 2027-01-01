@@ -7,6 +7,7 @@
   "Cerve=sˈɜɹv",
   "Justiniano=ʤˌʌstɪniˈɑnO",
   "Viera=viˈɛɹə",
+  "bookshop=bˈʊkʃɑp",
   "hometown=hˈOmtWn"
  ],
  "items": [
@@ -429,8 +430,8 @@
    "w": "introduce ... to",
    "pos": "phr.",
    "key": "introduce-to~de702719",
-   "text": "introduce something to something.",
-   "ps": "ˌɪntɹədˈus sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "text": "introduce something to somebody.",
+   "ps": "ˌɪntɹədˈus sˈʌmθˌɪŋ tə sˈʌmbədi .",
    "file": "audio/w/introduce-to~de702719.opus"
   },
   {
@@ -906,8 +907,8 @@
    "w": "remind ... of",
    "pos": "phr.",
    "key": "remind-of~341d75db",
-   "text": "remind something of something.",
-   "ps": "ɹəmˈInd sˈʌmθˌɪŋ ʌv sˈʌmθˌɪŋ .",
+   "text": "remind somebody of something.",
+   "ps": "ɹəmˈInd sˈʌmbədi ʌv sˈʌmθˌɪŋ .",
    "file": "audio/w/remind-of~341d75db.opus"
   },
   {
@@ -2082,6 +2083,474 @@
   },
   {
    "kind": "w",
+   "w": "scared",
+   "pos": "adj.",
+   "key": "scared",
+   "text": "scared.",
+   "ps": "skˈɛɹd .",
+   "file": "audio/w/scared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pleased",
+   "pos": "adj.",
+   "key": "pleased",
+   "text": "pleased.",
+   "ps": "plˈizd .",
+   "file": "audio/w/pleased.opus"
+  },
+  {
+   "kind": "w",
+   "w": "moved",
+   "pos": "adj.",
+   "key": "moved",
+   "text": "moved.",
+   "ps": "mˈuvd .",
+   "file": "audio/w/moved.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinking",
+   "pos": "v.",
+   "key": "thinking",
+   "text": "thinking.",
+   "ps": "θˈɪŋkɪŋ .",
+   "file": "audio/w/thinking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talking",
+   "pos": "v.",
+   "key": "talking",
+   "text": "talking.",
+   "ps": "tˈɔkɪŋ .",
+   "file": "audio/w/talking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crying",
+   "pos": "v.",
+   "key": "crying",
+   "text": "crying.",
+   "ps": "kɹˈIɪŋ .",
+   "file": "audio/w/crying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complaining",
+   "pos": "v.",
+   "key": "complaining",
+   "text": "complaining.",
+   "ps": "kəmplˈAnɪŋ .",
+   "file": "audio/w/complaining.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Something",
+   "pos": "pron.",
+   "key": "something~4a1c720b",
+   "text": "Something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something~4a1c720b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Anything",
+   "pos": "pron.",
+   "key": "anything~023e8617",
+   "text": "Anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything~023e8617.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Nothing",
+   "pos": "pron.",
+   "key": "nothing~2cea492a",
+   "text": "Nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing~2cea492a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Everything",
+   "pos": "pron.",
+   "key": "everything~f0408340",
+   "text": "Everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything~f0408340.opus"
+  },
+  {
+   "kind": "w",
+   "w": "copy",
+   "pos": "v.",
+   "key": "copy",
+   "text": "copy.",
+   "ps": "kˈɑpi .",
+   "file": "audio/w/copy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write",
+   "pos": "v.",
+   "key": "write",
+   "text": "write.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/write.opus"
+  },
+  {
+   "kind": "w",
+   "w": "read",
+   "pos": "v.",
+   "key": "read",
+   "text": "read.",
+   "ps": "ɹˈid .",
+   "file": "audio/w/read.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "though",
+   "pos": "conj.",
+   "key": "though",
+   "text": "though.",
+   "ps": "ðˈO .",
+   "file": "audio/w/though.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seldom",
+   "pos": "adv.",
+   "key": "seldom",
+   "text": "seldom.",
+   "ps": "sˈɛldəm .",
+   "file": "audio/w/seldom.opus"
+  },
+  {
+   "kind": "w",
+   "w": "even",
+   "pos": "adv.",
+   "key": "even",
+   "text": "even.",
+   "ps": "ˈivən .",
+   "file": "audio/w/even.opus"
+  },
+  {
+   "kind": "w",
+   "w": "never",
+   "pos": "adv.",
+   "key": "never",
+   "text": "never.",
+   "ps": "nˈɛvəɹ .",
+   "file": "audio/w/never.opus"
+  },
+  {
+   "kind": "w",
+   "w": "still",
+   "pos": "adv.",
+   "key": "still",
+   "text": "still.",
+   "ps": "stˈɪl .",
+   "file": "audio/w/still.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seriously",
+   "pos": "adv.",
+   "key": "seriously",
+   "text": "seriously.",
+   "ps": "sˈɪɹiəsli .",
+   "file": "audio/w/seriously.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nervously",
+   "pos": "adv.",
+   "key": "nervously",
+   "text": "nervously.",
+   "ps": "nˈɜɹvəsli .",
+   "file": "audio/w/nervously.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angrily",
+   "pos": "adv.",
+   "key": "angrily",
+   "text": "angrily.",
+   "ps": "ˈæŋɡɹəli .",
+   "file": "audio/w/angrily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off",
+   "pos": "prep.",
+   "key": "off",
+   "text": "off.",
+   "ps": "ˈɔf .",
+   "file": "audio/w/off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "around",
+   "pos": "prep.",
+   "key": "around",
+   "text": "around.",
+   "ps": "əɹˈWnd .",
+   "file": "audio/w/around.opus"
+  },
+  {
+   "kind": "w",
+   "w": "over",
+   "pos": "prep.",
+   "key": "over",
+   "text": "over.",
+   "ps": "ˈOvəɹ .",
+   "file": "audio/w/over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doubt",
+   "pos": "v.",
+   "key": "doubt",
+   "text": "doubt.",
+   "ps": "dˈWt .",
+   "file": "audio/w/doubt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "remove",
+   "pos": "v.",
+   "key": "remove",
+   "text": "remove.",
+   "ps": "ɹəmˈuv .",
+   "file": "audio/w/remove.opus"
+  },
+  {
+   "kind": "w",
+   "w": "understand",
+   "pos": "v.",
+   "key": "understand",
+   "text": "understand.",
+   "ps": "ˌʌndəɹstˈænd .",
+   "file": "audio/w/understand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forget",
+   "pos": "v.",
+   "key": "forget",
+   "text": "forget.",
+   "ps": "fəɹɡˈɛt .",
+   "file": "audio/w/forget.opus"
+  },
+  {
+   "kind": "w",
+   "w": "peace",
+   "pos": "n.",
+   "key": "peace",
+   "text": "peace.",
+   "ps": "pˈis .",
+   "file": "audio/w/peace.opus"
+  },
+  {
+   "kind": "w",
+   "w": "confidence",
+   "pos": "n.",
+   "key": "confidence",
+   "text": "confidence.",
+   "ps": "kˈɑnfədᵊns .",
+   "file": "audio/w/confidence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hers",
+   "pos": "pron.",
+   "key": "hers",
+   "text": "hers.",
+   "ps": "hˈɜɹz .",
+   "file": "audio/w/hers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mine",
+   "pos": "pron.",
+   "key": "mine",
+   "text": "mine.",
+   "ps": "mˈIn .",
+   "file": "audio/w/mine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "his",
+   "pos": "pron.",
+   "key": "his",
+   "text": "his.",
+   "ps": "hˈɪz .",
+   "file": "audio/w/his.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yours",
+   "pos": "pron.",
+   "key": "yours",
+   "text": "yours.",
+   "ps": "jˈɔɹz .",
+   "file": "audio/w/yours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continued",
+   "pos": "v.",
+   "key": "continued",
+   "text": "continued.",
+   "ps": "kəntˈɪnjud .",
+   "file": "audio/w/continued.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worked",
+   "pos": "v.",
+   "key": "worked",
+   "text": "worked.",
+   "ps": "wˈɜɹkt .",
+   "file": "audio/w/worked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "changed",
+   "pos": "v.",
+   "key": "changed",
+   "text": "changed.",
+   "ps": "ʧˈAnʤd .",
+   "file": "audio/w/changed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "developed",
+   "pos": "v.",
+   "key": "developed",
+   "text": "developed.",
+   "ps": "dəvˈɛləpt .",
+   "file": "audio/w/developed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "useful",
+   "pos": "adj.",
+   "key": "useful",
+   "text": "useful.",
+   "ps": "jˈusfᵊl .",
+   "file": "audio/w/useful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old",
+   "pos": "adj.",
+   "key": "old",
+   "text": "old.",
+   "ps": "ˈOld .",
+   "file": "audio/w/old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely new",
+   "pos": "adj. phr.",
+   "key": "completely-new",
+   "text": "completely new.",
+   "ps": "kəmplˈitli nˈu .",
+   "file": "audio/w/completely-new.opus"
+  },
+  {
+   "kind": "w",
+   "w": "giving up",
+   "pos": "v. phr.",
+   "key": "giving-up",
+   "text": "giving up.",
+   "ps": "ɡˈɪvɪŋ ˌʌp .",
+   "file": "audio/w/giving-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheering up",
+   "pos": "v. phr.",
+   "key": "cheering-up",
+   "text": "cheering up.",
+   "ps": "ʧˈɪɹɪŋ ˌʌp .",
+   "file": "audio/w/cheering-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "putting up",
+   "pos": "v. phr.",
+   "key": "putting-up",
+   "text": "putting up.",
+   "ps": "pˈʊTɪŋ ˌʌp .",
+   "file": "audio/w/putting-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "speaking up",
+   "pos": "v. phr.",
+   "key": "speaking-up",
+   "text": "speaking up.",
+   "ps": "spˈikɪŋ ˌʌp .",
+   "file": "audio/w/speaking-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ability",
+   "pos": "n.",
+   "key": "ability",
+   "text": "ability.",
+   "ps": "əbˈɪləTi .",
+   "file": "audio/w/ability.opus"
+  },
+  {
+   "kind": "w",
+   "w": "memory",
+   "pos": "n.",
+   "key": "memory",
+   "text": "memory.",
+   "ps": "mˈɛməɹi .",
+   "file": "audio/w/memory.opus"
+  },
+  {
+   "kind": "w",
+   "w": "support",
+   "pos": "n.",
+   "key": "support",
+   "text": "support.",
+   "ps": "səpˈɔɹt .",
+   "file": "audio/w/support.opus"
+  },
+  {
+   "kind": "w",
    "w": "toothache",
    "pos": "n.",
    "key": "toothache",
@@ -2290,11 +2759,11 @@
   {
    "kind": "s",
    "sec": "sec-read-b",
-   "en": "______▲______ Some say it's due to its exciting story, well-developed characters, and modern adaptation (改编) of a traditional story.",
-   "key": "a1a3b637",
-   "text": "blank Some say it's due to its exciting story, well-developed characters, and modern adaptation of a traditional story.",
-   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/a1a3b637.opus",
-   "ps": "blˈæŋk sˌʌm sˈA ɪts dˈu tʊ ɪts ɪksˈITɪŋ stˈɔɹi , wˌɛldəvˈɛləpt kˈɛɹəktəɹz , ænd mˈɑdəɹn ˌædæptˈAʃən ʌv ɐ tɹədˈɪʃᵊnəl stˈɔɹi ."
+   "en": "Why is Ne Zha 2 so popular? Some say it's due to its exciting story, well-developed characters, and modern adaptation (改编) of a traditional story.",
+   "key": "2d837d15",
+   "text": "Why is Ne Zha 2 so popular? Some say it's due to its exciting story, well-developed characters, and modern adaptation of a traditional story.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/2d837d15.opus",
+   "ps": "wˌI ɪz nˈʌ ʤˈɑ tˈu sˌO pˈɑpjələɹ ? sˌʌm sˈA ɪts dˈu tʊ ɪts ɪksˈITɪŋ stˈɔɹi , wˌɛldəvˈɛləpt kˈɛɹəktəɹz , ænd mˈɑdəɹn ˌædæptˈAʃən ʌv ɐ tɹədˈɪʃᵊnəl stˈɔɹi ."
   },
   {
    "kind": "s",
@@ -2452,11 +2921,11 @@
   {
    "kind": "s",
    "sec": "sec-read-c",
-   "en": "Those who find the rocks often feel a strong sense of gratitude (感激), leading them to join the group ______▲______.",
-   "key": "2930e042",
-   "text": "Those who find the rocks often feel a strong sense of gratitude, leading them to join the group blank.",
-   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/2930e042.opus",
-   "ps": "ðˌOz hˌu fˈInd ðə ɹˈɑks ˈɔfᵊn fˈil ɐ stɹˈɔŋ sˈɛns ʌv ɡɹˈæTətˌud , lˈidɪŋ ðˌɛm tə ʤˈYn ðə ɡɹˈup blˈæŋk ."
+   "en": "Those who find the rocks often feel a strong sense of gratitude (感激), leading them to join the group and share their stories.",
+   "key": "bd0c76c1",
+   "text": "Those who find the rocks often feel a strong sense of gratitude, leading them to join the group and share their stories.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/bd0c76c1.opus",
+   "ps": "ðˌOz hˌu fˈInd ðə ɹˈɑks ˈɔfᵊn fˈil ɐ stɹˈɔŋ sˈɛns ʌv ɡɹˈæTətˌud , lˈidɪŋ ðˌɛm tə ʤˈYn ðə ɡɹˈup ænd ʃˈɛɹ ðɛɹ stˈɔɹiz ."
   },
   {
    "kind": "s",
@@ -3609,6 +4078,546 @@
    "text": "If we keep improving ourselves, we will surely become excellent teenagers of the new era!",
    "file": "audio/s/jn-8-eng-b-yuying-mid-2025/cf58db64.opus",
    "ps": "ˌɪf wi kˈip ɪmpɹˈuvɪŋ Wɹsˈɛlvz , wi wɪl ʃˈʊɹli bəkˈʌm ˈɛksᵊlənt tˈinˌAʤəɹz ʌv ðə nˈu ˈɛɹə !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy was scared by the loud thunder outside.",
+   "key": "0c828768",
+   "text": "The little boy was scared by the loud thunder outside.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/0c828768.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wʌz skˈɛɹd bI ðə lˈWd θˈʌndəɹ ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone was shocked by the sudden news of his leaving.",
+   "key": "5c3c3d67",
+   "text": "Everyone was shocked by the sudden news of his leaving.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/5c3c3d67.opus",
+   "ps": "ˈɛvɹiwən wʌz ʃˈɑkt bI ðə sˈʌdᵊn nˈuz ʌv hɪz lˈivɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My teacher was very pleased with my careful work today.",
+   "key": "98fe0a1a",
+   "text": "My teacher was very pleased with my careful work today.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/98fe0a1a.opus",
+   "ps": "mˌI tˈiʧəɹ wʌz vˈɛɹi plˈizd wɪð mI kˈɛɹfᵊl wˈɜɹk tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All of us were deeply moved by her warm smile.",
+   "key": "bab601f1",
+   "text": "All of us were deeply moved by her warm smile.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/bab601f1.opus",
+   "ps": "ˈɔl ʌv ˌʌs wɜɹ dˈipli mˈuvd bI hɜɹ wˈɔɹm smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She sat by the window, thinking about her next plan.",
+   "key": "0a036845",
+   "text": "She sat by the window, thinking about her next plan.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/0a036845.opus",
+   "ps": "ʃˌi sˈæt bI ðə wˈɪndO , θˈɪŋkɪŋ əbˈWt hɜɹ nˈɛkst plˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two friends sat under the tree, talking softly together.",
+   "key": "1c43110b",
+   "text": "The two friends sat under the tree, talking softly together.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/1c43110b.opus",
+   "ps": "ðə tˈu fɹˈɛndz sˈæt ˈʌndəɹ ðə tɹˈi , tˈɔkɪŋ sˈɔftli təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl sat on the steps, crying for her mother.",
+   "key": "e7c1a168",
+   "text": "The little girl sat on the steps, crying for her mother.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/e7c1a168.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl sˈæt ˌɔn ðə stˈɛps , kɹˈIɪŋ fɔɹ hɜɹ mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He walked out of the classroom, complaining about too much homework.",
+   "key": "bf3cf2c4",
+   "text": "He walked out of the classroom, complaining about too much homework.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/bf3cf2c4.opus",
+   "ps": "hˌi wˈɔkt ˈWt ʌv ðə klˈæsɹˌum , kəmplˈAnɪŋ əbˈWt tˈu mˈʌʧ hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Something strange happened in the quiet room late last night.",
+   "key": "d5768305",
+   "text": "Something strange happened in the quiet room late last night.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/d5768305.opus",
+   "ps": "sˈʌmθˌɪŋ stɹˈAnʤ hˈæpənd ɪn ðə kwˈIət ɹˈum lˈAt lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Anything difficult becomes much easier when you practice every day.",
+   "key": "7b313bbe",
+   "text": "Anything difficult becomes much easier when you practice every day.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/7b313bbe.opus",
+   "ps": "ˈɛniθˌɪŋ dˈɪfəkəlt bəkˈʌmz mˈʌʧ ˈiziəɹ wˌɛn ju pɹˈæktəs ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nothing serious happened, so please do not worry about me.",
+   "key": "f3796dbd",
+   "text": "Nothing serious happened, so please do not worry about me.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/f3796dbd.opus",
+   "ps": "nˈʌθɪŋ sˈɪɹiəs hˈæpənd , sˌO plˈiz dˈu nˌɑt wˈɜɹi əbˈWt mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everything important is written clearly in this little green notebook.",
+   "key": "67828f2c",
+   "text": "Everything important is written clearly in this little green notebook.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/67828f2c.opus",
+   "ps": "ˈɛvəɹiθˌɪŋ ɪmpˈɔɹtᵊnt ɪz ɹˈɪtᵊn klˈɪɹli ɪn ðɪs lˈɪTᵊl ɡɹˈin nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can copy the new words into your notebook now.",
+   "key": "1eccf0d3",
+   "text": "You can copy the new words into your notebook now.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/1eccf0d3.opus",
+   "ps": "jˌu kæn kˈɑpi ðə nˈu wˈɜɹdz ˈɪntu jʊɹ nˈOtbˌʊk nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can write a short letter to my grandparents tonight.",
+   "key": "114b0759",
+   "text": "I can write a short letter to my grandparents tonight.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/114b0759.opus",
+   "ps": "ˌI kæn ɹˈIt ɐ ʃˈɔɹt lˈɛTəɹ tə mI ɡɹˈændpˌɛɹənts tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little brother can read simple English stories by himself.",
+   "key": "daf7ffc7",
+   "text": "My little brother can read simple English stories by himself.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/daf7ffc7.opus",
+   "ps": "mˌI lˈɪTᵊl bɹˈʌðəɹ kæn ɹˈid sˈɪmpəl ˈɪŋɡlɪʃ stˈɔɹiz bI hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After months of practice, my sister can type fast now.",
+   "key": "7eb87d7a",
+   "text": "After months of practice, my sister can type fast now.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/7eb87d7a.opus",
+   "ps": "ˈæftəɹ mˈʌnθs ʌv pɹˈæktəs , mI sˈɪstəɹ kæn tˈIp fˈæst nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It rained heavily outside, so we stayed at home together.",
+   "key": "7fd8d586",
+   "text": "It rained heavily outside, so we stayed at home together.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/7fd8d586.opus",
+   "ps": "ˌɪt ɹˈAnd hˈɛvəli ˌWtsˈId , sˌO wi stˈAd æt hˈOm təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She kept practicing every evening, though she felt very tired.",
+   "key": "2659a2c2",
+   "text": "She kept practicing every evening, though she felt very tired.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/2659a2c2.opus",
+   "ps": "ʃˌi kˈɛpt pɹˈæktəsɪŋ ˈɛvəɹi ˈivnɪŋ , ðˌO ʃi fˈɛlt vˈɛɹi tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He finished his work early, and his sister made dinner.",
+   "key": "3ce1bce0",
+   "text": "He finished his work early, and his sister made dinner.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/3ce1bce0.opus",
+   "ps": "hˌi fˈɪnəʃt hɪz wˈɜɹk ˈɜɹli , ænd hɪz sˈɪstəɹ mˌAd dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You will make great progress if you keep trying hard.",
+   "key": "96dca20b",
+   "text": "You will make great progress if you keep trying hard.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/96dca20b.opus",
+   "ps": "jˌu wɪl mˌAk ɡɹˈAt pɹˈɑɡɹəs ɪf ju kˈip tɹˈIɪŋ hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father seldom talks about his work problems at home.",
+   "key": "dbcf800a",
+   "text": "My father seldom talks about his work problems at home.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/dbcf800a.opus",
+   "ps": "mˌI fˈɑðəɹ sˈɛldəm tˈɔks əbˈWt hɪz wˈɜɹk pɹˈɑbləmz æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She even practiced typing late at night after finishing housework.",
+   "key": "8dce36bc",
+   "text": "She even practiced typing late at night after finishing housework.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/8dce36bc.opus",
+   "ps": "ʃˌi ˈivən pɹˈæktəst tˈIpɪŋ lˈAt æt nˈIt ˈæftəɹ fˈɪnɪʃɪŋ hˈWswˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother never gives up when she faces a hard problem.",
+   "key": "3f10c6ea",
+   "text": "My mother never gives up when she faces a hard problem.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/3f10c6ea.opus",
+   "ps": "mˌI mˈʌðəɹ nˈɛvəɹ ɡˈɪvz ˌʌp wˌɛn ʃi fˈAsᵻz ɐ hˈɑɹd pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After many years, I still keep that small wooden box.",
+   "key": "3fb57eb9",
+   "text": "After many years, I still keep that small wooden box.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/3fb57eb9.opus",
+   "ps": "ˈæftəɹ mˈɛni jˈɪɹz , ˌI stˈɪl kˈip ðˈæt smˈɔl wˈʊdᵊn bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The doctor spoke to us seriously about taking the medicine.",
+   "key": "0a5a65e1",
+   "text": "The doctor spoke to us seriously about taking the medicine.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/0a5a65e1.opus",
+   "ps": "ðə dˈɑktəɹ spˈOk tʊ ˌʌs sˈɪɹiəsli əbˈWt tˈAkɪŋ ðə mˈɛdəsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She looked at the empty desk and shook her head sadly.",
+   "key": "2efa4a1c",
+   "text": "She looked at the empty desk and shook her head sadly.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/2efa4a1c.opus",
+   "ps": "ʃˌi lˈʊkt æt ði ˈɛmpti dˈɛsk ænd ʃˈʊk hɜɹ hˈɛd sˈædli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He waited nervously outside the room before his first speech.",
+   "key": "e298703f",
+   "text": "He waited nervously outside the room before his first speech.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/e298703f.opus",
+   "ps": "hˌi wˈATᵻd nˈɜɹvəsli ˌWtsˈId ðə ɹˈum bəfˈɔɹ hɪz fˈɜɹst spˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He closed the door angrily after arguing with his friend.",
+   "key": "a7f18b0c",
+   "text": "He closed the door angrily after arguing with his friend.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/a7f18b0c.opus",
+   "ps": "hˌi klˈOzd ðə dˈɔɹ ˈæŋɡɹəli ˈæftəɹ ˈɑɹɡjuɪŋ wɪð hɪz fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The tired boy leaned his back against the big tree.",
+   "key": "8cce6024",
+   "text": "The tired boy leaned his back against the big tree.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/8cce6024.opus",
+   "ps": "ðə tˈIəɹd bˈY lˈind hɪz bˈæk əɡˈɛnst ðə bˈɪɡ tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please keep your feet off the clean white couch.",
+   "key": "97028379",
+   "text": "Please keep your feet off the clean white couch.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/97028379.opus",
+   "ps": "plˈiz kˈip jʊɹ fˈit ˈɔf ðə klˈin wˈIt kˈWʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children sat around the table and listened to grandpa.",
+   "key": "e1add2ca",
+   "text": "The children sat around the table and listened to grandpa.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/e1add2ca.opus",
+   "ps": "ðə ʧˈɪldɹᵊn sˈæt əɹˈWnd ðə tˈAbᵊl ænd lˈɪsᵊnd tə ɡɹˈændpˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A bright rainbow appeared over the quiet town after the rain.",
+   "key": "edb95644",
+   "text": "A bright rainbow appeared over the quiet town after the rain.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/edb95644.opus",
+   "ps": "ɐ bɹˈIt ɹˈAnbˌO əpˈɪɹd ˈOvəɹ ðə kwˈIət tˈWn ˈæftəɹ ðə ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I had no reason to doubt what my friend told me.",
+   "key": "dabcf076",
+   "text": "I had no reason to doubt what my friend told me.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/dabcf076.opus",
+   "ps": "ˌI hæd nˈO ɹˈizᵊn tə dˈWt wˌʌt mI fɹˈɛnd tˈOld mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The worker tried hard to remove the heavy stone from the road.",
+   "key": "b20075ac",
+   "text": "The worker tried hard to remove the heavy stone from the road.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/b20075ac.opus",
+   "ps": "ðə wˈɜɹkəɹ tɹˈId hˈɑɹd tə ɹəmˈuv ðə hˈɛvi stˈOn fɹʌm ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Talking with my parents helped me to understand their hard work.",
+   "key": "c1751f39",
+   "text": "Talking with my parents helped me to understand their hard work.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/c1751f39.opus",
+   "ps": "tˈɔkɪŋ wɪð mI pˈɛɹᵊnts hˈɛlpt mˌi tʊ ˌʌndəɹstˈænd ðɛɹ hˈɑɹd wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I tried to forget the bad result and look ahead.",
+   "key": "31f10646",
+   "text": "I tried to forget the bad result and look ahead.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/31f10646.opus",
+   "ps": "ˌI tɹˈId tə fəɹɡˈɛt ðə bˈæd ɹəzˈʌlt ænd lˈʊk əhˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone in the small village hoped to live in peace.",
+   "key": "84e938f1",
+   "text": "Everyone in the small village hoped to live in peace.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/84e938f1.opus",
+   "ps": "ˈɛvɹiwən ɪn ðə smˈɔl vˈɪlɪʤ hˈOpt tə lˈɪv ɪn pˈis ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her warm encouragement gave me a lot of confidence.",
+   "key": "954ec6c4",
+   "text": "Her warm encouragement gave me a lot of confidence.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/954ec6c4.opus",
+   "ps": "hˌɜɹ wˈɔɹm ɪnkˈɜɹɪʤmᵊnt ɡˈAv mˌi ɐ lˈɑt ʌv kˈɑnfədᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She spoke about her past mistake with deep regret.",
+   "key": "ccb60566",
+   "text": "She spoke about her past mistake with deep regret.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/ccb60566.opus",
+   "ps": "ʃˌi spˈOk əbˈWt hɜɹ pˈæst məstˈAk wɪð dˈip ɹəɡɹˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was never afraid of failure and kept trying hard.",
+   "key": "4c61fa37",
+   "text": "She was never afraid of failure and kept trying hard.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/4c61fa37.opus",
+   "ps": "ʃˌi wʌz nˈɛvəɹ əfɹˈAd ʌv fˈAljəɹ ænd kˈɛpt tɹˈIɪŋ hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I finished my homework early, and she finished hers before dinner.",
+   "key": "b9520b1f",
+   "text": "I finished my homework early, and she finished hers before dinner.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/b9520b1f.opus",
+   "ps": "ˌI fˈɪnəʃt mI hˈOmwˌɜɹk ˈɜɹli , ænd ʃi fˈɪnəʃt hɜɹz bəfˈɔɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She understood my sister's worry, just as she understood mine.",
+   "key": "10db6155",
+   "text": "She understood my sister's worry, just as she understood mine.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/10db6155.opus",
+   "ps": "ʃˌi ˌʌndəɹstˈʊd mI sˈɪstəɹz wˈɜɹi , ʤˈʌst æz ʃi ˌʌndəɹstˈʊd mˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I left my notebook at home, so Tom lent me his.",
+   "key": "5ef162b5",
+   "text": "I left my notebook at home, so Tom lent me his.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/5ef162b5.opus",
+   "ps": "ˌI lˈɛft mI nˈOtbˌʊk æt hˈOm , sˌO tˈɑm lˈɛnt mˌi hˌɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I forgot to bring my pen, so may I borrow yours?",
+   "key": "0e5352af",
+   "text": "I forgot to bring my pen, so may I borrow yours?",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/0e5352af.opus",
+   "ps": "ˌI fəɹɡˈɑt tə bɹˈɪŋ mI pˈɛn , sˌO mˈA ˌI bˈɑɹO jˈɔɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Even after the heavy rain started, the football match continued.",
+   "key": "3957bfaa",
+   "text": "Even after the heavy rain started, the football match continued.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/3957bfaa.opus",
+   "ps": "ˈivən ˈæftəɹ ðə hˈɛvi ɹˈAn stˈɑɹTᵻd , ðə fˈʊtbˌɔl mˈæʧ kəntˈɪnjud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle worked at a small local library ten years ago.",
+   "key": "13539eb1",
+   "text": "My uncle worked at a small local library ten years ago.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/13539eb1.opus",
+   "ps": "mˌI ˈʌŋkəl wˈɜɹkt æt ɐ smˈɔl lˈOkəl lˈIbɹˌɛɹi tˈɛn jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our small town changed a lot after the new bridge opened.",
+   "key": "90c0d4ef",
+   "text": "Our small town changed a lot after the new bridge opened.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/90c0d4ef.opus",
+   "ps": "ˌWəɹ smˈɔl tˈWn ʧˈAnʤd ɐ lˈɑt ˈæftəɹ ðə nˈu bɹˈɪʤ ˈOpᵊnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small local bookshop developed fast during its first two years.",
+   "key": "6aed4684",
+   "text": "The small local bookshop developed fast during its first two years.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/6aed4684.opus",
+   "ps": "ðə smˈɔl lˈOkəl bˈʊkʃɑp dəvˈɛləpt fˈæst dˈʊɹɪŋ ɪts fˈɜɹst tˈu jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This dictionary is a useful tool for learning new English words.",
+   "key": "cae71f00",
+   "text": "This dictionary is a useful tool for learning new English words.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/cae71f00.opus",
+   "ps": "ðˌɪs dˈɪkʃənˌɛɹi ɪz ɐ jˈusfᵊl tˈul fɔɹ lˈɜɹnɪŋ nˈu ˈɪŋɡlɪʃ wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather still keeps an old clock in his bedroom.",
+   "key": "4fabf582",
+   "text": "My grandfather still keeps an old clock in his bedroom.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/4fabf582.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ stˈɪl kˈips ɐn ˈOld klˈɑk ɪn hɪz bˈɛdɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It looked like a common notebook, but it meant a lot.",
+   "key": "6eefa11b",
+   "text": "It looked like a common notebook, but it meant a lot.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/6eefa11b.opus",
+   "ps": "ˌɪt lˈʊkt lˈIk ɐ kˈɑmən nˈOtbˌʊk , bˌʌt ɪt mˈɛnt ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents bought a completely new desk for my bedroom.",
+   "key": "d608635e",
+   "text": "My parents bought a completely new desk for my bedroom.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/d608635e.opus",
+   "ps": "mˌI pˈɛɹᵊnts bˈɔt ɐ kəmplˈitli nˈu dˈɛsk fɔɹ mI bˈɛdɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She finished the long race without giving up halfway.",
+   "key": "83661514",
+   "text": "She finished the long race without giving up halfway.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/83661514.opus",
+   "ps": "ʃˌi fˈɪnəʃt ðə lˈɔŋ ɹˈAs wɪðˈWt ɡˈɪvɪŋ ˌʌp hˌæfwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Instead of cheering up, he sat quietly in his room alone.",
+   "key": "30913bcf",
+   "text": "Instead of cheering up, he sat quietly in his room alone.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/30913bcf.opus",
+   "ps": "ɪnstˈɛd ʌv ʧˈɪɹɪŋ ˌʌp , hi sˈæt kwˈIətli ɪn hɪz ɹˈum əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They prepared for the show by putting up colorful posters.",
+   "key": "d3c2a042",
+   "text": "They prepared for the show by putting up colorful posters.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/d3c2a042.opus",
+   "ps": "ðˌA pɹipˈɛɹd fɔɹ ðə ʃˈO bI pˈʊTɪŋ ˌʌp kˈʌləɹfᵊl pˈOstəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was never afraid of speaking up when something was wrong.",
+   "key": "fdfe64e3",
+   "text": "She was never afraid of speaking up when something was wrong.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/fdfe64e3.opus",
+   "ps": "ʃˌi wʌz nˈɛvəɹ əfɹˈAd ʌv spˈikɪŋ ˌʌp wˌɛn sˈʌmθˌɪŋ wʌz ɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone admired her ability to solve difficult math problems quickly.",
+   "key": "be914b63",
+   "text": "Everyone admired her ability to solve difficult math problems quickly.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/be914b63.opus",
+   "ps": "ˈɛvɹiwən ədmˈIəɹd hɜɹ əbˈɪləTi tə sˈɑlv dˈɪfəkəlt mˈæθ pɹˈɑbləmz kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I will never forget my sweet memory of that summer.",
+   "key": "4724a23d",
+   "text": "I will never forget my sweet memory of that summer.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/4724a23d.opus",
+   "ps": "ˌI wɪl nˈɛvəɹ fəɹɡˈɛt mI swˈit mˈɛməɹi ʌv ðˈæt sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With her support, I finally finished the hard writing task.",
+   "key": "9448d898",
+   "text": "With her support, I finally finished the hard writing task.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/9448d898.opus",
+   "ps": "wˌɪð hɜɹ səpˈɔɹt , ˌI fˈInᵊli fˈɪnəʃt ðə hˈɑɹd ɹˈITɪŋ tˈæsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her strong will helped her get through the hardest days.",
+   "key": "0dcd39a0",
+   "text": "Her strong will helped her get through the hardest days.",
+   "file": "audio/s/jn-8-eng-b-yuying-mid-2025/0dcd39a0.opus",
+   "ps": "hˌɜɹ stɹˈɔŋ wɪl hˈɛlpt hɜɹ ɡɛt θɹu ðə hˈɑɹdɪst dˈAz ."
   },
   {
    "kind": "s",

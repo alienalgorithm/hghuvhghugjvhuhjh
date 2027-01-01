@@ -1375,6 +1375,510 @@
   },
   {
    "kind": "w",
+   "w": "anybody",
+   "pos": "pron.",
+   "key": "anybody",
+   "text": "anybody.",
+   "ps": "ˈɛnibˌɑdi .",
+   "file": "audio/w/anybody.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nobody",
+   "pos": "pron.",
+   "key": "nobody",
+   "text": "nobody.",
+   "ps": "nˈObˌɑdi .",
+   "file": "audio/w/nobody.opus"
+  },
+  {
+   "kind": "w",
+   "w": "somebody",
+   "pos": "pron.",
+   "key": "somebody",
+   "text": "somebody.",
+   "ps": "sˈʌmbədi .",
+   "file": "audio/w/somebody.opus"
+  },
+  {
+   "kind": "w",
+   "w": "everybody",
+   "pos": "pron.",
+   "key": "everybody",
+   "text": "everybody.",
+   "ps": "ˈɛvɹibədi .",
+   "file": "audio/w/everybody.opus"
+  },
+  {
+   "kind": "w",
+   "w": "push",
+   "pos": "v.",
+   "key": "push",
+   "text": "push.",
+   "ps": "pˈʊʃ .",
+   "file": "audio/w/push.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take",
+   "pos": "v.",
+   "key": "take",
+   "text": "take.",
+   "ps": "tˈAk .",
+   "file": "audio/w/take.opus"
+  },
+  {
+   "kind": "w",
+   "w": "break",
+   "pos": "v.",
+   "key": "break",
+   "text": "break.",
+   "ps": "bɹˈAk .",
+   "file": "audio/w/break.opus"
+  },
+  {
+   "kind": "w",
+   "w": "door",
+   "pos": "n.",
+   "key": "door",
+   "text": "door.",
+   "ps": "dˈɔɹ .",
+   "file": "audio/w/door.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sofa",
+   "pos": "n.",
+   "key": "sofa",
+   "text": "sofa.",
+   "ps": "sˈOfə .",
+   "file": "audio/w/sofa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "window",
+   "pos": "n.",
+   "key": "window",
+   "text": "window.",
+   "ps": "wˈɪndO .",
+   "file": "audio/w/window.opus"
+  },
+  {
+   "kind": "w",
+   "w": "desk",
+   "pos": "n.",
+   "key": "desk",
+   "text": "desk.",
+   "ps": "dˈɛsk .",
+   "file": "audio/w/desk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angry",
+   "pos": "adj.",
+   "key": "angry",
+   "text": "angry.",
+   "ps": "ˈæŋɡɹi .",
+   "file": "audio/w/angry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kind",
+   "pos": "adj.",
+   "key": "kind",
+   "text": "kind.",
+   "ps": "kˈInd .",
+   "file": "audio/w/kind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excited",
+   "pos": "adj.",
+   "key": "excited",
+   "text": "excited.",
+   "ps": "ɪksˈITᵻd .",
+   "file": "audio/w/excited.opus"
+  },
+  {
+   "kind": "w",
+   "w": "funny",
+   "pos": "adj.",
+   "key": "funny",
+   "text": "funny.",
+   "ps": "fˈʌni .",
+   "file": "audio/w/funny.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downstairs",
+   "pos": "adv.",
+   "key": "downstairs",
+   "text": "downstairs.",
+   "ps": "dˌWnstˈɛɹz .",
+   "file": "audio/w/downstairs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "upstairs",
+   "pos": "adv.",
+   "key": "upstairs",
+   "text": "upstairs.",
+   "ps": "ˌʌpstˈɛɹz .",
+   "file": "audio/w/upstairs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outside",
+   "pos": "adv.",
+   "key": "outside",
+   "text": "outside.",
+   "ps": "ˌWtsˈId .",
+   "file": "audio/w/outside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inside",
+   "pos": "adv.",
+   "key": "inside",
+   "text": "inside.",
+   "ps": "ɪnsˈId .",
+   "file": "audio/w/inside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stranger",
+   "pos": "n.",
+   "key": "stranger",
+   "text": "stranger.",
+   "ps": "stɹˈAnʤəɹ .",
+   "file": "audio/w/stranger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "neighbor",
+   "pos": "n.",
+   "key": "neighbor",
+   "text": "neighbor.",
+   "ps": "nˈAbəɹ .",
+   "file": "audio/w/neighbor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "father",
+   "pos": "n.",
+   "key": "father",
+   "text": "father.",
+   "ps": "fˈɑðəɹ .",
+   "file": "audio/w/father.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mother",
+   "pos": "n.",
+   "key": "mother",
+   "text": "mother.",
+   "ps": "mˈʌðəɹ .",
+   "file": "audio/w/mother.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kiss",
+   "pos": "n.",
+   "key": "kiss",
+   "text": "kiss.",
+   "ps": "kˈɪs .",
+   "file": "audio/w/kiss.opus"
+  },
+  {
+   "kind": "w",
+   "w": "smile",
+   "pos": "n.",
+   "key": "smile",
+   "text": "smile.",
+   "ps": "smˈIl .",
+   "file": "audio/w/smile.opus"
+  },
+  {
+   "kind": "w",
+   "w": "handshake",
+   "pos": "n.",
+   "key": "handshake",
+   "text": "handshake.",
+   "ps": "hˈændʃˌAk .",
+   "file": "audio/w/handshake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searching for",
+   "pos": "v. phr.",
+   "key": "searching-for",
+   "text": "searching for.",
+   "ps": "sˈɜɹʧɪŋ fɔɹ .",
+   "file": "audio/w/searching-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "looking at",
+   "pos": "v. phr.",
+   "key": "looking-at",
+   "text": "looking at.",
+   "ps": "lˈʊkɪŋ æt .",
+   "file": "audio/w/looking-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comparing with",
+   "pos": "v. phr.",
+   "key": "comparing-with",
+   "text": "comparing with.",
+   "ps": "kəmpˈɛɹɪŋ wɪð .",
+   "file": "audio/w/comparing-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thinking about",
+   "pos": "v. phr.",
+   "key": "thinking-about",
+   "text": "thinking about.",
+   "ps": "θˈɪŋkɪŋ əbˈWt .",
+   "file": "audio/w/thinking-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nervous",
+   "pos": "adj.",
+   "key": "nervous",
+   "text": "nervous.",
+   "ps": "nˈɜɹvəs .",
+   "file": "audio/w/nervous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happy",
+   "pos": "adj.",
+   "key": "happy",
+   "text": "happy.",
+   "ps": "hˈæpi .",
+   "file": "audio/w/happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bored",
+   "pos": "adj.",
+   "key": "bored",
+   "text": "bored.",
+   "ps": "bˈɔɹd .",
+   "file": "audio/w/bored.opus"
+  },
+  {
+   "kind": "w",
+   "w": "makes",
+   "pos": "v.",
+   "key": "makes",
+   "text": "makes.",
+   "ps": "mˈAks .",
+   "file": "audio/w/makes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "works",
+   "pos": "v.",
+   "key": "works",
+   "text": "works.",
+   "ps": "wˈɜɹks .",
+   "file": "audio/w/works.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cares",
+   "pos": "v.",
+   "key": "cares",
+   "text": "cares.",
+   "ps": "kˈɛɹz .",
+   "file": "audio/w/cares.opus"
+  },
+  {
+   "kind": "w",
+   "w": "arrives",
+   "pos": "v.",
+   "key": "arrives",
+   "text": "arrives.",
+   "ps": "əɹˈIvz .",
+   "file": "audio/w/arrives.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come",
+   "pos": "v.",
+   "key": "come",
+   "text": "come.",
+   "ps": "kˈʌm .",
+   "file": "audio/w/come.opus"
+  },
+  {
+   "kind": "w",
+   "w": "leave",
+   "pos": "v.",
+   "key": "leave",
+   "text": "leave.",
+   "ps": "lˈiv .",
+   "file": "audio/w/leave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "study",
+   "pos": "v.",
+   "key": "study",
+   "text": "study.",
+   "ps": "stˈʌdi .",
+   "file": "audio/w/study.opus"
+  },
+  {
+   "kind": "w",
+   "w": "live",
+   "pos": "v.",
+   "key": "live",
+   "text": "live.",
+   "ps": "lˈɪv .",
+   "file": "audio/w/live.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "or",
+   "pos": "conj.",
+   "key": "or",
+   "text": "or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hid",
+   "pos": "v.",
+   "key": "hid",
+   "text": "hid.",
+   "ps": "hˈɪd .",
+   "file": "audio/w/hid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forgot",
+   "pos": "v.",
+   "key": "forgot",
+   "text": "forgot.",
+   "ps": "fəɹɡˈɑt .",
+   "file": "audio/w/forgot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saw",
+   "pos": "v.",
+   "key": "saw",
+   "text": "saw.",
+   "ps": "sˈɔ .",
+   "file": "audio/w/saw.opus"
+  },
+  {
+   "kind": "w",
+   "w": "helped",
+   "pos": "v.",
+   "key": "helped",
+   "text": "helped.",
+   "ps": "hˈɛlpt .",
+   "file": "audio/w/helped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "After",
+   "pos": "conj.",
+   "key": "after~a7dd3a69",
+   "text": "After.",
+   "ps": "ˈæftəɹ .",
+   "file": "audio/w/after~a7dd3a69.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Before",
+   "pos": "conj.",
+   "key": "before~25a2cf5e",
+   "text": "Before.",
+   "ps": "bəfˈɔɹ .",
+   "file": "audio/w/before~25a2cf5e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Until",
+   "pos": "conj.",
+   "key": "until~62eafbef",
+   "text": "Until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until~62eafbef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "When",
+   "pos": "conj.",
+   "key": "when~021e3a39",
+   "text": "When.",
+   "ps": "wˈɛn .",
+   "file": "audio/w/when~021e3a39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ill",
+   "pos": "adj.",
+   "key": "ill",
+   "text": "ill.",
+   "ps": "ˈɪl .",
+   "file": "audio/w/ill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "afraid",
+   "pos": "adj.",
+   "key": "afraid",
+   "text": "afraid.",
+   "ps": "əfɹˈAd .",
+   "file": "audio/w/afraid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "serious",
+   "pos": "adj.",
+   "key": "serious",
+   "text": "serious.",
+   "ps": "sˈɪɹiəs .",
+   "file": "audio/w/serious.opus"
+  },
+  {
+   "kind": "w",
    "w": "take one's temperature",
    "pos": "phr.",
    "key": "take-one-s-temperature~c67a21fe",
@@ -1862,11 +2366,11 @@
   {
    "kind": "s",
    "sec": "sec-read-c",
-   "en": "What about its eating habits? ______",
-   "key": "504c3584",
-   "text": "What about its eating habits? blank.",
-   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/504c3584.opus",
-   "ps": "wˌʌt əbˈWt ɪts ˈiTɪŋ hˈæbəts ? blˈæŋk ."
+   "en": "What about its eating habits? How much water does it need a day?",
+   "key": "6a5c5962",
+   "text": "What about its eating habits? How much water does it need a day?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/6a5c5962.opus",
+   "ps": "wˌʌt əbˈWt ɪts ˈiTɪŋ hˈæbəts ? hˌW mˈʌʧ wˈɔTəɹ dˈʌz ɪt nˈid ɐ dˈA ?"
   },
   {
    "kind": "s",
@@ -2884,6 +3388,546 @@
    "text": "I will keep reflecting on myself and growing stronger.",
    "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/10c4ff79.opus",
    "ps": "ˌI wɪl kˈip ɹᵻflˈɛktɪŋ ˌɔn mIsˈɛlf ænd ɡɹˈOɪŋ stɹˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Was there anybody waiting outside in the cold rain?",
+   "key": "6b0534bb",
+   "text": "Was there anybody waiting outside in the cold rain?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/6b0534bb.opus",
+   "ps": "wˌʌz ðɛɹ ˈɛnibˌɑdi wˈATɪŋ ˌWtsˈId ɪn ðə kˈOld ɹˈAn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was nobody in the quiet street on that rainy night.",
+   "key": "0e7db4d9",
+   "text": "There was nobody in the quiet street on that rainy night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/0e7db4d9.opus",
+   "ps": "ðˌɛɹ wʌz nˈObˌɑdi ɪn ðə kwˈIət stɹˈit ˌɔn ðˈæt ɹˈAni nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was somebody knocking on our front door just now.",
+   "key": "e08634f8",
+   "text": "There was somebody knocking on our front door just now.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e08634f8.opus",
+   "ps": "ðˌɛɹ wʌz sˈʌmbədi nˈɑkɪŋ ˌɔn ˌWəɹ fɹˈʌnt dˈɔɹ ʤˈʌst nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everybody in the living room looked at the boy happily.",
+   "key": "dd35c1b3",
+   "text": "Everybody in the living room looked at the boy happily.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/dd35c1b3.opus",
+   "ps": "ˈɛvɹibədi ɪn ðə lˈɪvɪŋ ɹˈum lˈʊkt æt ðə bˈY hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I watched the strong wind push the small wooden door open.",
+   "key": "f43a155a",
+   "text": "I watched the strong wind push the small wooden door open.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f43a155a.opus",
+   "ps": "ˌI wˈɑʧt ðə stɹˈɔŋ wˈɪnd pˈʊʃ ðə smˈɔl wˈʊdᵊn dˈɔɹ ˈOpᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I watched my mother take a warm coat from the chair.",
+   "key": "d3f858bd",
+   "text": "I watched my mother take a warm coat from the chair.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d3f858bd.opus",
+   "ps": "ˌI wˈɑʧt mI mˈʌðəɹ tˈAk ɐ wˈɔɹm kˈOt fɹʌm ðə ʧˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We heard the heavy rain beat against the kitchen window all night.",
+   "key": "bbce5d4e",
+   "text": "We heard the heavy rain beat against the kitchen window all night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/bbce5d4e.opus",
+   "ps": "wˌi hˈɜɹd ðə hˈɛvi ɹˈAn bˈit əɡˈɛnst ðə kˈɪʧᵊn wˈɪndO ˈɔl nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We saw a falling tree branch break the small glass window.",
+   "key": "78a64e79",
+   "text": "We saw a falling tree branch break the small glass window.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/78a64e79.opus",
+   "ps": "wˌi sˈɔ ɐ fˈɔlɪŋ tɹˈi bɹˈænʧ bɹˈAk ðə smˈɔl ɡlˈæs wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father walked quickly to the door when the bell rang.",
+   "key": "3b62442f",
+   "text": "My father walked quickly to the door when the bell rang.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3b62442f.opus",
+   "ps": "mˌI fˈɑðəɹ wˈɔkt kwˈɪkli tə ðə dˈɔɹ wˌɛn ðə bˈɛl ɹˈæŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The tired visitor sat quietly on the soft sofa all evening.",
+   "key": "4b0d1807",
+   "text": "The tired visitor sat quietly on the soft sofa all evening.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/4b0d1807.opus",
+   "ps": "ðə tˈIəɹd vˈɪzəTəɹ sˈæt kwˈIətli ˌɔn ðə sˈɔft sˈOfə ˈɔl ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I stood by the window and watched the dark rainy street.",
+   "key": "b711e23d",
+   "text": "I stood by the window and watched the dark rainy street.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b711e23d.opus",
+   "ps": "ˌI stˈʊd bI ðə wˈɪndO ænd wˈɑʧt ðə dˈɑɹk ɹˈAni stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She placed a cup of hot tea on the desk.",
+   "key": "d4bd1c7e",
+   "text": "She placed a cup of hot tea on the desk.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d4bd1c7e.opus",
+   "ps": "ʃˌi plˈAst ɐ kˈʌp ʌv hˈɑt tˈi ˌɔn ðə dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother was never angry when visitors came late at night.",
+   "key": "a4633976",
+   "text": "My mother was never angry when visitors came late at night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/a4633976.opus",
+   "ps": "mˌI mˈʌðəɹ wʌz nˈɛvəɹ ˈæŋɡɹi wˌɛn vˈɪzəTəɹz kˈAm lˈAt æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our neighbor is always kind and helps people on rainy days.",
+   "key": "a51c008d",
+   "text": "Our neighbor is always kind and helps people on rainy days.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/a51c008d.opus",
+   "ps": "ˌWəɹ nˈAbəɹ ɪz ˈɔlwˌAz kˈInd ænd hˈɛlps pˈipᵊl ˌɔn ɹˈAni dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children were excited when they heard the good news yesterday.",
+   "key": "64a3f5df",
+   "text": "The children were excited when they heard the good news yesterday.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/64a3f5df.opus",
+   "ps": "ðə ʧˈɪldɹᵊn wɜɹ ɪksˈITᵻd wˌɛn ðA hˈɜɹd ðə ɡˈʊd nˈuz jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our uncle is always funny and makes all the children laugh.",
+   "key": "d23f6111",
+   "text": "Our uncle is always funny and makes all the children laugh.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d23f6111.opus",
+   "ps": "ˌWəɹ ˈʌŋkəl ɪz ˈɔlwˌAz fˈʌni ænd mˌAks ˈɔl ðə ʧˈɪldɹᵊn lˈæf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little sister ran downstairs as soon as Dad came home.",
+   "key": "5324e6bd",
+   "text": "My little sister ran downstairs as soon as Dad came home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5324e6bd.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ ɹˈæn dˌWnstˈɛɹz æz sˈun æz dˈæd kˈAm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After dinner, I went upstairs and started working on my homework.",
+   "key": "7b6bcc69",
+   "text": "After dinner, I went upstairs and started working on my homework.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7b6bcc69.opus",
+   "ps": "ˈæftəɹ dˈɪnəɹ , ˌI wˈɛnt ˌʌpstˈɛɹz ænd stˈɑɹTᵻd wˈɜɹkɪŋ ˌɔn mI hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The rain was heavy, so the children could not play outside.",
+   "key": "e195f919",
+   "text": "The rain was heavy, so the children could not play outside.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e195f919.opus",
+   "ps": "ðə ɹˈAn wʌz hˈɛvi , sˌO ðə ʧˈɪldɹᵊn kʊd nˌɑt plˈA ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was cold and windy, so Mom called our dog inside.",
+   "key": "55a97813",
+   "text": "It was cold and windy, so Mom called our dog inside.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/55a97813.opus",
+   "ps": "ˌɪt wʌz kˈOld ænd wˈɪndi , sˌO mˈɑm kˈɔld ˌWəɹ dˈɔɡ ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We offered a warm coat to the tired stranger that night.",
+   "key": "328f5b78",
+   "text": "We offered a warm coat to the tired stranger that night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/328f5b78.opus",
+   "ps": "wˌi ˈɔfəɹd ɐ wˈɔɹm kˈOt tə ðə tˈIəɹd stɹˈAnʤəɹ ðˈæt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our kind neighbor brought us some warm soup on a rainy night.",
+   "key": "5c209c8d",
+   "text": "Our kind neighbor brought us some warm soup on a rainy night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5c209c8d.opus",
+   "ps": "ˌWəɹ kˈInd nˈAbəɹ bɹˈɔt ˌʌs sˌʌm wˈɔɹm sˈup ˌɔn ɐ ɹˈAni nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father sat beside the guest and listened to him carefully.",
+   "key": "bc99529b",
+   "text": "My father sat beside the guest and listened to him carefully.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/bc99529b.opus",
+   "ps": "mˌI fˈɑðəɹ sˈæt bəsˈId ðə ɡˈɛst ænd lˈɪsᵊnd tə hˌɪm kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother always tries to help people who are in trouble.",
+   "key": "13285dcd",
+   "text": "My mother always tries to help people who are in trouble.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/13285dcd.opus",
+   "ps": "mˌI mˈʌðəɹ ˈɔlwˌAz tɹˈIz tə hˈɛlp pˈipᵊl hˌu ɑɹ ɪn tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The mother gave her sleeping child a gentle kiss before leaving.",
+   "key": "0861440b",
+   "text": "The mother gave her sleeping child a gentle kiss before leaving.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/0861440b.opus",
+   "ps": "ðə mˈʌðəɹ ɡˈAv hɜɹ slˈipɪŋ ʧˈIld ɐ ʤˈɛntəl kˈɪs bəfˈɔɹ lˈivɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She walked into the room with a warm smile on her face.",
+   "key": "2bfcd642",
+   "text": "She walked into the room with a warm smile on her face.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/2bfcd642.opus",
+   "ps": "ʃˌi wˈɔkt ˈɪntu ðə ɹˈum wɪð ɐ wˈɔɹm smˈIl ˌɔn hɜɹ fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She gave her sad friend a big hug after the exam.",
+   "key": "f20d8b28",
+   "text": "She gave her sad friend a big hug after the exam.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f20d8b28.opus",
+   "ps": "ʃˌi ɡˈAv hɜɹ sˈæd fɹˈɛnd ɐ bˈɪɡ hˈʌɡ ˈæftəɹ ði ɪɡzˈæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old man welcomed the new guest with a warm handshake.",
+   "key": "df075e67",
+   "text": "The old man welcomed the new guest with a warm handshake.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/df075e67.opus",
+   "ps": "ði ˈOld mˈæn wˈɛlkəmd ðə nˈu ɡˈɛst wɪð ɐ wˈɔɹm hˈændʃˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Searching for a warm place, the tired man walked very slowly.",
+   "key": "3c216ba0",
+   "text": "Searching for a warm place, the tired man walked very slowly.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3c216ba0.opus",
+   "ps": "sˈɜɹʧɪŋ fɔɹ ɐ wˈɔɹm plˈAs , ðə tˈIəɹd mˈæn wˈɔkt vˈɛɹi slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Looking at the kind child, the tired visitor smiled very warmly.",
+   "key": "3df3f2c7",
+   "text": "Looking at the kind child, the tired visitor smiled very warmly.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3df3f2c7.opus",
+   "ps": "lˈʊkɪŋ æt ðə kˈInd ʧˈIld , ðə tˈIəɹd vˈɪzəTəɹ smˈIld vˈɛɹi wˈɔɹmli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Which old letter are you comparing with this new one?",
+   "key": "933bc1c3",
+   "text": "Which old letter are you comparing with this new one?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/933bc1c3.opus",
+   "ps": "wˌɪʧ ˈOld lˈɛTəɹ ɑɹ ju kəmpˈɛɹɪŋ wɪð ðɪs nˈu wˈʌn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Thinking about this hard question, the boy sat quietly at home.",
+   "key": "89f45567",
+   "text": "Thinking about this hard question, the boy sat quietly at home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/89f45567.opus",
+   "ps": "θˈɪŋkɪŋ əbˈWt ðɪs hˈɑɹd kwˈɛsʧᵊn , ðə bˈY sˈæt kwˈIətli æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She felt nervous before speaking in front of the whole class.",
+   "key": "8a3159c8",
+   "text": "She felt nervous before speaking in front of the whole class.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8a3159c8.opus",
+   "ps": "ʃˌi fˈɛlt nˈɜɹvəs bəfˈɔɹ spˈikɪŋ ɪn fɹˈʌnt ʌv ðə hˈOl klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy was happy because he helped a sad man.",
+   "key": "7b1d08f9",
+   "text": "The little boy was happy because he helped a sad man.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7b1d08f9.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wʌz hˈæpi bəkˈʌz hi hˈɛlpt ɐ sˈæd mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Without any family nearby, the old man often felt very lonely.",
+   "key": "77eee3d0",
+   "text": "Without any family nearby, the old man often felt very lonely.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/77eee3d0.opus",
+   "ps": "wɪðˈWt ˈɛni fˈæmᵊli nˌɪɹbˈI , ði ˈOld mˈæn ˈɔfᵊn fˈɛlt vˈɛɹi lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The rainy afternoon was long, and the children soon felt bored.",
+   "key": "f0f8562d",
+   "text": "The rainy afternoon was long, and the children soon felt bored.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f0f8562d.opus",
+   "ps": "ðə ɹˈAni ˌæftəɹnˈun wʌz lˈɔŋ , ænd ðə ʧˈɪldɹᵊn sˈun fˈɛlt bˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A warm smile often makes a sad person feel much better.",
+   "key": "70e7ac0f",
+   "text": "A warm smile often makes a sad person feel much better.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/70e7ac0f.opus",
+   "ps": "ɐ wˈɔɹm smˈIl ˈɔfᵊn mˌAks ɐ sˈæd pˈɜɹsᵊn fˈil mˈʌʧ bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father works hard every day to support our whole family.",
+   "key": "cc0e71ac",
+   "text": "My father works hard every day to support our whole family.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cc0e71ac.opus",
+   "ps": "mˌI fˈɑðəɹ wˈɜɹks hˈɑɹd ˈɛvəɹi dˈA tə səpˈɔɹt ˌWəɹ hˈOl fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "No matter what happens, my family always cares and supports me.",
+   "key": "58b69ca6",
+   "text": "No matter what happens, my family always cares and supports me.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/58b69ca6.opus",
+   "ps": "nˈO mˈæTəɹ wˌʌt hˈæpənz , mI fˈæmᵊli ˈɔlwˌAz kˈɛɹz ænd səpˈɔɹts mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The morning bus arrives at our neighborhood gate at seven thirty.",
+   "key": "5f951818",
+   "text": "The morning bus arrives at our neighborhood gate at seven thirty.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5f951818.opus",
+   "ps": "ðə mˈɔɹnɪŋ bˈʌs əɹˈIvz æt ˌWəɹ nˈAbəɹhˌʊd ɡˈAt æt sˈɛvən θˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We invited our old friends to come for dinner on Sunday.",
+   "key": "0d0136eb",
+   "text": "We invited our old friends to come for dinner on Sunday.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/0d0136eb.opus",
+   "ps": "wˌi ɪnvˈITᵻd ˌWəɹ ˈOld fɹˈɛndz tə kˈʌm fɔɹ dˈɪnəɹ ˌɔn sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He had to leave the city early on a rainy morning.",
+   "key": "706d9f1f",
+   "text": "He had to leave the city early on a rainy morning.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/706d9f1f.opus",
+   "ps": "hˌi hæd tə lˈiv ðə sˈɪTi ˈɜɹli ˌɔn ɐ ɹˈAni mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The students try to study hard before every big school exam.",
+   "key": "c6e80391",
+   "text": "The students try to study hard before every big school exam.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c6e80391.opus",
+   "ps": "ðə stˈudᵊnts tɹˈI tə stˈʌdi hˈɑɹd bəfˈɔɹ ˈɛvəɹi bˈɪɡ skˈul ɪɡzˈæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With his friends' kind help, he learned to live happily again.",
+   "key": "efd6cf3a",
+   "text": "With his friends' kind help, he learned to live happily again.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/efd6cf3a.opus",
+   "ps": "wˌɪð hɪz fɹˈɛndz kˈInd hˈɛlp , hi lˈɜɹnd tə lˈɪv hˈæpəli əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The night was cold, but the little boy felt very warm.",
+   "key": "9770e9a3",
+   "text": "The night was cold, but the little boy felt very warm.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9770e9a3.opus",
+   "ps": "ðə nˈIt wʌz kˈOld , bˌʌt ðə lˈɪTᵊl bˈY fˈɛlt vˈɛɹi wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The rain stopped, so the tired traveler walked down the street.",
+   "key": "3009959b",
+   "text": "The rain stopped, so the tired traveler walked down the street.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3009959b.opus",
+   "ps": "ðə ɹˈAn stˈɑpt , sˌO ðə tˈIəɹd tɹˈævᵊləɹ wˈɔkt dˌWn ðə stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can write a letter, or you can call your parents.",
+   "key": "852eddca",
+   "text": "You can write a letter, or you can call your parents.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/852eddca.opus",
+   "ps": "jˌu kæn ɹˈIt ɐ lˈɛTəɹ , ɔɹ ju kæn kˈɔl jʊɹ pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy cleaned the living room, and he washed the dishes.",
+   "key": "70a0b078",
+   "text": "The boy cleaned the living room, and he washed the dishes.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/70a0b078.opus",
+   "ps": "ðə bˈY klˈind ðə lˈɪvɪŋ ɹˈum , ænd hi wˈɔʃt ðə dˈɪʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy hid his only coin inside a small wooden box.",
+   "key": "4c1ddeab",
+   "text": "The boy hid his only coin inside a small wooden box.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/4c1ddeab.opus",
+   "ps": "ðə bˈY hˈɪd hɪz ˈOnli kˈYn ɪnsˈId ɐ smˈɔl wˈʊdᵊn bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I never forgot the warm smile on the old man's face.",
+   "key": "daeecb11",
+   "text": "I never forgot the warm smile on the old man's face.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/daeecb11.opus",
+   "ps": "ˌI nˈɛvəɹ fəɹɡˈɑt ðə wˈɔɹm smˈIl ˌɔn ði ˈOld mˈænz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That winter, I saw the true warmth of a small gift.",
+   "key": "f80ecb18",
+   "text": "That winter, I saw the true warmth of a small gift.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f80ecb18.opus",
+   "ps": "ðˈæt wˈɪntəɹ , ˌI sˈɔ ðə tɹˈu wˈɔɹmθ ʌv ɐ smˈɔl ɡˈɪft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The kind family helped the lost traveler find his way home.",
+   "key": "35d05cb9",
+   "text": "The kind family helped the lost traveler find his way home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/35d05cb9.opus",
+   "ps": "ðə kˈInd fˈæmᵊli hˈɛlpt ðə lˈɔst tɹˈævᵊləɹ fˈInd hɪz wˈA hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After the guest left our house, we talked about his story.",
+   "key": "93db0f52",
+   "text": "After the guest left our house, we talked about his story.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/93db0f52.opus",
+   "ps": "ˈæftəɹ ðə ɡˈɛst lˈɛft ˌWəɹ hˈWs , wi tˈɔkt əbˈWt hɪz stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before the rain started, we hurried back into our warm house.",
+   "key": "ccbcfb77",
+   "text": "Before the rain started, we hurried back into our warm house.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/ccbcfb77.opus",
+   "ps": "bəfˈɔɹ ðə ɹˈAn stˈɑɹTᵻd , wi hˈɜɹid bˈæk ˈɪntu ˌWəɹ wˈɔɹm hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Until the storm ended, nobody went out into the dark street.",
+   "key": "2518605c",
+   "text": "Until the storm ended, nobody went out into the dark street.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/2518605c.opus",
+   "ps": "ˌʌntˈɪl ðə stˈɔɹm ˈɛndᵻd , nˈObˌɑdi wˈɛnt ˈWt ˈɪntu ðə dˈɑɹk stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When the doorbell rang loudly, my mother opened the front door.",
+   "key": "d1e0b34e",
+   "text": "When the doorbell rang loudly, my mother opened the front door.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d1e0b34e.opus",
+   "ps": "wˌɛn ðə dˈɔɹbˌɛl ɹˈæŋ lˈWdli , mI mˈʌðəɹ ˈOpᵊnd ðə fɹˈʌnt dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old man was ill and stayed in bed all week.",
+   "key": "2ab741db",
+   "text": "The old man was ill and stayed in bed all week.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/2ab741db.opus",
+   "ps": "ði ˈOld mˈæn wʌz ˈɪl ænd stˈAd ɪn bˈɛd ˈɔl wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl was afraid of the dark on rainy nights.",
+   "key": "ae9f689b",
+   "text": "The little girl was afraid of the dark on rainy nights.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/ae9f689b.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl wʌz əfɹˈAd ʌv ðə dˈɑɹk ˌɔn ɹˈAni nˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Alone in a strange city, the young traveler felt completely helpless.",
+   "key": "9683ab06",
+   "text": "Alone in a strange city, the young traveler felt completely helpless.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9683ab06.opus",
+   "ps": "əlˈOn ɪn ɐ stɹˈAnʤ sˈɪTi , ðə jˈʌŋ tɹˈævᵊləɹ fˈɛlt kəmplˈitli hˈɛlpləs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father looked very serious when he heard the sad story.",
+   "key": "42ddc898",
+   "text": "My father looked very serious when he heard the sad story.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/42ddc898.opus",
+   "ps": "mˌI fˈɑðəɹ lˈʊkt vˈɛɹi sˈɪɹiəs wˌɛn hi hˈɜɹd ðə sˈæd stˈɔɹi ."
   },
   {
    "kind": "s",

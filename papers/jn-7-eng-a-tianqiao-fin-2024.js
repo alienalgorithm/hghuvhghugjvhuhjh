@@ -1231,7 +1231,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passage": [
         "One day, Mr. White takes his mother to a store. He wants to buy a new pair of shoes for her. There are many beautiful shoes, and the old woman tries on (试穿) some shoes happily. But she doesn't like any of them when she knows the prices.",
-        "Seeing this, Mr. White speaks to the shopkeeper quietly (轻轻地), \"Next time, when my mother shows interests in some pairs, just tell her the price is only 15 dollars.\"",
+        "Seeing this, Mr. White speaks to the shopkeeper quietly (轻轻地), \"Next time, when my mother shows interest in some pairs, just tell her the price is only 15 dollars.\"",
         "\"But that's not the real price!\" the shopkeeper says.",
         "\"Don't worry! I will pay for the shoes at the real price.\"",
         "Then, the old woman gets her favorite shoes. Mr. White pays 15 dollars at first, and then he pays another 50 dollars <u>privately</u>.",
@@ -1378,7 +1378,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Seeing this, Mr. White speaks to the shopkeeper quietly (轻轻地), \"Next time, when my mother shows interests in some pairs, just tell her the price is only 15 dollars.\"",
+          "en": "Seeing this, Mr. White speaks to the shopkeeper quietly (轻轻地), \"Next time, when my mother shows interest in some pairs, just tell her the price is only 15 dollars.\"",
           "zh": "看到这个情况，怀特先生轻轻地对店主说：“下次，当我的妈妈对某几双鞋表现出兴趣时，就告诉她价格只要15美元。”",
           "words": [
             {

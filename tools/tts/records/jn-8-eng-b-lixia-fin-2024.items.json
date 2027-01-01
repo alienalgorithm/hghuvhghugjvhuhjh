@@ -3,6 +3,7 @@
  "unknown": [
   "Bonnie=bˈɑni",
   "Kim=kˈɪm",
+  "Linda=lˈɪndə",
   "hometown=hˈOmtWn",
   "revolvable=ɹᵻvˈɑlvəbᵊl"
  ],
@@ -1491,6 +1492,465 @@
    "text": "since then.",
    "ps": "sˈɪns ðˈɛn .",
    "file": "audio/w/since-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "noisy",
+   "pos": "adj.",
+   "key": "noisy",
+   "text": "noisy.",
+   "ps": "nˈYzi .",
+   "file": "audio/w/noisy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quiet",
+   "pos": "adj.",
+   "key": "quiet",
+   "text": "quiet.",
+   "ps": "kwˈIət .",
+   "file": "audio/w/quiet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bored",
+   "pos": "adj.",
+   "key": "bored",
+   "text": "bored.",
+   "ps": "bˈɔɹd .",
+   "file": "audio/w/bored.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stupid",
+   "pos": "adj.",
+   "key": "stupid",
+   "text": "stupid.",
+   "ps": "stˈupəd .",
+   "file": "audio/w/stupid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hands",
+   "pos": "n.",
+   "key": "hands",
+   "text": "hands.",
+   "ps": "hˈændz .",
+   "file": "audio/w/hands.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risks",
+   "pos": "n.",
+   "key": "risks",
+   "text": "risks.",
+   "ps": "ɹˈɪsks .",
+   "file": "audio/w/risks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eyes",
+   "pos": "n.",
+   "key": "eyes",
+   "text": "eyes.",
+   "ps": "ˈIz .",
+   "file": "audio/w/eyes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "toys",
+   "pos": "n.",
+   "key": "toys",
+   "text": "toys.",
+   "ps": "tˈYz .",
+   "file": "audio/w/toys.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worst",
+   "pos": "adj.",
+   "key": "worst",
+   "text": "worst.",
+   "ps": "wˈɜɹst .",
+   "file": "audio/w/worst.opus"
+  },
+  {
+   "kind": "w",
+   "w": "busiest",
+   "pos": "adj.",
+   "key": "busiest",
+   "text": "busiest.",
+   "ps": "bˈɪziᵻst .",
+   "file": "audio/w/busiest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "highest",
+   "pos": "adj.",
+   "key": "highest",
+   "text": "highest.",
+   "ps": "hˈIᵻst .",
+   "file": "audio/w/highest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Whether",
+   "pos": "conj.",
+   "key": "whether~92405d82",
+   "text": "Whether.",
+   "ps": "wˈɛðəɹ .",
+   "file": "audio/w/whether~92405d82.opus"
+  },
+  {
+   "kind": "w",
+   "w": "If",
+   "pos": "conj.",
+   "key": "if~38e8bc26",
+   "text": "If.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if~38e8bc26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "But",
+   "pos": "conj.",
+   "key": "but~c5da702c",
+   "text": "But.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but~c5da702c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Or",
+   "pos": "conj.",
+   "key": "or~5ce477a4",
+   "text": "Or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or~5ce477a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "boring",
+   "pos": "adj.",
+   "key": "boring",
+   "text": "boring.",
+   "ps": "bˈɔɹɪŋ .",
+   "file": "audio/w/boring.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dangerous",
+   "pos": "adj.",
+   "key": "dangerous",
+   "text": "dangerous.",
+   "ps": "dˈAnʤəɹəs .",
+   "file": "audio/w/dangerous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "modern",
+   "pos": "adj.",
+   "key": "modern",
+   "text": "modern.",
+   "ps": "mˈɑdəɹn .",
+   "file": "audio/w/modern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finished",
+   "pos": "v.",
+   "key": "finished",
+   "text": "finished.",
+   "ps": "fˈɪnəʃt .",
+   "file": "audio/w/finished.opus"
+  },
+  {
+   "kind": "w",
+   "w": "started",
+   "pos": "v.",
+   "key": "started",
+   "text": "started.",
+   "ps": "stˈɑɹTᵻd .",
+   "file": "audio/w/started.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fought",
+   "pos": "v.",
+   "key": "fought",
+   "text": "fought.",
+   "ps": "fˈɔt .",
+   "file": "audio/w/fought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "recorded",
+   "pos": "v.",
+   "key": "recorded",
+   "text": "recorded.",
+   "ps": "ɹəkˈɔɹdᵻd .",
+   "file": "audio/w/recorded.opus"
+  },
+  {
+   "kind": "w",
+   "w": "opposite",
+   "pos": "prep.",
+   "key": "opposite",
+   "text": "opposite.",
+   "ps": "ˈɑpəzət .",
+   "file": "audio/w/opposite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "including",
+   "pos": "prep.",
+   "key": "including",
+   "text": "including.",
+   "ps": "ɪnklˈudɪŋ .",
+   "file": "audio/w/including.opus"
+  },
+  {
+   "kind": "w",
+   "w": "during",
+   "pos": "prep.",
+   "key": "during",
+   "text": "during.",
+   "ps": "dˈʊɹɪŋ .",
+   "file": "audio/w/during.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Luckily",
+   "pos": "adv.",
+   "key": "luckily~15202c24",
+   "text": "Luckily.",
+   "ps": "lˈʌkəli .",
+   "file": "audio/w/luckily~15202c24.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Heavily",
+   "pos": "adv.",
+   "key": "heavily~33e5eb37",
+   "text": "Heavily.",
+   "ps": "hˈɛvəli .",
+   "file": "audio/w/heavily~33e5eb37.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up",
+   "pos": "v. phr.",
+   "key": "get-up",
+   "text": "get up.",
+   "ps": "ɡɛt ˈʌp .",
+   "file": "audio/w/get-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wake up",
+   "pos": "v. phr.",
+   "key": "wake-up",
+   "text": "wake up.",
+   "ps": "wˈAk ˌʌp .",
+   "file": "audio/w/wake-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take up",
+   "pos": "v. phr.",
+   "key": "take-up",
+   "text": "take up.",
+   "ps": "tˈAk ˌʌp .",
+   "file": "audio/w/take-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "call up",
+   "pos": "v. phr.",
+   "key": "call-up",
+   "text": "call up.",
+   "ps": "kˈɔl ˌʌp .",
+   "file": "audio/w/call-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "return",
+   "pos": "v.",
+   "key": "return",
+   "text": "return.",
+   "ps": "ɹətˈɜɹn .",
+   "file": "audio/w/return.opus"
+  },
+  {
+   "kind": "w",
+   "w": "challenged",
+   "pos": "v.",
+   "key": "challenged",
+   "text": "challenged.",
+   "ps": "ʧˈælənʤd .",
+   "file": "audio/w/challenged.opus"
+  },
+  {
+   "kind": "w",
+   "w": "protected",
+   "pos": "v.",
+   "key": "protected",
+   "text": "protected.",
+   "ps": "pɹətˈɛktᵻd .",
+   "file": "audio/w/protected.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pushed",
+   "pos": "v.",
+   "key": "pushed",
+   "text": "pushed.",
+   "ps": "pˈʊʃt .",
+   "file": "audio/w/pushed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "laughed",
+   "pos": "v.",
+   "key": "laughed",
+   "text": "laughed.",
+   "ps": "lˈæft .",
+   "file": "audio/w/laughed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sat",
+   "pos": "v.",
+   "key": "sat",
+   "text": "sat.",
+   "ps": "sˈæt .",
+   "file": "audio/w/sat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searched",
+   "pos": "v.",
+   "key": "searched",
+   "text": "searched.",
+   "ps": "sˈɜɹʧt .",
+   "file": "audio/w/searched.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feared",
+   "pos": "v.",
+   "key": "feared",
+   "text": "feared.",
+   "ps": "fˈɪɹd .",
+   "file": "audio/w/feared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dropped",
+   "pos": "v.",
+   "key": "dropped",
+   "text": "dropped.",
+   "ps": "dɹˈɑpt .",
+   "file": "audio/w/dropped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "peaceful",
+   "pos": "adj.",
+   "key": "peaceful",
+   "text": "peaceful.",
+   "ps": "pˈisfᵊl .",
+   "file": "audio/w/peaceful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crazy",
+   "pos": "adj.",
+   "key": "crazy",
+   "text": "crazy.",
+   "ps": "kɹˈAzi .",
+   "file": "audio/w/crazy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relaxed",
+   "pos": "adj.",
+   "key": "relaxed",
+   "text": "relaxed.",
+   "ps": "ɹəlˈækst .",
+   "file": "audio/w/relaxed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "anything",
+   "pos": "pron.",
+   "key": "anything",
+   "text": "anything.",
+   "ps": "ˈɛniθˌɪŋ .",
+   "file": "audio/w/anything.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nothing",
+   "pos": "pron.",
+   "key": "nothing",
+   "text": "nothing.",
+   "ps": "nˈʌθɪŋ .",
+   "file": "audio/w/nothing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "everything",
+   "pos": "pron.",
+   "key": "everything",
+   "text": "everything.",
+   "ps": "ˈɛvəɹiθˌɪŋ .",
+   "file": "audio/w/everything.opus"
+  },
+  {
+   "kind": "w",
+   "w": "something",
+   "pos": "pron.",
+   "key": "something",
+   "text": "something.",
+   "ps": "sˈʌmθˌɪŋ .",
+   "file": "audio/w/something.opus"
+  },
+  {
+   "kind": "w",
+   "w": "me",
+   "pos": "pron.",
+   "key": "me",
+   "text": "me.",
+   "ps": "mˈi .",
+   "file": "audio/w/me.opus"
+  },
+  {
+   "kind": "w",
+   "w": "you",
+   "pos": "pron.",
+   "key": "you",
+   "text": "you.",
+   "ps": "jˈu .",
+   "file": "audio/w/you.opus"
+  },
+  {
+   "kind": "w",
+   "w": "him",
+   "pos": "pron.",
+   "key": "him",
+   "text": "him.",
+   "ps": "hˈɪm .",
+   "file": "audio/w/him.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "pron.",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˈɛm .",
+   "file": "audio/w/them.opus"
   },
   {
    "kind": "w",
@@ -3219,6 +3679,546 @@
    "text": "Yours, Li Hua.",
    "file": "audio/s/jn-8-eng-b-lixia-fin-2024/6057e532.opus",
    "ps": "jˈɔɹz , lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The sports hall became very noisy when the final race began.",
+   "key": "12c47c96",
+   "text": "The sports hall became very noisy when the final race began.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/12c47c96.opus",
+   "ps": "ðə spˈɔɹts hˈɔl bəkˈAm vˈɛɹi nˈYzi wˌɛn ðə fˈInᵊl ɹˈAs bəɡˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The whole playground became quiet before the 100-meter race started.",
+   "key": "23b7f95c",
+   "text": "The whole playground became quiet before the 100-meter race started.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/23b7f95c.opus",
+   "ps": "ðə hˈOl plˈAɡɹˌWnd bəkˈAm kwˈIət bəfˈɔɹ ðə wˈʌn hˈʌndɹəd mˈiTəɹ ɹˈAs stˈɑɹTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some students felt bored while waiting for the long race to start.",
+   "key": "92ba162a",
+   "text": "Some students felt bored while waiting for the long race to start.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/92ba162a.opus",
+   "ps": "sˌʌm stˈudᵊnts fˈɛlt bˈɔɹd wˌIl wˈATɪŋ fɔɹ ðə lˈɔŋ ɹˈAs tə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He thought it was stupid to give up just before the finish line.",
+   "key": "e302a8e8",
+   "text": "He thought it was stupid to give up just before the finish line.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/e302a8e8.opus",
+   "ps": "hˌi θˈɔt ɪt wʌz stˈupəd tə ɡˈɪv ˌʌp ʤˈʌst bəfˈɔɹ ðə fˈɪnəʃ lˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All hands were raised when the coach asked for help.",
+   "key": "7e4692be",
+   "text": "All hands were raised when the coach asked for help.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/7e4692be.opus",
+   "ps": "ˈɔl hˈændz wɜɹ ɹˈAzd wˌɛn ðə kˈOʧ ˈæskt fɔɹ hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many health risks come from running without a proper warm-up.",
+   "key": "6305ac27",
+   "text": "Many health risks come from running without a proper warm-up.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/6305ac27.opus",
+   "ps": "mˈɛni hˈɛlθ ɹˈɪsks kˈʌm fɹʌm ɹˈʌnɪŋ wɪðˈWt ɐ pɹˈɑpəɹ wˈɔɹmˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All eyes were on the young runner near the finish line.",
+   "key": "d0322077",
+   "text": "All eyes were on the young runner near the finish line.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/d0322077.opus",
+   "ps": "ˈɔl ˈIz wɜɹ ˌɔn ðə jˈʌŋ ɹˈʌnəɹ nˌɪɹ ðə fˈɪnəʃ lˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All the toys were put away before the boys went running.",
+   "key": "c4932f4c",
+   "text": "All the toys were put away before the boys went running.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/c4932f4c.opus",
+   "ps": "ˈɔl ðə tˈYz wɜɹ pˌʊt əwˈA bəfˈɔɹ ðə bˈYz wˈɛnt ɹˈʌnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She is one of the finest runners in our city.",
+   "key": "0c3362d5",
+   "text": "She is one of the finest runners in our city.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/0c3362d5.opus",
+   "ps": "ʃˌi ɪz wˈʌn ʌv ðə fˈInᵻst ɹˈʌnəɹz ɪn ˌWəɹ sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That rainy afternoon was the worst day for an outdoor race.",
+   "key": "c680edf5",
+   "text": "That rainy afternoon was the worst day for an outdoor race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/c680edf5.opus",
+   "ps": "ðˈæt ɹˈAni ˌæftəɹnˈun wʌz ðə wˈɜɹst dˈA fɔɹ ɐn ˌWtdˈɔɹ ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Saturday is usually the busiest day at the city sports center.",
+   "key": "64805c9e",
+   "text": "Saturday is usually the busiest day at the city sports center.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/64805c9e.opus",
+   "ps": "sˈæTəɹdˌA ɪz jˈuʒəwəli ðə bˈɪziᵻst dˈA æt ðə sˈɪTi spˈɔɹts sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom got the highest score in the school sports test.",
+   "key": "6e4cb5e1",
+   "text": "Tom got the highest score in the school sports test.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/6e4cb5e1.opus",
+   "ps": "tˈɑm ɡɑt ðə hˈIᵻst skˈɔɹ ɪn ðə skˈul spˈɔɹts tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Whether he can join the race depends on his health.",
+   "key": "e200dd85",
+   "text": "Whether he can join the race depends on his health.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/e200dd85.opus",
+   "ps": "wˈɛðəɹ hi kæn ʤˈYn ðə ɹˈAs dəpˈɛndz ˌɔn hɪz hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If you practice every morning, you will run much faster.",
+   "key": "4094c7a3",
+   "text": "If you practice every morning, you will run much faster.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/4094c7a3.opus",
+   "ps": "ˌɪf ju pɹˈæktəs ˈɛvəɹi mˈɔɹnɪŋ , ju wɪl ɹˈʌn mˈʌʧ fˈæstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Leo was new to the team. But he surprised everyone there.",
+   "key": "eca1a72d",
+   "text": "Leo was new to the team. But he surprised everyone there.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/eca1a72d.opus",
+   "ps": "lˈiO wʌz nˈu tə ðə tˈim . bˌʌt hi səɹpɹˈIzd ˈɛvɹiwən ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can run in the morning, or you can train after school.",
+   "key": "8b996223",
+   "text": "You can run in the morning, or you can train after school.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/8b996223.opus",
+   "ps": "jˌu kæn ɹˈʌn ɪn ðə mˈɔɹnɪŋ , ɔɹ ju kæn tɹˈAn ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched an exciting football match on the playground yesterday.",
+   "key": "5bd41e44",
+   "text": "We watched an exciting football match on the playground yesterday.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/5bd41e44.opus",
+   "ps": "wˌi wˈɑʧt ɐn ɪksˈITɪŋ fˈʊtbˌɔl mˈæʧ ˌɔn ðə plˈAɡɹˌWnd jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody wants to watch a boring game on a sunny weekend.",
+   "key": "366f04e1",
+   "text": "Nobody wants to watch a boring game on a sunny weekend.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/366f04e1.opus",
+   "ps": "nˈObˌɑdi wˈɑnts tə wˈɑʧ ɐ bˈɔɹɪŋ ɡˈAm ˌɔn ɐ sˈʌni wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Running on a wet track can be a dangerous activity.",
+   "key": "0796d72a",
+   "text": "Running on a wet track can be a dangerous activity.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/0796d72a.opus",
+   "ps": "ɹˈʌnɪŋ ˌɔn ɐ wˈɛt tɹˈæk kæn bi ɐ dˈAnʤəɹəs æktˈɪvəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our city built a modern stadium for big sports games.",
+   "key": "8c93f15e",
+   "text": "Our city built a modern stadium for big sports games.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/8c93f15e.opus",
+   "ps": "ˌWəɹ sˈɪTi bˈɪlt ɐ mˈɑdəɹn stˈAdiəm fɔɹ bˈɪɡ spˈɔɹts ɡˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The runners finished the long race in twelve minutes.",
+   "key": "23058968",
+   "text": "The runners finished the long race in twelve minutes.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/23058968.opus",
+   "ps": "ðə ɹˈʌnəɹz fˈɪnəʃt ðə lˈɔŋ ɹˈAs ɪn twˈɛlv mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The school sports meeting started at eight o'clock this morning.",
+   "key": "afdc3b11",
+   "text": "The school sports meeting started at eight o'clock this morning.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/afdc3b11.opus",
+   "ps": "ðə skˈul spˈɔɹts mˈiTɪŋ stˈɑɹTᵻd æt ˈAt əklˈɑk ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The brave soldiers fought hard to protect their hometown.",
+   "key": "531d148e",
+   "text": "The brave soldiers fought hard to protect their hometown.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/531d148e.opus",
+   "ps": "ðə bɹˈAv sˈOlʤəɹz fˈɔt hˈɑɹd tə pɹətˈɛkt ðɛɹ hˈOmtWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The coach recorded every runner's time with a watch.",
+   "key": "5e4b0c1e",
+   "text": "The coach recorded every runner's time with a watch.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/5e4b0c1e.opus",
+   "ps": "ðə kˈOʧ ɹəkˈɔɹdᵻd ˈɛvəɹi ɹˈʌnəɹz tˈIm wɪð ɐ wˈɑʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom ran right behind his teammate during the whole race.",
+   "key": "69797298",
+   "text": "Tom ran right behind his teammate during the whole race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/69797298.opus",
+   "ps": "tˈɑm ɹˈæn ɹˈIt bəhˈInd hɪz tˈimmˌAt dˈʊɹɪŋ ðə hˈOl ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new sports center sits right opposite our middle school.",
+   "key": "85cdf6db",
+   "text": "The new sports center sits right opposite our middle school.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/85cdf6db.opus",
+   "ps": "ðə nˈu spˈɔɹts sˈɛntəɹ sˈɪts ɹˈIt ˈɑpəzət ˌWəɹ mˈɪdᵊl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Ten boys joined the race, including my deskmate Peter.",
+   "key": "9d52d15f",
+   "text": "Ten boys joined the race, including my deskmate Peter.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/9d52d15f.opus",
+   "ps": "tˈɛn bˈYz ʤˈYnd ðə ɹˈAs , ɪnklˈudɪŋ mI dˈɛskmˌAt pˈiTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The crowd cheered loudly for the runners during the race.",
+   "key": "b78d41e6",
+   "text": "The crowd cheered loudly for the runners during the race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/b78d41e6.opus",
+   "ps": "ðə kɹˈWd ʧˈɪɹd lˈWdli fɔɹ ðə ɹˈʌnəɹz dˈʊɹɪŋ ðə ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Luckily, the young runner was not hurt in the fall.",
+   "key": "868d1279",
+   "text": "Luckily, the young runner was not hurt in the fall.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/868d1279.opus",
+   "ps": "lˈʌkəli , ðə jˈʌŋ ɹˈʌnəɹ wʌz nˌɑt hˈɜɹt ɪn ðə fˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He breathed heavily after finishing the 3000-meter race.",
+   "key": "4c58f9e9",
+   "text": "He breathed heavily after finishing the 3000-meter race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/4c58f9e9.opus",
+   "ps": "hˌi bɹˈiðd hˈɛvəli ˈæftəɹ fˈɪnɪʃɪŋ ðə θɹˈi θˈWzᵊnd mˈiTəɹ ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shy newcomer hardly talked to anyone before the big race.",
+   "key": "01fc5965",
+   "text": "The shy newcomer hardly talked to anyone before the big race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/01fc5965.opus",
+   "ps": "ðə ʃˈI nˈukˌʌməɹ hˈɑɹdli tˈɔkt tʊ ˈɛniwˌʌn bəfˈɔɹ ðə bˈɪɡ ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Suddenly, a dark cloud covered the sun over the playground.",
+   "key": "cec78f92",
+   "text": "Suddenly, a dark cloud covered the sun over the playground.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/cec78f92.opus",
+   "ps": "sˈʌdᵊnli , ɐ dˈɑɹk klˈWd kˈʌvəɹd ðə sˈʌn ˈOvəɹ ðə plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After falling on the track, he tried to get up quickly.",
+   "key": "a5731b98",
+   "text": "After falling on the track, he tried to get up quickly.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/a5731b98.opus",
+   "ps": "ˈæftəɹ fˈɔlɪŋ ˌɔn ðə tɹˈæk , hi tɹˈId tə ɡɛt ˌʌp kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I set an alarm to wake up early for morning practice.",
+   "key": "9d3b4f23",
+   "text": "I set an alarm to wake up early for morning practice.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/9d3b4f23.opus",
+   "ps": "ˌI sˈɛt ɐn əlˈɑɹm tə wˈAk ˌʌp ˈɜɹli fɔɹ mˈɔɹnɪŋ pɹˈæktəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister decided to take up running to keep healthy.",
+   "key": "75b7bf84",
+   "text": "My sister decided to take up running to keep healthy.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/75b7bf84.opus",
+   "ps": "mˌI sˈɪstəɹ dəsˈIdᵻd tə tˈAk ˌʌp ɹˈʌnɪŋ tə kˈip hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please remember to call up your coach after the match.",
+   "key": "92cdb3cb",
+   "text": "Please remember to call up your coach after the match.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/92cdb3cb.opus",
+   "ps": "plˈiz ɹəmˈɛmbəɹ tə kˈɔl ˌʌp jʊɹ kˈOʧ ˈæftəɹ ðə mˈæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He had to return to the classroom for his sports shoes.",
+   "key": "e6fe7a9b",
+   "text": "He had to return to the classroom for his sports shoes.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/e6fe7a9b.opus",
+   "ps": "hˌi hæd tə ɹətˈɜɹn tə ðə klˈæsɹˌum fɔɹ hɪz spˈɔɹts ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After a short rest, we decided to continue our training.",
+   "key": "5adb2af2",
+   "text": "After a short rest, we decided to continue our training.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/5adb2af2.opus",
+   "ps": "ˈæftəɹ ɐ ʃˈɔɹt ɹˈɛst , wi dəsˈIdᵻd tə kəntˈɪnju ˌWəɹ tɹˈAnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She works hard every day to achieve her running dream.",
+   "key": "b610de7c",
+   "text": "She works hard every day to achieve her running dream.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/b610de7c.opus",
+   "ps": "ʃˌi wˈɜɹks hˈɑɹd ˈɛvəɹi dˈA tʊ əʧˈiv hɜɹ ɹˈʌnɪŋ dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Because of a bad knee, he had to leave the game.",
+   "key": "0b13c2e2",
+   "text": "Because of a bad knee, he had to leave the game.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/0b13c2e2.opus",
+   "ps": "bəkˈʌz ʌv ɐ bˈæd nˈi , hi hæd tə lˈiv ðə ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The newcomer challenged the school record in the 1000-meter race.",
+   "key": "4133ad19",
+   "text": "The newcomer challenged the school record in the 1000-meter race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/4133ad19.opus",
+   "ps": "ðə nˈukˌʌməɹ ʧˈælənʤd ðə skˈul ɹˈɛkəɹd ɪn ðə wˈʌn θˈWzᵊnd mˈiTəɹ ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The thick helmet protected the young rider during the race.",
+   "key": "5db5af86",
+   "text": "The thick helmet protected the young rider during the race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/5db5af86.opus",
+   "ps": "ðə θˈɪk hˈɛlmət pɹətˈɛktᵻd ðə jˈʌŋ ɹˈIdəɹ dˈʊɹɪŋ ðə ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A careless boy pushed my friend on the crowded playground yesterday.",
+   "key": "1bd6922c",
+   "text": "A careless boy pushed my friend on the crowded playground yesterday.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/1bd6922c.opus",
+   "ps": "ɐ kˈɛɹləs bˈY pˈʊʃt mI fɹˈɛnd ˌɔn ðə kɹˈWdᵻd plˈAɡɹˌWnd jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two friends laughed happily when they met after training.",
+   "key": "a70b8918",
+   "text": "The two friends laughed happily when they met after training.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/a70b8918.opus",
+   "ps": "ðə tˈu fɹˈɛndz lˈæft hˈæpəli wˌɛn ðA mˈɛt ˈæftəɹ tɹˈAnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After the long run, the tired boy sat on the grass.",
+   "key": "123cb596",
+   "text": "After the long run, the tired boy sat on the grass.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/123cb596.opus",
+   "ps": "ˈæftəɹ ðə lˈɔŋ ɹˈʌn , ðə tˈIəɹd bˈY sˈæt ˌɔn ðə ɡɹˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He searched his sports bag for his lost running shoes.",
+   "key": "b34217d6",
+   "text": "He searched his sports bag for his lost running shoes.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/b34217d6.opus",
+   "ps": "hˌi sˈɜɹʧt hɪz spˈɔɹts bˈæɡ fɔɹ hɪz lˈɔst ɹˈʌnɪŋ ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At first, the young player feared he might lose the game.",
+   "key": "75484b77",
+   "text": "At first, the young player feared he might lose the game.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/75484b77.opus",
+   "ps": "ˌæt fˈɜɹst , ðə jˈʌŋ plˈAəɹ fˈɪɹd hi mˌIt lˈuz ðə ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Halfway through the race, Tom dropped from second to fifth place.",
+   "key": "38d0d017",
+   "text": "Halfway through the race, Tom dropped from second to fifth place.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/38d0d017.opus",
+   "ps": "hˌæfwˈA θɹu ðə ɹˈAs , tˈɑm dɹˈɑpt fɹʌm sˈɛkənd tə fˈɪfθ plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small park was very peaceful in the early morning.",
+   "key": "ddadf99a",
+   "text": "The small park was very peaceful in the early morning.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/ddadf99a.opus",
+   "ps": "ðə smˈɔl pˈɑɹk wʌz vˈɛɹi pˈisfᵊl ɪn ði ˈɜɹli mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Linda felt very upset after she lost the final race.",
+   "key": "9316ca25",
+   "text": "Linda felt very upset after she lost the final race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/9316ca25.opus",
+   "ps": "lˈɪndə fˈɛlt vˈɛɹi ˌʌpsˈɛt ˈæftəɹ ʃi lˈɔst ðə fˈInᵊl ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The sports fans went crazy when their favorite team won.",
+   "key": "af7c7a9b",
+   "text": "The sports fans went crazy when their favorite team won.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/af7c7a9b.opus",
+   "ps": "ðə spˈɔɹts fˈænz wˈɛnt kɹˈAzi wˌɛn ðɛɹ fˈAvəɹət tˈim wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After finishing the last race, all the runners felt relaxed.",
+   "key": "e6affb29",
+   "text": "After finishing the last race, all the runners felt relaxed.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/e6affb29.opus",
+   "ps": "ˈæftəɹ fˈɪnɪʃɪŋ ðə lˈæst ɹˈAs , ˈɔl ðə ɹˈʌnəɹz fˈɛlt ɹəlˈækst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before the race, he did not say anything to others.",
+   "key": "b81e9136",
+   "text": "Before the race, he did not say anything to others.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/b81e9136.opus",
+   "ps": "bəfˈɔɹ ðə ɹˈAs , hi dˈɪd nˌɑt sˈA ˈɛniθˌɪŋ tʊ ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The cold rain had nothing to do with his mistake.",
+   "key": "35cc9554",
+   "text": "The cold rain had nothing to do with his mistake.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/35cc9554.opus",
+   "ps": "ðə kˈOld ɹˈAn hæd nˈʌθɪŋ tə dˈu wɪð hɪz məstˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The coach prepared everything for the boys before the race.",
+   "key": "e6407a9c",
+   "text": "The coach prepared everything for the boys before the race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/e6407a9c.opus",
+   "ps": "ðə kˈOʧ pɹipˈɛɹd ˈɛvəɹiθˌɪŋ fɔɹ ðə bˈYz bəfˈɔɹ ðə ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He wanted to tell the coach something about his sore leg.",
+   "key": "9e69c22e",
+   "text": "He wanted to tell the coach something about his sore leg.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/9e69c22e.opus",
+   "ps": "hˌi wˈɑntᵻd tə tˈɛl ðə kˈOʧ sˈʌmθˌɪŋ əbˈWt hɪz sˈɔɹ lˈɛɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Good luck finally came to me in the last race.",
+   "key": "fea90038",
+   "text": "Good luck finally came to me in the last race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/fea90038.opus",
+   "ps": "ɡˈʊd lˈʌk fˈInᵊli kˈAm tə mˌi ɪn ðə lˈæst ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I brought a bottle of water for you after the race.",
+   "key": "d42bb268",
+   "text": "I brought a bottle of water for you after the race.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/d42bb268.opus",
+   "ps": "ˌI bɹˈɔt ɐ bˈɑTəl ʌv wˈɔTəɹ fɔɹ ju ˈæftəɹ ðə ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The friendly coach walked over and talked with him quietly.",
+   "key": "412675a4",
+   "text": "The friendly coach walked over and talked with him quietly.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/412675a4.opus",
+   "ps": "ðə fɹˈɛndli kˈOʧ wˈɔkt ˈOvəɹ ænd tˈɔkt wɪð hˌɪm kwˈIətli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone cheered loudly for them at the school sports meeting.",
+   "key": "ceb30d00",
+   "text": "Everyone cheered loudly for them at the school sports meeting.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2024/ceb30d00.opus",
+   "ps": "ˈɛvɹiwən ʧˈɪɹd lˈWdli fɔɹ ðˌɛm æt ðə skˈul spˈɔɹts mˈiTɪŋ ."
   },
   {
    "kind": "s",

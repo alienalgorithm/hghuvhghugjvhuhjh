@@ -1842,6 +1842,510 @@
   },
   {
    "kind": "w",
+   "w": "school",
+   "pos": "n.",
+   "key": "school",
+   "text": "school.",
+   "ps": "skˈul .",
+   "file": "audio/w/school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "restaurant",
+   "pos": "n.",
+   "key": "restaurant",
+   "text": "restaurant.",
+   "ps": "ɹˈɛstəɹənt .",
+   "file": "audio/w/restaurant.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hospital",
+   "pos": "n.",
+   "key": "hospital",
+   "text": "hospital.",
+   "ps": "hˈɑspˌɪTᵊl .",
+   "file": "audio/w/hospital.opus"
+  },
+  {
+   "kind": "w",
+   "w": "park",
+   "pos": "n.",
+   "key": "park",
+   "text": "park.",
+   "ps": "pˈɑɹk .",
+   "file": "audio/w/park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from",
+   "pos": "prep.",
+   "key": "from",
+   "text": "from.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "with",
+   "pos": "prep.",
+   "key": "with",
+   "text": "with.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "about",
+   "pos": "prep.",
+   "key": "about",
+   "text": "about.",
+   "ps": "əbˈWt .",
+   "file": "audio/w/about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for",
+   "pos": "prep.",
+   "key": "for",
+   "text": "for.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ride",
+   "pos": "v.",
+   "key": "ride",
+   "text": "ride.",
+   "ps": "ɹˈId .",
+   "file": "audio/w/ride.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive",
+   "pos": "v.",
+   "key": "drive",
+   "text": "drive.",
+   "ps": "dɹˈIv .",
+   "file": "audio/w/drive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "walk",
+   "pos": "v.",
+   "key": "walk",
+   "text": "walk.",
+   "ps": "wˈɔk .",
+   "file": "audio/w/walk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "adv.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˈɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "up",
+   "pos": "adv.",
+   "key": "up",
+   "text": "up.",
+   "ps": "ˈʌp .",
+   "file": "audio/w/up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "off",
+   "pos": "adv.",
+   "key": "off",
+   "text": "off.",
+   "ps": "ˈɔf .",
+   "file": "audio/w/off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "down",
+   "pos": "adv.",
+   "key": "down",
+   "text": "down.",
+   "ps": "dˈWn .",
+   "file": "audio/w/down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "next",
+   "pos": "adj.",
+   "key": "next",
+   "text": "next.",
+   "ps": "nˈɛkst .",
+   "file": "audio/w/next.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first",
+   "pos": "num.",
+   "key": "first",
+   "text": "first.",
+   "ps": "fˈɜɹst .",
+   "file": "audio/w/first.opus"
+  },
+  {
+   "kind": "w",
+   "w": "last",
+   "pos": "adj.",
+   "key": "last",
+   "text": "last.",
+   "ps": "lˈæst .",
+   "file": "audio/w/last.opus"
+  },
+  {
+   "kind": "w",
+   "w": "new",
+   "pos": "adj.",
+   "key": "new",
+   "text": "new.",
+   "ps": "nˈu .",
+   "file": "audio/w/new.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wishes",
+   "pos": "v.",
+   "key": "wishes",
+   "text": "wishes.",
+   "ps": "wˈɪʃᵻz .",
+   "file": "audio/w/wishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dreams",
+   "pos": "v.",
+   "key": "dreams",
+   "text": "dreams.",
+   "ps": "dɹˈimz .",
+   "file": "audio/w/dreams.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stops",
+   "pos": "v.",
+   "key": "stops",
+   "text": "stops.",
+   "ps": "stˈɑps .",
+   "file": "audio/w/stops.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keeps",
+   "pos": "v.",
+   "key": "keeps",
+   "text": "keeps.",
+   "ps": "kˈips .",
+   "file": "audio/w/keeps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eggs",
+   "pos": "n.",
+   "key": "eggs",
+   "text": "eggs.",
+   "ps": "ˈɛɡz .",
+   "file": "audio/w/eggs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fruit",
+   "pos": "n.",
+   "key": "fruit",
+   "text": "fruit.",
+   "ps": "fɹˈut .",
+   "file": "audio/w/fruit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "chicken",
+   "pos": "n.",
+   "key": "chicken",
+   "text": "chicken.",
+   "ps": "ʧˈɪkən .",
+   "file": "audio/w/chicken.opus"
+  },
+  {
+   "kind": "w",
+   "w": "milk",
+   "pos": "n.",
+   "key": "milk",
+   "text": "milk.",
+   "ps": "mˈɪlk .",
+   "file": "audio/w/milk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "arrived",
+   "pos": "v.",
+   "key": "arrived",
+   "text": "arrived.",
+   "ps": "əɹˈIvd .",
+   "file": "audio/w/arrived.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crossed",
+   "pos": "v.",
+   "key": "crossed",
+   "text": "crossed.",
+   "ps": "kɹˈɔst .",
+   "file": "audio/w/crossed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got",
+   "pos": "v.",
+   "key": "got",
+   "text": "got.",
+   "ps": "ɡˈɑt .",
+   "file": "audio/w/got.opus"
+  },
+  {
+   "kind": "w",
+   "w": "did",
+   "pos": "v.",
+   "key": "did",
+   "text": "did.",
+   "ps": "dˈɪd .",
+   "file": "audio/w/did.opus"
+  },
+  {
+   "kind": "w",
+   "w": "early",
+   "pos": "adv.",
+   "key": "early",
+   "text": "early.",
+   "ps": "ˈɜɹli .",
+   "file": "audio/w/early.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "usually",
+   "pos": "adv.",
+   "key": "usually",
+   "text": "usually.",
+   "ps": "jˈuʒəwəli .",
+   "file": "audio/w/usually.opus"
+  },
+  {
+   "kind": "w",
+   "w": "party",
+   "pos": "n.",
+   "key": "party",
+   "text": "party.",
+   "ps": "pˈɑɹTi .",
+   "file": "audio/w/party.opus"
+  },
+  {
+   "kind": "w",
+   "w": "race",
+   "pos": "n.",
+   "key": "race",
+   "text": "race.",
+   "ps": "ɹˈAs .",
+   "file": "audio/w/race.opus"
+  },
+  {
+   "kind": "w",
+   "w": "show",
+   "pos": "n.",
+   "key": "show",
+   "text": "show.",
+   "ps": "ʃˈO .",
+   "file": "audio/w/show.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight",
+   "pos": "n.",
+   "key": "fight",
+   "text": "fight.",
+   "ps": "fˈIt .",
+   "file": "audio/w/fight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Or",
+   "pos": "conj.",
+   "key": "or~5ce477a4",
+   "text": "Or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or~5ce477a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "So",
+   "pos": "conj.",
+   "key": "so~42026237",
+   "text": "So.",
+   "ps": "sˈO .",
+   "file": "audio/w/so~42026237.opus"
+  },
+  {
+   "kind": "w",
+   "w": "But",
+   "pos": "conj.",
+   "key": "but~c5da702c",
+   "text": "But.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but~c5da702c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "And",
+   "pos": "conj.",
+   "key": "and~71b5ed46",
+   "text": "And.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and~71b5ed46.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Why",
+   "pos": "adv.",
+   "key": "why~7b8038d9",
+   "text": "Why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why~7b8038d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How",
+   "pos": "adv.",
+   "key": "how~644e442d",
+   "text": "How.",
+   "ps": "hˈW .",
+   "file": "audio/w/how~644e442d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Where",
+   "pos": "adv.",
+   "key": "where~91dad0f8",
+   "text": "Where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where~91dad0f8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What",
+   "pos": "pron.",
+   "key": "what~0815494f",
+   "text": "What.",
+   "ps": "wˈʌt .",
+   "file": "audio/w/what~0815494f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in front of",
+   "pos": "prep. phr.",
+   "key": "in-front-of",
+   "text": "in front of.",
+   "ps": "ɪn fɹˈʌnt ʌv .",
+   "file": "audio/w/in-front-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "next to",
+   "pos": "prep. phr.",
+   "key": "next-to",
+   "text": "next to.",
+   "ps": "nˈɛkst tu .",
+   "file": "audio/w/next-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "between",
+   "pos": "prep.",
+   "key": "between",
+   "text": "between.",
+   "ps": "bətwˈin .",
+   "file": "audio/w/between.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "adj.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bad",
+   "pos": "adj.",
+   "key": "bad",
+   "text": "bad.",
+   "ps": "bˈæd .",
+   "file": "audio/w/bad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sad",
+   "pos": "adj.",
+   "key": "sad",
+   "text": "sad.",
+   "ps": "sˈæd .",
+   "file": "audio/w/sad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "like",
+   "pos": "v.",
+   "key": "like",
+   "text": "like.",
+   "ps": "lˈIk .",
+   "file": "audio/w/like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "listen",
+   "pos": "v.",
+   "key": "listen",
+   "text": "listen.",
+   "ps": "lˈɪsᵊn .",
+   "file": "audio/w/listen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think",
+   "pos": "v.",
+   "key": "think",
+   "text": "think.",
+   "ps": "θˈɪŋk .",
+   "file": "audio/w/think.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "v.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
    "w": "is",
    "pos": "",
    "key": "is",
@@ -2001,15 +2505,6 @@
    "text": "by bike.",
    "ps": "bI bˈIk .",
    "file": "audio/w/by-bike.opus"
-  },
-  {
-   "kind": "w",
-   "w": "usually",
-   "pos": "adv.",
-   "key": "usually",
-   "text": "usually.",
-   "ps": "jˈuʒəwəli .",
-   "file": "audio/w/usually.opus"
   },
   {
    "kind": "w",
@@ -3351,6 +3846,546 @@
    "text": "I believe he can do it well. Yours, Mr. Wang.",
    "file": "audio/s/jn-7-eng-b-lixia-mid-2024/516a58c3.opus",
    "ps": "ˌI bəlˈiv hi kæn dˈu ɪt wˈɛl . jˈɔɹz , mˈɪstəɹ wˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a big library near our new school.",
+   "key": "6843eb67",
+   "text": "There is a big library near our new school.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/6843eb67.opus",
+   "ps": "ðˌɛɹ ɪz ɐ bˈɪɡ lˈIbɹˌɛɹi nˌɪɹ ˌWəɹ nˈu skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often eat noodles at a small restaurant near home.",
+   "key": "422f05e4",
+   "text": "We often eat noodles at a small restaurant near home.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/422f05e4.opus",
+   "ps": "wˌi ˈɔfᵊn ˈit nˈudᵊlz æt ɐ smˈɔl ɹˈɛstəɹənt nˌɪɹ hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My aunt works as a nurse in that big hospital.",
+   "key": "67e56159",
+   "text": "My aunt works as a nurse in that big hospital.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/67e56159.opus",
+   "ps": "mˌI ˈænt wˈɜɹks æz ɐ nˈɜɹs ɪn ðˈæt bˈɪɡ hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many children fly kites in the quiet park every Sunday.",
+   "key": "ac8a7dbd",
+   "text": "Many children fly kites in the quiet park every Sunday.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/ac8a7dbd.opus",
+   "ps": "mˈɛni ʧˈɪldɹᵊn flˈI kˈIts ɪn ðə kwˈIət pˈɑɹk ˈɛvəɹi sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandparents' house is three miles away from our town.",
+   "key": "5b5dedb1",
+   "text": "My grandparents' house is three miles away from our town.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/5b5dedb1.opus",
+   "ps": "mˌI ɡɹˈændpˌɛɹənts hˈWs ɪz θɹˈi mˈIlz əwˈA fɹʌm ˌWəɹ tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She likes to walk home with her best friend.",
+   "key": "268819e3",
+   "text": "She likes to walk home with her best friend.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/268819e3.opus",
+   "ps": "ʃˌi lˈIks tə wˈɔk hˈOm wɪð hɜɹ bˈɛst fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched an interesting movie about a brave village boy.",
+   "key": "6eec49b0",
+   "text": "We watched an interesting movie about a brave village boy.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/6eec49b0.opus",
+   "ps": "wˌi wˈɑʧt ɐn ˈɪntɹəstɪŋ mˈuvi əbˈWt ɐ bɹˈAv vˈɪlɪʤ bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mom made a warm breakfast for me this morning.",
+   "key": "0781081b",
+   "text": "My mom made a warm breakfast for me this morning.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/0781081b.opus",
+   "ps": "mˌI mˈɑm mˌAd ɐ wˈɔɹm bɹˈɛkfəst fɔɹ mˌi ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I learned to ride a bike when I was eight.",
+   "key": "87342b4b",
+   "text": "I learned to ride a bike when I was eight.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/87342b4b.opus",
+   "ps": "ˌI lˈɜɹnd tə ɹˈId ɐ bˈIk wˌɛn ˌI wʌz ˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father can drive us to the train station tomorrow.",
+   "key": "982e7b6e",
+   "text": "My father can drive us to the train station tomorrow.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/982e7b6e.opus",
+   "ps": "mˌI fˈɑðəɹ kæn dɹˈIv ˌʌs tə ðə tɹˈAn stˈAʃən təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boys love to swim in the clean river in summer.",
+   "key": "c5ca52d9",
+   "text": "The boys love to swim in the clean river in summer.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/c5ca52d9.opus",
+   "ps": "ðə bˈYz lˈʌv tə swˈɪm ɪn ðə klˈin ɹˈɪvəɹ ɪn sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We usually walk to the market after breakfast on Sundays.",
+   "key": "18ae161a",
+   "text": "We usually walk to the market after breakfast on Sundays.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/18ae161a.opus",
+   "ps": "wˌi jˈuʒəwəli wˈɔk tə ðə mˈɑɹkət ˈæftəɹ bɹˈɛkfəst ˌɔn sˈʌndˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Put your warm jacket on before you go outside today.",
+   "key": "b4d55a91",
+   "text": "Put your warm jacket on before you go outside today.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/b4d55a91.opus",
+   "ps": "pˌʊt jʊɹ wˈɔɹm ʤˈækət ˌɔn bəfˈɔɹ ju ɡˌO ˌWtsˈId tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The student stood up and read the short story aloud.",
+   "key": "57d4a6a3",
+   "text": "The student stood up and read the short story aloud.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/57d4a6a3.opus",
+   "ps": "ðə stˈudᵊnt stˈʊd ˌʌp ænd ɹˈɛd ðə ʃˈɔɹt stˈɔɹi əlˈWd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please take your wet shoes off at the front door.",
+   "key": "ed445a03",
+   "text": "Please take your wet shoes off at the front door.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/ed445a03.opus",
+   "ps": "plˈiz tˈAk jʊɹ wˈɛt ʃˈuz ˈɔf æt ðə fɹˈʌnt dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please sit down and rest your legs for ten minutes.",
+   "key": "bf1797a3",
+   "text": "Please sit down and rest your legs for ten minutes.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/bf1797a3.opus",
+   "ps": "plˈiz sˈɪt dˌWn ænd ɹˈɛst jʊɹ lˈɛɡz fɔɹ tˈɛn mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our class will have a sports meeting next Friday morning.",
+   "key": "87355d84",
+   "text": "Our class will have a sports meeting next Friday morning.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/87355d84.opus",
+   "ps": "ˌWəɹ klˈæs wɪl hæv ɐ spˈɔɹts mˈiTɪŋ nˈɛkst fɹˈIdˌA mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Today is the first day of our new school term.",
+   "key": "290e5892",
+   "text": "Today is the first day of our new school term.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/290e5892.opus",
+   "ps": "tədˈA ɪz ðə fˈɜɹst dˈA ʌv ˌWəɹ nˈu skˈul tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was the last runner to reach the finish line.",
+   "key": "add4d6b1",
+   "text": "She was the last runner to reach the finish line.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/add4d6b1.opus",
+   "ps": "ʃˌi wʌz ðə lˈæst ɹˈʌnəɹ tə ɹˈiʧ ðə fˈɪnəʃ lˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister bought a new pair of running shoes yesterday.",
+   "key": "6c592c13",
+   "text": "My sister bought a new pair of running shoes yesterday.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/6c592c13.opus",
+   "ps": "mˌI sˈɪstəɹ bˈɔt ɐ nˈu pˈɛɹ ʌv ɹˈʌnɪŋ ʃˈuz jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy wishes to get a new bicycle for his birthday.",
+   "key": "962b9384",
+   "text": "The boy wishes to get a new bicycle for his birthday.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/962b9384.opus",
+   "ps": "ðə bˈY wˈɪʃᵻz tə ɡɛt ɐ nˈu bˈIsəkəl fɔɹ hɪz bˈɜɹθdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy dreams of becoming a great runner someday.",
+   "key": "4772b353",
+   "text": "The little boy dreams of becoming a great runner someday.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/4772b353.opus",
+   "ps": "ðə lˈɪTᵊl bˈY dɹˈimz ʌv bəkˈʌmɪŋ ɐ ɡɹˈAt ɹˈʌnəɹ sˈʌmdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The bus always stops in front of our village store.",
+   "key": "b6ed1c1e",
+   "text": "The bus always stops in front of our village store.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/b6ed1c1e.opus",
+   "ps": "ðə bˈʌs ˈɔlwˌAz stˈɑps ɪn fɹˈʌnt ʌv ˌWəɹ vˈɪlɪʤ stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather keeps exercising in the yard every single morning.",
+   "key": "ada0142b",
+   "text": "My grandfather keeps exercising in the yard every single morning.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/ada0142b.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ kˈips ˈɛksəɹsˌIzɪŋ ɪn ðə jˈɑɹd ˈɛvəɹi sˈɪŋɡᵊl mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother bought six fresh eggs from the farmer today.",
+   "key": "9496ca6c",
+   "text": "My mother bought six fresh eggs from the farmer today.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/9496ca6c.opus",
+   "ps": "mˌI mˈʌðəɹ bˈɔt sˈɪks fɹˈɛʃ ˈɛɡz fɹʌm ðə fˈɑɹməɹ tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Eating fresh fruit every day is good for your health.",
+   "key": "87c1cf2d",
+   "text": "Eating fresh fruit every day is good for your health.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/87c1cf2d.opus",
+   "ps": "ˈiTɪŋ fɹˈɛʃ fɹˈut ˈɛvəɹi dˈA ɪz ɡˈʊd fɔɹ jʊɹ hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you want fish or chicken for your lunch today?",
+   "key": "8878571f",
+   "text": "Do you want fish or chicken for your lunch today?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/8878571f.opus",
+   "ps": "dˈu ju wˈɑnt fˈɪʃ ɔɹ ʧˈɪkən fɔɹ jʊɹ lˈʌnʧ tədˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I always drink a glass of warm milk before bed.",
+   "key": "0b13c53f",
+   "text": "I always drink a glass of warm milk before bed.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/0b13c53f.opus",
+   "ps": "ˌI ˈɔlwˌAz dɹˈɪŋk ɐ ɡlˈæs ʌv wˈɔɹm mˈɪlk bəfˈɔɹ bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our train arrived at the small town before six o'clock.",
+   "key": "3ded573a",
+   "text": "Our train arrived at the small town before six o'clock.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/3ded573a.opus",
+   "ps": "ˌWəɹ tɹˈAn əɹˈIvd æt ðə smˈɔl tˈWn bəfˈɔɹ sˈɪks əklˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two boys carefully crossed the busy road after school.",
+   "key": "c3ea7da9",
+   "text": "The two boys carefully crossed the busy road after school.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/c3ea7da9.opus",
+   "ps": "ðə tˈu bˈYz kˈɛɹfᵊli kɹˈɔst ðə bˈɪzi ɹˈOd ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We got to the zoo early to see the pandas.",
+   "key": "a7680310",
+   "text": "We got to the zoo early to see the pandas.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/a7680310.opus",
+   "ps": "wˌi ɡɑt tə ðə zˈu ˈɜɹli tə sˈi ðə pˈændəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She did all her math homework before watching a movie.",
+   "key": "510326cb",
+   "text": "She did all her math homework before watching a movie.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/510326cb.opus",
+   "ps": "ʃˌi dˈɪd ˈɔl hɜɹ mˈæθ hˈOmwˌɜɹk bəfˈɔɹ wˈɑʧɪŋ ɐ mˈuvi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little rabbit ran quickly into the tall green grass.",
+   "key": "4545d492",
+   "text": "The little rabbit ran quickly into the tall green grass.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/4545d492.opus",
+   "ps": "ðə lˈɪTᵊl ɹˈæbət ɹˈæn kwˈɪkli ˈɪntu ðə tˈɔl ɡɹˈin ɡɹˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother always arrives early for his morning basketball practice.",
+   "key": "476645a8",
+   "text": "My brother always arrives early for his morning basketball practice.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/476645a8.opus",
+   "ps": "mˌI bɹˈʌðəɹ ˈɔlwˌAz əɹˈIvz ˈɜɹli fɔɹ hɪz mˈɔɹnɪŋ bˈæskətbˌɔl pɹˈæktəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please listen carefully when the teacher explains the new rules.",
+   "key": "b062e04a",
+   "text": "Please listen carefully when the teacher explains the new rules.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/b062e04a.opus",
+   "ps": "plˈiz lˈɪsᵊn kˈɛɹfᵊli wˌɛn ðə tˈiʧəɹ ɪksplˈAnz ðə nˈu ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We usually clean our classroom together after school on Fridays.",
+   "key": "c4c8a9d9",
+   "text": "We usually clean our classroom together after school on Fridays.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/c4c8a9d9.opus",
+   "ps": "wˌi jˈuʒəwəli klˈin ˌWəɹ klˈæsɹˌum təɡˈɛðəɹ ˈæftəɹ skˈul ˌɔn fɹˈIdˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our class held a fun party to welcome new students.",
+   "key": "6485625f",
+   "text": "Our class held a fun party to welcome new students.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/6485625f.opus",
+   "ps": "ˌWəɹ klˈæs hˈɛld ɐ fˈʌn pˈɑɹTi tə wˈɛlkəm nˈu stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Jack won first place in the hundred-meter race last Friday.",
+   "key": "687a00d1",
+   "text": "Jack won first place in the hundred-meter race last Friday.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/687a00d1.opus",
+   "ps": "ʤˈæk wˈʌn fˈɜɹst plˈAs ɪn ðə hˈʌndɹədmˌiTəɹ ɹˈAs lˈæst fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched a wonderful magic show in the school hall.",
+   "key": "0243a55d",
+   "text": "We watched a wonderful magic show in the school hall.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/0243a55d.opus",
+   "ps": "wˌi wˈɑʧt ɐ wˈʌndəɹfᵊl mˈæʤɪk ʃˈO ɪn ðə skˈul hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody wants to see a fight on the school playground.",
+   "key": "25132de3",
+   "text": "Nobody wants to see a fight on the school playground.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/25132de3.opus",
+   "ps": "nˈObˌɑdi wˈɑnts tə sˈi ɐ fˈIt ˌɔn ðə skˈul plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can take the bus, or you can walk home.",
+   "key": "f034407a",
+   "text": "You can take the bus, or you can walk home.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/f034407a.opus",
+   "ps": "jˌu kæn tˈAk ðə bˈʌs , ɔɹ ju kæn wˈɔk hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It started to rain heavily, so we stayed indoors together.",
+   "key": "75f0ffc6",
+   "text": "It started to rain heavily, so we stayed indoors together.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/75f0ffc6.opus",
+   "ps": "ˌɪt stˈɑɹTᵻd tə ɹˈAn hˈɛvəli , sˌO wi stˈAd ˈɪndˌɔɹz təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He ran very fast, but he still missed the bus.",
+   "key": "d273e1cf",
+   "text": "He ran very fast, but he still missed the bus.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/d273e1cf.opus",
+   "ps": "hˌi ɹˈæn vˈɛɹi fˈæst , bˌʌt hi stˈɪl mˈɪst ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She opened the window, and fresh air filled the room.",
+   "key": "53436850",
+   "text": "She opened the window, and fresh air filled the room.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/53436850.opus",
+   "ps": "ʃˌi ˈOpᵊnd ðə wˈɪndO , ænd fɹˈɛʃ ˈɛɹ fˈɪld ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Why did you leave the playground before the game ended?",
+   "key": "4b3493e3",
+   "text": "Why did you leave the playground before the game ended?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/4b3493e3.opus",
+   "ps": "wˌI dˈɪd ju lˈiv ðə plˈAɡɹˌWnd bəfˈɔɹ ðə ɡˈAm ˈɛndᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "How do you usually go from your village to town?",
+   "key": "647f0637",
+   "text": "How do you usually go from your village to town?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/647f0637.opus",
+   "ps": "hˌW dˈu ju jˈuʒəwəli ɡˌO fɹʌm jʊɹ vˈɪlɪʤ tə tˈWn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Where can I buy fresh vegetables near this quiet street?",
+   "key": "20b42b39",
+   "text": "Where can I buy fresh vegetables near this quiet street?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/20b42b39.opus",
+   "ps": "wˌɛɹ kæn ˌI bˈI fɹˈɛʃ vˈɛʤtəbəlz nˌɪɹ ðɪs kwˈIət stɹˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "What did your mother ask you to buy this morning?",
+   "key": "0db73a0a",
+   "text": "What did your mother ask you to buy this morning?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/0db73a0a.opus",
+   "ps": "wˌʌt dˈɪd jʊɹ mˈʌðəɹ ˈæsk ju tə bˈI ðɪs mˈɔɹnɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is an old apple tree in front of our house.",
+   "key": "9e1b0d14",
+   "text": "There is an old apple tree in front of our house.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/9e1b0d14.opus",
+   "ps": "ðˌɛɹ ɪz ɐn ˈOld ˈæpᵊl tɹˈi ɪn fɹˈʌnt ʌv ˌWəɹ hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shy little cat is hiding behind the wooden door.",
+   "key": "124ebbe0",
+   "text": "The shy little cat is hiding behind the wooden door.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/124ebbe0.opus",
+   "ps": "ðə ʃˈI lˈɪTᵊl kˈæt ɪz hˈIdɪŋ bəhˈInd ðə wˈʊdᵊn dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My best friend sits next to me in English class.",
+   "key": "e983c1c5",
+   "text": "My best friend sits next to me in English class.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/e983c1c5.opus",
+   "ps": "mˌI bˈɛst fɹˈɛnd sˈɪts nˈɛkst tə mˌi ɪn ˈɪŋɡlɪʃ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a narrow river between the two small villages.",
+   "key": "0c08bc46",
+   "text": "There is a narrow river between the two small villages.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/0c08bc46.opus",
+   "ps": "ðˌɛɹ ɪz ɐ nˈɛɹO ɹˈɪvəɹ bətwˈin ðə tˈu smˈɔl vˈɪlɪʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lucy felt very good after winning the school running race.",
+   "key": "f72969cb",
+   "text": "Lucy felt very good after winning the school running race.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/f72969cb.opus",
+   "ps": "lˈusi fˈɛlt vˈɛɹi ɡˈʊd ˈæftəɹ wˈɪnɪŋ ðə skˈul ɹˈʌnɪŋ ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom felt bad because he broke his sister's favorite cup.",
+   "key": "44318a1d",
+   "text": "Tom felt bad because he broke his sister's favorite cup.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/44318a1d.opus",
+   "ps": "tˈɑm fˈɛlt bˈæd bəkˈʌz hi bɹˈOk hɪz sˈɪstəɹz fˈAvəɹət kˈʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The weather was terrible, so we stayed home all Sunday.",
+   "key": "d1d56ef4",
+   "text": "The weather was terrible, so we stayed home all Sunday.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/d1d56ef4.opus",
+   "ps": "ðə wˈɛðəɹ wʌz tˈɛɹəbᵊl , sˌO wi stˈAd hˈOm ˈɔl sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl looked sad when her pet bird flew away.",
+   "key": "0feaed5d",
+   "text": "The little girl looked sad when her pet bird flew away.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/0feaed5d.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl lˈʊkt sˈæd wˌɛn hɜɹ pˈɛt bˈɜɹd flˈu əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you like playing soccer with your classmates after school?",
+   "key": "32d63861",
+   "text": "Do you like playing soccer with your classmates after school?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/32d63861.opus",
+   "ps": "dˈu ju lˈIk plˈAɪŋ sˈɑkəɹ wɪð jʊɹ klˈæsmˌAts ˈæftəɹ skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often listen to English songs to relax after class.",
+   "key": "4d64b322",
+   "text": "We often listen to English songs to relax after class.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/4d64b322.opus",
+   "ps": "wˌi ˈɔfᵊn lˈɪsᵊn tʊ ˈɪŋɡlɪʃ sˈɔŋz tə ɹəlˈæks ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "What do you think of the funny story we read?",
+   "key": "5b434fef",
+   "text": "What do you think of the funny story we read?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/5b434fef.opus",
+   "ps": "wˌʌt dˈu ju θˈɪŋk ʌv ðə fˈʌni stˈɔɹi wi ɹˈɛd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you help me carry these heavy boxes to the room?",
+   "key": "d91c9657",
+   "text": "Can you help me carry these heavy boxes to the room?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2024/d91c9657.opus",
+   "ps": "kˌæn ju hˈɛlp mˌi kˈɛɹi ðiz hˈɛvi bˈɑksᵻz tə ðə ɹˈum ?"
   },
   {
    "kind": "s",

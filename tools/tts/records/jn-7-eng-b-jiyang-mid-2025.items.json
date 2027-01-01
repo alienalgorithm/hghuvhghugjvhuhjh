@@ -6,6 +6,7 @@
   "Plocka=plˈɑkə",
   "Plogga=plˈɑɡə",
   "Plogging=plˈɑɡɪŋ",
+  "mooncake=mˈuŋkAk",
   "plocka=plˈɑkə",
   "plog=plˈɑɡ",
   "ploggers=plˈɑɡəɹz",
@@ -1618,6 +1619,294 @@
   },
   {
    "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "same",
+   "pos": "adj.",
+   "key": "same",
+   "text": "same.",
+   "ps": "sˈAm .",
+   "file": "audio/w/same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "other",
+   "pos": "adj.",
+   "key": "other",
+   "text": "other.",
+   "ps": "ˈʌðəɹ .",
+   "file": "audio/w/other.opus"
+  },
+  {
+   "kind": "w",
+   "w": "different",
+   "pos": "adj.",
+   "key": "different",
+   "text": "different.",
+   "ps": "dˈɪfəɹənt .",
+   "file": "audio/w/different.opus"
+  },
+  {
+   "kind": "w",
+   "w": "similar",
+   "pos": "adj.",
+   "key": "similar",
+   "text": "similar.",
+   "ps": "sˈɪmᵊləɹ .",
+   "file": "audio/w/similar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stories",
+   "pos": "n.",
+   "key": "stories",
+   "text": "stories.",
+   "ps": "stˈɔɹiz .",
+   "file": "audio/w/stories.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reasons",
+   "pos": "n.",
+   "key": "reasons",
+   "text": "reasons.",
+   "ps": "ɹˈizᵊnz .",
+   "file": "audio/w/reasons.opus"
+  },
+  {
+   "kind": "w",
+   "w": "problems",
+   "pos": "n.",
+   "key": "problems",
+   "text": "problems.",
+   "ps": "pɹˈɑbləmz .",
+   "file": "audio/w/problems.opus"
+  },
+  {
+   "kind": "w",
+   "w": "things",
+   "pos": "n.",
+   "key": "things",
+   "text": "things.",
+   "ps": "θˈɪŋz .",
+   "file": "audio/w/things.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tastes",
+   "pos": "v.",
+   "key": "tastes",
+   "text": "tastes.",
+   "ps": "tˈAsts .",
+   "file": "audio/w/tastes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feels",
+   "pos": "v.",
+   "key": "feels",
+   "text": "feels.",
+   "ps": "fˈilz .",
+   "file": "audio/w/feels.opus"
+  },
+  {
+   "kind": "w",
+   "w": "looks",
+   "pos": "v.",
+   "key": "looks",
+   "text": "looks.",
+   "ps": "lˈʊks .",
+   "file": "audio/w/looks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sounds",
+   "pos": "v.",
+   "key": "sounds",
+   "text": "sounds.",
+   "ps": "sˈWndz .",
+   "file": "audio/w/sounds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help",
+   "pos": "v.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "choose",
+   "pos": "v.",
+   "key": "choose",
+   "text": "choose.",
+   "ps": "ʧˈuz .",
+   "file": "audio/w/choose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "want",
+   "pos": "v.",
+   "key": "want",
+   "text": "want.",
+   "ps": "wˈɑnt .",
+   "file": "audio/w/want.opus"
+  },
+  {
+   "kind": "w",
+   "w": "start",
+   "pos": "v.",
+   "key": "start",
+   "text": "start.",
+   "ps": "stˈɑɹt .",
+   "file": "audio/w/start.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hobbies",
+   "pos": "n.",
+   "key": "hobbies",
+   "text": "hobbies.",
+   "ps": "hˈɑbiz .",
+   "file": "audio/w/hobbies.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ideas",
+   "pos": "n.",
+   "key": "ideas",
+   "text": "ideas.",
+   "ps": "Idˈiəz .",
+   "file": "audio/w/ideas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "news",
+   "pos": "n.",
+   "key": "news",
+   "text": "news.",
+   "ps": "nˈuz .",
+   "file": "audio/w/news.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wishes",
+   "pos": "n.",
+   "key": "wishes",
+   "text": "wishes.",
+   "ps": "wˈɪʃᵻz .",
+   "file": "audio/w/wishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outside",
+   "pos": "adv.",
+   "key": "outside",
+   "text": "outside.",
+   "ps": "ˌWtsˈId .",
+   "file": "audio/w/outside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "together",
+   "pos": "adv.",
+   "key": "together",
+   "text": "together.",
+   "ps": "təɡˈɛðəɹ .",
+   "file": "audio/w/together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "later",
+   "pos": "adv.",
+   "key": "later",
+   "text": "later.",
+   "ps": "lˈATəɹ .",
+   "file": "audio/w/later.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exactly",
+   "pos": "adv.",
+   "key": "exactly",
+   "text": "exactly.",
+   "ps": "ɪɡzˈæktli .",
+   "file": "audio/w/exactly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "last",
+   "pos": "adj.",
+   "key": "last",
+   "text": "last.",
+   "ps": "lˈæst .",
+   "file": "audio/w/last.opus"
+  },
+  {
+   "kind": "w",
+   "w": "special",
+   "pos": "adj.",
+   "key": "special",
+   "text": "special.",
+   "ps": "spˈɛʃᵊl .",
+   "file": "audio/w/special.opus"
+  },
+  {
+   "kind": "w",
+   "w": "small",
+   "pos": "adj.",
+   "key": "small",
+   "text": "small.",
+   "ps": "smˈɔl .",
+   "file": "audio/w/small.opus"
+  },
+  {
+   "kind": "w",
+   "w": "large",
+   "pos": "adj.",
+   "key": "large",
+   "text": "large.",
+   "ps": "lˈɑɹʤ .",
+   "file": "audio/w/large.opus"
+  },
+  {
+   "kind": "w",
    "w": "polite",
    "pos": "",
    "key": "polite",
@@ -3073,6 +3362,294 @@
    "text": "If we follow these tips, we will become healthier and happier!",
    "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d14a114c.opus",
    "ps": "ˌɪf wi fˈɑlO ðiz tˈɪps , wi wɪl bəkˈʌm hˈɛlθiəɹ ænd hˈæpiəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My little sister likes noodles because they taste very good.",
+   "key": "fb80c3b5",
+   "text": "My little sister likes noodles because they taste very good.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/fb80c3b5.opus",
+   "ps": "mˌI lˈɪTᵊl sˈɪstəɹ lˈIks nˈudᵊlz bəkˈʌz ðA tˈAst vˈɛɹi ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mum bought some fresh beef and carrots for dinner.",
+   "key": "d0da4953",
+   "text": "My mum bought some fresh beef and carrots for dinner.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d0da4953.opus",
+   "ps": "mˌI mˈʌm bˈɔt sˌʌm fɹˈɛʃ bˈif ænd kˈɛɹəts fɔɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The soup was very hot, but I still liked it.",
+   "key": "1c4e2289",
+   "text": "The soup was very hot, but I still liked it.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/1c4e2289.opus",
+   "ps": "ðə sˈup wʌz vˈɛɹi hˈɑt , bˌʌt ˌI stˈɪl lˈIkt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dumplings were cold, so my dad warmed them up.",
+   "key": "9ff7a4e8",
+   "text": "The dumplings were cold, so my dad warmed them up.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/9ff7a4e8.opus",
+   "ps": "ðə dˈʌmplɪŋz wɜɹ kˈOld , sˌO mI dˈæd wˈɔɹmd ðˌɛm ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother and I ordered the same kind of noodles.",
+   "key": "ea5dd398",
+   "text": "My brother and I ordered the same kind of noodles.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ea5dd398.opus",
+   "ps": "mˌI bɹˈʌðəɹ ænd ˌI ˈɔɹdəɹd ðə sˈAm kˈInd ʌv nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We also tried other traditional foods during the Spring Festival.",
+   "key": "7ad2e327",
+   "text": "We also tried other traditional foods during the Spring Festival.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/7ad2e327.opus",
+   "ps": "wˌi ˈɔlsO tɹˈId ˈʌðəɹ tɹədˈɪʃᵊnəl fˈudz dˈʊɹɪŋ ðə spɹˈɪŋ fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The restaurant sells different kinds of snacks from all over China.",
+   "key": "28262742",
+   "text": "The restaurant sells different kinds of snacks from all over China.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/28262742.opus",
+   "ps": "ðə ɹˈɛstəɹənt sˈɛlz dˈɪfəɹənt kˈIndz ʌv snˈæks fɹʌm ˈɔl ˈOvəɹ ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These two dishes have a similar taste because both use mutton.",
+   "key": "35267b80",
+   "text": "These two dishes have a similar taste because both use mutton.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/35267b80.opus",
+   "ps": "ðˌiz tˈu dˈɪʃᵻz hæv ɐ sˈɪmᵊləɹ tˈAst bəkˈʌz bˈOθ jˈuz mˈʌtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa told us many interesting stories after the family dinner.",
+   "key": "21a0375c",
+   "text": "Grandpa told us many interesting stories after the family dinner.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/21a0375c.opus",
+   "ps": "ɡɹˈændpˌɑ tˈOld ˌʌs mˈɛni ˈɪntɹəstɪŋ stˈɔɹiz ˈæftəɹ ðə fˈæmᵊli dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are two main reasons why I love cooking at home.",
+   "key": "095f121c",
+   "text": "There are two main reasons why I love cooking at home.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/095f121c.opus",
+   "ps": "ðˌɛɹ ɑɹ tˈu mˈAn ɹˈizᵊnz wˌI ˌI lˈʌv kˈʊkɪŋ æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Working with classmates helps us solve hard math problems easily.",
+   "key": "7931afa5",
+   "text": "Working with classmates helps us solve hard math problems easily.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/7931afa5.opus",
+   "ps": "wˈɜɹkɪŋ wɪð klˈæsmˌAts hˈɛlps ˌʌs sˈɑlv hˈɑɹd mˈæθ pɹˈɑbləmz ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We need to buy many things before our family trip.",
+   "key": "d3312e24",
+   "text": "We need to buy many things before our family trip.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d3312e24.opus",
+   "ps": "wˌi nˈid tə bˈI mˈɛni θˈɪŋz bəfˈɔɹ ˌWəɹ fˈæmᵊli tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This bowl of hot beef soup tastes really delicious today.",
+   "key": "7ff425fd",
+   "text": "This bowl of hot beef soup tastes really delicious today.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/7ff425fd.opus",
+   "ps": "ðˌɪs bˈOl ʌv hˈɑt bˈif sˈup tˈAsts ɹˈiᵊli dəlˈɪʃəs tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The fresh bread still feels warm when I hold it.",
+   "key": "adde59eb",
+   "text": "The fresh bread still feels warm when I hold it.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/adde59eb.opus",
+   "ps": "ðə fɹˈɛʃ bɹˈɛd stˈɪl fˈilz wˈɔɹm wˌɛn ˌI hˈOld ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That round mooncake looks like a bright full moon tonight.",
+   "key": "44b37b7c",
+   "text": "That round mooncake looks like a bright full moon tonight.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/44b37b7c.opus",
+   "ps": "ðˈæt ɹˈWnd mˈuŋkAk lˈʊks lˈIk ɐ bɹˈIt fˈʊl mˈun tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Your idea for a family picnic this Sunday sounds wonderful.",
+   "key": "2dd44d0b",
+   "text": "Your idea for a family picnic this Sunday sounds wonderful.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/2dd44d0b.opus",
+   "ps": "jˌʊɹ Idˈiə fɔɹ ɐ fˈæmᵊli pˈɪknˌɪk ðɪs sˈʌndˌA sˈWndz wˈʌndəɹfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister and I often help to clean the kitchen after dinner.",
+   "key": "14947b69",
+   "text": "My sister and I often help to clean the kitchen after dinner.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/14947b69.opus",
+   "ps": "mˌI sˈɪstəɹ ænd ˌI ˈɔfᵊn hˈɛlp tə klˈin ðə kˈɪʧᵊn ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many students choose to eat fruit instead of sweet snacks.",
+   "key": "2695ea2c",
+   "text": "Many students choose to eat fruit instead of sweet snacks.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/2695ea2c.opus",
+   "ps": "mˈɛni stˈudᵊnts ʧˈuz tʊ ˈit fɹˈut ɪnstˈɛd ʌv swˈit snˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents and I want to visit my grandma next Sunday.",
+   "key": "25dea3d1",
+   "text": "My parents and I want to visit my grandma next Sunday.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/25dea3d1.opus",
+   "ps": "mˌI pˈɛɹᵊnts ænd ˌI wˈɑnt tə vˈɪzət mI ɡɹˈændmˌɑ nˈɛkst sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We usually start to prepare the New Year dinner at noon.",
+   "key": "edfa8cb1",
+   "text": "We usually start to prepare the New Year dinner at noon.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/edfa8cb1.opus",
+   "ps": "wˌi jˈuʒəwəli stˈɑɹt tə pɹipˈɛɹ ðə nˈu jˈɪɹ dˈɪnəɹ æt nˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Reading and swimming are two of my favorite hobbies after school.",
+   "key": "edfdc40e",
+   "text": "Reading and swimming are two of my favorite hobbies after school.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/edfdc40e.opus",
+   "ps": "ɹˈidɪŋ ænd swˈɪmɪŋ ɑɹ tˈu ʌv mI fˈAvəɹət hˈɑbiz ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone shared some good ideas for our class party last week.",
+   "key": "058f3021",
+   "text": "Everyone shared some good ideas for our class party last week.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/058f3021.opus",
+   "ps": "ˈɛvɹiwən ʃˈɛɹd sˌʌm ɡˈʊd Idˈiəz fɔɹ ˌWəɹ klˈæs pˈɑɹTi lˈæst wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She was very happy to hear the good news from home.",
+   "key": "f0db3429",
+   "text": "She was very happy to hear the good news from home.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/f0db3429.opus",
+   "ps": "ʃˌi wʌz vˈɛɹi hˈæpi tə hˈɪɹ ðə ɡˈʊd nˈuz fɹʌm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We sent our best wishes to our teachers on Teachers' Day.",
+   "key": "c4431c1f",
+   "text": "We sent our best wishes to our teachers on Teachers' Day.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/c4431c1f.opus",
+   "ps": "wˌi sˈɛnt ˌWəɹ bˈɛst wˈɪʃᵻz tʊ ˌWəɹ tˈiʧəɹz ˌɔn tˈiʧəɹz dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is snowing heavily, so the kids cannot play outside today.",
+   "key": "81a6c74e",
+   "text": "It is snowing heavily, so the kids cannot play outside today.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/81a6c74e.opus",
+   "ps": "ˌɪt ɪz snˈOɪŋ hˈɛvəli , sˌO ðə kˈɪdz kənˈɑt plˈA ˌWtsˈId tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My whole family always has a big dinner together on Sundays.",
+   "key": "29b1009c",
+   "text": "My whole family always has a big dinner together on Sundays.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/29b1009c.opus",
+   "ps": "mˌI hˈOl fˈæmᵊli ˈɔlwˌAz hæz ɐ bˈɪɡ dˈɪnəɹ təɡˈɛðəɹ ˌɔn sˈʌndˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I am busy now, so I will call you back later.",
+   "key": "58d25d34",
+   "text": "I am busy now, so I will call you back later.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/58d25d34.opus",
+   "ps": "ˌI ɐm bˈɪzi nˈW , sˌO ˌI wɪl kˈɔl ju bˈæk lˈATəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody knows exactly when the next bus will arrive here.",
+   "key": "6781dccb",
+   "text": "Nobody knows exactly when the next bus will arrive here.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6781dccb.opus",
+   "ps": "nˈObˌɑdi nˈOz ɪɡzˈæktli wˌɛn ðə nˈɛkst bˈʌs wɪl əɹˈIv hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched the last fireworks of the night from our window.",
+   "key": "982e90fa",
+   "text": "We watched the last fireworks of the night from our window.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/982e90fa.opus",
+   "ps": "wˌi wˈɑʧt ðə lˈæst fˈIəɹwˌɜɹks ʌv ðə nˈIt fɹʌm ˌWəɹ wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mum cooked a special meal for my thirteenth birthday.",
+   "key": "db6db7dd",
+   "text": "My mum cooked a special meal for my thirteenth birthday.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/db6db7dd.opus",
+   "ps": "mˌI mˈʌm kˈʊkt ɐ spˈɛʃᵊl mˈil fɔɹ mI θˌɜɹtˈinθ bˈɜɹθdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She put some small bowls on the table before dinner started.",
+   "key": "368da1e2",
+   "text": "She put some small bowls on the table before dinner started.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/368da1e2.opus",
+   "ps": "ʃˌi pˌʊt sˌʌm smˈɔl bˈOlz ˌɔn ðə tˈAbᵊl bəfˈɔɹ dˈɪnəɹ stˈɑɹTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My dad always orders a large bowl of mutton noodles.",
+   "key": "d830dd4e",
+   "text": "My dad always orders a large bowl of mutton noodles.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d830dd4e.opus",
+   "ps": "mˌI dˈæd ˈɔlwˌAz ˈɔɹdəɹz ɐ lˈɑɹʤ bˈOl ʌv mˈʌtᵊn nˈudᵊlz ."
   },
   {
    "kind": "s",

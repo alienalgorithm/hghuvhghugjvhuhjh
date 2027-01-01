@@ -2085,6 +2085,483 @@
   },
   {
    "kind": "w",
+   "w": "top",
+   "pos": "n.",
+   "key": "top",
+   "text": "top.",
+   "ps": "tˈɑp .",
+   "file": "audio/w/top.opus"
+  },
+  {
+   "kind": "w",
+   "w": "point",
+   "pos": "n.",
+   "key": "point",
+   "text": "point.",
+   "ps": "pˈYnt .",
+   "file": "audio/w/point.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wing",
+   "pos": "n.",
+   "key": "wing",
+   "text": "wing.",
+   "ps": "wˈɪŋ .",
+   "file": "audio/w/wing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fastest",
+   "pos": "adj.",
+   "key": "fastest",
+   "text": "fastest.",
+   "ps": "fˈæstᵻst .",
+   "file": "audio/w/fastest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "slowest",
+   "pos": "adj.",
+   "key": "slowest",
+   "text": "slowest.",
+   "ps": "slˈOᵻst .",
+   "file": "audio/w/slowest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hardest",
+   "pos": "adj.",
+   "key": "hardest",
+   "text": "hardest.",
+   "ps": "hˈɑɹdɪst .",
+   "file": "audio/w/hardest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "latest",
+   "pos": "adj.",
+   "key": "latest",
+   "text": "latest.",
+   "ps": "lˈATᵻst .",
+   "file": "audio/w/latest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.opus"
+  },
+  {
+   "kind": "w",
+   "w": "names",
+   "pos": "n.",
+   "key": "names",
+   "text": "names.",
+   "ps": "nˈAmz .",
+   "file": "audio/w/names.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clothes",
+   "pos": "n.",
+   "key": "clothes",
+   "text": "clothes.",
+   "ps": "klˈOðz .",
+   "file": "audio/w/clothes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prices",
+   "pos": "n.",
+   "key": "prices",
+   "text": "prices.",
+   "ps": "pɹˈIsᵻz .",
+   "file": "audio/w/prices.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colours",
+   "pos": "n.",
+   "key": "colours",
+   "text": "colours.",
+   "ps": "kˈʌləɹz .",
+   "file": "audio/w/colours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run",
+   "pos": "v.",
+   "key": "run",
+   "text": "run.",
+   "ps": "ɹˈʌn .",
+   "file": "audio/w/run.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat",
+   "pos": "v.",
+   "key": "eat",
+   "text": "eat.",
+   "ps": "ˈit .",
+   "file": "audio/w/eat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think",
+   "pos": "v.",
+   "key": "think",
+   "text": "think.",
+   "ps": "θˈɪŋk .",
+   "file": "audio/w/think.opus"
+  },
+  {
+   "kind": "w",
+   "w": "swim",
+   "pos": "v.",
+   "key": "swim",
+   "text": "swim.",
+   "ps": "swˈɪm .",
+   "file": "audio/w/swim.opus"
+  },
+  {
+   "kind": "w",
+   "w": "years",
+   "pos": "n.",
+   "key": "years",
+   "text": "years.",
+   "ps": "jˈɪɹz .",
+   "file": "audio/w/years.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hours",
+   "pos": "n.",
+   "key": "hours",
+   "text": "hours.",
+   "ps": "ˈWəɹz .",
+   "file": "audio/w/hours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kilometres",
+   "pos": "n.",
+   "key": "kilometres",
+   "text": "kilometres.",
+   "ps": "kəlˈɑməTəɹz .",
+   "file": "audio/w/kilometres.opus"
+  },
+  {
+   "kind": "w",
+   "w": "metres",
+   "pos": "n.",
+   "key": "metres",
+   "text": "metres.",
+   "ps": "mˈiTəɹz .",
+   "file": "audio/w/metres.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bodies",
+   "pos": "n.",
+   "key": "bodies",
+   "text": "bodies.",
+   "ps": "bˈɑdiz .",
+   "file": "audio/w/bodies.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heads",
+   "pos": "n.",
+   "key": "heads",
+   "text": "heads.",
+   "ps": "hˈɛdz .",
+   "file": "audio/w/heads.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mouths",
+   "pos": "n.",
+   "key": "mouths",
+   "text": "mouths.",
+   "ps": "mˈWðz .",
+   "file": "audio/w/mouths.opus"
+  },
+  {
+   "kind": "w",
+   "w": "necks",
+   "pos": "n.",
+   "key": "necks",
+   "text": "necks.",
+   "ps": "nˈɛks .",
+   "file": "audio/w/necks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "my",
+   "pos": "pron.",
+   "key": "my",
+   "text": "my.",
+   "ps": "mˈI .",
+   "file": "audio/w/my.opus"
+  },
+  {
+   "kind": "w",
+   "w": "your",
+   "pos": "pron.",
+   "key": "your",
+   "text": "your.",
+   "ps": "jˈʊɹ .",
+   "file": "audio/w/your.opus"
+  },
+  {
+   "kind": "w",
+   "w": "our",
+   "pos": "pron.",
+   "key": "our",
+   "text": "our.",
+   "ps": "ˈWəɹ .",
+   "file": "audio/w/our.opus"
+  },
+  {
+   "kind": "w",
+   "w": "their",
+   "pos": "pron.",
+   "key": "their",
+   "text": "their.",
+   "ps": "ðˈɛɹ .",
+   "file": "audio/w/their.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quickly",
+   "pos": "adv.",
+   "key": "quickly",
+   "text": "quickly.",
+   "ps": "kwˈɪkli .",
+   "file": "audio/w/quickly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seriously",
+   "pos": "adv.",
+   "key": "seriously",
+   "text": "seriously.",
+   "ps": "sˈɪɹiəsli .",
+   "file": "audio/w/seriously.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortably",
+   "pos": "adv.",
+   "key": "comfortably",
+   "text": "comfortably.",
+   "ps": "kˈʌmfəɹTəbli .",
+   "file": "audio/w/comfortably.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carefully",
+   "pos": "adv.",
+   "key": "carefully",
+   "text": "carefully.",
+   "ps": "kˈɛɹfᵊli .",
+   "file": "audio/w/carefully.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play with",
+   "pos": "v. phr.",
+   "key": "play-with",
+   "text": "play with.",
+   "ps": "plˈA wɪð .",
+   "file": "audio/w/play-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "start with",
+   "pos": "v. phr.",
+   "key": "start-with",
+   "text": "start with.",
+   "ps": "stˈɑɹt wɪð .",
+   "file": "audio/w/start-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with",
+   "pos": "v. phr.",
+   "key": "communicate-with",
+   "text": "communicate with.",
+   "ps": "kəmjˈunəkˌAt wɪð .",
+   "file": "audio/w/communicate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare with",
+   "pos": "v. phr.",
+   "key": "compare-with",
+   "text": "compare with.",
+   "ps": "kəmpˈɛɹ wɪð .",
+   "file": "audio/w/compare-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in",
+   "pos": "prep.",
+   "key": "in",
+   "text": "in.",
+   "ps": "ˈɪn .",
+   "file": "audio/w/in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on",
+   "pos": "prep.",
+   "key": "on",
+   "text": "on.",
+   "ps": "ˈɔn .",
+   "file": "audio/w/on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at",
+   "pos": "prep.",
+   "key": "at",
+   "text": "at.",
+   "ps": "ˈæt .",
+   "file": "audio/w/at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for",
+   "pos": "prep.",
+   "key": "for",
+   "text": "for.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take",
+   "pos": "v.",
+   "key": "take",
+   "text": "take.",
+   "ps": "tˈAk .",
+   "file": "audio/w/take.opus"
+  },
+  {
+   "kind": "w",
+   "w": "borrow",
+   "pos": "v.",
+   "key": "borrow",
+   "text": "borrow.",
+   "ps": "bˈɑɹO .",
+   "file": "audio/w/borrow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hunt",
+   "pos": "v.",
+   "key": "hunt",
+   "text": "hunt.",
+   "ps": "hˈʌnt .",
+   "file": "audio/w/hunt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fresh",
+   "pos": "adj.",
+   "key": "fresh",
+   "text": "fresh.",
+   "ps": "fɹˈɛʃ .",
+   "file": "audio/w/fresh.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy",
+   "pos": "adj.",
+   "key": "healthy",
+   "text": "healthy.",
+   "ps": "hˈɛlθi .",
+   "file": "audio/w/healthy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old",
+   "pos": "adj.",
+   "key": "old",
+   "text": "old.",
+   "ps": "ˈOld .",
+   "file": "audio/w/old.opus"
+  },
+  {
+   "kind": "w",
+   "w": "young",
+   "pos": "adj.",
+   "key": "young",
+   "text": "young.",
+   "ps": "jˈʌŋ .",
+   "file": "audio/w/young.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lovely",
+   "pos": "adj.",
+   "key": "lovely",
+   "text": "lovely.",
+   "ps": "lˈʌvli .",
+   "file": "audio/w/lovely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "polite",
+   "pos": "adj.",
+   "key": "polite",
+   "text": "polite.",
+   "ps": "pəlˈIt .",
+   "file": "audio/w/polite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "developing",
+   "pos": "adj.",
+   "key": "developing",
+   "text": "developing.",
+   "ps": "dəvˈɛləpɪŋ .",
+   "file": "audio/w/developing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "challenging",
+   "pos": "adj.",
+   "key": "challenging",
+   "text": "challenging.",
+   "ps": "ʧˈælənʤɪŋ .",
+   "file": "audio/w/challenging.opus"
+  },
+  {
+   "kind": "w",
    "w": "sweep",
    "pos": "v.",
    "key": "sweep",
@@ -2145,15 +2622,6 @@
    "text": "metro.",
    "ps": "mˈɛtɹO .",
    "file": "audio/w/metro.opus"
-  },
-  {
-   "kind": "w",
-   "w": "take",
-   "pos": "v.",
-   "key": "take",
-   "text": "take.",
-   "ps": "tˈAk .",
-   "file": "audio/w/take.opus"
   },
   {
    "kind": "w",
@@ -2428,11 +2896,11 @@
   {
    "kind": "s",
    "sec": "sec-read-b",
-   "en": "▲ The researchers think it might be because many people have the same ideas about names.",
-   "key": "ca7b736a",
-   "text": "The researchers think it might be because many people have the same ideas about names.",
-   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/ca7b736a.opus",
-   "ps": "ðə ɹəsˈɜɹʧəɹz θˈɪŋk ɪt mˌIt bi bəkˈʌz mˈɛni pˈipᵊl hæv ðə sˈAm Idˈiəz əbˈWt nˈAmz ."
+   "en": "Why does this happen? The researchers think it might be because many people have the same ideas about names.",
+   "key": "e5d26eec",
+   "text": "Why does this happen? The researchers think it might be because many people have the same ideas about names.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/e5d26eec.opus",
+   "ps": "wˌI dˈʌz ðɪs hˈæpən ? ðə ɹəsˈɜɹʧəɹz θˈɪŋk ɪt mˌIt bi bəkˈʌz mˈɛni pˈipᵊl hæv ðə sˈAm Idˈiəz əbˈWt nˈAmz ."
   },
   {
    "kind": "s",
@@ -3756,6 +4224,546 @@
    "text": "I believe if we stick to our plans, we will all become better in the coming year!",
    "file": "audio/s/jn-8-eng-a-changqing-fin-2026/14079a3d.opus",
    "ps": "ˌI bəlˈiv ɪf wi stˈɪk tʊ ˌWəɹ plˈænz , wi wɪl ˈɔl bəkˈʌm bˈɛTəɹ ɪn ðə kˈʌmɪŋ jˈɪɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is fresh white snow on the top of that high mountain.",
+   "key": "d6655a17",
+   "text": "There is fresh white snow on the top of that high mountain.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/d6655a17.opus",
+   "ps": "ðˌɛɹ ɪz fɹˈɛʃ wˈIt snˈO ˌɔn ðə tˈɑp ʌv ðˈæt hˈI mˈWntᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Horses played a big role in farming and travel long ago.",
+   "key": "95ff0624",
+   "text": "Horses played a big role in farming and travel long ago.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/95ff0624.opus",
+   "ps": "hˈɔɹsᵻz plˈAd ɐ bˈɪɡ ɹˈOl ɪn fˈɑɹmɪŋ ænd tɹˈævᵊl lˈɔŋ əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She made an important point about how to care for horses.",
+   "key": "2d26c8b7",
+   "text": "She made an important point about how to care for horses.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/2d26c8b7.opus",
+   "ps": "ʃˌi mˌAd ɐn ɪmpˈɔɹtᵊnt pˈYnt əbˈWt hˌW tə kˈɛɹ fɔɹ hˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little bird hurt its left wing and could not fly.",
+   "key": "710bd064",
+   "text": "The little bird hurt its left wing and could not fly.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/710bd064.opus",
+   "ps": "ðə lˈɪTᵊl bˈɜɹd hˈɜɹt ɪts lˈɛft wˈɪŋ ænd kʊd nˌɑt flˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The high-speed train is the fastest way to visit other cities.",
+   "key": "671172f1",
+   "text": "The high-speed train is the fastest way to visit other cities.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/671172f1.opus",
+   "ps": "ðə hˈIspˌid tɹˈAn ɪz ðə fˈæstᵻst wˈA tə vˈɪzət ˈʌðəɹ sˈɪTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old turtle is the slowest animal in the small zoo.",
+   "key": "25489e3e",
+   "text": "The old turtle is the slowest animal in the small zoo.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/25489e3e.opus",
+   "ps": "ði ˈOld tˈɜɹTᵊl ɪz ðə slˈOᵻst ˈænəmᵊl ɪn ðə smˈɔl zˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Learning to ride a horse was the hardest part for me.",
+   "key": "fb3119a9",
+   "text": "Learning to ride a horse was the hardest part for me.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/fb3119a9.opus",
+   "ps": "lˈɜɹnɪŋ tə ɹˈId ɐ hˈɔɹs wʌz ðə hˈɑɹdɪst pˈɑɹt fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We read the latest news about wild horses in this magazine.",
+   "key": "56f63258",
+   "text": "We read the latest news about wild horses in this magazine.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/56f63258.opus",
+   "ps": "wˌi ɹˈɛd ðə lˈATᵻst nˈuz əbˈWt wˈIld hˈɔɹsᵻz ɪn ðɪs mˈæɡəzˌin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We will visit the horse farm if it is sunny tomorrow.",
+   "key": "f42c503e",
+   "text": "We will visit the horse farm if it is sunny tomorrow.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/f42c503e.opus",
+   "ps": "wˌi wɪl vˈɪzət ðə hˈɔɹs fˈɑɹm ɪf ɪt ɪz sˈʌni təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cars are very fast, but many people still enjoy riding horses.",
+   "key": "7232bc13",
+   "text": "Cars are very fast, but many people still enjoy riding horses.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/7232bc13.opus",
+   "ps": "kˈɑɹz ɑɹ vˈɛɹi fˈæst , bˌʌt mˈɛni pˈipᵊl stˈɪl ɪnʤˈY ɹˈIdɪŋ hˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He still visits the old horse although he lives far away.",
+   "key": "15ca9718",
+   "text": "He still visits the old horse although he lives far away.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/15ca9718.opus",
+   "ps": "hˌi stˈɪl vˈɪzəts ði ˈOld hˈɔɹs ɔlðˈO hi lˈɪvz fˈɑɹ əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Children love this white horse because it is friendly and calm.",
+   "key": "75e7e38a",
+   "text": "Children love this white horse because it is friendly and calm.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/75e7e38a.opus",
+   "ps": "ʧˈɪldɹᵊn lˈʌv ðɪs wˈIt hˈɔɹs bəkˈʌz ɪt ɪz fɹˈɛndli ænd kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher gave cute names to all the young farm animals.",
+   "key": "8b02b3c9",
+   "text": "Our teacher gave cute names to all the young farm animals.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/8b02b3c9.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ ɡˈAv kjˈut nˈAmz tʊ ˈɔl ðə jˈʌŋ fˈɑɹm ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Riders should wear comfortable clothes before they get on a horse.",
+   "key": "0ac0ff0a",
+   "text": "Riders should wear comfortable clothes before they get on a horse.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/0ac0ff0a.opus",
+   "ps": "ɹˈIdəɹz ʃˌʊd wˈɛɹ kˈʌmfəɹTəbᵊl klˈOðz bəfˈɔɹ ðA ɡɛt ˌɔn ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The prices of fresh apples and carrots are very low today.",
+   "key": "6dee5c60",
+   "text": "The prices of fresh apples and carrots are very low today.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/6dee5c60.opus",
+   "ps": "ðə pɹˈIsᵻz ʌv fɹˈɛʃ ˈæpᵊlz ænd kˈɛɹəts ɑɹ vˈɛɹi lˈO tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Wild birds in the forest have feathers of many bright colours.",
+   "key": "b8c9e76b",
+   "text": "Wild birds in the forest have feathers of many bright colours.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/b8c9e76b.opus",
+   "ps": "wˈIld bˈɜɹdz ɪn ðə fˈɔɹəst hæv fˈɛðəɹz ʌv mˈɛni bɹˈIt kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Young horses love to run freely on the wide green grass.",
+   "key": "eb196ce6",
+   "text": "Young horses love to run freely on the wide green grass.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/eb196ce6.opus",
+   "ps": "jˈʌŋ hˈɔɹsᵻz lˈʌv tə ɹˈʌn fɹˈili ˌɔn ðə wˈId ɡɹˈin ɡɹˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Horses like to eat fresh green grass and sweet red apples.",
+   "key": "96a5156b",
+   "text": "Horses like to eat fresh green grass and sweet red apples.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/96a5156b.opus",
+   "ps": "hˈɔɹsᵻz lˈIk tʊ ˈit fɹˈɛʃ ɡɹˈin ɡɹˈæs ænd swˈit ɹˈɛd ˈæpᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students need quiet time to think carefully about this science question.",
+   "key": "1dd6c495",
+   "text": "Students need quiet time to think carefully about this science question.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/1dd6c495.opus",
+   "ps": "stˈudᵊnts nˈid kwˈIət tˈIm tə θˈɪŋk kˈɛɹfᵊli əbˈWt ðɪs sˈIəns kwˈɛsʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Ducks use their wide feet to swim fast in the lake.",
+   "key": "0842d941",
+   "text": "Ducks use their wide feet to swim fast in the lake.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/0842d941.opus",
+   "ps": "dˈʌks jˈuz ðɛɹ wˈId fˈit tə swˈɪm fˈæst ɪn ðə lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandfather has kept three strong horses for ten years.",
+   "key": "3ad9498e",
+   "text": "My grandfather has kept three strong horses for ten years.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/3ad9498e.opus",
+   "ps": "mˌI ɡɹˈændfˌɑðəɹ hæz kˈɛpt θɹˈi stɹˈɔŋ hˈɔɹsᵻz fɔɹ tˈɛn jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It takes about two hours to reach the farm by bus.",
+   "key": "11c6f40c",
+   "text": "It takes about two hours to reach the farm by bus.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/11c6f40c.opus",
+   "ps": "ˌɪt tˈAks əbˈWt tˈu ˈWəɹz tə ɹˈiʧ ðə fˈɑɹm bI bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school is about five kilometres away from the city museum.",
+   "key": "dd4c60e5",
+   "text": "Our school is about five kilometres away from the city museum.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/dd4c60e5.opus",
+   "ps": "ˌWəɹ skˈul ɪz əbˈWt fˈIv kəlˈɑməTəɹz əwˈA fɹʌm ðə sˈɪTi mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That tall tree beside the horse barn is ten metres high.",
+   "key": "0471a6cb",
+   "text": "That tall tree beside the horse barn is ten metres high.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/0471a6cb.opus",
+   "ps": "ðˈæt tˈɔl tɹˈi bəsˈId ðə hˈɔɹs bˈɑɹn ɪz tˈɛn mˈiTəɹz hˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Bears have thick fur to keep their bodies warm in winter.",
+   "key": "f94ba6ad",
+   "text": "Bears have thick fur to keep their bodies warm in winter.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/f94ba6ad.opus",
+   "ps": "bˈɛɹz hæv θˈɪk fˈɜɹ tə kˈip ðɛɹ bˈɑdiz wˈɔɹm ɪn wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The horses lifted their heads when they heard the farmer's voice.",
+   "key": "7bb52fef",
+   "text": "The horses lifted their heads when they heard the farmer's voice.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/7bb52fef.opus",
+   "ps": "ðə hˈɔɹsᵻz lˈɪftᵻd ðɛɹ hˈɛdz wˌɛn ðA hˈɜɹd ðə fˈɑɹməɹz vˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The hungry baby birds opened their mouths wide to wait for food.",
+   "key": "46afd3cc",
+   "text": "The hungry baby birds opened their mouths wide to wait for food.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/46afd3cc.opus",
+   "ps": "ðə hˈʌŋɡɹi bˈAbi bˈɜɹdz ˈOpᵊnd ðɛɹ mˈWðz wˈId tə wˈAt fɔɹ fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Giraffes have very long necks so they can reach high leaves.",
+   "key": "8b59399d",
+   "text": "Giraffes have very long necks so they can reach high leaves.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/8b59399d.opus",
+   "ps": "ʤəɹˈæfs hæv vˈɛɹi lˈɔŋ nˈɛks sˌO ðA kæn ɹˈiʧ hˈI lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I always brush my little dog's hair after we walk outside.",
+   "key": "0ce1ba31",
+   "text": "I always brush my little dog's hair after we walk outside.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/0ce1ba31.opus",
+   "ps": "ˌI ˈɔlwˌAz bɹˈʌʃ mI lˈɪTᵊl dˈɔɡz hˈɛɹ ˈæftəɹ wi wˈɔk ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please wash your hands carefully after you feed the farm animals.",
+   "key": "304cc991",
+   "text": "Please wash your hands carefully after you feed the farm animals.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/304cc991.opus",
+   "ps": "plˈiz wˈɔʃ jʊɹ hˈændz kˈɛɹfᵊli ˈæftəɹ ju fˈid ðə fˈɑɹm ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We took many photos during our class trip to the zoo.",
+   "key": "1d978b96",
+   "text": "We took many photos during our class trip to the zoo.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/1d978b96.opus",
+   "ps": "wˌi tˈʊk mˈɛni fˈOTˌOz dˈʊɹɪŋ ˌWəɹ klˈæs tɹˈɪp tə ðə zˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Elephants use their long noses to pick up apples and grass.",
+   "key": "a99a9433",
+   "text": "Elephants use their long noses to pick up apples and grass.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/a99a9433.opus",
+   "ps": "ˈɛləfənts jˈuz ðɛɹ lˈɔŋ nˈOzᵻz tə pˈɪk ˌʌp ˈæpᵊlz ænd ɡɹˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The scared rabbit ran quickly into the tall grass to hide.",
+   "key": "f2019ad2",
+   "text": "The scared rabbit ran quickly into the tall grass to hide.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/f2019ad2.opus",
+   "ps": "ðə skˈɛɹd ɹˈæbət ɹˈæn kwˈɪkli ˈɪntu ðə tˈɔl ɡɹˈæs tə hˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We should think seriously before we decide to keep a horse.",
+   "key": "5a130b4e",
+   "text": "We should think seriously before we decide to keep a horse.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/5a130b4e.opus",
+   "ps": "wˌi ʃˌʊd θˈɪŋk sˈɪɹiəsli bəfˈɔɹ wi dəsˈId tə kˈip ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The tired cat slept comfortably on the warm sofa all afternoon.",
+   "key": "b572603d",
+   "text": "The tired cat slept comfortably on the warm sofa all afternoon.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/b572603d.opus",
+   "ps": "ðə tˈIəɹd kˈæt slˈɛpt kˈʌmfəɹTəbli ˌɔn ðə wˈɔɹm sˈOfə ˈɔl ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We watched the wild horses carefully from behind the wooden fence.",
+   "key": "c07c45cd",
+   "text": "We watched the wild horses carefully from behind the wooden fence.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/c07c45cd.opus",
+   "ps": "wˌi wˈɑʧt ðə wˈIld hˈɔɹsᵻz kˈɛɹfᵊli fɹʌm bəhˈInd ðə wˈʊdᵊn fˈɛns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My younger brother loves to play with the friendly farm dog.",
+   "key": "e5353d30",
+   "text": "My younger brother loves to play with the friendly farm dog.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/e5353d30.opus",
+   "ps": "mˌI jˈʌŋɡəɹ bɹˈʌðəɹ lˈʌvz tə plˈA wɪð ðə fɹˈɛndli fˈɑɹm dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our animal science class will start with a short horse video.",
+   "key": "d05d3f40",
+   "text": "Our animal science class will start with a short horse video.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/d05d3f40.opus",
+   "ps": "ˌWəɹ ˈænəmᵊl sˈIəns klˈæs wɪl stˈɑɹt wɪð ɐ ʃˈɔɹt hˈɔɹs vˈɪdiO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can communicate with our friends easily by writing short messages.",
+   "key": "774241b3",
+   "text": "We can communicate with our friends easily by writing short messages.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/774241b3.opus",
+   "ps": "wˌi kæn kəmjˈunəkˌAt wɪð ˌWəɹ fɹˈɛndz ˈizᵊli bI ɹˈITɪŋ ʃˈɔɹt mˈɛsɪʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "How does a young horse compare with an old farm horse?",
+   "key": "124165cf",
+   "text": "How does a young horse compare with an old farm horse?",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/124165cf.opus",
+   "ps": "hˌW dˈʌz ɐ jˈʌŋ hˈɔɹs kəmpˈɛɹ wɪð ɐn ˈOld fˈɑɹm hˈɔɹs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Several strong horses are eating green grass in the big field.",
+   "key": "96165c59",
+   "text": "Several strong horses are eating green grass in the big field.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/96165c59.opus",
+   "ps": "sˈɛvəɹəl stɹˈɔŋ hˈɔɹsᵻz ɑɹ ˈiTɪŋ ɡɹˈin ɡɹˈæs ɪn ðə bˈɪɡ fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The farmer put a thick blanket on the horse's wide back.",
+   "key": "06d2e808",
+   "text": "The farmer put a thick blanket on the horse's wide back.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/06d2e808.opus",
+   "ps": "ðə fˈɑɹməɹ pˌʊt ɐ θˈɪk blˈæŋkət ˌɔn ðə hˈɔɹsᵻz wˈId bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The horses always get fresh water at seven o'clock every morning.",
+   "key": "f16d58d7",
+   "text": "The horses always get fresh water at seven o'clock every morning.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/f16d58d7.opus",
+   "ps": "ðə hˈɔɹsᵻz ˈɔlwˌAz ɡɛt fɹˈɛʃ wˈɔTəɹ æt sˈɛvən əklˈɑk ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "People visit that small village for many reasons every year.",
+   "key": "485806f2",
+   "text": "People visit that small village for many reasons every year.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/485806f2.opus",
+   "ps": "pˈipᵊl vˈɪzət ðˈæt smˈɔl vˈɪlɪʤ fɔɹ mˈɛni ɹˈizᵊnz ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Most students take the school bus to visit the science museum.",
+   "key": "d3917a89",
+   "text": "Most students take the school bus to visit the science museum.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/d3917a89.opus",
+   "ps": "mˈOst stˈudᵊnts tˈAk ðə skˈul bˈʌs tə vˈɪzət ðə sˈIəns mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cousins ride horses on the wide grassland every summer holiday.",
+   "key": "d4947e39",
+   "text": "My cousins ride horses on the wide grassland every summer holiday.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/d4947e39.opus",
+   "ps": "mˌI kˈʌzᵊnz ɹˈId hˈɔɹsᵻz ˌɔn ðə wˈId ɡɹˈæslˌænd ˈɛvəɹi sˈʌməɹ hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students often borrow books about wild animals from the school library.",
+   "key": "209d91ba",
+   "text": "Students often borrow books about wild animals from the school library.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/209d91ba.opus",
+   "ps": "stˈudᵊnts ˈɔfᵊn bˈɑɹO bˈʊks əbˈWt wˈIld ˈænəmᵊlz fɹʌm ðə skˈul lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Lions usually hunt smaller animals for food on the open grassland.",
+   "key": "2854d02d",
+   "text": "Lions usually hunt smaller animals for food on the open grassland.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/2854d02d.opus",
+   "ps": "lˈIənz jˈuʒəwəli hˈʌnt smˈɔləɹ ˈænəmᵊlz fɔɹ fˈud ˌɔn ði ˈOpᵊn ɡɹˈæslˌænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The horses stood in a quiet corner behind the red barn.",
+   "key": "60d68ea9",
+   "text": "The horses stood in a quiet corner behind the red barn.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/60d68ea9.opus",
+   "ps": "ðə hˈɔɹsᵻz stˈʊd ɪn ɐ kwˈIət kˈɔɹnəɹ bəhˈInd ðə ɹˈɛd bˈɑɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every morning, the farmer brings fresh grass to the hungry horses.",
+   "key": "8ffd8696",
+   "text": "Every morning, the farmer brings fresh grass to the hungry horses.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/8ffd8696.opus",
+   "ps": "ˈɛvəɹi mˈɔɹnɪŋ , ðə fˈɑɹməɹ bɹˈɪŋz fɹˈɛʃ ɡɹˈæs tə ðə hˈʌŋɡɹi hˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A healthy horse needs clean water, fresh grass, and daily exercise.",
+   "key": "127bba39",
+   "text": "A healthy horse needs clean water, fresh grass, and daily exercise.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/127bba39.opus",
+   "ps": "ɐ hˈɛlθi hˈɔɹs nˈidz klˈin wˈɔTəɹ , fɹˈɛʃ ɡɹˈæs , ænd dˈAli ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That smart dog can remember the way home from the park.",
+   "key": "b6344650",
+   "text": "That smart dog can remember the way home from the park.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/b6344650.opus",
+   "ps": "ðˈæt smˈɑɹt dˈɔɡ kæn ɹəmˈɛmbəɹ ðə wˈA hˈOm fɹʌm ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "An old farmer showed us how to feed the horses safely.",
+   "key": "e10167c6",
+   "text": "An old farmer showed us how to feed the horses safely.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/e10167c6.opus",
+   "ps": "ɐn ˈOld fˈɑɹməɹ ʃˈOd ˌʌs hˌW tə fˈid ðə hˈɔɹsᵻz sˈAfli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young horse stayed close to its mother on the farm.",
+   "key": "64de5dd7",
+   "text": "The young horse stayed close to its mother on the farm.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/64de5dd7.opus",
+   "ps": "ðə jˈʌŋ hˈɔɹs stˈAd klˈOs tʊ ɪts mˈʌðəɹ ˌɔn ðə fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We saw a lovely white pony near the wooden barn door.",
+   "key": "9ff84753",
+   "text": "We saw a lovely white pony near the wooden barn door.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/9ff84753.opus",
+   "ps": "wˌi sˈɔ ɐ lˈʌvli wˈIt pˈOni nˌɪɹ ðə wˈʊdᵊn bˈɑɹn dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The polite boy always says thank you to his riding teacher.",
+   "key": "d897617f",
+   "text": "The polite boy always says thank you to his riding teacher.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/d897617f.opus",
+   "ps": "ðə pəlˈIt bˈY ˈɔlwˌAz sˈɛz θˈæŋk ju tə hɪz ɹˈIdɪŋ tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Dolphins are amazing animals because they can help people at sea.",
+   "key": "ed54c4ba",
+   "text": "Dolphins are amazing animals because they can help people at sea.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/ed54c4ba.opus",
+   "ps": "dˈɑlfənz ɑɹ əmˈAzɪŋ ˈænəmᵊlz bəkˈʌz ðA kæn hˈɛlp pˈipᵊl æt sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My outgoing sister loves to talk with everyone at the club.",
+   "key": "03d918fc",
+   "text": "My outgoing sister loves to talk with everyone at the club.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/03d918fc.opus",
+   "ps": "mˌI ˈWtɡˌOɪŋ sˈɪstəɹ lˈʌvz tə tˈɔk wɪð ˈɛvɹiwən æt ðə klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many new schools are opening in this developing country every year.",
+   "key": "400a5759",
+   "text": "Many new schools are opening in this developing country every year.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/400a5759.opus",
+   "ps": "mˈɛni nˈu skˈulz ɑɹ ˈOpᵊnɪŋ ɪn ðɪs dəvˈɛləpɪŋ kˈʌntɹi ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Training a wild horse is a challenging job for any rider.",
+   "key": "3c5f206e",
+   "text": "Training a wild horse is a challenging job for any rider.",
+   "file": "audio/s/jn-8-eng-a-changqing-fin-2026/3c5f206e.opus",
+   "ps": "tɹˈAnɪŋ ɐ wˈIld hˈɔɹs ɪz ɐ ʧˈælənʤɪŋ ʤˈɑb fɔɹ ˈɛni ɹˈIdəɹ ."
   },
   {
    "kind": "s",

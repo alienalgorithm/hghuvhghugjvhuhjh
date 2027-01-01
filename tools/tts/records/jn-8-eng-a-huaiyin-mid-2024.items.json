@@ -2,7 +2,8 @@
  "id": "jn-8-eng-a-huaiyin-mid-2024",
  "unknown": [
   "Wisse=wˈɪs",
-  "Yuko=jˈukO"
+  "Yuko=jˈukO",
+  "hometown=hˈOmtWn"
  ],
  "items": [
   {
@@ -109,8 +110,8 @@
    "w": "ask ... for advice",
    "pos": "phr.",
    "key": "ask-for-advice~0407f56d",
-   "text": "ask something for advice.",
-   "ps": "ˈæsk sˈʌmθˌɪŋ fɔɹ ədvˈIs .",
+   "text": "ask somebody for advice.",
+   "ps": "ˈæsk sˈʌmbədi fɔɹ ədvˈIs .",
    "file": "audio/w/ask-for-advice~0407f56d.opus"
   },
   {
@@ -1798,6 +1799,483 @@
   },
   {
    "kind": "w",
+   "w": "help",
+   "pos": "v.",
+   "key": "help",
+   "text": "help.",
+   "ps": "hˈɛlp .",
+   "file": "audio/w/help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "share",
+   "pos": "v.",
+   "key": "share",
+   "text": "share.",
+   "ps": "ʃˈɛɹ .",
+   "file": "audio/w/share.opus"
+  },
+  {
+   "kind": "w",
+   "w": "leave",
+   "pos": "v.",
+   "key": "leave",
+   "text": "leave.",
+   "ps": "lˈiv .",
+   "file": "audio/w/leave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "job",
+   "pos": "n.",
+   "key": "job",
+   "text": "job.",
+   "ps": "ʤˈɑb .",
+   "file": "audio/w/job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "habit",
+   "pos": "n.",
+   "key": "habit",
+   "text": "habit.",
+   "ps": "hˈæbət .",
+   "file": "audio/w/habit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "question",
+   "pos": "n.",
+   "key": "question",
+   "text": "question.",
+   "ps": "kwˈɛsʧᵊn .",
+   "file": "audio/w/question.opus"
+  },
+  {
+   "kind": "w",
+   "w": "important",
+   "pos": "adj.",
+   "key": "important",
+   "text": "important.",
+   "ps": "ɪmpˈɔɹtᵊnt .",
+   "file": "audio/w/important.opus"
+  },
+  {
+   "kind": "w",
+   "w": "different",
+   "pos": "adj.",
+   "key": "different",
+   "text": "different.",
+   "ps": "dˈɪfəɹənt .",
+   "file": "audio/w/different.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interested",
+   "pos": "adj.",
+   "key": "interested",
+   "text": "interested.",
+   "ps": "ˈɪntɹəstᵻd .",
+   "file": "audio/w/interested.opus"
+  },
+  {
+   "kind": "w",
+   "w": "breakfast",
+   "pos": "n.",
+   "key": "breakfast",
+   "text": "breakfast.",
+   "ps": "bɹˈɛkfəst .",
+   "file": "audio/w/breakfast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lunch",
+   "pos": "n.",
+   "key": "lunch",
+   "text": "lunch.",
+   "ps": "lˈʌnʧ .",
+   "file": "audio/w/lunch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dinner",
+   "pos": "n.",
+   "key": "dinner",
+   "text": "dinner.",
+   "ps": "dˈɪnəɹ .",
+   "file": "audio/w/dinner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "home",
+   "pos": "n.",
+   "key": "home",
+   "text": "home.",
+   "ps": "hˈOm .",
+   "file": "audio/w/home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "or",
+   "pos": "conj.",
+   "key": "or",
+   "text": "or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "it",
+   "pos": "pron.",
+   "key": "it",
+   "text": "it.",
+   "ps": "ˈɪt .",
+   "file": "audio/w/it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "us",
+   "pos": "pron.",
+   "key": "us",
+   "text": "us.",
+   "ps": "ˈʌs .",
+   "file": "audio/w/us.opus"
+  },
+  {
+   "kind": "w",
+   "w": "her",
+   "pos": "pron.",
+   "key": "her",
+   "text": "her.",
+   "ps": "hˈɜɹ .",
+   "file": "audio/w/her.opus"
+  },
+  {
+   "kind": "w",
+   "w": "them",
+   "pos": "pron.",
+   "key": "them",
+   "text": "them.",
+   "ps": "ðˈɛm .",
+   "file": "audio/w/them.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheap",
+   "pos": "adj.",
+   "key": "cheap",
+   "text": "cheap.",
+   "ps": "ʧˈip .",
+   "file": "audio/w/cheap.opus"
+  },
+  {
+   "kind": "w",
+   "w": "useless",
+   "pos": "adj.",
+   "key": "useless",
+   "text": "useless.",
+   "ps": "jˈusləs .",
+   "file": "audio/w/useless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "noisy",
+   "pos": "adj.",
+   "key": "noisy",
+   "text": "noisy.",
+   "ps": "nˈYzi .",
+   "file": "audio/w/noisy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "begin",
+   "pos": "v.",
+   "key": "begin",
+   "text": "begin.",
+   "ps": "bəɡˈɪn .",
+   "file": "audio/w/begin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise",
+   "pos": "v.",
+   "key": "exercise",
+   "text": "exercise.",
+   "ps": "ˈɛksəɹsˌIz .",
+   "file": "audio/w/exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "v.",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "plans",
+   "pos": "n.",
+   "key": "plans",
+   "text": "plans.",
+   "ps": "plˈænz .",
+   "file": "audio/w/plans.opus"
+  },
+  {
+   "kind": "w",
+   "w": "trouble",
+   "pos": "n.",
+   "key": "trouble",
+   "text": "trouble.",
+   "ps": "tɹˈʌbᵊl .",
+   "file": "audio/w/trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reports",
+   "pos": "n.",
+   "key": "reports",
+   "text": "reports.",
+   "ps": "ɹəpˈɔɹts .",
+   "file": "audio/w/reports.opus"
+  },
+  {
+   "kind": "w",
+   "w": "money",
+   "pos": "n.",
+   "key": "money",
+   "text": "money.",
+   "ps": "mˈʌni .",
+   "file": "audio/w/money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "late",
+   "pos": "adv.",
+   "key": "late",
+   "text": "late.",
+   "ps": "lˈAt .",
+   "file": "audio/w/late.opus"
+  },
+  {
+   "kind": "w",
+   "w": "well",
+   "pos": "adv.",
+   "key": "well",
+   "text": "well.",
+   "ps": "wˈɛl .",
+   "file": "audio/w/well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hard",
+   "pos": "adv.",
+   "key": "hard",
+   "text": "hard.",
+   "ps": "hˈɑɹd .",
+   "file": "audio/w/hard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast",
+   "pos": "adv.",
+   "key": "fast",
+   "text": "fast.",
+   "ps": "fˈæst .",
+   "file": "audio/w/fast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sad",
+   "pos": "adj.",
+   "key": "sad",
+   "text": "sad.",
+   "ps": "sˈæd .",
+   "file": "audio/w/sad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happy",
+   "pos": "adj.",
+   "key": "happy",
+   "text": "happy.",
+   "ps": "hˈæpi .",
+   "file": "audio/w/happy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angry",
+   "pos": "adj.",
+   "key": "angry",
+   "text": "angry.",
+   "ps": "ˈæŋɡɹi .",
+   "file": "audio/w/angry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sorry",
+   "pos": "adj.",
+   "key": "sorry",
+   "text": "sorry.",
+   "ps": "sˈɔɹi .",
+   "file": "audio/w/sorry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "no",
+   "pos": "det.",
+   "key": "no",
+   "text": "no.",
+   "ps": "nˈO .",
+   "file": "audio/w/no.opus"
+  },
+  {
+   "kind": "w",
+   "w": "many",
+   "pos": "det.",
+   "key": "many",
+   "text": "many.",
+   "ps": "mˈɛni .",
+   "file": "audio/w/many.opus"
+  },
+  {
+   "kind": "w",
+   "w": "good",
+   "pos": "adj.",
+   "key": "good",
+   "text": "good.",
+   "ps": "ɡˈʊd .",
+   "file": "audio/w/good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "more",
+   "pos": "det.",
+   "key": "more",
+   "text": "more.",
+   "ps": "mˈɔɹ .",
+   "file": "audio/w/more.opus"
+  },
+  {
+   "kind": "w",
+   "w": "still",
+   "pos": "adv.",
+   "key": "still",
+   "text": "still.",
+   "ps": "stˈɪl .",
+   "file": "audio/w/still.opus"
+  },
+  {
+   "kind": "w",
+   "w": "just",
+   "pos": "adv.",
+   "key": "just",
+   "text": "just.",
+   "ps": "ʤˈʌst .",
+   "file": "audio/w/just.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hardly",
+   "pos": "adv.",
+   "key": "hardly",
+   "text": "hardly.",
+   "ps": "hˈɑɹdli .",
+   "file": "audio/w/hardly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "also",
+   "pos": "adv.",
+   "key": "also",
+   "text": "also.",
+   "ps": "ˈɔlsO .",
+   "file": "audio/w/also.opus"
+  },
+  {
+   "kind": "w",
+   "w": "book",
+   "pos": "n.",
+   "key": "book",
+   "text": "book.",
+   "ps": "bˈʊk .",
+   "file": "audio/w/book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "school",
+   "pos": "n.",
+   "key": "school",
+   "text": "school.",
+   "ps": "skˈul .",
+   "file": "audio/w/school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "picture",
+   "pos": "n.",
+   "key": "picture",
+   "text": "picture.",
+   "ps": "pˈɪkʧəɹ .",
+   "file": "audio/w/picture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "new",
+   "pos": "adj.",
+   "key": "new",
+   "text": "new.",
+   "ps": "nˈu .",
+   "file": "audio/w/new.opus"
+  },
+  {
+   "kind": "w",
+   "w": "big",
+   "pos": "adj.",
+   "key": "big",
+   "text": "big.",
+   "ps": "bˈɪɡ .",
+   "file": "audio/w/big.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enjoyable",
+   "pos": "adj.",
+   "key": "enjoyable",
+   "text": "enjoyable.",
+   "ps": "ɪnʤˈYəbᵊl .",
+   "file": "audio/w/enjoyable.opus"
+  },
+  {
+   "kind": "w",
    "w": "go fishing",
    "pos": "v. phr.",
    "key": "go-fishing",
@@ -1813,24 +2291,6 @@
    "text": "how often.",
    "ps": "hˌW ˈɔfᵊn .",
    "file": "audio/w/how-often.opus"
-  },
-  {
-   "kind": "w",
-   "w": "exercise",
-   "pos": "v.",
-   "key": "exercise",
-   "text": "exercise.",
-   "ps": "ˈɛksəɹsˌIz .",
-   "file": "audio/w/exercise.opus"
-  },
-  {
-   "kind": "w",
-   "w": "hard",
-   "pos": "adv.",
-   "key": "hard",
-   "text": "hard.",
-   "ps": "hˈɑɹd .",
-   "file": "audio/w/hard.opus"
   },
   {
    "kind": "w",
@@ -3388,6 +3848,546 @@
    "text": "Yours, Li Hua.",
    "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/6057e532.opus",
    "ps": "jˈɔɹz , lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I want to help new students find their classrooms in our school.",
+   "key": "c79bd5d0",
+   "text": "I want to help new students find their classrooms in our school.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/c79bd5d0.opus",
+   "ps": "ˌI wˈɑnt tə hˈɛlp nˈu stˈudᵊnts fˈInd ðɛɹ klˈæsɹˌumz ɪn ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We like to share our favorite snacks with new classmates at lunch.",
+   "key": "a8cf73fe",
+   "text": "We like to share our favorite snacks with new classmates at lunch.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/a8cf73fe.opus",
+   "ps": "wˌi lˈIk tə ʃˈɛɹ ˌWəɹ fˈAvəɹət snˈæks wɪð nˈu klˈæsmˌAts æt lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You are welcome to join our group for lunch in the dining hall.",
+   "key": "dcec2b2d",
+   "text": "You are welcome to join our group for lunch in the dining hall.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/dcec2b2d.opus",
+   "ps": "jˌu ɑɹ wˈɛlkəm tə ʤˈYn ˌWəɹ ɡɹˈup fɔɹ lˈʌnʧ ɪn ðə dˈInɪŋ hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We plan to leave the dining hall together right after finishing lunch.",
+   "key": "f6475f1e",
+   "text": "We plan to leave the dining hall together right after finishing lunch.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/f6475f1e.opus",
+   "ps": "wˌi plˈæn tə lˈiv ðə dˈInɪŋ hˈɔl təɡˈɛðəɹ ɹˈIt ˈæftəɹ fˈɪnɪʃɪŋ lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Making a clear study plan is a good way to improve your grades.",
+   "key": "fc2be8db",
+   "text": "Making a clear study plan is a good way to improve your grades.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/fc2be8db.opus",
+   "ps": "mˈAkɪŋ ɐ klˈɪɹ stˈʌdi plˈæn ɪz ɐ ɡˈʊd wˈA tʊ ɪmpɹˈuv jʊɹ ɡɹˈAdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle found a new job at a computer company last month.",
+   "key": "ae6a38fe",
+   "text": "My uncle found a new job at a computer company last month.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/ae6a38fe.opus",
+   "ps": "mˌI ˈʌŋkəl fˈWnd ɐ nˈu ʤˈɑb æt ɐ kəmpjˈuTəɹ kˈʌmpᵊni lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Reading for twenty minutes before bed is a healthy habit for students.",
+   "key": "066347b5",
+   "text": "Reading for twenty minutes before bed is a healthy habit for students.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/066347b5.opus",
+   "ps": "ɹˈidɪŋ fɔɹ twˈɛnti mˈɪnəts bəfˈɔɹ bˈɛd ɪz ɐ hˈɛlθi hˈæbət fɔɹ stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new student raised his hand to ask an interesting question in class.",
+   "key": "cb39b3f8",
+   "text": "The new student raised his hand to ask an interesting question in class.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/cb39b3f8.opus",
+   "ps": "ðə nˈu stˈudᵊnt ɹˈAzd hɪz hˈænd tʊ ˈæsk ɐn ˈɪntɹəstɪŋ kwˈɛsʧᵊn ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is very important for new students to feel welcome at school.",
+   "key": "6545e041",
+   "text": "It is very important for new students to feel welcome at school.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/6545e041.opus",
+   "ps": "ˌɪt ɪz vˈɛɹi ɪmpˈɔɹtᵊnt fɔɹ nˈu stˈudᵊnts tə fˈil wˈɛlkəm æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My new school is quite different from the small one in my hometown.",
+   "key": "d5d0290a",
+   "text": "My new school is quite different from the small one in my hometown.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/d5d0290a.opus",
+   "ps": "mˌI nˈu skˈul ɪz kwˈIt dˈɪfəɹənt fɹʌm ðə smˈɔl wˈʌn ɪn mI hˈOmtWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some shy students find it difficult to talk with new classmates.",
+   "key": "7706f9b4",
+   "text": "Some shy students find it difficult to talk with new classmates.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/7706f9b4.opus",
+   "ps": "sˌʌm ʃˈI stˈudᵊnts fˈInd ɪt dˈɪfəkəlt tə tˈɔk wɪð nˈu klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many students in our class are interested in making simple computer apps.",
+   "key": "6ec343b9",
+   "text": "Many students in our class are interested in making simple computer apps.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/6ec343b9.opus",
+   "ps": "mˈɛni stˈudᵊnts ɪn ˌWəɹ klˈæs ɑɹ ˈɪntɹəstᵻd ɪn mˈAkɪŋ sˈɪmpəl kəmpjˈuTəɹ ˈæps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I usually have eggs and warm milk for breakfast before going to school.",
+   "key": "73086046",
+   "text": "I usually have eggs and warm milk for breakfast before going to school.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/73086046.opus",
+   "ps": "ˌI jˈuʒəwəli hæv ˈɛɡz ænd wˈɔɹm mˈɪlk fɔɹ bɹˈɛkfəst bəfˈɔɹ ɡˈOɪŋ tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Students in our school can sit anywhere they like during lunch.",
+   "key": "83d86d21",
+   "text": "Students in our school can sit anywhere they like during lunch.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/83d86d21.opus",
+   "ps": "stˈudᵊnts ɪn ˌWəɹ skˈul kæn sˈɪt ˈɛniwˌɛɹ ðA lˈIk dˈʊɹɪŋ lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents always ask me about my school day over dinner.",
+   "key": "ae8bd5ef",
+   "text": "My parents always ask me about my school day over dinner.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/ae8bd5ef.opus",
+   "ps": "mˌI pˈɛɹᵊnts ˈɔlwˌAz ˈæsk mˌi əbˈWt mI skˈul dˈA ˈOvəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister likes to stay at home and read on rainy weekends.",
+   "key": "4e5c21f6",
+   "text": "My sister likes to stay at home and read on rainy weekends.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/4e5c21f6.opus",
+   "ps": "mˌI sˈɪstəɹ lˈIks tə stˈA æt hˈOm ænd ɹˈid ˌɔn ɹˈAni wˈikˌɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dining hall was full, so we waited for an empty table.",
+   "key": "e272ea6b",
+   "text": "The dining hall was full, so we waited for an empty table.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/e272ea6b.opus",
+   "ps": "ðə dˈInɪŋ hˈɔl wʌz fˈʊl , sˌO wi wˈATᵻd fɔɹ ɐn ˈɛmpti tˈAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can sit with our class or join your friends over there.",
+   "key": "d8012211",
+   "text": "You can sit with our class or join your friends over there.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/d8012211.opus",
+   "ps": "jˌu kæn sˈɪt wɪð ˌWəɹ klˈæs ɔɹ ʤˈYn jʊɹ fɹˈɛndz ˈOvəɹ ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please call me right away if you have any trouble at school.",
+   "key": "90bdfbdf",
+   "text": "Please call me right away if you have any trouble at school.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/90bdfbdf.opus",
+   "ps": "plˈiz kˈɔl mˌi ɹˈIt əwˈA ɪf ju hæv ˈɛni tɹˈʌbᵊl æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I wanted to sit with them, but I was too shy then.",
+   "key": "9ab03f78",
+   "text": "I wanted to sit with them, but I was too shy then.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/9ab03f78.opus",
+   "ps": "ˌI wˈɑntᵻd tə sˈɪt wɪð ðˌɛm , bˌʌt ˌI wʌz tˈu ʃˈI ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That lunch app is so useful that many students love using it.",
+   "key": "2364db18",
+   "text": "That lunch app is so useful that many students love using it.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/2364db18.opus",
+   "ps": "ðˈæt lˈʌnʧ ˈæp ɪz sˌO jˈusfᵊl ðæt mˈɛni stˈudᵊnts lˈʌv jˈuzɪŋ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our head teacher always encourages us to be friendly to new classmates.",
+   "key": "67346e92",
+   "text": "Our head teacher always encourages us to be friendly to new classmates.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/67346e92.opus",
+   "ps": "ˌWəɹ hˈɛd tˈiʧəɹ ˈɔlwˌAz ɪnkˈɜɹɪʤᵻz ˌʌs tə bi fɹˈɛndli tə nˈu klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new girl felt much better after we invited her to lunch.",
+   "key": "a976daef",
+   "text": "The new girl felt much better after we invited her to lunch.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/a976daef.opus",
+   "ps": "ðə nˈu ɡˈɜɹl fˈɛlt mˈʌʧ bˈɛTəɹ ˈæftəɹ wi ɪnvˈITᵻd hɜɹ tə lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Those new students looked lonely, so we walked over to greet them.",
+   "key": "af23dd1d",
+   "text": "Those new students looked lonely, so we walked over to greet them.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/af23dd1d.opus",
+   "ps": "ðˌOz nˈu stˈudᵊnts lˈʊkt lˈOnli , sˌO wi wˈɔkt ˈOvəɹ tə ɡɹˈit ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The fruit salad in our school dining hall is fresh and cheap.",
+   "key": "f70feaac",
+   "text": "The fruit salad in our school dining hall is fresh and cheap.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/f70feaac.opus",
+   "ps": "ðə fɹˈut sˈæləd ɪn ˌWəɹ skˈul dˈInɪŋ hˈɔl ɪz fɹˈɛʃ ænd ʧˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A phone with a dead battery is completely useless during a trip.",
+   "key": "64d43fb9",
+   "text": "A phone with a dead battery is completely useless during a trip.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/64d43fb9.opus",
+   "ps": "ɐ fˈOn wɪð ɐ dˈɛd bˈæTəɹi ɪz kəmplˈitli jˈusləs dˈʊɹɪŋ ɐ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dining hall gets very noisy when hundreds of students talk together.",
+   "key": "e542dec7",
+   "text": "The dining hall gets very noisy when hundreds of students talk together.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/e542dec7.opus",
+   "ps": "ðə dˈInɪŋ hˈɔl ɡɛts vˈɛɹi nˈYzi wˌɛn hˈʌndɹədz ʌv stˈudᵊnts tˈɔk təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The rules of this classroom game are very simple for everyone to learn.",
+   "key": "51130f6e",
+   "text": "The rules of this classroom game are very simple for everyone to learn.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/51130f6e.opus",
+   "ps": "ðə ɹˈulz ʌv ðɪs klˈæsɹˌum ɡˈAm ɑɹ vˈɛɹi sˈɪmpəl fɔɹ ˈɛvɹiwən tə lˈɜɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We are ready to begin our group discussion right after the break.",
+   "key": "cd7cf907",
+   "text": "We are ready to begin our group discussion right after the break.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/cd7cf907.opus",
+   "ps": "wˌi ɑɹ ɹˈɛdi tə bəɡˈɪn ˌWəɹ ɡɹˈup dəskˈʌʃən ɹˈIt ˈæftəɹ ðə bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many students choose to exercise on the playground after finishing their classes.",
+   "key": "0f64fd5c",
+   "text": "Many students choose to exercise on the playground after finishing their classes.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/0f64fd5c.opus",
+   "ps": "mˈɛni stˈudᵊnts ʧˈuz tʊ ˈɛksəɹsˌIz ˌɔn ðə plˈAɡɹˌWnd ˈæftəɹ fˈɪnɪʃɪŋ ðɛɹ klˈæsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister wants to work at a library after she finishes college.",
+   "key": "a3c76029",
+   "text": "My sister wants to work at a library after she finishes college.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/a3c76029.opus",
+   "ps": "mˌI sˈɪstəɹ wˈɑnts tə wˈɜɹk æt ɐ lˈIbɹˌɛɹi ˈæftəɹ ʃi fˈɪnəʃᵻz kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let's decide what time to meet at the school gate tomorrow morning.",
+   "key": "4f5fde23",
+   "text": "Let's decide what time to meet at the school gate tomorrow morning.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/4f5fde23.opus",
+   "ps": "lˈɛts dəsˈId wˌʌt tˈIm tə mˈit æt ðə skˈul ɡˈAt təmˈɑɹO mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We usually make weekend plans with our friends on Friday afternoon.",
+   "key": "61139640",
+   "text": "We usually make weekend plans with our friends on Friday afternoon.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/61139640.opus",
+   "ps": "wˌi jˈuʒəwəli mˌAk wˈikˌɛnd plˈænz wɪð ˌWəɹ fɹˈɛndz ˌɔn fɹˈIdˌA ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Nobody likes classmates who always make trouble during quiet study time.",
+   "key": "8b11303b",
+   "text": "Nobody likes classmates who always make trouble during quiet study time.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/8b11303b.opus",
+   "ps": "nˈObˌɑdi lˈIks klˈæsmˌAts hˌu ˈɔlwˌAz mˌAk tɹˈʌbᵊl dˈʊɹɪŋ kwˈIət stˈʌdi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our science teacher asked us to write short reports about our experiment.",
+   "key": "19929e8e",
+   "text": "Our science teacher asked us to write short reports about our experiment.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/19929e8e.opus",
+   "ps": "ˌWəɹ sˈIəns tˈiʧəɹ ˈæskt ˌʌs tə ɹˈIt ʃˈɔɹt ɹəpˈɔɹts əbˈWt ˌWəɹ ɪkspˈɛɹəmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That young student did not build the free app to make money.",
+   "key": "236f857e",
+   "text": "That young student did not build the free app to make money.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/236f857e.opus",
+   "ps": "ðˈæt jˈʌŋ stˈudᵊnt dˈɪd nˌɑt bˈɪld ðə fɹˈi ˈæp tə mˌAk mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Tom missed the early bus and arrived late for his math class.",
+   "key": "d1cc80ad",
+   "text": "Tom missed the early bus and arrived late for his math class.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/d1cc80ad.opus",
+   "ps": "tˈɑm mˈɪst ði ˈɜɹli bˈʌs ænd əɹˈIvd lˈAt fɔɹ hɪz mˈæθ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our new classmate plays basketball very well and quickly made many friends.",
+   "key": "f151a092",
+   "text": "Our new classmate plays basketball very well and quickly made many friends.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/f151a092.opus",
+   "ps": "ˌWəɹ nˈu klˈæsmˌAt plˈAz bˈæskətbˌɔl vˈɛɹi wˈɛl ænd kwˈɪkli mˌAd mˈɛni fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She practiced hard every morning before the school English speech contest.",
+   "key": "1fe210f8",
+   "text": "She practiced hard every morning before the school English speech contest.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/1fe210f8.opus",
+   "ps": "ʃˌi pɹˈæktəst hˈɑɹd ˈɛvəɹi mˈɔɹnɪŋ bəfˈɔɹ ðə skˈul ˈɪŋɡlɪʃ spˈiʧ kˈɑntˌɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy ran fast across the playground to catch up with his friends.",
+   "key": "b208939e",
+   "text": "The boy ran fast across the playground to catch up with his friends.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/b208939e.opus",
+   "ps": "ðə bˈY ɹˈæn fˈæst əkɹˈɔs ðə plˈAɡɹˌWnd tə kˈæʧ ˌʌp wɪð hɪz fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little girl felt sad when she had nobody to talk with.",
+   "key": "b5f8b302",
+   "text": "The little girl felt sad when she had nobody to talk with.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/b5f8b302.opus",
+   "ps": "ðə lˈɪTᵊl ɡˈɜɹl fˈɛlt sˈæd wˌɛn ʃi hæd nˈObˌɑdi tə tˈɔk wɪð ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My parents were very happy to see me make new friends quickly.",
+   "key": "ae7e5756",
+   "text": "My parents were very happy to see me make new friends quickly.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/ae7e5756.opus",
+   "ps": "mˌI pˈɛɹᵊnts wɜɹ vˈɛɹi hˈæpi tə sˈi mˌi mˌAk nˈu fɹˈɛndz kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our teacher seldom gets angry when students make honest mistakes in class.",
+   "key": "c3b32da0",
+   "text": "Our teacher seldom gets angry when students make honest mistakes in class.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/c3b32da0.opus",
+   "ps": "ˌWəɹ tˈiʧəɹ sˈɛldəm ɡɛts ˈæŋɡɹi wˌɛn stˈudᵊnts mˌAk ˈɑnəst məstˈAks ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I felt really sorry for forgetting to invite Tom to our lunch.",
+   "key": "3dd68e96",
+   "text": "I felt really sorry for forgetting to invite Tom to our lunch.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/3dd68e96.opus",
+   "ps": "ˌI fˈɛlt ɹˈiᵊli sˈɔɹi fɔɹ fəɹɡˈɛTɪŋ tʊ ɪnvˈIt tˈɑm tʊ ˌWəɹ lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "During her first week, the new student had no friends at school.",
+   "key": "c7524dfb",
+   "text": "During her first week, the new student had no friends at school.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/c7524dfb.opus",
+   "ps": "dˈʊɹɪŋ hɜɹ fˈɜɹst wˈik , ðə nˈu stˈudᵊnt hæd nˈO fɹˈɛndz æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After joining the reading club, Amy made many friends in her grade.",
+   "key": "497795f1",
+   "text": "After joining the reading club, Amy made many friends in her grade.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/497795f1.opus",
+   "ps": "ˈæftəɹ ʤˈYnɪŋ ðə ɹˈidɪŋ klˈʌb , ˈAmi mˌAd mˈɛni fɹˈɛndz ɪn hɜɹ ɡɹˈAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Having good friends at school makes every lunch break warm and fun.",
+   "key": "b89ed205",
+   "text": "Having good friends at school makes every lunch break warm and fun.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/b89ed205.opus",
+   "ps": "hˈævɪŋ ɡˈʊd fɹˈɛndz æt skˈul mˌAks ˈɛvəɹi lˈʌnʧ bɹˈAk wˈɔɹm ænd fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school built a bigger dining hall to hold more students easily.",
+   "key": "424ae7cc",
+   "text": "Our school built a bigger dining hall to hold more students easily.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/424ae7cc.opus",
+   "ps": "ˌWəɹ skˈul bˈɪlt ɐ bˈɪɡəɹ dˈInɪŋ hˈɔl tə hˈOld mˈɔɹ stˈudᵊnts ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although they moved away, we still send messages to each other often.",
+   "key": "121b89fc",
+   "text": "Although they moved away, we still send messages to each other often.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/121b89fc.opus",
+   "ps": "ɔlðˈO ðA mˈuvd əwˈA , wi stˈɪl sˈɛnd mˈɛsɪʤᵻz tʊ ˈiʧ ˈʌðəɹ ˈɔfᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He just wanted a quiet corner to finish his lunch by himself.",
+   "key": "fd391510",
+   "text": "He just wanted a quiet corner to finish his lunch by himself.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/fd391510.opus",
+   "ps": "hˌi ʤˈʌst wˈɑntᵻd ɐ kwˈIət kˈɔɹnəɹ tə fˈɪnəʃ hɪz lˈʌnʧ bI hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shy boy hardly spoke to anyone during his first school week.",
+   "key": "77ae659c",
+   "text": "The shy boy hardly spoke to anyone during his first school week.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/77ae659c.opus",
+   "ps": "ðə ʃˈI bˈY hˈɑɹdli spˈOk tʊ ˈɛniwˌʌn dˈʊɹɪŋ hɪz fˈɜɹst skˈul wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Besides playing basketball, Mike also enjoys painting in the school art club.",
+   "key": "0bb89069",
+   "text": "Besides playing basketball, Mike also enjoys painting in the school art club.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/0bb89069.opus",
+   "ps": "bəsˈIdz plˈAɪŋ bˈæskətbˌɔl , mˈIk ˈɔlsO ɪnʤˈYz pˈAntɪŋ ɪn ðə skˈul ˈɑɹt klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The famous writer gave a helpful talk about reading at our school.",
+   "key": "823a73ec",
+   "text": "The famous writer gave a helpful talk about reading at our school.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/823a73ec.opus",
+   "ps": "ðə fˈAməs ɹˈITəɹ ɡˈAv ɐ hˈɛlpfᵊl tˈɔk əbˈWt ɹˈidɪŋ æt ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I borrowed an interesting book about friendship from the school library yesterday.",
+   "key": "e509e9c9",
+   "text": "I borrowed an interesting book about friendship from the school library yesterday.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/e509e9c9.opus",
+   "ps": "ˌI bˈɑɹOd ɐn ˈɪntɹəstɪŋ bˈʊk əbˈWt fɹˈɛndʃˌɪp fɹʌm ðə skˈul lˈIbɹˌɛɹi jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school holds a welcome party for new students every autumn.",
+   "key": "00218f26",
+   "text": "Our school holds a welcome party for new students every autumn.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/00218f26.opus",
+   "ps": "ˌWəɹ skˈul hˈOldz ɐ wˈɛlkəm pˈɑɹTi fɔɹ nˈu stˈudᵊnts ˈɛvəɹi ˈɔTəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Amy drew a colorful picture of our classroom and hung it up.",
+   "key": "e474f092",
+   "text": "Amy drew a colorful picture of our classroom and hung it up.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/e474f092.opus",
+   "ps": "ˈAmi dɹˈu ɐ kˈʌləɹfᵊl pˈɪkʧəɹ ʌv ˌWəɹ klˈæsɹˌum ænd hˈʌŋ ɪt ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We always learn something new when we talk with friends from other cities.",
+   "key": "4f9ecec2",
+   "text": "We always learn something new when we talk with friends from other cities.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/4f9ecec2.opus",
+   "ps": "wˌi ˈɔlwˌAz lˈɜɹn sˈʌmθˌɪŋ nˈu wˌɛn wi tˈɔk wɪð fɹˈɛndz fɹʌm ˈʌðəɹ sˈɪTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our class is planning something big for the coming school art festival.",
+   "key": "7f432cf4",
+   "text": "Our class is planning something big for the coming school art festival.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/7f432cf4.opus",
+   "ps": "ˌWəɹ klˈæs ɪz plˈænɪŋ sˈʌmθˌɪŋ bˈɪɡ fɔɹ ðə kˈʌmɪŋ skˈul ˈɑɹt fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Something similar happened to my cousin when she moved to a new city.",
+   "key": "e091fa3f",
+   "text": "Something similar happened to my cousin when she moved to a new city.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/e091fa3f.opus",
+   "ps": "sˈʌmθˌɪŋ sˈɪmᵊləɹ hˈæpənd tə mI kˈʌzᵊn wˌɛn ʃi mˈuvd tə ɐ nˈu sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Let's plan something enjoyable for all the new students this Friday afternoon.",
+   "key": "7a0949c2",
+   "text": "Let's plan something enjoyable for all the new students this Friday afternoon.",
+   "file": "audio/s/jn-8-eng-a-huaiyin-mid-2024/7a0949c2.opus",
+   "ps": "lˈɛts plˈæn sˈʌmθˌɪŋ ɪnʤˈYəbᵊl fɔɹ ˈɔl ðə nˈu stˈudᵊnts ðɪs fɹˈIdˌA ˌæftəɹnˈun ."
   },
   {
    "kind": "s",

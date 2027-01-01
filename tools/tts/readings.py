@@ -104,6 +104,10 @@ CONTEXT = [
     ("made our daily *lives* much", "lˈIvz"), ("Eat Well, *Live* Well", "lˈɪv"), ("Tip 2 *Use* easy words", "jˈuz"), ("Tip two *Use* easy words", "jˈuz"), ("It can \"see\" *objects* about", "ˈɑbʤəkts"),
     ("Egginton *Close*", "klˈOs"), ("our country,\" *Pan* told", "pˈɑn"), ("Mozi and Lu *Ban*", "bˈɑn"), ("B: *Mm*, he", "mˈʌm"), ("El Buen *Fin*", "fˈin"), ("St. *Louis*", "lˈuɪs"), ("*Louis* Leakey", "lˈuɪs"),
     ("shuo, xue, *dou*, chang", "dˈO"), ("shuo, xue, dou, *chang*", "ʧˈɑŋ"),
+    # 16 seeds did not pass: the same word, said the clearer way
+    ("\"*Hmmm*, that is interesting", "hˈʌm"), ("Let me think...*hmm*...I know", "hˈʌm"), ("But... *hmm*... I think", "hˈʌm"), ("But...*hmm*...I think", "hˈʌm"),
+    ("before *borrowing* your books again", "bˈɑɹOɪŋ"), ("The Smart *Borrowing* System", "bˈɑɹOɪŋ"), ("The *Xuelong* 2 is special", "ʃwˌɛlˈɔŋ"), ("In *Dayao*, a town", "dˌɑ jˈW"), ("craftsman Wang *Dayan*", "dˌɑ jˈɛn"),
+    ("important, *either* when you disagree", "ˈIðəɹ"), ("By the 6th century *BCE*, feathers", "bˌi sˌi ˈi"),
 ]
 
 BE = set("am is are was were be been being 'm 're 's get gets got getting gotten".split())

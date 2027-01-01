@@ -1140,8 +1140,8 @@
    "w": "share ... with",
    "pos": "phr.",
    "key": "share-with~66ef2b16",
-   "text": "share something with something.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "text": "share something with somebody.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
    "file": "audio/w/share-with~66ef2b16.opus"
   },
   {
@@ -1674,6 +1674,510 @@
    "text": "all over the world.",
    "ps": "ˈɔl ˈOvəɹ ðə wˈɜɹld .",
    "file": "audio/w/all-over-the-world.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crazy",
+   "pos": "adj.",
+   "key": "crazy",
+   "text": "crazy.",
+   "ps": "kɹˈAzi .",
+   "file": "audio/w/crazy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dangerous",
+   "pos": "adj.",
+   "key": "dangerous",
+   "text": "dangerous.",
+   "ps": "dˈAnʤəɹəs .",
+   "file": "audio/w/dangerous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expensive",
+   "pos": "adj.",
+   "key": "expensive",
+   "text": "expensive.",
+   "ps": "ɪkspˈɛnsɪv .",
+   "file": "audio/w/expensive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "great",
+   "pos": "adj.",
+   "key": "great",
+   "text": "great.",
+   "ps": "ɡɹˈAt .",
+   "file": "audio/w/great.opus"
+  },
+  {
+   "kind": "w",
+   "w": "simple",
+   "pos": "adj.",
+   "key": "simple",
+   "text": "simple.",
+   "ps": "sˈɪmpəl .",
+   "file": "audio/w/simple.opus"
+  },
+  {
+   "kind": "w",
+   "w": "delicious",
+   "pos": "adj.",
+   "key": "delicious",
+   "text": "delicious.",
+   "ps": "dəlˈɪʃəs .",
+   "file": "audio/w/delicious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "same",
+   "pos": "adj.",
+   "key": "same",
+   "text": "same.",
+   "ps": "sˈAm .",
+   "file": "audio/w/same.opus"
+  },
+  {
+   "kind": "w",
+   "w": "difficult",
+   "pos": "adj.",
+   "key": "difficult",
+   "text": "difficult.",
+   "ps": "dˈɪfəkəlt .",
+   "file": "audio/w/difficult.opus"
+  },
+  {
+   "kind": "w",
+   "w": "practice",
+   "pos": "v.",
+   "key": "practice",
+   "text": "practice.",
+   "ps": "pɹˈæktəs .",
+   "file": "audio/w/practice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare",
+   "pos": "v.",
+   "key": "compare",
+   "text": "compare.",
+   "ps": "kəmpˈɛɹ .",
+   "file": "audio/w/compare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "share",
+   "pos": "v.",
+   "key": "share",
+   "text": "share.",
+   "ps": "ʃˈɛɹ .",
+   "file": "audio/w/share.opus"
+  },
+  {
+   "kind": "w",
+   "w": "connect",
+   "pos": "v.",
+   "key": "connect",
+   "text": "connect.",
+   "ps": "kənˈɛkt .",
+   "file": "audio/w/connect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "came up with",
+   "pos": "v. phr.",
+   "key": "came-up-with",
+   "text": "came up with.",
+   "ps": "kˈAm ˌʌp wɪð .",
+   "file": "audio/w/came-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "took care of",
+   "pos": "v. phr.",
+   "key": "took-care-of",
+   "text": "took care of.",
+   "ps": "tˈʊk kˈɛɹ ʌv .",
+   "file": "audio/w/took-care-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "got on with",
+   "pos": "v. phr.",
+   "key": "got-on-with",
+   "text": "got on with.",
+   "ps": "ɡɑt ˈɔn wɪð .",
+   "file": "audio/w/got-on-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "took part in",
+   "pos": "v. phr.",
+   "key": "took-part-in",
+   "text": "took part in.",
+   "ps": "tˈʊk pˈɑɹt ˈɪn .",
+   "file": "audio/w/took-part-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "or",
+   "pos": "conj.",
+   "key": "or",
+   "text": "or.",
+   "ps": "ˈɔɹ .",
+   "file": "audio/w/or.opus"
+  },
+  {
+   "kind": "w",
+   "w": "and",
+   "pos": "conj.",
+   "key": "and",
+   "text": "and.",
+   "ps": "ˈænd .",
+   "file": "audio/w/and.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as",
+   "pos": "conj.",
+   "key": "as",
+   "text": "as.",
+   "ps": "ˈæz .",
+   "file": "audio/w/as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "but",
+   "pos": "conj.",
+   "key": "but",
+   "text": "but.",
+   "ps": "bˈʌt .",
+   "file": "audio/w/but.opus"
+  },
+  {
+   "kind": "w",
+   "w": "chance",
+   "pos": "n.",
+   "key": "chance",
+   "text": "chance.",
+   "ps": "ʧˈæns .",
+   "file": "audio/w/chance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "change",
+   "pos": "n.",
+   "key": "change",
+   "text": "change.",
+   "ps": "ʧˈAnʤ .",
+   "file": "audio/w/change.opus"
+  },
+  {
+   "kind": "w",
+   "w": "check",
+   "pos": "n.",
+   "key": "check",
+   "text": "check.",
+   "ps": "ʧˈɛk .",
+   "file": "audio/w/check.opus"
+  },
+  {
+   "kind": "w",
+   "w": "still",
+   "pos": "adv.",
+   "key": "still",
+   "text": "still.",
+   "ps": "stˈɪl .",
+   "file": "audio/w/still.opus"
+  },
+  {
+   "kind": "w",
+   "w": "also",
+   "pos": "adv.",
+   "key": "also",
+   "text": "also.",
+   "ps": "ˈɔlsO .",
+   "file": "audio/w/also.opus"
+  },
+  {
+   "kind": "w",
+   "w": "really",
+   "pos": "adv.",
+   "key": "really",
+   "text": "really.",
+   "ps": "ɹˈiᵊli .",
+   "file": "audio/w/really.opus"
+  },
+  {
+   "kind": "w",
+   "w": "only",
+   "pos": "adv.",
+   "key": "only",
+   "text": "only.",
+   "ps": "ˈOnli .",
+   "file": "audio/w/only.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lived",
+   "pos": "v.",
+   "key": "lived",
+   "text": "lived.",
+   "ps": "lˈɪvd .",
+   "file": "audio/w/lived.opus"
+  },
+  {
+   "kind": "w",
+   "w": "played",
+   "pos": "v.",
+   "key": "played",
+   "text": "played.",
+   "ps": "plˈAd .",
+   "file": "audio/w/played.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worked",
+   "pos": "v.",
+   "key": "worked",
+   "text": "worked.",
+   "ps": "wˈɜɹkt .",
+   "file": "audio/w/worked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "passed",
+   "pos": "v.",
+   "key": "passed",
+   "text": "passed.",
+   "ps": "pˈæst .",
+   "file": "audio/w/passed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lesson",
+   "pos": "n.",
+   "key": "lesson",
+   "text": "lesson.",
+   "ps": "lˈɛsən .",
+   "file": "audio/w/lesson.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hobby",
+   "pos": "n.",
+   "key": "hobby",
+   "text": "hobby.",
+   "ps": "hˈɑbi .",
+   "file": "audio/w/hobby.opus"
+  },
+  {
+   "kind": "w",
+   "w": "game",
+   "pos": "n.",
+   "key": "game",
+   "text": "game.",
+   "ps": "ɡˈAm .",
+   "file": "audio/w/game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "picked",
+   "pos": "v.",
+   "key": "picked",
+   "text": "picked.",
+   "ps": "pˈɪkt .",
+   "file": "audio/w/picked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "asked",
+   "pos": "v.",
+   "key": "asked",
+   "text": "asked.",
+   "ps": "ˈæskt .",
+   "file": "audio/w/asked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "saved",
+   "pos": "v.",
+   "key": "saved",
+   "text": "saved.",
+   "ps": "sˈAvd .",
+   "file": "audio/w/saved.opus"
+  },
+  {
+   "kind": "w",
+   "w": "provided",
+   "pos": "v.",
+   "key": "provided",
+   "text": "provided.",
+   "ps": "pɹəvˈIdᵻd .",
+   "file": "audio/w/provided.opus"
+  },
+  {
+   "kind": "w",
+   "w": "decision",
+   "pos": "n.",
+   "key": "decision",
+   "text": "decision.",
+   "ps": "dəsˈɪʒᵊn .",
+   "file": "audio/w/decision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excuse",
+   "pos": "n.",
+   "key": "excuse",
+   "text": "excuse.",
+   "ps": "ɪkskjˈus .",
+   "file": "audio/w/excuse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "story",
+   "pos": "n.",
+   "key": "story",
+   "text": "story.",
+   "ps": "stˈɔɹi .",
+   "file": "audio/w/story.opus"
+  },
+  {
+   "kind": "w",
+   "w": "way",
+   "pos": "n.",
+   "key": "way",
+   "text": "way.",
+   "ps": "wˈA .",
+   "file": "audio/w/way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "question",
+   "pos": "n.",
+   "key": "question",
+   "text": "question.",
+   "ps": "kwˈɛsʧᵊn .",
+   "file": "audio/w/question.opus"
+  },
+  {
+   "kind": "w",
+   "w": "plan",
+   "pos": "n.",
+   "key": "plan",
+   "text": "plan.",
+   "ps": "plˈæn .",
+   "file": "audio/w/plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "true",
+   "pos": "adj.",
+   "key": "true",
+   "text": "true.",
+   "ps": "tɹˈu .",
+   "file": "audio/w/true.opus"
+  },
+  {
+   "kind": "w",
+   "w": "honest",
+   "pos": "adj.",
+   "key": "honest",
+   "text": "honest.",
+   "ps": "ˈɑnəst .",
+   "file": "audio/w/honest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "funny",
+   "pos": "adj.",
+   "key": "funny",
+   "text": "funny.",
+   "ps": "fˈʌni .",
+   "file": "audio/w/funny.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy",
+   "pos": "adj.",
+   "key": "easy",
+   "text": "easy.",
+   "ps": "ˈizi .",
+   "file": "audio/w/easy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mistake",
+   "pos": "n.",
+   "key": "mistake",
+   "text": "mistake.",
+   "ps": "məstˈAk .",
+   "file": "audio/w/mistake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "idea",
+   "pos": "n.",
+   "key": "idea",
+   "text": "idea.",
+   "ps": "Idˈiə .",
+   "file": "audio/w/idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "promise",
+   "pos": "n.",
+   "key": "promise",
+   "text": "promise.",
+   "ps": "pɹˈɑməs .",
+   "file": "audio/w/promise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "habit",
+   "pos": "n.",
+   "key": "habit",
+   "text": "habit.",
+   "ps": "hˈæbət .",
+   "file": "audio/w/habit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "receives",
+   "pos": "v.",
+   "key": "receives",
+   "text": "receives.",
+   "ps": "ɹəsˈivz .",
+   "file": "audio/w/receives.opus"
+  },
+  {
+   "kind": "w",
+   "w": "searches",
+   "pos": "v.",
+   "key": "searches",
+   "text": "searches.",
+   "ps": "sˈɜɹʧᵻz .",
+   "file": "audio/w/searches.opus"
+  },
+  {
+   "kind": "w",
+   "w": "holds",
+   "pos": "v.",
+   "key": "holds",
+   "text": "holds.",
+   "ps": "hˈOldz .",
+   "file": "audio/w/holds.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prepares",
+   "pos": "v.",
+   "key": "prepares",
+   "text": "prepares.",
+   "ps": "pɹipˈɛɹz .",
+   "file": "audio/w/prepares.opus"
   },
   {
    "kind": "w",
@@ -3168,6 +3672,546 @@
    "text": "I hope my hometown will become even more modern and welcome visitors from all over the world!",
    "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/a19fa409.opus",
    "ps": "ˌI hˈOp mI hˈOmtWn wɪl bəkˈʌm ˈivən mˈɔɹ mˈɑdəɹn ænd wˈɛlkəm vˈɪzəTəɹz fɹʌm ˈɔl ˈOvəɹ ðə wˈɜɹld !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She had a crazy plan to cook fifty dishes in one night.",
+   "key": "f0bba701",
+   "text": "She had a crazy plan to cook fifty dishes in one night.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/f0bba701.opus",
+   "ps": "ʃˌi hæd ɐ kɹˈAzi plˈæn tə kˈʊk fˈɪfti dˈɪʃᵻz ɪn wˈʌn nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Leaving the gas stove on all night is a dangerous mistake.",
+   "key": "ec4a6e87",
+   "text": "Leaving the gas stove on all night is a dangerous mistake.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/ec4a6e87.opus",
+   "ps": "lˈivɪŋ ðə ɡˈæs stˈOv ˌɔn ˈɔl nˈIt ɪz ɐ dˈAnʤəɹəs məstˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My aunt gave me an expensive cookbook as my birthday gift.",
+   "key": "18595f6e",
+   "text": "My aunt gave me an expensive cookbook as my birthday gift.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/18595f6e.opus",
+   "ps": "mˌI ˈænt ɡˈAv mˌi ɐn ɪkspˈɛnsɪv kˈʊkbˌʊk æz mI bˈɜɹθdˌA ɡˈɪft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Inviting friends over for homemade noodles is a great idea.",
+   "key": "bd1f5750",
+   "text": "Inviting friends over for homemade noodles is a great idea.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/bd1f5750.opus",
+   "ps": "ɪnvˈITɪŋ fɹˈɛndz ˈOvəɹ fɔɹ hˌOmmˈAd nˈudᵊlz ɪz ɐ ɡɹˈAt Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mom taught me a simple way to make vegetable soup.",
+   "key": "8c07b76c",
+   "text": "My mom taught me a simple way to make vegetable soup.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/8c07b76c.opus",
+   "ps": "mˌI mˈɑm tˈɔt mˌi ɐ sˈɪmpəl wˈA tə mˌAk vˈɛʤtəbəl sˈup ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Everyone brought a delicious dish to share at the weekend party.",
+   "key": "45cddff6",
+   "text": "Everyone brought a delicious dish to share at the weekend party.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/45cddff6.opus",
+   "ps": "ˈɛvɹiwən bɹˈɔt ɐ dəlˈɪʃəs dˈɪʃ tə ʃˈɛɹ æt ðə wˈikˌɛnd pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We have the same cooking hobby as our close friends.",
+   "key": "75b0edab",
+   "text": "We have the same cooking hobby as our close friends.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/75b0edab.opus",
+   "ps": "wˌi hæv ðə sˈAm kˈʊkɪŋ hˈɑbi æz ˌWəɹ klˈOs fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Learning to cook a new dish can be a difficult task at first.",
+   "key": "1b3c7bdb",
+   "text": "Learning to cook a new dish can be a difficult task at first.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/1b3c7bdb.opus",
+   "ps": "lˈɜɹnɪŋ tə kˈʊk ɐ nˈu dˈɪʃ kæn bi ɐ dˈɪfəkəlt tˈæsk æt fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My classmates and I practice speaking English together after school every day.",
+   "key": "12e29f65",
+   "text": "My classmates and I practice speaking English together after school every day.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/12e29f65.opus",
+   "ps": "mˌI klˈæsmˌAts ænd ˌI pɹˈæktəs spˈikɪŋ ˈɪŋɡlɪʃ təɡˈɛðəɹ ˈæftəɹ skˈul ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before buying a new bike, my parents always compare prices at different shops.",
+   "key": "a0e73dbe",
+   "text": "Before buying a new bike, my parents always compare prices at different shops.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/a0e73dbe.opus",
+   "ps": "bəfˈɔɹ bˈIɪŋ ɐ nˈu bˈIk , mI pˈɛɹᵊnts ˈɔlwˌAz kəmpˈɛɹ pɹˈIsᵻz æt dˈɪfəɹənt ʃˈɑps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My friends and I often share good books with each other on weekends.",
+   "key": "3b3c74fe",
+   "text": "My friends and I often share good books with each other on weekends.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/3b3c74fe.opus",
+   "ps": "mˌI fɹˈɛndz ænd ˌI ˈɔfᵊn ʃˈɛɹ ɡˈʊd bˈʊks wɪð ˈiʧ ˈʌðəɹ ˌɔn wˈikˌɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These subway lines connect our neighborhood with the city center.",
+   "key": "c2e3c9f1",
+   "text": "These subway lines connect our neighborhood with the city center.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/c2e3c9f1.opus",
+   "ps": "ðˌiz sˈʌbwˌA lˈInz kənˈɛkt ˌWəɹ nˈAbəɹhˌʊd wɪð ðə sˈɪTi sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cousin came up with a fun game for our family dinner.",
+   "key": "b353181c",
+   "text": "My cousin came up with a fun game for our family dinner.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/b353181c.opus",
+   "ps": "mˌI kˈʌzᵊn kˈAm ˌʌp wɪð ɐ fˈʌn ɡˈAm fɔɹ ˌWəɹ fˈæmᵊli dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister took care of our neighbors' cat while they were away.",
+   "key": "b306cfae",
+   "text": "My sister took care of our neighbors' cat while they were away.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/b306cfae.opus",
+   "ps": "mˌI sˈɪstəɹ tˈʊk kˈɛɹ ʌv ˌWəɹ nˈAbəɹz kˈæt wˌIl ðA wɜɹ əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She got on with everyone in her new cooking club last year.",
+   "key": "e9403984",
+   "text": "She got on with everyone in her new cooking club last year.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/e9403984.opus",
+   "ps": "ʃˌi ɡɑt ˌɔn wɪð ˈɛvɹiwən ɪn hɜɹ nˈu kˈʊkɪŋ klˈʌb lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Many students took part in the cooking competition at our school.",
+   "key": "3c405f12",
+   "text": "Many students took part in the cooking competition at our school.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/3c405f12.opus",
+   "ps": "mˈɛni stˈudᵊnts tˈʊk pˈɑɹt ɪn ðə kˈʊkɪŋ kˌɑmpətˈɪʃən æt ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can cook dinner at home, or we can eat out tonight.",
+   "key": "c42ead3b",
+   "text": "We can cook dinner at home, or we can eat out tonight.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/c42ead3b.opus",
+   "ps": "wˌi kæn kˈʊk dˈɪnəɹ æt hˈOm , ɔɹ wi kæn ˈit ˈWt tənˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She bought a new cookbook, and she tried two recipes on Sunday.",
+   "key": "3702771b",
+   "text": "She bought a new cookbook, and she tried two recipes on Sunday.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/3702771b.opus",
+   "ps": "ʃˌi bˈɔt ɐ nˈu kˈʊkbˌʊk , ænd ʃi tɹˈId tˈu ɹˈɛsəpˌiz ˌɔn sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We talked happily about our favorite dishes as we cooked dinner together.",
+   "key": "eaf3f669",
+   "text": "We talked happily about our favorite dishes as we cooked dinner together.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/eaf3f669.opus",
+   "ps": "wˌi tˈɔkt hˈæpəli əbˈWt ˌWəɹ fˈAvəɹət dˈɪʃᵻz æz wi kˈʊkt dˈɪnəɹ təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I tried to bake a chocolate cake, but it burned in the oven.",
+   "key": "3ff116d5",
+   "text": "I tried to bake a chocolate cake, but it burned in the oven.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/3ff116d5.opus",
+   "ps": "ˌI tɹˈId tə bˈAk ɐ ʧˈɑkᵊlət kˈAk , bˌʌt ɪt bˈɜɹnd ɪn ði ˈʌvᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please give me another chance to make this soup much better.",
+   "key": "f1cdac9a",
+   "text": "Please give me another chance to make this soup much better.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/f1cdac9a.opus",
+   "ps": "plˈiz ɡˈɪv mˌi ənˈʌðəɹ ʧˈæns tə mˌAk ðɪs sˈup mˈʌʧ bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She made a wise choice to join the cooking club this term.",
+   "key": "c65218ee",
+   "text": "She made a wise choice to join the cooking club this term.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/c65218ee.opus",
+   "ps": "ʃˌi mˌAd ɐ wˈIz ʧˈYs tə ʤˈYn ðə kˈʊkɪŋ klˈʌb ðɪs tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Moving to a new city brought a big change to his daily life.",
+   "key": "670d9920",
+   "text": "Moving to a new city brought a big change to his daily life.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/670d9920.opus",
+   "ps": "mˈuvɪŋ tə ɐ nˈu sˈɪTi bɹˈɔt ɐ bˈɪɡ ʧˈAnʤ tə hɪz dˈAli lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please give your recipe a careful check before starting to cook.",
+   "key": "1f07c308",
+   "text": "Please give your recipe a careful check before starting to cook.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/1f07c308.opus",
+   "ps": "plˈiz ɡˈɪv jʊɹ ɹˈɛsəpˌi ɐ kˈɛɹfᵊl ʧˈɛk bəfˈɔɹ stˈɑɹTɪŋ tə kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After ten years, those old classmates are still very good friends.",
+   "key": "69b3b6dc",
+   "text": "After ten years, those old classmates are still very good friends.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/69b3b6dc.opus",
+   "ps": "ˈæftəɹ tˈɛn jˈɪɹz , ðOz ˈOld klˈæsmˌAts ɑɹ stˈɪl vˈɛɹi ɡˈʊd fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I love cooking Chinese food, and my sister is also a great cook.",
+   "key": "fe74abe7",
+   "text": "I love cooking Chinese food, and my sister is also a great cook.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/fe74abe7.opus",
+   "ps": "ˌI lˈʌv kˈʊkɪŋ ʧˌInˈiz fˈud , ænd mI sˈɪstəɹ ɪz ˈɔlsO ɐ ɡɹˈAt kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The homemade dumplings at her house are really fresh and tasty.",
+   "key": "1ad3ce52",
+   "text": "The homemade dumplings at her house are really fresh and tasty.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/1ad3ce52.opus",
+   "ps": "ðə hˌOmmˈAd dˈʌmplɪŋz æt hɜɹ hˈWs ɑɹ ɹˈiᵊli fɹˈɛʃ ænd tˈAsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These easy recipes are only for beginners in the kitchen.",
+   "key": "594fb9f1",
+   "text": "These easy recipes are only for beginners in the kitchen.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/594fb9f1.opus",
+   "ps": "ðˌiz ˈizi ɹˈɛsəpˌiz ɑɹ ˈOnli fɔɹ bəɡˈɪnəɹz ɪn ðə kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle lived in London for three years before moving back.",
+   "key": "ba8e3e60",
+   "text": "My uncle lived in London for three years before moving back.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/ba8e3e60.opus",
+   "ps": "mˌI ˈʌŋkəl lˈɪvd ɪn lˈʌndən fɔɹ θɹˈi jˈɪɹz bəfˈɔɹ mˈuvɪŋ bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The children played happily in the park after finishing their homework.",
+   "key": "8cde5998",
+   "text": "The children played happily in the park after finishing their homework.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/8cde5998.opus",
+   "ps": "ðə ʧˈɪldɹᵊn plˈAd hˈæpəli ɪn ðə pˈɑɹk ˈæftəɹ fˈɪnɪʃɪŋ ðɛɹ hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We tried a new study plan, and it worked very well.",
+   "key": "a86486ac",
+   "text": "We tried a new study plan, and it worked very well.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/a86486ac.opus",
+   "ps": "wˌi tɹˈId ɐ nˈu stˈʌdi plˈæn , ænd ɪt wˈɜɹkt vˈɛɹi wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She studied hard for weeks and passed the math test easily.",
+   "key": "6d4231eb",
+   "text": "She studied hard for weeks and passed the math test easily.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/6d4231eb.opus",
+   "ps": "ʃˌi stˈʌdid hˈɑɹd fɔɹ wˈiks ænd pˈæst ðə mˈæθ tˈɛst ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Opening a small bookstore near the park has always been my dream.",
+   "key": "f6c5324e",
+   "text": "Opening a small bookstore near the park has always been my dream.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/f6c5324e.opus",
+   "ps": "ˈOpᵊnɪŋ ɐ smˈɔl bˈʊkstˌɔɹ nˌɪɹ ðə pˈɑɹk hæz ˈɔlwˌAz bɪn mI dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That mistake taught me an important lesson about planning my time.",
+   "key": "074ce879",
+   "text": "That mistake taught me an important lesson about planning my time.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/074ce879.opus",
+   "ps": "ðˈæt məstˈAk tˈɔt mˌi ɐn ɪmpˈɔɹtᵊnt lˈɛsən əbˈWt plˈænɪŋ mI tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cooking healthy meals for her family is her favorite hobby on Sundays.",
+   "key": "8dde7bd9",
+   "text": "Cooking healthy meals for her family is her favorite hobby on Sundays.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/8dde7bd9.opus",
+   "ps": "kˈʊkɪŋ hˈɛlθi mˈilz fɔɹ hɜɹ fˈæmᵊli ɪz hɜɹ fˈAvəɹət hˈɑbi ˌɔn sˈʌndˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We played a fun word game together while waiting for dinner.",
+   "key": "c0549321",
+   "text": "We played a fun word game together while waiting for dinner.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/c0549321.opus",
+   "ps": "wˌi plˈAd ɐ fˈʌn wˈɜɹd ɡˈAm təɡˈɛðəɹ wˌIl wˈATɪŋ fɔɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My grandma picked some fresh tomatoes from her small garden this morning.",
+   "key": "c9c3275c",
+   "text": "My grandma picked some fresh tomatoes from her small garden this morning.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/c9c3275c.opus",
+   "ps": "mˌI ɡɹˈændmˌɑ pˈɪkt sˌʌm fɹˈɛʃ təmˈATOz fɹʌm hɜɹ smˈɔl ɡˈɑɹdən ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He asked his grandma how to make the famous apple pie.",
+   "key": "ae893ff1",
+   "text": "He asked his grandma how to make the famous apple pie.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/ae893ff1.opus",
+   "ps": "hˌi ˈæskt hɪz ɡɹˈændmˌɑ hˌW tə mˌAk ðə fˈAməs ˈæpᵊl pˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cooking at home saved our family a lot of money last month.",
+   "key": "6d567d13",
+   "text": "Cooking at home saved our family a lot of money last month.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/6d567d13.opus",
+   "ps": "kˈʊkɪŋ æt hˈOm sˈAvd ˌWəɹ fˈæmᵊli ɐ lˈɑt ʌv mˈʌni lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The club provided a warm place for young people to make friends.",
+   "key": "d551888e",
+   "text": "The club provided a warm place for young people to make friends.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/d551888e.opus",
+   "ps": "ðə klˈʌb pɹəvˈIdᵻd ɐ wˈɔɹm plˈAs fɔɹ jˈʌŋ pˈipᵊl tə mˌAk fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She made an important decision to move to London for work.",
+   "key": "0d86c91e",
+   "text": "She made an important decision to move to London for work.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/0d86c91e.opus",
+   "ps": "ʃˌi mˌAd ɐn ɪmpˈɔɹtᵊnt dəsˈɪʒᵊn tə mˈuv tə lˈʌndən fɔɹ wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He gave a silly excuse for arriving late at the dinner party.",
+   "key": "b20adc05",
+   "text": "He gave a silly excuse for arriving late at the dinner party.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/b20adc05.opus",
+   "ps": "hˌi ɡˈAv ɐ sˈɪli ɪkskjˈus fɔɹ əɹˈIvɪŋ lˈAt æt ðə dˈɪnəɹ pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My uncle always starts our family dinner with a funny joke.",
+   "key": "2cdb1710",
+   "text": "My uncle always starts our family dinner with a funny joke.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/2cdb1710.opus",
+   "ps": "mˌI ˈʌŋkəl ˈɔlwˌAz stˈɑɹts ˌWəɹ fˈæmᵊli dˈɪnəɹ wɪð ɐ fˈʌni ʤˈOk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Grandpa told us a short story about his first cooking class.",
+   "key": "fd68c8ec",
+   "text": "Grandpa told us a short story about his first cooking class.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/fd68c8ec.opus",
+   "ps": "ɡɹˈændpˌɑ tˈOld ˌʌs ɐ ʃˈɔɹt stˈɔɹi əbˈWt hɪz fˈɜɹst kˈʊkɪŋ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cooking together is a wonderful way to spend time with old friends.",
+   "key": "ad047e9f",
+   "text": "Cooking together is a wonderful way to spend time with old friends.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/ad047e9f.opus",
+   "ps": "kˈʊkɪŋ təɡˈɛðəɹ ɪz ɐ wˈʌndəɹfᵊl wˈA tə spˈɛnd tˈIm wɪð ˈOld fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The first rule in our cooking class is to wash your hands.",
+   "key": "85b55dc2",
+   "text": "The first rule in our cooking class is to wash your hands.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/85b55dc2.opus",
+   "ps": "ðə fˈɜɹst ɹˈul ɪn ˌWəɹ kˈʊkɪŋ klˈæs ɪz tə wˈɔʃ jʊɹ hˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My teacher asked a simple question at the beginning of class.",
+   "key": "3626fd34",
+   "text": "My teacher asked a simple question at the beginning of class.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/3626fd34.opus",
+   "ps": "mˌI tˈiʧəɹ ˈæskt ɐ sˈɪmpəl kwˈɛsʧᵊn æt ðə bəɡˈɪnɪŋ ʌv klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We made a clear plan for our weekend picnic by the lake.",
+   "key": "9772f1b0",
+   "text": "We made a clear plan for our weekend picnic by the lake.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/9772f1b0.opus",
+   "ps": "wˌi mˌAd ɐ klˈɪɹ plˈæn fɔɹ ˌWəɹ wˈikˌɛnd pˈɪknˌɪk bI ðə lˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The story he told us at dinner sounded strange, but it was true.",
+   "key": "1a5dd7dd",
+   "text": "The story he told us at dinner sounded strange, but it was true.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/1a5dd7dd.opus",
+   "ps": "ðə stˈɔɹi hi tˈOld ˌʌs æt dˈɪnəɹ sˈWndᵻd stɹˈAnʤ , bˌʌt ɪt wʌz tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother is always honest when he talks about his mistakes.",
+   "key": "203f1b53",
+   "text": "My brother is always honest when he talks about his mistakes.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/203f1b53.opus",
+   "ps": "mˌI bɹˈʌðəɹ ɪz ˈɔlwˌAz ˈɑnəst wˌɛn hi tˈɔks əbˈWt hɪz məstˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The short video about his cooking mistakes was really funny.",
+   "key": "bbf76a9b",
+   "text": "The short video about his cooking mistakes was really funny.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/bbf76a9b.opus",
+   "ps": "ðə ʃˈɔɹt vˈɪdiO əbˈWt hɪz kˈʊkɪŋ məstˈAks wʌz ɹˈiᵊli fˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Making fruit salad is easy even for a ten-year-old boy.",
+   "key": "4430db7e",
+   "text": "Making fruit salad is easy even for a ten-year-old boy.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/4430db7e.opus",
+   "ps": "mˈAkɪŋ fɹˈut sˈæləd ɪz ˈizi ˈivən fɔɹ ɐ tˌɛnjˈɪɹˈOld bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Adding salt instead of sugar to the cake was a big mistake.",
+   "key": "2e9468e7",
+   "text": "Adding salt instead of sugar to the cake was a big mistake.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/2e9468e7.opus",
+   "ps": "ˈædɪŋ sˈɔlt ɪnstˈɛd ʌv ʃˈʊɡəɹ tə ðə kˈAk wʌz ɐ bˈɪɡ məstˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her new idea brought all our old neighbors together around one table.",
+   "key": "5b1d321a",
+   "text": "Her new idea brought all our old neighbors together around one table.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/5b1d321a.opus",
+   "ps": "hˌɜɹ nˈu Idˈiə bɹˈɔt ˈɔl ˌWəɹ ˈOld nˈAbəɹz təɡˈɛðəɹ əɹˈWnd wˈʌn tˈAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He kept his promise and cooked a big meal for his parents.",
+   "key": "2b99d583",
+   "text": "He kept his promise and cooked a big meal for his parents.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/2b99d583.opus",
+   "ps": "hˌi kˈɛpt hɪz pɹˈɑməs ænd kˈʊkt ɐ bˈɪɡ mˈil fɔɹ hɪz pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Drinking a glass of warm water every morning is a healthy habit.",
+   "key": "5e7db23c",
+   "text": "Drinking a glass of warm water every morning is a healthy habit.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/5e7db23c.opus",
+   "ps": "dɹˈɪŋkɪŋ ɐ ɡlˈæs ʌv wˈɔɹm wˈɔTəɹ ˈɛvəɹi mˈɔɹnɪŋ ɪz ɐ hˈɛlθi hˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She always receives many warm cards from her friends on her birthday.",
+   "key": "242b7616",
+   "text": "She always receives many warm cards from her friends on her birthday.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/242b7616.opus",
+   "ps": "ʃˌi ˈɔlwˌAz ɹəsˈivz mˈɛni wˈɔɹm kˈɑɹdz fɹʌm hɜɹ fɹˈɛndz ˌɔn hɜɹ bˈɜɹθdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister often searches the kitchen for sweet snacks after school.",
+   "key": "34938d02",
+   "text": "My sister often searches the kitchen for sweet snacks after school.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/34938d02.opus",
+   "ps": "mˌI sˈɪstəɹ ˈɔfᵊn sˈɜɹʧᵻz ðə kˈɪʧᵊn fɔɹ swˈit snˈæks ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our school holds a food festival on the playground every autumn.",
+   "key": "8695e59a",
+   "text": "Our school holds a food festival on the playground every autumn.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/8695e59a.opus",
+   "ps": "ˌWəɹ skˈul hˈOldz ɐ fˈud fˈɛstəvᵊl ˌɔn ðə plˈAɡɹˌWnd ˈɛvəɹi ˈɔTəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father prepares a warm breakfast for the whole family every morning.",
+   "key": "a45d58fe",
+   "text": "My father prepares a warm breakfast for the whole family every morning.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2024/a45d58fe.opus",
+   "ps": "mˌI fˈɑðəɹ pɹipˈɛɹz ɐ wˈɔɹm bɹˈɛkfəst fɔɹ ðə hˈOl fˈæmᵊli ˈɛvəɹi mˈɔɹnɪŋ ."
   },
   {
    "kind": "s",

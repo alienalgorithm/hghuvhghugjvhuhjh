@@ -1260,6 +1260,537 @@
   },
   {
    "kind": "w",
+   "w": "cheered",
+   "pos": "v.",
+   "key": "cheered",
+   "text": "cheered.",
+   "ps": "ʧˈɪɹd .",
+   "file": "audio/w/cheered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "woke",
+   "pos": "v.",
+   "key": "woke",
+   "text": "woke.",
+   "ps": "wˈOk .",
+   "file": "audio/w/woke.opus"
+  },
+  {
+   "kind": "w",
+   "w": "took",
+   "pos": "v.",
+   "key": "took",
+   "text": "took.",
+   "ps": "tˈʊk .",
+   "file": "audio/w/took.opus"
+  },
+  {
+   "kind": "w",
+   "w": "showed",
+   "pos": "v.",
+   "key": "showed",
+   "text": "showed.",
+   "ps": "ʃˈOd .",
+   "file": "audio/w/showed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "covered",
+   "pos": "v.",
+   "key": "covered",
+   "text": "covered.",
+   "ps": "kˈʌvəɹd .",
+   "file": "audio/w/covered.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carried",
+   "pos": "v.",
+   "key": "carried",
+   "text": "carried.",
+   "ps": "kˈɛɹid .",
+   "file": "audio/w/carried.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dealt",
+   "pos": "v.",
+   "key": "dealt",
+   "text": "dealt.",
+   "ps": "dˈɛlt .",
+   "file": "audio/w/dealt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filled",
+   "pos": "v.",
+   "key": "filled",
+   "text": "filled.",
+   "ps": "fˈɪld .",
+   "file": "audio/w/filled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavier",
+   "pos": "adj.",
+   "key": "heavier",
+   "text": "heavier.",
+   "ps": "hˈɛviəɹ .",
+   "file": "audio/w/heavier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "higher",
+   "pos": "adj.",
+   "key": "higher",
+   "text": "higher.",
+   "ps": "hˈIəɹ .",
+   "file": "audio/w/higher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lighter",
+   "pos": "adj.",
+   "key": "lighter",
+   "text": "lighter.",
+   "ps": "lˈITəɹ .",
+   "file": "audio/w/lighter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bigger",
+   "pos": "adj.",
+   "key": "bigger",
+   "text": "bigger.",
+   "ps": "bˈɪɡəɹ .",
+   "file": "audio/w/bigger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rain",
+   "pos": "n.",
+   "key": "rain",
+   "text": "rain.",
+   "ps": "ɹˈAn .",
+   "file": "audio/w/rain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "village",
+   "pos": "n.",
+   "key": "village",
+   "text": "village.",
+   "ps": "vˈɪlɪʤ .",
+   "file": "audio/w/village.opus"
+  },
+  {
+   "kind": "w",
+   "w": "house",
+   "pos": "n.",
+   "key": "house",
+   "text": "house.",
+   "ps": "hˈWs .",
+   "file": "audio/w/house.opus"
+  },
+  {
+   "kind": "w",
+   "w": "snow",
+   "pos": "n.",
+   "key": "snow",
+   "text": "snow.",
+   "ps": "snˈO .",
+   "file": "audio/w/snow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "though",
+   "pos": "conj.",
+   "key": "though",
+   "text": "though.",
+   "ps": "ðˈO .",
+   "file": "audio/w/though.opus"
+  },
+  {
+   "kind": "w",
+   "w": "because",
+   "pos": "conj.",
+   "key": "because",
+   "text": "because.",
+   "ps": "bəkˈʌz .",
+   "file": "audio/w/because.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if",
+   "pos": "conj.",
+   "key": "if",
+   "text": "if.",
+   "ps": "ˈɪf .",
+   "file": "audio/w/if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so",
+   "pos": "conj.",
+   "key": "so",
+   "text": "so.",
+   "ps": "sˈO .",
+   "file": "audio/w/so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How",
+   "pos": "adv.",
+   "key": "how~644e442d",
+   "text": "How.",
+   "ps": "hˈW .",
+   "file": "audio/w/how~644e442d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Who",
+   "pos": "pron.",
+   "key": "who~8d80552f",
+   "text": "Who.",
+   "ps": "hˈu .",
+   "file": "audio/w/who~8d80552f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Why",
+   "pos": "adv.",
+   "key": "why~7b8038d9",
+   "text": "Why.",
+   "ps": "wˈI .",
+   "file": "audio/w/why~7b8038d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Where",
+   "pos": "adv.",
+   "key": "where~91dad0f8",
+   "text": "Where.",
+   "ps": "wˈɛɹ .",
+   "file": "audio/w/where~91dad0f8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "With",
+   "pos": "prep.",
+   "key": "with~8c78dd89",
+   "text": "With.",
+   "ps": "wˈɪð .",
+   "file": "audio/w/with~8c78dd89.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Without",
+   "pos": "prep.",
+   "key": "without~8607be83",
+   "text": "Without.",
+   "ps": "wɪðˈWt .",
+   "file": "audio/w/without~8607be83.opus"
+  },
+  {
+   "kind": "w",
+   "w": "By",
+   "pos": "prep.",
+   "key": "by~53ddadb4",
+   "text": "By.",
+   "ps": "bˈI .",
+   "file": "audio/w/by~53ddadb4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "For",
+   "pos": "prep.",
+   "key": "for~0f7e1b30",
+   "text": "For.",
+   "ps": "fˈɔɹ .",
+   "file": "audio/w/for~0f7e1b30.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pulled",
+   "pos": "v.",
+   "key": "pulled",
+   "text": "pulled.",
+   "ps": "pˈʊld .",
+   "file": "audio/w/pulled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "arrived",
+   "pos": "v.",
+   "key": "arrived",
+   "text": "arrived.",
+   "ps": "əɹˈIvd .",
+   "file": "audio/w/arrived.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stuck",
+   "pos": "v.",
+   "key": "stuck",
+   "text": "stuck.",
+   "ps": "stˈʌk .",
+   "file": "audio/w/stuck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "left",
+   "pos": "v.",
+   "key": "left",
+   "text": "left.",
+   "ps": "lˈɛft .",
+   "file": "audio/w/left.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stopped",
+   "pos": "v.",
+   "key": "stopped",
+   "text": "stopped.",
+   "ps": "stˈɑpt .",
+   "file": "audio/w/stopped.opus"
+  },
+  {
+   "kind": "w",
+   "w": "started",
+   "pos": "v.",
+   "key": "started",
+   "text": "started.",
+   "ps": "stˈɑɹTᵻd .",
+   "file": "audio/w/started.opus"
+  },
+  {
+   "kind": "w",
+   "w": "supported",
+   "pos": "v.",
+   "key": "supported",
+   "text": "supported.",
+   "ps": "səpˈɔɹTᵻd .",
+   "file": "audio/w/supported.opus"
+  },
+  {
+   "kind": "w",
+   "w": "looked",
+   "pos": "v.",
+   "key": "looked",
+   "text": "looked.",
+   "ps": "lˈʊkt .",
+   "file": "audio/w/looked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "another",
+   "pos": "pron.",
+   "key": "another",
+   "text": "another.",
+   "ps": "ənˈʌðəɹ .",
+   "file": "audio/w/another.opus"
+  },
+  {
+   "kind": "w",
+   "w": "other",
+   "pos": "adj.",
+   "key": "other",
+   "text": "other.",
+   "ps": "ˈʌðəɹ .",
+   "file": "audio/w/other.opus"
+  },
+  {
+   "kind": "w",
+   "w": "others",
+   "pos": "pron.",
+   "key": "others",
+   "text": "others.",
+   "ps": "ˈʌðəɹz .",
+   "file": "audio/w/others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "two",
+   "pos": "num.",
+   "key": "two",
+   "text": "two.",
+   "ps": "tˈu .",
+   "file": "audio/w/two.opus"
+  },
+  {
+   "kind": "w",
+   "w": "small",
+   "pos": "adj.",
+   "key": "small",
+   "text": "small.",
+   "ps": "smˈɔl .",
+   "file": "audio/w/small.opus"
+  },
+  {
+   "kind": "w",
+   "w": "little",
+   "pos": "adj.",
+   "key": "little",
+   "text": "little.",
+   "ps": "lˈɪTᵊl .",
+   "file": "audio/w/little.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clear",
+   "pos": "adj.",
+   "key": "clear",
+   "text": "clear.",
+   "ps": "klˈɪɹ .",
+   "file": "audio/w/clear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "large",
+   "pos": "adj.",
+   "key": "large",
+   "text": "large.",
+   "ps": "lˈɑɹʤ .",
+   "file": "audio/w/large.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fell",
+   "pos": "v.",
+   "key": "fell",
+   "text": "fell.",
+   "ps": "fˈɛl .",
+   "file": "audio/w/fell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "blew",
+   "pos": "v.",
+   "key": "blew",
+   "text": "blew.",
+   "ps": "blˈu .",
+   "file": "audio/w/blew.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire",
+   "pos": "v.",
+   "key": "fire",
+   "text": "fire.",
+   "ps": "fˈIəɹ .",
+   "file": "audio/w/fire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cost",
+   "pos": "v.",
+   "key": "cost",
+   "text": "cost.",
+   "ps": "kˈɔst .",
+   "file": "audio/w/cost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Unluckily",
+   "pos": "adv.",
+   "key": "unluckily~8c2b9805",
+   "text": "Unluckily.",
+   "ps": "ˌʌnlˈʌkəli .",
+   "file": "audio/w/unluckily~8c2b9805.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Whoever",
+   "pos": "pron.",
+   "key": "whoever~b1de6a6f",
+   "text": "Whoever.",
+   "ps": "huˈɛvəɹ .",
+   "file": "audio/w/whoever~b1de6a6f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "However",
+   "pos": "adv.",
+   "key": "however~a5a5d43d",
+   "text": "However.",
+   "ps": "hWˈɛvəɹ .",
+   "file": "audio/w/however~a5a5d43d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Comfortably",
+   "pos": "adv.",
+   "key": "comfortably~1ac737ab",
+   "text": "Comfortably.",
+   "ps": "kˈʌmfəɹTəbli .",
+   "file": "audio/w/comfortably~1ac737ab.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do",
+   "pos": "v.",
+   "key": "do",
+   "text": "do.",
+   "ps": "dˈu .",
+   "file": "audio/w/do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wait",
+   "pos": "v.",
+   "key": "wait",
+   "text": "wait.",
+   "ps": "wˈAt .",
+   "file": "audio/w/wait.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stare",
+   "pos": "v.",
+   "key": "stare",
+   "text": "stare.",
+   "ps": "stˈɛɹ .",
+   "file": "audio/w/stare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "listen",
+   "pos": "v.",
+   "key": "listen",
+   "text": "listen.",
+   "ps": "lˈɪsᵊn .",
+   "file": "audio/w/listen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cool",
+   "pos": "adj.",
+   "key": "cool",
+   "text": "cool.",
+   "ps": "kˈul .",
+   "file": "audio/w/cool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "proud",
+   "pos": "adj.",
+   "key": "proud",
+   "text": "proud.",
+   "ps": "pɹˈWd .",
+   "file": "audio/w/proud.opus"
+  },
+  {
+   "kind": "w",
+   "w": "intelligent",
+   "pos": "adj.",
+   "key": "intelligent",
+   "text": "intelligent.",
+   "ps": "ɪntˈɛləʤᵊnt .",
+   "file": "audio/w/intelligent.opus"
+  },
+  {
+   "kind": "w",
    "w": "how often",
    "pos": "phr.",
    "key": "how-often",
@@ -2499,6 +3030,546 @@
    "text": "After graduation, I look forward to entering senior high school, making new friends, and working harder to achieve my dream.",
    "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/b7d3658c.opus",
    "ps": "ˈæftəɹ ɡɹˌæʤʊˈAʃən , ˌI lˈʊk fˈɔɹwəɹd tʊ ˈɛntəɹɪŋ sˈinjəɹ hˈI skˈul , mˈAkɪŋ nˈu fɹˈɛndz , ænd wˈɜɹkɪŋ hˈɑɹdəɹ tʊ əʧˈiv mI dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "All the children cheered loudly when they saw the heavy snow.",
+   "key": "e13c0019",
+   "text": "All the children cheered loudly when they saw the heavy snow.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/e13c0019.opus",
+   "ps": "ˈɔl ðə ʧˈɪldɹᵊn ʧˈɪɹd lˈWdli wˌɛn ðA sˈɔ ðə hˈɛvi snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy woke early because the winter sun was bright.",
+   "key": "a9a48558",
+   "text": "The little boy woke early because the winter sun was bright.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/a9a48558.opus",
+   "ps": "ðə lˈɪTᵊl bˈY wˈOk ˈɜɹli bəkˈʌz ðə wˈɪntəɹ sˈʌn wʌz bɹˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy took a warm coat before he went outside.",
+   "key": "105611b5",
+   "text": "The boy took a warm coat before he went outside.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/105611b5.opus",
+   "ps": "ðə bˈY tˈʊk ɐ wˈɔɹm kˈOt bəfˈɔɹ hi wˈɛnt ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The teacher showed the students some photos of heavy winter snow.",
+   "key": "3af2418a",
+   "text": "The teacher showed the students some photos of heavy winter snow.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/3af2418a.opus",
+   "ps": "ðə tˈiʧəɹ ʃˈOd ðə stˈudᵊnts sˌʌm fˈOTˌOz ʌv hˈɛvi wˈɪntəɹ snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The small village was covered with white snow after the storm.",
+   "key": "a222ff9a",
+   "text": "The small village was covered with white snow after the storm.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/a222ff9a.opus",
+   "ps": "ðə smˈɔl vˈɪlɪʤ wʌz kˈʌvəɹd wɪð wˈIt snˈO ˈæftəɹ ðə stˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The heavy boxes were carried into the kitchen by my brother.",
+   "key": "37cd7101",
+   "text": "The heavy boxes were carried into the kitchen by my brother.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/37cd7101.opus",
+   "ps": "ðə hˈɛvi bˈɑksᵻz wɜɹ kˈɛɹid ˈɪntu ðə kˈɪʧᵊn bI mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That difficult problem was finally dealt with before the meeting ended.",
+   "key": "367fc452",
+   "text": "That difficult problem was finally dealt with before the meeting ended.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/367fc452.opus",
+   "ps": "ðˈæt dˈɪfəkəlt pɹˈɑbləm wʌz fˈInᵊli dˈɛlt wɪð bəfˈɔɹ ðə mˈiTɪŋ ˈɛndᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The big cup was filled with hot milk on cold days.",
+   "key": "1ac3b4d5",
+   "text": "The big cup was filled with hot milk on cold days.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/1ac3b4d5.opus",
+   "ps": "ðə bˈɪɡ kˈʌp wʌz fˈɪld wɪð hˈɑt mˈɪlk ˌɔn kˈOld dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This box of winter coats is heavier than that empty one.",
+   "key": "4a8fb2ef",
+   "text": "This box of winter coats is heavier than that empty one.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/4a8fb2ef.opus",
+   "ps": "ðˌɪs bˈɑks ʌv wˈɪntəɹ kˈOts ɪz hˈɛviəɹ ðən ðˈæt ˈɛmpti wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The snow near our gate was higher than the garden wall.",
+   "key": "11a8b08f",
+   "text": "The snow near our gate was higher than the garden wall.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/11a8b08f.opus",
+   "ps": "ðə snˈO nˌɪɹ ˌWəɹ ɡˈAt wʌz hˈIəɹ ðən ðə ɡˈɑɹdən wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A plastic shovel is lighter than a heavy metal one.",
+   "key": "23ff1eac",
+   "text": "A plastic shovel is lighter than a heavy metal one.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/23ff1eac.opus",
+   "ps": "ɐ plˈæstɪk ʃˈʌvᵊl ɪz lˈITəɹ ðən ɐ hˈɛvi mˈɛTᵊl wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our snow pile is bigger than the one next door.",
+   "key": "57046b2b",
+   "text": "Our snow pile is bigger than the one next door.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/57046b2b.opus",
+   "ps": "ˌWəɹ snˈO pˈIl ɪz bˈɪɡəɹ ðən ðə wˈʌn nˈɛkst dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The heavy rain stopped us from walking to school today.",
+   "key": "a365205f",
+   "text": "The heavy rain stopped us from walking to school today.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/a365205f.opus",
+   "ps": "ðə hˈɛvi ɹˈAn stˈɑpt ˌʌs fɹʌm wˈɔkɪŋ tə skˈul tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our whole village looked clean and quiet after the snow.",
+   "key": "89274e52",
+   "text": "Our whole village looked clean and quiet after the snow.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/89274e52.opus",
+   "ps": "ˌWəɹ hˈOl vˈɪlɪʤ lˈʊkt klˈin ænd kwˈIət ˈæftəɹ ðə snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There was a tall tree behind our small wooden house.",
+   "key": "f74f6bb3",
+   "text": "There was a tall tree behind our small wooden house.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f74f6bb3.opus",
+   "ps": "ðˌɛɹ wʌz ɐ tˈɔl tɹˈi bəhˈInd ˌWəɹ smˈɔl wˈʊdᵊn hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The thick snow made it hard to open the front door.",
+   "key": "fa8ab45a",
+   "text": "The thick snow made it hard to open the front door.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/fa8ab45a.opus",
+   "ps": "ðə θˈɪk snˈO mˌAd ɪt hˈɑɹd tʊ ˈOpᵊn ðə fɹˈʌnt dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He kept working outside though the wind was very cold.",
+   "key": "ca35855b",
+   "text": "He kept working outside though the wind was very cold.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/ca35855b.opus",
+   "ps": "hˌi kˈɛpt wˈɜɹkɪŋ ˌWtsˈId ðˌO ðə wˈɪnd wʌz vˈɛɹi kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She stayed inside because the road was full of ice.",
+   "key": "24345cca",
+   "text": "She stayed inside because the road was full of ice.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/24345cca.opus",
+   "ps": "ʃˌi stˈAd ɪnsˈId bəkˈʌz ðə ɹˈOd wʌz fˈʊl ʌv ˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We can build a big snowman if it snows tomorrow.",
+   "key": "f554687c",
+   "text": "We can build a big snowman if it snows tomorrow.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f554687c.opus",
+   "ps": "wˌi kæn bˈɪld ɐ bˈɪɡ snˈOmˌæn ɪf ɪt snˈOz təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The snow was very deep, so we walked very slowly.",
+   "key": "22fdbb16",
+   "text": "The snow was very deep, so we walked very slowly.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/22fdbb16.opus",
+   "ps": "ðə snˈO wʌz vˈɛɹi dˈip , sˌO wi wˈɔkt vˈɛɹi slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "How can we finish clearing this long road before noon?",
+   "key": "2756ddeb",
+   "text": "How can we finish clearing this long road before noon?",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/2756ddeb.opus",
+   "ps": "hˌW kæn wi fˈɪnəʃ klˈɪɹɪŋ ðɪs lˈɔŋ ɹˈOd bəfˈɔɹ nˈun ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Who helped the little boy clear the deep snow outside?",
+   "key": "bca15d83",
+   "text": "Who helped the little boy clear the deep snow outside?",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/bca15d83.opus",
+   "ps": "hˌu hˈɛlpt ðə lˈɪTᵊl bˈY klˈɪɹ ðə dˈip snˈO ˌWtsˈId ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Why did the children stay inside on this snowy morning?",
+   "key": "45e689f9",
+   "text": "Why did the children stay inside on this snowy morning?",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/45e689f9.opus",
+   "ps": "wˌI dˈɪd ðə ʧˈɪldɹᵊn stˈA ɪnsˈId ˌɔn ðɪs snˈOi mˈɔɹnɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Where did you put the snow shovel after finishing work?",
+   "key": "4362f53f",
+   "text": "Where did you put the snow shovel after finishing work?",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/4362f53f.opus",
+   "ps": "wˌɛɹ dˈɪd ju pˌʊt ðə snˈO ʃˈʌvᵊl ˈæftəɹ fˈɪnɪʃɪŋ wˈɜɹk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "With a strong shovel, he cleared the path in an hour.",
+   "key": "846c9715",
+   "text": "With a strong shovel, he cleared the path in an hour.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/846c9715.opus",
+   "ps": "wˌɪð ɐ stɹˈɔŋ ʃˈʌvᵊl , hi klˈɪɹd ðə pˈæθ ɪn ɐn ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Without taking a break, she finished all her math homework.",
+   "key": "cddf9e7d",
+   "text": "Without taking a break, she finished all her math homework.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/cddf9e7d.opus",
+   "ps": "wɪðˈWt tˈAkɪŋ ɐ bɹˈAk , ʃi fˈɪnəʃt ˈɔl hɜɹ mˈæθ hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "By practicing every morning, she became good at playing the piano.",
+   "key": "e3bd03e4",
+   "text": "By practicing every morning, she became good at playing the piano.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/e3bd03e4.opus",
+   "ps": "bˌI pɹˈæktəsɪŋ ˈɛvəɹi mˈɔɹnɪŋ , ʃi bəkˈAm ɡˈʊd æt plˈAɪŋ ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "For our health, we should walk outside every single day.",
+   "key": "293c91d4",
+   "text": "For our health, we should walk outside every single day.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/293c91d4.opus",
+   "ps": "fˌɔɹ ˌWəɹ hˈɛlθ , wi ʃˌʊd wˈɔk ˌWtsˈId ˈɛvəɹi sˈɪŋɡᵊl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two boys pulled the heavy sled up the snowy hill.",
+   "key": "7f57d824",
+   "text": "The two boys pulled the heavy sled up the snowy hill.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/7f57d824.opus",
+   "ps": "ðə tˈu bˈYz pˈʊld ðə hˈɛvi slˈɛd ˌʌp ðə snˈOi hˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Our train arrived at the quiet station before eight this morning.",
+   "key": "b134e1ce",
+   "text": "Our train arrived at the quiet station before eight this morning.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/b134e1ce.opus",
+   "ps": "ˌWəɹ tɹˈAn əɹˈIvd æt ðə kwˈIət stˈAʃən bəfˈɔɹ ˈAt ðɪs mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The front door stuck tightly because thick ice covered the steps.",
+   "key": "d58e7e2c",
+   "text": "The front door stuck tightly because thick ice covered the steps.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/d58e7e2c.opus",
+   "ps": "ðə fɹˈʌnt dˈɔɹ stˈʌk tˈItli bəkˈʌz θˈɪk ˈIs kˈʌvəɹd ðə stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father left for Beijing early on a cold Monday morning.",
+   "key": "f40f1b1c",
+   "text": "My father left for Beijing early on a cold Monday morning.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f40f1b1c.opus",
+   "ps": "mˌI fˈɑðəɹ lˈɛft fɔɹ bˌAʤˈɪŋ ˈɜɹli ˌɔn ɐ kˈOld mˈʌndˌA mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The heavy snow finally stopped before the children went to school.",
+   "key": "0b10397a",
+   "text": "The heavy snow finally stopped before the children went to school.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/0b10397a.opus",
+   "ps": "ðə hˈɛvi snˈO fˈInᵊli stˈɑpt bəfˈɔɹ ðə ʧˈɪldɹᵊn wˈɛnt tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After breakfast, the girl happily started to clear the front steps.",
+   "key": "ae885724",
+   "text": "After breakfast, the girl happily started to clear the front steps.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/ae885724.opus",
+   "ps": "ˈæftəɹ bɹˈɛkfəst , ðə ɡˈɜɹl hˈæpəli stˈɑɹTᵻd tə klˈɪɹ ðə fɹˈʌnt stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Her parents always supported her dream of winning a gold medal.",
+   "key": "5f42d293",
+   "text": "Her parents always supported her dream of winning a gold medal.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/5f42d293.opus",
+   "ps": "hˌɜɹ pˈɛɹᵊnts ˈɔlwˌAz səpˈɔɹTᵻd hɜɹ dɹˈim ʌv wˈɪnɪŋ ɐ ɡˈOld mˈɛdᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He looked at the tall snow pile and felt very worried.",
+   "key": "b7beaabc",
+   "text": "He looked at the tall snow pile and felt very worried.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/b7beaabc.opus",
+   "ps": "hˌi lˈʊkt æt ðə tˈɔl snˈO pˈIl ænd fˈɛlt vˈɛɹi wˈɜɹid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He drank one cup of hot tea and asked for another.",
+   "key": "86be1ef9",
+   "text": "He drank one cup of hot tea and asked for another.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/86be1ef9.opus",
+   "ps": "hˌi dɹˈæŋk wˈʌn kˈʌp ʌv hˈɑt tˈi ænd ˈæskt fɔɹ ənˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Other children in the street were making a big snowman together.",
+   "key": "120b3fa9",
+   "text": "Other children in the street were making a big snowman together.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/120b3fa9.opus",
+   "ps": "ˈʌðəɹ ʧˈɪldɹᵊn ɪn ðə stɹˈit wɜɹ mˈAkɪŋ ɐ bˈɪɡ snˈOmˌæn təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Some students stayed inside, while others played in the deep snow.",
+   "key": "f100dda7",
+   "text": "Some students stayed inside, while others played in the deep snow.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f100dda7.opus",
+   "ps": "sˌʌm stˈudᵊnts stˈAd ɪnsˈId , wˌIl ˈʌðəɹz plˈAd ɪn ðə dˈip snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We need two more shovels to clear this wide snowy road.",
+   "key": "f60017eb",
+   "text": "We need two more shovels to clear this wide snowy road.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f60017eb.opus",
+   "ps": "wˌi nˈid tˈu mˈɔɹ ʃˈʌvᵊlz tə klˈɪɹ ðɪs wˈId snˈOi ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My sister built a small snowman in front of our house.",
+   "key": "f64537c3",
+   "text": "My sister built a small snowman in front of our house.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f64537c3.opus",
+   "ps": "mˌI sˈɪstəɹ bˈɪlt ɐ smˈɔl snˈOmˌæn ɪn fɹˈʌnt ʌv ˌWəɹ hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We got little rain here during the dry winter months.",
+   "key": "e6fd034a",
+   "text": "We got little rain here during the dry winter months.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/e6fd034a.opus",
+   "ps": "wˌi ɡɑt lˈɪTᵊl ɹˈAn hˈɪɹ dˈʊɹɪŋ ðə dɹˈI wˈɪntəɹ mˈʌnθs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She gave us a clear answer to that difficult math question.",
+   "key": "f06c1496",
+   "text": "She gave us a clear answer to that difficult math question.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f06c1496.opus",
+   "ps": "ʃˌi ɡˈAv ˌʌs ɐ klˈɪɹ ˈænsəɹ tə ðˈæt dˈɪfəkəlt mˈæθ kwˈɛsʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a large pile of dry wood behind the kitchen.",
+   "key": "239670c3",
+   "text": "There is a large pile of dry wood behind the kitchen.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/239670c3.opus",
+   "ps": "ðˌɛɹ ɪz ɐ lˈɑɹʤ pˈIl ʌv dɹˈI wˈʊd bəhˈInd ðə kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Soft white snow fell gently on the sleeping village all night.",
+   "key": "9ad81c03",
+   "text": "Soft white snow fell gently on the sleeping village all night.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/9ad81c03.opus",
+   "ps": "sˈɔft wˈIt snˈO fˈɛl ʤˈɛntli ˌɔn ðə slˈipɪŋ vˈɪlɪʤ ˈɔl nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A strong cold wind blew through the tall trees all morning.",
+   "key": "811288b0",
+   "text": "A strong cold wind blew through the tall trees all morning.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/811288b0.opus",
+   "ps": "ɐ stɹˈɔŋ kˈOld wˈɪnd blˈu θɹu ðə tˈɔl tɹˈiz ˈɔl mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The shop owner may fire workers who are always late.",
+   "key": "16d21d92",
+   "text": "The shop owner may fire workers who are always late.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/16d21d92.opus",
+   "ps": "ðə ʃˈɑp ˈOnəɹ mˈA fˈIəɹ wˈɜɹkəɹz hˌu ɑɹ ˈɔlwˌAz lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "That strong snow shovel cost my father fifty yuan last winter.",
+   "key": "4c0185a6",
+   "text": "That strong snow shovel cost my father fifty yuan last winter.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/4c0185a6.opus",
+   "ps": "ðˈæt stɹˈɔŋ snˈO ʃˈʌvᵊl kˈɔst mI fˈɑðəɹ fˈɪfti juˈɑn lˈæst wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Unluckily, it started to snow heavily before we reached home.",
+   "key": "0b670a91",
+   "text": "Unluckily, it started to snow heavily before we reached home.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/0b670a91.opus",
+   "ps": "ˌʌnlˈʌkəli , ɪt stˈɑɹTᵻd tə snˈO hˈɛvəli bəfˈɔɹ wi ɹˈiʧt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Whoever keeps working little by little can finish a hard job.",
+   "key": "34e2cd75",
+   "text": "Whoever keeps working little by little can finish a hard job.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/34e2cd75.opus",
+   "ps": "huˈɛvəɹ kˈips wˈɜɹkɪŋ lˈɪTᵊl bI lˈɪTᵊl kæn fˈɪnəʃ ɐ hˈɑɹd ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The math problem looked hard. However, she solved it step by step.",
+   "key": "761094d5",
+   "text": "The math problem looked hard. However, she solved it step by step.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/761094d5.opus",
+   "ps": "ðə mˈæθ pɹˈɑbləm lˈʊkt hˈɑɹd . hWˈɛvəɹ , ʃi sˈɑlvd ɪt stˈɛp bI stˈɛp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The tired boy sat comfortably on the sofa after clearing snow.",
+   "key": "34da288d",
+   "text": "The tired boy sat comfortably on the sofa after clearing snow.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/34da288d.opus",
+   "ps": "ðə tˈIəɹd bˈY sˈæt kˈʌmfəɹTəbli ˌɔn ðə sˈOfə ˈæftəɹ klˈɪɹɪŋ snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Just do one small task every day, and you will succeed.",
+   "key": "a914c03f",
+   "text": "Just do one small task every day, and you will succeed.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/a914c03f.opus",
+   "ps": "ʤˈʌst dˈu wˈʌn smˈɔl tˈæsk ˈɛvəɹi dˈA , ænd ju wɪl səksˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Just wait here quietly until the snow stops falling this afternoon.",
+   "key": "61394b31",
+   "text": "Just wait here quietly until the snow stops falling this afternoon.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/61394b31.opus",
+   "ps": "ʤˈʌst wˈAt hˈɪɹ kwˈIətli ˌʌntˈɪl ðə snˈO stˈɑps fˈɔlɪŋ ðɪs ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do not just stare at the tall snow pile in surprise.",
+   "key": "f48b36c2",
+   "text": "Do not just stare at the tall snow pile in surprise.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/f48b36c2.opus",
+   "ps": "dˈu nˌɑt ʤˈʌst stˈɛɹ æt ðə tˈɔl snˈO pˈIl ɪn səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please listen to your mother carefully when she gives you advice.",
+   "key": "91ed17f3",
+   "text": "Please listen to your mother carefully when she gives you advice.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/91ed17f3.opus",
+   "ps": "plˈiz lˈɪsᵊn tə jʊɹ mˈʌðəɹ kˈɛɹfᵊli wˌɛn ʃi ɡˈɪvz ju ədvˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Try to be cool when you face a sudden problem outside.",
+   "key": "6df9fdb1",
+   "text": "Try to be cool when you face a sudden problem outside.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/6df9fdb1.opus",
+   "ps": "tɹˈI tə bi kˈul wˌɛn ju fˈAs ɐ sˈʌdᵊn pɹˈɑbləm ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Be patient with your homework, and you will make fewer mistakes.",
+   "key": "2c495668",
+   "text": "Be patient with your homework, and you will make fewer mistakes.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/2c495668.opus",
+   "ps": "bˌi pˈAʃənt wɪð jʊɹ hˈOmwˌɜɹk , ænd ju wɪl mˌAk fjˈuəɹ məstˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His mother was very proud of him after he finished the task.",
+   "key": "7cbe98e5",
+   "text": "His mother was very proud of him after he finished the task.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/7cbe98e5.opus",
+   "ps": "hˌɪz mˈʌðəɹ wʌz vˈɛɹi pɹˈWd ʌv hˌɪm ˈæftəɹ hi fˈɪnəʃt ðə tˈæsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She is intelligent enough to understand the long story very quickly.",
+   "key": "bcb6c671",
+   "text": "She is intelligent enough to understand the long story very quickly.",
+   "file": "audio/s/jn-9-eng-a-huaiyin-fin-2023/bcb6c671.opus",
+   "ps": "ʃˌi ɪz ɪntˈɛləʤᵊnt ɪnˈʌf tʊ ˌʌndəɹstˈænd ðə lˈɔŋ stˈɔɹi vˈɛɹi kwˈɪkli ."
   },
   {
    "kind": "s",
