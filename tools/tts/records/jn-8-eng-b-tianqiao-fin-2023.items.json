@@ -2550,6 +2550,114 @@
    "file": "audio/w/bought.opus"
   },
   {
+   "kind": "w",
+   "w": "dentist",
+   "pos": "n.",
+   "key": "dentist",
+   "text": "dentist.",
+   "ps": "dˈɛntɪst .",
+   "file": "audio/w/dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "toothache",
+   "pos": "n.",
+   "key": "toothache",
+   "text": "toothache.",
+   "ps": "tˈuθˌAk .",
+   "file": "audio/w/toothache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see a dentist",
+   "pos": "phr.",
+   "key": "see-a-dentist",
+   "text": "see a dentist.",
+   "ps": "sˈi ɐ dˈɛntɪst .",
+   "file": "audio/w/see-a-dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "newspaper",
+   "pos": "n.",
+   "key": "newspaper",
+   "text": "newspaper.",
+   "ps": "nˈuzpˌApəɹ .",
+   "file": "audio/w/newspaper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "read a newspaper",
+   "pos": "phr.",
+   "key": "read-a-newspaper",
+   "text": "read a newspaper.",
+   "ps": "ɹˈid ɐ nˈuzpˌApəɹ .",
+   "file": "audio/w/read-a-newspaper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's homework",
+   "pos": "phr.",
+   "key": "do-one-s-homework~d17a14a4",
+   "text": "do one's homework.",
+   "ps": "dˈu wˈʌnz hˈOmwˌɜɹk .",
+   "file": "audio/w/do-one-s-homework~d17a14a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to",
+   "pos": "phr.",
+   "key": "have-to",
+   "text": "have to.",
+   "ps": "hˈæv tu .",
+   "file": "audio/w/have-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Journey to the West",
+   "pos": "n.",
+   "key": "journey-to-the-west~efe8ec5a",
+   "text": "Journey to the West.",
+   "ps": "ʤˈɜɹni tə ðə wˈɛst .",
+   "file": "audio/w/journey-to-the-west~efe8ec5a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "read",
+   "pos": "v.",
+   "key": "read",
+   "text": "read.",
+   "ps": "ɹˈid .",
+   "file": "audio/w/read.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brave",
+   "pos": "adj.",
+   "key": "brave",
+   "text": "brave.",
+   "ps": "bɹˈAv .",
+   "file": "audio/w/brave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how long",
+   "pos": "phr.",
+   "key": "how-long",
+   "text": "how long.",
+   "ps": "hˌW lˈɔŋ .",
+   "file": "audio/w/how-long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bike",
+   "pos": "n.",
+   "key": "bike",
+   "text": "bike.",
+   "ps": "bˈIk .",
+   "file": "audio/w/bike.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "When Jim was 12, his parents died.",
@@ -4726,6 +4834,159 @@
    "text": "She bought a warm coat for her grandmother on a cold day.",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/86d03ee6.opus",
    "ps": "ʃˌi bˈɔt ɐ wˈɔɹm kˈOt fɔɹ hɜɹ ɡɹˈændmˌʌðəɹ ˌɔn ɐ kˈOld dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should see a dentist.",
+   "key": "c48c012a",
+   "text": "You should see a dentist.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/c48c012a.opus",
+   "ps": "jˌu ʃˌʊd sˈi ɐ dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should go to the dentist.",
+   "key": "0063bdd2",
+   "text": "You should go to the dentist.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/0063bdd2.opus",
+   "ps": "jˌu ʃˌʊd ɡˌO tə ðə dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You'd better see a dentist.",
+   "key": "3ee44db2",
+   "text": "You'd better see a dentist.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/3ee44db2.opus",
+   "ps": "jˌud bˈɛTəɹ sˈi ɐ dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "My father was reading a newspaper.",
+   "key": "d5f343b0",
+   "text": "My father was reading a newspaper.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/d5f343b0.opus",
+   "ps": "mˌI fˈɑðəɹ wʌz ɹˈidɪŋ ɐ nˈuzpˌApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He was reading a newspaper.",
+   "key": "c2818c9b",
+   "text": "He was reading a newspaper.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/c2818c9b.opus",
+   "ps": "hˌi wʌz ɹˈidɪŋ ɐ nˈuzpˌApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "My father was reading newspapers.",
+   "key": "d306e394",
+   "text": "My father was reading newspapers.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/d306e394.opus",
+   "ps": "mˌI fˈɑðəɹ wʌz ɹˈidɪŋ nˈuzpˌApəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He was reading the newspaper at eight o'clock last night.",
+   "key": "37ab6813",
+   "text": "He was reading the newspaper at eight o'clock last night.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/37ab6813.opus",
+   "ps": "hˌi wʌz ɹˈidɪŋ ðə nˈuzpˌApəɹ æt ˈAt əklˈɑk lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I have to do my homework.",
+   "key": "2220d736",
+   "text": "I have to do my homework.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/2220d736.opus",
+   "ps": "ˌI hæv tə dˈu mI hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I'm doing my homework.",
+   "key": "6a16046f",
+   "text": "I'm doing my homework.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/6a16046f.opus",
+   "ps": "ˌIm dˈuɪŋ mI hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I need to do my homework.",
+   "key": "8f552f00",
+   "text": "I need to do my homework.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/8f552f00.opus",
+   "ps": "ˌI nˈid tə dˈu mI hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I have to finish my homework.",
+   "key": "1e4c58f8",
+   "text": "I have to finish my homework.",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/1e4c58f8.opus",
+   "ps": "ˌI hæv tə fˈɪnəʃ mI hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Journey to the West?",
+   "key": "d77b9f52",
+   "text": "Have you ever read Journey to the West?",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/d77b9f52.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd ʤˈɜɹni tə ðə wˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read Journey to the West?",
+   "key": "3405a0da",
+   "text": "Have you read Journey to the West?",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/3405a0da.opus",
+   "ps": "hˌæv ju ɹˈɛd ʤˈɜɹni tə ðə wˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read the book Journey to the West?",
+   "key": "9fe57786",
+   "text": "Have you ever read the book Journey to the West?",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/9fe57786.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd ðə bˈʊk ʤˈɜɹni tə ðə wˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you had the bike?",
+   "key": "406d34ae",
+   "text": "How long have you had the bike?",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/406d34ae.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðə bˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you had your bike?",
+   "key": "6261ed30",
+   "text": "How long have you had your bike?",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/6261ed30.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd jʊɹ bˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you owned the bike?",
+   "key": "5f06a2fe",
+   "text": "How long have you owned the bike?",
+   "file": "audio/s/jn-8-eng-b-tianqiao-fin-2023/5f06a2fe.opus",
+   "ps": "hˌW lˈɔŋ hæv ju ˈOnd ðə bˈIk ?"
   }
  ]
 }

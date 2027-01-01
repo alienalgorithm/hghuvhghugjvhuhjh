@@ -2681,6 +2681,96 @@
    "file": "audio/w/looked-out.opus"
   },
   {
+   "kind": "w",
+   "w": "basketball game",
+   "pos": "phr.",
+   "key": "basketball-game",
+   "text": "basketball game.",
+   "ps": "bˈæskətbˌɔl ɡˈAm .",
+   "file": "audio/w/basketball-game.opus"
+  },
+  {
+   "kind": "w",
+   "w": "November",
+   "pos": "n.",
+   "key": "november~3ea53a3f",
+   "text": "November.",
+   "ps": "nOvˈɛmbəɹ .",
+   "file": "audio/w/november~3ea53a3f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "plant",
+   "pos": "v.",
+   "key": "plant",
+   "text": "plant.",
+   "ps": "plˈænt .",
+   "file": "audio/w/plant.opus"
+  },
+  {
+   "kind": "w",
+   "w": "last month",
+   "pos": "phr.",
+   "key": "last-month",
+   "text": "last month.",
+   "ps": "lˈæst mˈʌnθ .",
+   "file": "audio/w/last-month.opus"
+  },
+  {
+   "kind": "w",
+   "w": "screen",
+   "pos": "n.",
+   "key": "screen",
+   "text": "screen.",
+   "ps": "skɹˈin .",
+   "file": "audio/w/screen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go to the dentist",
+   "pos": "phr.",
+   "key": "go-to-the-dentist",
+   "text": "go to the dentist.",
+   "ps": "ɡˌO tə ðə dˈɛntɪst .",
+   "file": "audio/w/go-to-the-dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "toothache",
+   "pos": "n.",
+   "key": "toothache",
+   "text": "toothache.",
+   "ps": "tˈuθˌAk .",
+   "file": "audio/w/toothache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Journey to the West",
+   "pos": "n.",
+   "key": "journey-to-the-west~efe8ec5a",
+   "text": "Journey to the West.",
+   "ps": "ʤˈɜɹni tə ðə wˈɛst .",
+   "file": "audio/w/journey-to-the-west~efe8ec5a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "read",
+   "pos": "v.",
+   "key": "read",
+   "text": "read.",
+   "ps": "ɹˈid .",
+   "file": "audio/w/read.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clever",
+   "pos": "adj.",
+   "key": "clever",
+   "text": "clever.",
+   "ps": "klˈɛvəɹ .",
+   "file": "audio/w/clever.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "Mrs. Green lives in an old house with a small garden.",
@@ -4614,6 +4704,150 @@
    "text": "Tom stood near the window and looked out quietly.",
    "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/a0aa1337.opus",
    "ps": "tˈɑm stˈʊd nˌɪɹ ðə wˈɪndO ænd lˈʊkt ˈWt kwˈIətli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "When is the basketball game?",
+   "key": "b828a4f8",
+   "text": "When is the basketball game?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/b828a4f8.opus",
+   "ps": "wˌɛn ɪz ðə bˈæskətbˌɔl ɡˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "When is the basketball match?",
+   "key": "1e66299b",
+   "text": "When is the basketball match?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/1e66299b.opus",
+   "ps": "wˌɛn ɪz ðə bˈæskətbˌɔl mˈæʧ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She planted trees with her brother last month.",
+   "key": "c3a487c5",
+   "text": "She planted trees with her brother last month.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/c3a487c5.opus",
+   "ps": "ʃˌi plˈæntᵻd tɹˈiz wɪð hɜɹ bɹˈʌðəɹ lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She planted trees last month.",
+   "key": "180dd464",
+   "text": "She planted trees last month.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/180dd464.opus",
+   "ps": "ʃˌi plˈæntᵻd tɹˈiz lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She planted trees with her friend last month.",
+   "key": "b510ccad",
+   "text": "She planted trees with her friend last month.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/b510ccad.opus",
+   "ps": "ʃˌi plˈæntᵻd tɹˈiz wɪð hɜɹ fɹˈɛnd lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She planted a tree with her classmate last month.",
+   "key": "e176a9e8",
+   "text": "She planted a tree with her classmate last month.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/e176a9e8.opus",
+   "ps": "ʃˌi plˈæntᵻd ɐ tɹˈi wɪð hɜɹ klˈæsmˌAt lˈæst mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It has the biggest screen.",
+   "key": "e9e31b70",
+   "text": "It has the biggest screen.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/e9e31b70.opus",
+   "ps": "ˌɪt hæz ðə bˈɪɡᵻst skɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Because it has the biggest screen.",
+   "key": "8a441a44",
+   "text": "Because it has the biggest screen.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/8a441a44.opus",
+   "ps": "bəkˈʌz ɪt hæz ðə bˈɪɡᵻst skɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Wanda Cinema has the biggest screen.",
+   "key": "4c0a6c99",
+   "text": "Wanda Cinema has the biggest screen.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/4c0a6c99.opus",
+   "ps": "wˌɑndˈɑ sˈɪnəmə hæz ðə bˈɪɡᵻst skɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It has the biggest screens.",
+   "key": "8fddf89b",
+   "text": "It has the biggest screens.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/8fddf89b.opus",
+   "ps": "ˌɪt hæz ðə bˈɪɡᵻst skɹˈinz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should go to the dentist.",
+   "key": "0063bdd2",
+   "text": "You should go to the dentist.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/0063bdd2.opus",
+   "ps": "jˌu ʃˌʊd ɡˌO tə ðə dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should see a dentist.",
+   "key": "c48c012a",
+   "text": "You should see a dentist.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/c48c012a.opus",
+   "ps": "jˌu ʃˌʊd sˈi ɐ dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You can go to the dentist.",
+   "key": "366855d9",
+   "text": "You can go to the dentist.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/366855d9.opus",
+   "ps": "jˌu kæn ɡˌO tə ðə dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Journey to the West?",
+   "key": "d77b9f52",
+   "text": "Have you ever read Journey to the West?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/d77b9f52.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd ʤˈɜɹni tə ðə wˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read Journey to the West yet?",
+   "key": "965bceb0",
+   "text": "Have you read Journey to the West yet?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/965bceb0.opus",
+   "ps": "hˌæv ju ɹˈɛd ʤˈɜɹni tə ðə wˈɛst jˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read the book Journey to the West?",
+   "key": "9fe57786",
+   "text": "Have you ever read the book Journey to the West?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-mock2-2023/9fe57786.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd ðə bˈʊk ʤˈɜɹni tə ðə wˈɛst ?"
   }
  ]
 }

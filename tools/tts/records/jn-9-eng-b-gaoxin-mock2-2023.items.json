@@ -3104,6 +3104,132 @@
    "file": "audio/w/more-famous.opus"
   },
   {
+   "kind": "w",
+   "w": "how much",
+   "pos": "phr.",
+   "key": "how-much",
+   "text": "how much.",
+   "ps": "hˌW mˈʌʧ .",
+   "file": "audio/w/how-much.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ruler",
+   "pos": "n.",
+   "key": "ruler",
+   "text": "ruler.",
+   "ps": "ɹˈuləɹ .",
+   "file": "audio/w/ruler.opus"
+  },
+  {
+   "kind": "w",
+   "w": "price",
+   "pos": "n.",
+   "key": "price",
+   "text": "price.",
+   "ps": "pɹˈIs .",
+   "file": "audio/w/price.opus"
+  },
+  {
+   "kind": "w",
+   "w": "post office",
+   "pos": "phr.",
+   "key": "post-office",
+   "text": "post office.",
+   "ps": "pˈOst ˈɔfəs .",
+   "file": "audio/w/post-office.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go",
+   "pos": "v.",
+   "key": "go",
+   "text": "go.",
+   "ps": "ɡˈO .",
+   "file": "audio/w/go.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how often",
+   "pos": "phr.",
+   "key": "how-often",
+   "text": "how often.",
+   "ps": "hˌW ˈɔfᵊn .",
+   "file": "audio/w/how-often.opus"
+  },
+  {
+   "kind": "w",
+   "w": "twice",
+   "pos": "adv.",
+   "key": "twice",
+   "text": "twice.",
+   "ps": "twˈIs .",
+   "file": "audio/w/twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play soccer",
+   "pos": "phr.",
+   "key": "play-soccer",
+   "text": "play soccer.",
+   "ps": "plˈA sˈɑkəɹ .",
+   "file": "audio/w/play-soccer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "these",
+   "pos": "pron.",
+   "key": "these",
+   "text": "these.",
+   "ps": "ðˈiz .",
+   "file": "audio/w/these.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mine",
+   "pos": "pron.",
+   "key": "mine",
+   "text": "mine.",
+   "ps": "mˈIn .",
+   "file": "audio/w/mine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schoolbag",
+   "pos": "n.",
+   "key": "schoolbag",
+   "text": "schoolbag.",
+   "ps": "skˈulbæɡ .",
+   "file": "audio/w/schoolbag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made of",
+   "pos": "phr.",
+   "key": "be-made-of",
+   "text": "be made of.",
+   "ps": "bi mˈAd ʌv .",
+   "file": "audio/w/be-made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "silk",
+   "pos": "n.",
+   "key": "silk",
+   "text": "silk.",
+   "ps": "sˈɪlk .",
+   "file": "audio/w/silk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dress",
+   "pos": "n.",
+   "key": "dress",
+   "text": "dress.",
+   "ps": "dɹˈɛs .",
+   "file": "audio/w/dress.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "Adam's class had to work in pairs for a project—find a special way to show the similarities and differences between plants and animals and present it four days later.",
@@ -5226,6 +5352,132 @@
    "text": "That old town became more famous after the TV show.",
    "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/277029dc.opus",
    "ps": "ðˈæt ˈOld tˈWn bəkˈAm mˈɔɹ fˈAməs ˈæftəɹ ðə tˌivˈi ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How much is the ruler?",
+   "key": "953b1daa",
+   "text": "How much is the ruler?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/953b1daa.opus",
+   "ps": "hˌW mˈʌʧ ɪz ðə ɹˈuləɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the price of the ruler?",
+   "key": "b338fc04",
+   "text": "What's the price of the ruler?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/b338fc04.opus",
+   "ps": "wˌʌts ðə pɹˈIs ʌv ðə ɹˈuləɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How much is this ruler?",
+   "key": "825ceabf",
+   "text": "How much is this ruler?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/825ceabf.opus",
+   "ps": "hˌW mˈʌʧ ɪz ðɪs ɹˈuləɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went to the post office.",
+   "key": "d52aefcc",
+   "text": "I went to the post office.",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/d52aefcc.opus",
+   "ps": "ˌI wˈɛnt tə ðə pˈOst ˈɔfəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went to the post office last weekend.",
+   "key": "5ce6255b",
+   "text": "I went to the post office last weekend.",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/5ce6255b.opus",
+   "ps": "ˌI wˈɛnt tə ðə pˈOst ˈɔfəs lˈæst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went to a post office.",
+   "key": "0f92e97c",
+   "text": "I went to a post office.",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/0f92e97c.opus",
+   "ps": "ˌI wˈɛnt tə ɐ pˈOst ˈɔfəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How often does Jack play soccer?",
+   "key": "2f05269d",
+   "text": "How often does Jack play soccer?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/2f05269d.opus",
+   "ps": "hˌW ˈɔfᵊn dˈʌz ʤˈæk plˈA sˈɑkəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How often does Jack play football?",
+   "key": "e6b8e8eb",
+   "text": "How often does Jack play football?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/e6b8e8eb.opus",
+   "ps": "hˌW ˈɔfᵊn dˈʌz ʤˈæk plˈA fˈʊtbˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How often do you play soccer, Jack?",
+   "key": "2c51cbdc",
+   "text": "How often do you play soccer, Jack?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/2c51cbdc.opus",
+   "ps": "hˌW ˈɔfᵊn dˈu ju plˈA sˈɑkəɹ , ʤˈæk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Are these your books?",
+   "key": "03620968",
+   "text": "Are these your books?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/03620968.opus",
+   "ps": "ˌɑɹ ðiz jʊɹ bˈʊks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Are those your books?",
+   "key": "ffacc7be",
+   "text": "Are those your books?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/ffacc7be.opus",
+   "ps": "ˌɑɹ ðOz jʊɹ bˈʊks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Are these books yours?",
+   "key": "28e09f4d",
+   "text": "Are these books yours?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/28e09f4d.opus",
+   "ps": "ˌɑɹ ðiz bˈʊks jˈɔɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the dress made of?",
+   "key": "7bbb1588",
+   "text": "What's the dress made of?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/7bbb1588.opus",
+   "ps": "wˌʌts ðə dɹˈɛs mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What is this dress made of?",
+   "key": "09a16767",
+   "text": "What is this dress made of?",
+   "file": "audio/s/jn-9-eng-b-gaoxin-mock2-2023/09a16767.opus",
+   "ps": "wˌʌt ɪz ðɪs dɹˈɛs mˌAd ʌv ?"
   }
  ]
 }

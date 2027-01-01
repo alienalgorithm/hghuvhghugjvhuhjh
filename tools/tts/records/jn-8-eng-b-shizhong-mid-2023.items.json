@@ -2320,6 +2320,96 @@
    "file": "audio/w/work-out.opus"
   },
   {
+   "kind": "w",
+   "w": "stomachache",
+   "pos": "n.",
+   "key": "stomachache",
+   "text": "stomachache.",
+   "ps": "stˈʌməkˌAk .",
+   "file": "audio/w/stomachache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's the matter?",
+   "pos": "phr.",
+   "key": "what-s-the-matter~fad50cec",
+   "text": "What's the matter?",
+   "ps": "wˌʌts ðə mˈæTəɹ ?",
+   "file": "audio/w/what-s-the-matter~fad50cec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write a letter to",
+   "pos": "phr.",
+   "key": "write-a-letter-to",
+   "text": "write a letter to.",
+   "ps": "ɹˈIt ɐ lˈɛTəɹ tu .",
+   "file": "audio/w/write-a-letter-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "letter",
+   "pos": "n.",
+   "key": "letter",
+   "text": "letter.",
+   "ps": "lˈɛTəɹ .",
+   "file": "audio/w/letter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angry",
+   "pos": "adj.",
+   "key": "angry",
+   "text": "angry.",
+   "ps": "ˈæŋɡɹi .",
+   "file": "audio/w/angry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean up",
+   "pos": "phr.",
+   "key": "clean-up",
+   "text": "clean up.",
+   "ps": "klˈin ˌʌp .",
+   "file": "audio/w/clean-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wait for",
+   "pos": "phr.",
+   "key": "wait-for",
+   "text": "wait for.",
+   "ps": "wˈAt fɔɹ .",
+   "file": "audio/w/wait-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rainstorm",
+   "pos": "n.",
+   "key": "rainstorm",
+   "text": "rainstorm.",
+   "ps": "ɹˈAnstˌɔɹm .",
+   "file": "audio/w/rainstorm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take out the rubbish",
+   "pos": "phr.",
+   "key": "take-out-the-rubbish",
+   "text": "take out the rubbish.",
+   "ps": "tˈAk ˈWt ðə ɹˈʌbɪʃ .",
+   "file": "audio/w/take-out-the-rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish",
+   "pos": "n.",
+   "key": "rubbish",
+   "text": "rubbish.",
+   "ps": "ɹˈʌbɪʃ .",
+   "file": "audio/w/rubbish.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "Zhou Xiufang is a retired (退休的) teacher.",
@@ -4001,6 +4091,159 @@
    "text": "The two friends tried hard to work out the difficult problem.",
    "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/c330fac2.opus",
    "ps": "ðə tˈu fɹˈɛndz tɹˈId hˈɑɹd tə wˈɜɹk ˈWt ðə dˈɪfəkəlt pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I have a stomachache.",
+   "key": "bc4a65b3",
+   "text": "I have a stomachache.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/bc4a65b3.opus",
+   "ps": "ˌI hæv ɐ stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I have a bad stomachache.",
+   "key": "b9296dae",
+   "text": "I have a bad stomachache.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/b9296dae.opus",
+   "ps": "ˌI hæv ɐ bˈæd stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I've got a stomachache.",
+   "key": "a6d4adb7",
+   "text": "I've got a stomachache.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/a6d4adb7.opus",
+   "ps": "ˌIv ɡɑt ɐ stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should write a letter to him.",
+   "key": "ab7840e6",
+   "text": "You should write a letter to him.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/ab7840e6.opus",
+   "ps": "jˌu ʃˌʊd ɹˈIt ɐ lˈɛTəɹ tə hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should write a letter to her.",
+   "key": "c6a63dd9",
+   "text": "You should write a letter to her.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/c6a63dd9.opus",
+   "ps": "jˌu ʃˌʊd ɹˈIt ɐ lˈɛTəɹ tə hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You could write her a letter.",
+   "key": "c201bc90",
+   "text": "You could write her a letter.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/c201bc90.opus",
+   "ps": "jˌu kʊd ɹˈIt hɜɹ ɐ lˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why not write a letter to him?",
+   "key": "c5b80760",
+   "text": "Why not write a letter to him?",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/c5b80760.opus",
+   "ps": "wˌI nˌɑt ɹˈIt ɐ lˈɛTəɹ tə hˌɪm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They will volunteer to clean up the city park.",
+   "key": "6734cc02",
+   "text": "They will volunteer to clean up the city park.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/6734cc02.opus",
+   "ps": "ðˌA wɪl vˌɑləntˈɪɹ tə klˈin ˌʌp ðə sˈɪTi pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They will clean up the city park.",
+   "key": "cc0453af",
+   "text": "They will clean up the city park.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/cc0453af.opus",
+   "ps": "ðˌA wɪl klˈin ˌʌp ðə sˈɪTi pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They will volunteer to clean up the city park on the weekend.",
+   "key": "60952b3f",
+   "text": "They will volunteer to clean up the city park on the weekend.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/60952b3f.opus",
+   "ps": "ðˌA wɪl vˌɑləntˈɪɹ tə klˈin ˌʌp ðə sˈɪTi pˈɑɹk ˌɔn ðə wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They were waiting for the bus.",
+   "key": "dba31715",
+   "text": "They were waiting for the bus.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/dba31715.opus",
+   "ps": "ðˌA wɜɹ wˈATɪŋ fɔɹ ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They were waiting for a bus at the bus stop.",
+   "key": "87195615",
+   "text": "They were waiting for a bus at the bus stop.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/87195615.opus",
+   "ps": "ðˌA wɜɹ wˈATɪŋ fɔɹ ɐ bˈʌs æt ðə bˈʌs stˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They were waiting for the bus when the rainstorm came.",
+   "key": "86a56ba3",
+   "text": "They were waiting for the bus when the rainstorm came.",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/86a56ba3.opus",
+   "ps": "ðˌA wɜɹ wˈATɪŋ fɔɹ ðə bˈʌs wˌɛn ðə ɹˈAnstˌɔɹm kˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you please take out the rubbish?",
+   "key": "c1990699",
+   "text": "Could you please take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/c1990699.opus",
+   "ps": "kˌʊd ju plˈiz tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you please take out the trash?",
+   "key": "5f4b2f96",
+   "text": "Could you please take out the trash?",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/5f4b2f96.opus",
+   "ps": "kˌʊd ju plˈiz tˈAk ˈWt ðə tɹˈæʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can you take out the rubbish?",
+   "key": "7adcc76e",
+   "text": "Can you take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/7adcc76e.opus",
+   "ps": "kˌæn ju tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you help me take out the rubbish?",
+   "key": "c65de3da",
+   "text": "Could you help me take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-shizhong-mid-2023/c65de3da.opus",
+   "ps": "kˌʊd ju hˈɛlp mˌi tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
   }
  ]
 }

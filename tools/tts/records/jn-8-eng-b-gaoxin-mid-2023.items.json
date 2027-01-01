@@ -5,6 +5,7 @@
   "Jolin=ʤˈɑlɪn",
   "Julie=ʤˈuli",
   "Linda's=lˈɪndəz",
+  "Linda=lˈɪndə",
   "Simon=sˈImən",
   "footbinding=fˈʊtbIndɪŋ",
   "hometown=hˈOmtWn"
@@ -2648,6 +2649,105 @@
    "file": "audio/w/love.opus"
   },
   {
+   "kind": "w",
+   "w": "stomachache",
+   "pos": "n.",
+   "key": "stomachache",
+   "text": "stomachache.",
+   "ps": "stˈʌməkˌAk .",
+   "file": "audio/w/stomachache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's the matter with …?",
+   "pos": "phr.",
+   "key": "what-s-the-matter-with~a672eea2",
+   "text": "What's the matter with something?",
+   "ps": "wˌʌts ðə mˈæTəɹ wɪð sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-s-the-matter-with~a672eea2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take out the rubbish",
+   "pos": "phr.",
+   "key": "take-out-the-rubbish",
+   "text": "take out the rubbish.",
+   "ps": "tˈAk ˈWt ðə ɹˈʌbɪʃ .",
+   "file": "audio/w/take-out-the-rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish",
+   "pos": "n.",
+   "key": "rubbish",
+   "text": "rubbish.",
+   "ps": "ɹˈʌbɪʃ .",
+   "file": "audio/w/rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at once",
+   "pos": "phr.",
+   "key": "at-once",
+   "text": "at once.",
+   "ps": "æt wˈʌns .",
+   "file": "audio/w/at-once.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take … for a walk",
+   "pos": "phr.",
+   "key": "take-for-a-walk~96da420f",
+   "text": "take something for a walk.",
+   "ps": "tˈAk sˈʌmθˌɪŋ fɔɹ ɐ wˈɔk .",
+   "file": "audio/w/take-for-a-walk~96da420f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "walk the dog",
+   "pos": "phr.",
+   "key": "walk-the-dog",
+   "text": "walk the dog.",
+   "ps": "wˈɔk ðə dˈɔɡ .",
+   "file": "audio/w/walk-the-dog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dentist",
+   "pos": "n.",
+   "key": "dentist",
+   "text": "dentist.",
+   "ps": "dˈɛntɪst .",
+   "file": "audio/w/dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "see a dentist",
+   "pos": "phr.",
+   "key": "see-a-dentist",
+   "text": "see a dentist.",
+   "ps": "sˈi ɐ dˈɛntɪst .",
+   "file": "audio/w/see-a-dentist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sweep",
+   "pos": "v.",
+   "key": "sweep",
+   "text": "sweep.",
+   "ps": "swˈip .",
+   "file": "audio/w/sweep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "floor",
+   "pos": "n.",
+   "key": "floor",
+   "text": "floor.",
+   "ps": "flˈɔɹ .",
+   "file": "audio/w/floor.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "I was a young, stay-at-home mother and there never seemed to be enough money to go around.",
@@ -4590,6 +4690,150 @@
    "text": "Nothing in the world is warmer than a mother's true love.",
    "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/bde17685.opus",
    "ps": "nˈʌθɪŋ ɪn ðə wˈɜɹld ɪz wˈɔɹməɹ ðən ɐ mˈʌðəɹz tɹˈu lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She has a stomachache.",
+   "key": "0f2039aa",
+   "text": "She has a stomachache.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/0f2039aa.opus",
+   "ps": "ʃˌi hæz ɐ stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Linda has a stomachache.",
+   "key": "f6ef13fc",
+   "text": "Linda has a stomachache.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/f6ef13fc.opus",
+   "ps": "lˈɪndə hæz ɐ stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She has a bad stomachache.",
+   "key": "f43eb5eb",
+   "text": "She has a bad stomachache.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/f43eb5eb.opus",
+   "ps": "ʃˌi hæz ɐ bˈæd stˈʌməkˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "could you please take out the rubbish?",
+   "key": "ae0b7e79",
+   "text": "could you please take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/ae0b7e79.opus",
+   "ps": "kʊd ju plˈiz tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "could you please take out the trash?",
+   "key": "3fb932f6",
+   "text": "could you please take out the trash?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/3fb932f6.opus",
+   "ps": "kʊd ju plˈiz tˈAk ˈWt ðə tɹˈæʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "can you please take out the rubbish?",
+   "key": "6c3622b8",
+   "text": "can you please take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/6c3622b8.opus",
+   "ps": "kæn ju plˈiz tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking the dog for a walk.",
+   "key": "2ac56c43",
+   "text": "I was taking the dog for a walk.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/2ac56c43.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ ðə dˈɔɡ fɔɹ ɐ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was walking the dog.",
+   "key": "10899bcb",
+   "text": "I was walking the dog.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/10899bcb.opus",
+   "ps": "ˌI wʌz wˈɔkɪŋ ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking my dog for a walk.",
+   "key": "9d5a7348",
+   "text": "I was taking my dog for a walk.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/9d5a7348.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ mI dˈɔɡ fɔɹ ɐ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking the dog for a walk when you called.",
+   "key": "a48bd7cf",
+   "text": "I was taking the dog for a walk when you called.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/a48bd7cf.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ ðə dˈɔɡ fɔɹ ɐ wˈɔk wˌɛn ju kˈɔld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He should see a dentist.",
+   "key": "a8410eac",
+   "text": "He should see a dentist.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/a8410eac.opus",
+   "ps": "hˌi ʃˌʊd sˈi ɐ dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He should go to the dentist.",
+   "key": "7059ba7c",
+   "text": "He should go to the dentist.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/7059ba7c.opus",
+   "ps": "hˌi ʃˌʊd ɡˌO tə ðə dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom should see a dentist.",
+   "key": "6ff7616d",
+   "text": "Tom should see a dentist.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/6ff7616d.opus",
+   "ps": "tˈɑm ʃˌʊd sˈi ɐ dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She swept the floor.",
+   "key": "f7b5b569",
+   "text": "She swept the floor.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/f7b5b569.opus",
+   "ps": "ʃˌi swˈɛpt ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Jane swept the floor.",
+   "key": "1b345d19",
+   "text": "Jane swept the floor.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/1b345d19.opus",
+   "ps": "ʤˈAn swˈɛpt ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She cleaned the floor.",
+   "key": "b0b5d11e",
+   "text": "She cleaned the floor.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2023/b0b5d11e.opus",
+   "ps": "ʃˌi klˈind ðə flˈɔɹ ."
   }
  ]
 }

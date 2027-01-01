@@ -2730,6 +2730,87 @@
    "file": "audio/w/everything.opus"
   },
   {
+   "kind": "w",
+   "w": "headache",
+   "pos": "n.",
+   "key": "headache",
+   "text": "headache.",
+   "ps": "hˈɛdˌAk .",
+   "file": "audio/w/headache.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's the matter with …?",
+   "pos": "phr.",
+   "key": "what-s-the-matter-with~a672eea2",
+   "text": "What's the matter with something?",
+   "ps": "wˌʌts ðə mˈæTəɹ wɪð sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-s-the-matter-with~a672eea2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do the dishes",
+   "pos": "phr.",
+   "key": "do-the-dishes",
+   "text": "do the dishes.",
+   "ps": "dˈu ðə dˈɪʃᵻz .",
+   "file": "audio/w/do-the-dishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "No problem.",
+   "pos": "phr.",
+   "key": "no-problem~3d04d4e1",
+   "text": "No problem.",
+   "ps": "nˈO pɹˈɑbləm .",
+   "file": "audio/w/no-problem~3d04d4e1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play the piano",
+   "pos": "phr.",
+   "key": "play-the-piano",
+   "text": "play the piano.",
+   "ps": "plˈA ðə piˈænO .",
+   "file": "audio/w/play-the-piano.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at this time yesterday",
+   "pos": "phr.",
+   "key": "at-this-time-yesterday",
+   "text": "at this time yesterday.",
+   "ps": "æt ðɪs tˈIm jˈɛstəɹdˌA .",
+   "file": "audio/w/at-this-time-yesterday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "long",
+   "pos": "adj.",
+   "key": "long",
+   "text": "long.",
+   "ps": "lˈɔŋ .",
+   "file": "audio/w/long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wall",
+   "pos": "n.",
+   "key": "wall",
+   "text": "wall.",
+   "ps": "wˈɔl .",
+   "file": "audio/w/wall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Great Wall",
+   "pos": "phr.",
+   "key": "the-great-wall~51fc245f",
+   "text": "the Great Wall.",
+   "ps": "ðə ɡɹˈAt wˈɔl .",
+   "file": "audio/w/the-great-wall~51fc245f.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "Liu Xiaosheng finally had time for himself when the summer vacation ended.",
@@ -4537,6 +4618,150 @@
    "text": "She packed everything carefully before leaving for the train station.",
    "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/a96935a6.opus",
    "ps": "ʃˌi pˈækt ˈɛvəɹiθˌɪŋ kˈɛɹfᵊli bəfˈɔɹ lˈivɪŋ fɔɹ ðə tɹˈAn stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He has a headache.",
+   "key": "fea764b8",
+   "text": "He has a headache.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/fea764b8.opus",
+   "ps": "hˌi hæz ɐ hˈɛdˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Bob has a headache.",
+   "key": "a8d27a92",
+   "text": "Bob has a headache.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/a8d27a92.opus",
+   "ps": "bˈɑb hæz ɐ hˈɛdˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He has a bad headache.",
+   "key": "8315a873",
+   "text": "He has a bad headache.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/8315a873.opus",
+   "ps": "hˌi hæz ɐ bˈæd hˈɛdˌAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you please do the dishes?",
+   "key": "4732d278",
+   "text": "Could you please do the dishes?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/4732d278.opus",
+   "ps": "kˌʊd ju plˈiz dˈu ðə dˈɪʃᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Could you please wash the dishes?",
+   "key": "0d83d88a",
+   "text": "Could you please wash the dishes?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/0d83d88a.opus",
+   "ps": "kˌʊd ju plˈiz wˈɔʃ ðə dˈɪʃᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can you do the dishes?",
+   "key": "ac72d2f1",
+   "text": "Can you do the dishes?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/ac72d2f1.opus",
+   "ps": "kˌæn ju dˈu ðə dˈɪʃᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She was playing the piano.",
+   "key": "9620affe",
+   "text": "She was playing the piano.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/9620affe.opus",
+   "ps": "ʃˌi wʌz plˈAɪŋ ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Lucy was playing the piano.",
+   "key": "798d4a27",
+   "text": "Lucy was playing the piano.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/798d4a27.opus",
+   "ps": "lˈusi wʌz plˈAɪŋ ðə piˈænO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She was playing the piano at this time yesterday.",
+   "key": "f8e322a6",
+   "text": "She was playing the piano at this time yesterday.",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/f8e322a6.opus",
+   "ps": "ʃˌi wʌz plˈAɪŋ ðə piˈænO æt ðɪs tˈIm jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What is the longest wall in the world?",
+   "key": "f1da8fe9",
+   "text": "What is the longest wall in the world?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/f1da8fe9.opus",
+   "ps": "wˌʌt ɪz ðə lˈɔŋɡᵻst wˈɔl ɪn ðə wˈɜɹld ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Which wall is the longest in the world?",
+   "key": "3df0bb52",
+   "text": "Which wall is the longest in the world?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/3df0bb52.opus",
+   "ps": "wˌɪʧ wˈɔl ɪz ðə lˈɔŋɡᵻst ɪn ðə wˈɜɹld ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What is the longest wall?",
+   "key": "3364ec91",
+   "text": "What is the longest wall?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/3364ec91.opus",
+   "ps": "wˌʌt ɪz ðə lˈɔŋɡᵻst wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Harry Potter?",
+   "key": "c062cd49",
+   "text": "Have you ever read Harry Potter?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/c062cd49.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd hˈɛɹi pˈɑTəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read Harry Potter yet?",
+   "key": "2d01c3e3",
+   "text": "Have you read Harry Potter yet?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/2d01c3e3.opus",
+   "ps": "hˌæv ju ɹˈɛd hˈɛɹi pˈɑTəɹ jˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read the book Harry Potter?",
+   "key": "a53bbdd5",
+   "text": "Have you read the book Harry Potter?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/a53bbdd5.opus",
+   "ps": "hˌæv ju ɹˈɛd ðə bˈʊk hˈɛɹi pˈɑTəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Harry Potter and the Cursed Child?",
+   "key": "c68e2c9f",
+   "text": "Have you ever read Harry Potter and the Cursed Child?",
+   "file": "audio/s/jn-8-eng-b-shizhong-fin-2023/c68e2c9f.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd hˈɛɹi pˈɑTəɹ ænd ðə kˈɜɹsəd ʧˈIld ?"
   }
  ]
 }

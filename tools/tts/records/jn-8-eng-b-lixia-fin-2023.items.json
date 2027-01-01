@@ -2851,6 +2851,96 @@
    "file": "audio/w/angrily.opus"
   },
   {
+   "kind": "w",
+   "w": "walk the dog",
+   "pos": "phr.",
+   "key": "walk-the-dog",
+   "text": "walk the dog.",
+   "ps": "wˈɔk ðə dˈɔɡ .",
+   "file": "audio/w/walk-the-dog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have to",
+   "pos": "phr.",
+   "key": "have-to",
+   "text": "have to.",
+   "ps": "hˈæv tu .",
+   "file": "audio/w/have-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a shower",
+   "pos": "phr.",
+   "key": "take-a-shower",
+   "text": "take a shower.",
+   "ps": "tˈAk ɐ ʃˈWəɹ .",
+   "file": "audio/w/take-a-shower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "high",
+   "pos": "adj.",
+   "key": "high",
+   "text": "high.",
+   "ps": "hˈI .",
+   "file": "audio/w/high.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meter",
+   "pos": "n.",
+   "key": "meter",
+   "text": "meter.",
+   "ps": "mˈiTəɹ .",
+   "file": "audio/w/meter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Mount Tai",
+   "pos": "n.",
+   "key": "mount-tai~4b9f4f5c",
+   "text": "Mount Tai.",
+   "ps": "mˈWnt tˈI .",
+   "file": "audio/w/mount-tai~4b9f4f5c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "read",
+   "pos": "v.",
+   "key": "read",
+   "text": "read.",
+   "ps": "ɹˈid .",
+   "file": "audio/w/read.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ever",
+   "pos": "adv.",
+   "key": "ever",
+   "text": "ever.",
+   "ps": "ˈɛvəɹ .",
+   "file": "audio/w/ever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how long",
+   "pos": "phr.",
+   "key": "how-long",
+   "text": "how long.",
+   "ps": "hˌW lˈɔŋ .",
+   "file": "audio/w/how-long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scarf",
+   "pos": "n.",
+   "key": "scarf",
+   "text": "scarf.",
+   "ps": "skˈɑɹf .",
+   "file": "audio/w/scarf.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "Yu Qiang is a policeman from Nanjing.",
@@ -4865,6 +4955,141 @@
    "text": "He shouted angrily when someone broke his favorite cup yesterday.",
    "file": "audio/s/jn-8-eng-b-lixia-fin-2023/22bdc147.opus",
    "ps": "hˌi ʃˈWTᵻd ˈæŋɡɹəli wˌɛn sˈʌmwˌʌn bɹˈOk hɪz fˈAvəɹət kˈʌp jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I have to walk the dog.",
+   "key": "45f1c9f5",
+   "text": "I have to walk the dog.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/45f1c9f5.opus",
+   "ps": "ˌI hæv tə wˈɔk ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I have to take the dog for a walk.",
+   "key": "17255c06",
+   "text": "I have to take the dog for a walk.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/17255c06.opus",
+   "ps": "ˌI hæv tə tˈAk ðə dˈɔɡ fɔɹ ɐ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I am walking the dog.",
+   "key": "822ed136",
+   "text": "I am walking the dog.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/822ed136.opus",
+   "ps": "ˌI ɐm wˈɔkɪŋ ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking a shower.",
+   "key": "3ced772c",
+   "text": "I was taking a shower.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/3ced772c.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ ɐ ʃˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was having a shower.",
+   "key": "cf57b725",
+   "text": "I was having a shower.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/cf57b725.opus",
+   "ps": "ˌI wʌz hˈævɪŋ ɐ ʃˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking a shower at 9:30 last night.",
+   "key": "03fa50cd",
+   "text": "I was taking a shower at nine thirty last night.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/03fa50cd.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ ɐ ʃˈWəɹ æt nˈIn θˈɜɹTi lˈæst nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How high is Mount Tai?",
+   "key": "46305b93",
+   "text": "How high is Mount Tai?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/46305b93.opus",
+   "ps": "hˌW hˈI ɪz mˈWnt tˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What is the height of Mount Tai?",
+   "key": "9ba7adae",
+   "text": "What is the height of Mount Tai?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/9ba7adae.opus",
+   "ps": "wˌʌt ɪz ðə hˈIt ʌv mˈWnt tˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you ever read Little Women?",
+   "key": "cf97823b",
+   "text": "Have you ever read Little Women?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/cf97823b.opus",
+   "ps": "hˌæv ju ˈɛvəɹ ɹˈɛd lˈɪTᵊl wˈɪmən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read the book Little Women?",
+   "key": "d46a9837",
+   "text": "Have you read the book Little Women?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/d46a9837.opus",
+   "ps": "hˌæv ju ɹˈɛd ðə bˈʊk lˈɪTᵊl wˈɪmən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you finished reading Little Women?",
+   "key": "53f4cda5",
+   "text": "Have you finished reading Little Women?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/53f4cda5.opus",
+   "ps": "hˌæv ju fˈɪnəʃt ɹˈidɪŋ lˈɪTᵊl wˈɪmən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Have you read Little Women yet?",
+   "key": "78e69b4d",
+   "text": "Have you read Little Women yet?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/78e69b4d.opus",
+   "ps": "hˌæv ju ɹˈɛd lˈɪTᵊl wˈɪmən jˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long has Mary had the scarf?",
+   "key": "5a540a9c",
+   "text": "How long has Mary had the scarf?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/5a540a9c.opus",
+   "ps": "hˌW lˈɔŋ hæz mˈɛɹi hæd ðə skˈɑɹf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long has Mary had her scarf?",
+   "key": "b97a09b0",
+   "text": "How long has Mary had her scarf?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/b97a09b0.opus",
+   "ps": "hˌW lˈɔŋ hæz mˈɛɹi hæd hɜɹ skˈɑɹf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long has Mary kept the scarf?",
+   "key": "ce8058e7",
+   "text": "How long has Mary kept the scarf?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2023/ce8058e7.opus",
+   "ps": "hˌW lˈɔŋ hæz mˈɛɹi kˈɛpt ðə skˈɑɹf ?"
   }
  ]
 }
