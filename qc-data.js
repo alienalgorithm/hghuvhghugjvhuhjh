@@ -107,9 +107,9 @@
       Object.assign(window.JINAN_ILLUSTRATIONS, ill);
       Object.keys(map || {}).forEach((k) => { MAP[k] = Object.assign(MAP[k] || {}, map[k]); });
     },
-    bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.built}-${IDX.papers.length}-bio15`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
+    bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.built}-${IDX.papers.length}-pt16`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
     zujuan: () => zujuanJob || (zujuanJob = script(`data/zujuan.js?v=${IDX.built}-${IDX.papers.length}-bio15`).then(() => window.QC_ZUJUAN, (e) => { zujuanJob = null; throw e; })),
-    memorize: () => memoJob || (memoJob = script(`data/memorize.js?v=${IDX.built}-1`).then(() => window.QC_MEMORIZE, (e) => { memoJob = null; throw e; })),
+    memorize: () => memoJob || (memoJob = script(`data/memorize.js?v=${IDX.built}-2`).then(() => window.QC_MEMORIZE, (e) => { memoJob = null; throw e; })),
     schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.built}-${IDX.papers.length}-12`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
     admission: () => admJob || (admJob = script(`data/admission.js?v=${IDX.built}-${IDX.papers.length}-10`).then(() => window.QC_ADMISSION, (e) => { admJob = null; throw e; })),
     quota: () => quotaJob || (quotaJob = script(`data/quota.js?v=${IDX.built}-${IDX.papers.length}-2`).then(() => window.QC_QUOTA, (e) => { quotaJob = null; throw e; })),

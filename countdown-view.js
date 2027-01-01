@@ -44,11 +44,13 @@
     <div class="panel xf-sheet">
       <section class="cd-hero"><div><h2>离${esc(m.name)}还有</h2><p class="cd-big">${num(m.daysLeft)}</p><p class="kp-p">${esc(m.dateText)}${m.sure ? `，星期${WD[m.date.getDay()]}` : ""}。${w ? `中间还有 ${w} 个周末。` : ""}${m.sure ? "" : m.key === "zk" || m.key === "bg" ? "2026 年是 6 月 13 日到 15 日，这里先按 6 月 13 日算，当年的日子看市教育局的通知。" : m.key === "zp" ? "具体哪一天，看各所高中的通知。" : "具体哪一天，看学校的通知。"}</p>${m.href ? `<div class="wd-act is-s"><a class="btn btn-primary" href="${m.href}">${m.key === "zp" ? "看怎么招生" : "做往年的卷子"}</a></div>` : ""}</div>
         ${m.key === "zk" ? "" : `<div class="cd-zk"><h3>离 ${d.targetYear} 年中考</h3><p>${num(d.zkDays)}</p></div>`}</section>
+      <div id="cdPlan"></div>
       <section class="xf-sec"><h2>后面的考试</h2><ol class="cd-l">${d.next.map((e) => `<li class="${e === m ? "on" : ""}"><div><b>${esc(e.name)}</b><span>${esc(e.dateText)}${e.line ? `，${esc(e.line)}` : ""}</span></div><p>${num(e.daysLeft)}</p><div class="cd-a">${e === m ? `<span>${d.next[0] === e && !d.pinned ? "最近一场" : "上面就是这一场"}</span>` : `<button type="button" class="btn-link" data-cd-pin="${e.key}">倒计时这一场</button>`}${e.key === "my" ? '<button type="button" class="btn-link" data-cd-del>删掉</button>' : `<a href="${e.href}">${e.key === "zp" ? "看怎么招生" : "做往年的卷子"}</a>`}</div></li>`).join("")}</ol></section>
       <section class="xf-sec"><h2>自己加一场</h2><div><form class="cd-f"><input type="text" name="n" maxlength="20" value="${esc(c.customName)}" placeholder="考试名字，比如第二次月考" aria-label="考试名字" /><input type="date" name="d" value="${esc(c.customDate)}" required aria-label="考试日期" /><button type="submit" class="btn">加上</button></form><p class="xf-note">学校通知了准确的日子，就填在这里，最上面就会换成这一场。</p></div></section>
       <section class="xf-sec"><h2>中考考什么</h2><div><p class="xf-big">满分 660 分，考三天。</p><table class="xf-tb is-k cd-t"><thead><tr><th>科目</th><th>算多少分</th><th>怎么算</th></tr></thead><tbody>${ZK.map((r) => `<tr><td data-t="科目"><b>${r[0]}</b></td><td data-t="算多少分">${r[1]}</td><td data-t="怎么算">${r[2]}</td></tr>`).join("")}</tbody></table><p class="xf-note">这是 2026 年的规定，考试在 6 月 13 日到 15 日。每一科几点开考，准考证上都写着。</p></div></section>
       ${d.past.length ? `<section class="xf-sec"><h2>这学年考过的</h2><p class="kp-p">${d.past.map((e) => esc(`${e.name}（${e.dateText}）`)).join("，")}</p></section>` : ""}
     </div>`;
+    if (window.QCMeView) window.QCMeView.advice(root.querySelector("#cdPlan"));
     document.title = `离${m.name}还有 ${m.daysLeft} 天 - 济南本地题库`;
   }
   const ZK = [["语文、数学、英语", "每科 150 分", "考多少分就算多少分，英语里有 30 分是听力"], ["物理", "90 分", "卷子满分 100 分，得分乘 90%"], ["化学", "60 分", "卷子满分 100 分，得分乘 60%"], ["体育", "60 分", "另外考"], ["道德与法治、历史、生物、地理", "不算分，给等级", "前 15% 是 A，接着 30% 是 B，30% 是 C，20% 是 D，最后 5% 是 E"]];

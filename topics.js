@@ -448,25 +448,41 @@
     return a.length > 18 || /[（(][1-4][）)].*[（(][2-5][）)]|①.*②|见解析|略|证明|图/.test(a) || /。/.test(a);
   }
   // 练习目录：英语以整篇（大题）为单位，其余学科以单题为单位；没有答案或听力无原文的不收
+  // 一道题多少分；没写的按 0 算
+  const ptsOf = (s, q) => {
+    const v = parseFloat(q.points !== undefined && q.points !== null && q.points !== "" ? q.points : q.score);
+    if (v > 0) return v;
+    const h = `${s.title || ""} ${s.subtitle || ""} ${s.instruction || ""}`, one = h.match(/每(?:小)?[题空]\s*(\d+(?:\.\d+)?)\s*分/), own = String(q.stem || "").match(/^\s*(?:<[^>]+>\s*)*[（(]\s*(\d+)\s*分\s*[）)]/), all = h.match(/共\s*(\d+)\s*分/), n = (s.questions || []).length;
+    return own ? +own[1] : one ? +one[1] : all && n ? Math.round((+all[1] / n) * 10) / 10 : 0;
+  };
+  // 不进练习目录、但是考试要算分的：英语听力和各科作文
+  function restPaper(p) {
+    const rows = [];
+    (p.sections || []).forEach((s) => {
+      const qs = s.questions || [], n = qs.reduce((a, q) => a + ptsOf(s, q), 0) || parseFloat(s.score || s.points) || 0;
+      if (p.subject === "英语") { const t = enSection(s); if (t === "听力" || t === "作文") rows.push([s.id, t, n]); } else if (p.subject === "语文" && s.type === "writing") rows.push([s.id, "作文", n]);
+    });
+    return rows;
+  }
   function tagPaper(p) {
     const rows = [];
     (p.sections || []).forEach((s) => {
       const qs = s.questions || [];
-      const ok = (q) => (p.subject === "化学" || q.mode !== "draw") && String(q.answer || "").trim() !== "" && !q.answerPending;
+      const ok = (q) => String(q.answer || "").trim() !== "" && !q.answerPending;      // 画图、写过程的题（mode: draw）也要：自己对照答案判分
       if (p.subject === "英语") {
         const t = enSection(s);
         if (t === "听力" || t === "作文" || !qs.length || !qs.every(ok)) return;
-        rows.push([s.id, "", t, 0]);
+        rows.push([s.id, "", t, 0, qs.reduce((n, q) => n + ptsOf(s, q), 0)]);
       } else if (p.subject === "语文" && s.type === "writing") return;
-      else qs.forEach((q) => { if (ok(q)) rows.push([s.id, String(q.num), tagQuestion(p, s, q).t, isSubjective(p, s, q) ? 1 : 0]); });
+      else qs.forEach((q) => { if (ok(q)) rows.push([s.id, String(q.num), tagQuestion(p, s, q).t, isSubjective(p, s, q) ? 1 : 0, ptsOf(s, q)]); });
     });
     return rows;
   }
-  function pack(rows) {
+  function pack(rows, rest) {
     const P0 = [], T0 = [], pi = new Map(), ti = new Map();
     const id = (arr, map, v) => { if (!map.has(v)) { map.set(v, arr.length); arr.push(v); } return map.get(v); };
-    return { r: rows.map(([p, s, q, t, k]) => [id(P0, pi, p), s, q, id(T0, ti, t), k]), p: P0, t: T0 };
+    return { r: rows.map(([p, s, q, t, k, n]) => [id(P0, pi, p), s, q, id(T0, ti, t), k, n || 0]), w: (rest || []).map(([p, s, t, n]) => [id(P0, pi, p), s, t, n]), p: P0, t: T0 };
   }
-  root.QCTopics = { tagQuestion, tagPaper, isSubjective, enSection, pack, MATH: M.map((x) => [x[0], x[1]]), PHYS: P.map((x) => [x[0], x[1]]), CHEM: C.map((x) => [x[0], x[1]]), CN: CN_TOPICS, HIS: HIS.map((x) => [x[0], x[1]]), DF: DF.map((x) => [x[0], x[1]]), GEO: GEO.map((x) => [x[0], x[1]]), BIO: BIO.map((x) => [x[0], x[1]]) };
+  root.QCTopics = { tagQuestion, tagPaper, restPaper, ptsOf, isSubjective, enSection, pack, MATH: M.map((x) => [x[0], x[1]]), PHYS: P.map((x) => [x[0], x[1]]), CHEM: C.map((x) => [x[0], x[1]]), CN: CN_TOPICS, HIS: HIS.map((x) => [x[0], x[1]]), DF: DF.map((x) => [x[0], x[1]]), GEO: GEO.map((x) => [x[0], x[1]]), BIO: BIO.map((x) => [x[0], x[1]]) };
   if (typeof module !== "undefined" && module.exports) module.exports = root.QCTopics;
 })(typeof window !== "undefined" ? window : globalThis);

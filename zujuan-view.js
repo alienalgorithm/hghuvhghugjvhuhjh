@@ -1093,7 +1093,7 @@
           <button type="button" class="sc-mode-tab${S.tab === "pick" ? " on" : ""}" data-zj-tab="pick">自由选题组卷</button>
           <button type="button" class="sc-mode-tab is-accent${S.tab === "auto" ? " on" : ""}" data-zj-tab="auto">一键智能组卷</button>
           <button type="button" class="sc-mode-tab${S.tab === "saved" ? " on" : ""}" data-zj-tab="saved">我的组卷 <i>${savedPapers.length}</i></button>
-          <a class="sc-mode-tab" href="#/study/diagnosis?s=${encodeURIComponent(S.subject)}">按薄弱点出卷 ↗</a>
+          <a class="sc-mode-tab" href="#/study/weak?s=${encodeURIComponent(S.subject)}">按薄弱点出卷 ↗</a>
         </div>
       </div>
 

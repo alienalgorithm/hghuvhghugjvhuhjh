@@ -56,7 +56,7 @@ for (const d of ["data/vis", "data/conv"]) { fs.rmSync(path.join(ROOT, d), { rec
 const FIELDS = ["id", "title", "shortTitle", "stage", "stageLabel", "grade", "term", "subject", "year", "schoolYear", "district", "districts", "examDate", "examType", "examTime", "duration", "totalScore"];
 const hash = (s) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 8);
 let visTotal = 0, qTotal = 0;
-const bank = [];
+const bank = [], rest = [];
 const index = all.map((p) => {
   const rawForConv = isConv.has(p.id) ? JSON.stringify(p) : "";
   C.normalizePaper(p);
@@ -96,12 +96,12 @@ const index = all.map((p) => {
     + (p.listeningAudio || secs.some((s) => s.audio) ? "l" : "")                         // 原卷真实听力录音
     + (secs.some((s) => (s.questions || []).some((q) => String(q.answer || "").trim() === "" && s.type !== "writing" && q.mode !== "draw")) ? "p" : "");
   m.src = src; m.v = hash(body + visJS); if (visJS) m.vis = 1;
-  T.tagPaper(p).forEach((r) => bank.push([p.id, ...r]));
+  T.tagPaper(p).forEach((r) => bank.push([p.id, ...r])); T.restPaper(p).forEach((r) => rest.push([p.id, ...r]));
   return m;
 });
 const out = { built: new Date().toISOString().slice(0, 10), questions: qTotal, visuals: visTotal, papers: index };
 fs.writeFileSync(path.join(ROOT, "data/index.js"), `/* 由 tools/build_index.js 生成，请勿手改 */\nwindow.QC_INDEX=${JSON.stringify(out)};\n`);
-fs.writeFileSync(path.join(ROOT, "data/bank.js"), `/* 由 tools/build_index.js 生成，请勿手改：[试卷, 大题, 题号(整篇为空), 知识点] */\nwindow.QC_BANK=${JSON.stringify(T.pack(bank))};\n`);
+fs.writeFileSync(path.join(ROOT, "data/bank.js"), `/* 由 tools/build_index.js 生成，请勿手改：[试卷, 大题, 题号(整篇为空), 知识点, 解答题, 分值]；w 是听力和作文：[试卷, 大题, 名字, 分值] */\nwindow.QC_BANK=${JSON.stringify(T.pack(bank, rest))};\n`);
 // 划词释义用的小词典：取自全站逐句翻译的生词和作文词汇，同一个词取出现次数最多的释义
 const dic = {}, nk = (w) => String(w || "").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").replace(/^[\s"'(]+|[\s"'.,!?;:)]+$/g, "").trim();
 all.forEach((p) => (p.sections || []).forEach((s) => [...(s.translation || []).flatMap((x) => x.words || []), ...((s.writingGuide && s.writingGuide.keyVocab) || [])].forEach((x) => { const k = x && nk(x.w); if (!k || !x.zh) return; const d = (dic[k] = dic[k] || {}), z = `${x.pos || ""}\t${x.zh}`; (d[z] = d[z] || { w: x.w, n: 0 }).n++; })));

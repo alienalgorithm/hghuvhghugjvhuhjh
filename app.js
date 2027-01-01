@@ -438,7 +438,7 @@
       const p = D.get(w.paperId), s = p && (p.sections || []).find((x) => x.id === w.secId);
       if (!s) return;
       const whole = s.passage || s.optionBank || C.getSectionVisualId(p, s) || w.num === "" || p.subject === "英语";
-      const qs = (s.questions || []).filter((q) => q.mode !== "draw" && String(q.answer || "").trim());
+      const qs = (s.questions || []).filter((q) => String(q.answer || "").trim());
       if (whole) {
         const k = `${p.id}|${s.id}`;
         if (used.has(k)) return; used.add(k);
@@ -528,7 +528,7 @@
     const subs = [...new Set(all.map((w) => w.subject).filter(Boolean))].sort((a, b) => SUBJECTS.indexOf(a) - SUBJECTS.indexOf(b));
     const shown = all.filter((w) => W.show === "all" || (W.show === "due" ? isSrsDue(w) : (W.show === "ok") === Boolean(w.ok))), part = list.slice(0, W.n);
     const groups = [...subs, ""].map((s) => { const g = part.filter((w) => (w.subject || "") === s); return g.length ? `${W.subject ? "" : `<h2 class="sec-h">${esc(s || "其他")}<small>${list.filter((w) => (w.subject || "") === s).length} 题</small></h2>`}<div class="plist">${g.map(wrongCard).join("")}</div>` : ""; }).join("");
-    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/diagnosis">薄弱知识点诊断 →</a></div></div><div class="empty"><h3>还没有错题</h3><p>做题时点击每道题下方的红圈 ✕，即可将真正需要攻克的错题手动收入错题本，并按艾宾浩斯遗忘曲线（1→3→7→15 天）定时提醒复习。交卷不会自动塞题。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
+    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/weak">看薄弱点</a></div></div><div class="empty"><h3>还没有错题</h3><p>做题时点击每道题下方的红圈 ✕，即可将真正需要攻克的错题手动收入错题本，并按艾宾浩斯遗忘曲线（1→3→7→15 天）定时提醒复习。交卷不会自动塞题。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
     const srsBar = `<section class="panel wb-srs-bar">
       <div class="wb-srs-l">
         <div class="wb-srs-t"><b>艾宾浩斯抗遗忘复习计划</b><span>1 天 → 3 天 → 7 天 → 15 天（跨轮连对 3 次自动毕业）</span></div>
@@ -543,7 +543,7 @@
       </div>
     </section>`;
     view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。按艾宾浩斯周期复习连对 3 轮自动毕业，也可以直接点“标为已掌握”。</p></div>
-        <div class="acts"><a class="btn" href="#/study/diagnosis${W.subject ? `?s=${encodeURIComponent(W.subject)}` : ""}">薄弱知识点诊断 →</a>${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
+        <div class="acts"><a class="btn" href="#/study/weak${W.subject ? `?s=${encodeURIComponent(W.subject)}` : ""}">看薄弱点</a>${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
       ${srsBar}
       <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", `没掌握 ${todo.length}`], ["due", `今日到期 ${dueAll.length}`], ["ok", `已掌握 ${all.length - todo.length}`], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
       ${subs.length ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部 <i>${shown.length}</i></button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)} <i>${shown.filter((w) => w.subject === s).length}</i></button>`).join("")}</div></div>` : ""}</div>
@@ -683,26 +683,6 @@
   }
 
   // ==================== 我的 ====================
-  function drawMe() {
-    const done = [], fv = [...favs].map(D.get).filter(Boolean);
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(KEY.prog)) { const p = D.get(k.slice(KEY.prog.length)), g = load(k, null); if (p && started(g)) done.push([p, g]); } }
-    done.sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0));
-    const sub = done.filter((x) => x[1].submitted), ans = done.reduce((n, x) => n + (x[1].answeredCount || 0), 0);
-    const cor = sub.reduce((n, x) => n + (x[1].correctCount || 0), 0), tot = sub.reduce((n, x) => n + (x[1].gradableCount === undefined ? x[1].totalCount || 0 : x[1].gradableCount), 0);
-    const min = Math.round(done.reduce((n, x) => n + (x[1].elapsedSec || 0), 0) / 60), pf = E.getPrefs();
-    const opt = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${(me[k] || "") === v ? "on" : ""}" data-me="${k}" data-v="${esc(v)}">${esc(t)}</button>`).join("")}</div>`;
-    view.innerHTML = `<div class="page-t"><h1>我的</h1></div>
-      <div class="stats"><div><b>${sub.length}</b><span>做完的试卷</span></div><div><b>${ans.toLocaleString("en-US")}</b><span>答过的题</span></div><div><b>${tot ? Math.round((cor / tot) * 100) + "%" : "暂无"}</b><span>总正确率</span></div><div><b>${min >= 60 ? `${Math.floor(min / 60)} 小时 ${min % 60} 分` : `${min} 分钟`}</b><span>累计用时</span></div></div>
-      ${window.QCStudy ? window.QCStudy.renderMeSummary() : ""}
-      <h2 class="sec-h">收藏的试卷<small>${fv.length ? `${fv.length} 套` : ""} · <a href="#/fav">打开收藏题库（已藏 ${E.getFavQuestions().length} 道好题）→</a></small></h2>
-      ${fv.length ? `<ul class="plist">${fv.map(row).join("")}</ul>` : '<div class="panel">还没有收藏。在试卷列表里点星星，就会出现在这里。</div>'}
-      ${done.length ? `<h2 class="sec-h">最近做过<small>共 ${collectHistory().length} 条记录 · <a href="#/history">查看完整做题历史时间轴 →</a></small></h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
-      <h2 class="sec-h" id="set">设置</h2><div class="panel">
-        <div class="setr"><span>我的年级</span><div class="fopts"><button type="button" class="${!me.grade ? "on" : ""}" data-me="grade" data-v="">不限</button>${JR_GRADES.map((g) => `<button type="button" class="${me.grade === g ? "on" : ""}" data-me="grade" data-v="${g}">${g}</button>`).join("")}${(() => { const hs = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g)); return hs.length ? `<span class="f-sep" aria-hidden="true"></span><span class="f-grp-tag is-hs">高中</span>${hs.map((g) => `<button type="button" class="${me.grade === g ? "on" : ""}" data-me="grade" data-v="${g}">${g}</button>`).join("")}` : ""; })()}</div></div>
-        <div class="setr"><span>我的地区</span>${opt("district", [["", "不限"], ...DISTRICTS.filter((d) => PAPERS.some((p) => info(p).ds.includes(d))).map((d) => [d, d])])}</div>
-        <div class="setr"><span>背景</span><div class="fopts">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="${(pf.theme || "light") === v ? "on" : ""}" data-theme-set="${v}">${t}</button>`).join("")}</div></div>
-        <div class="setr"><span>备份</span><div><button type="button" class="btn" data-backup>${E.ICO.down}导出备份</button><button type="button" class="btn" data-restore>导入备份</button><p>作答、错题、单词和收藏只存在这台设备的浏览器里，清理浏览器数据会丢失。换设备或清理前，先导出一份。</p></div></div></div>`;
-  }
   const backupKeys = () => { const l = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("quancheng_") && k !== KEY.old) l.push(k); } return l; };
   function backup() {
     const o = {}; backupKeys().forEach((k) => { o[k] = localStorage.getItem(k); });
@@ -772,7 +752,7 @@
     const voc = base === "#/vocab"; if (voc) vocabAt = h;
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": () => window.QCMeView.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 济南本地题库" : navHit ? `${navHit[1]} - 济南本地题库` : "备考冲刺与诊断 - 济南本地题库";
     if (base === "#/vocab" && pendingVocabReturn) {
@@ -840,7 +820,7 @@
     const b = e.target.closest("button, [data-wzoom]");
     if (!b || $("#examWorkspace").contains(b)) return;
     const d = b.dataset;
-    if (b.id === "prefChip") { go("#/me"); requestAnimationFrame(() => requestAnimationFrame(() => $("#set") && $("#set").scrollIntoView({ block: "start" }))); return; }
+    if (b.id === "prefChip") { go("#/me"); return; }
     if ("dl" in d) return E.openExportModal(d.dl);
     if ("fav" in d) { const on = window.QuanchengBridge.toggleFavPaper(d.fav); b.classList.toggle("fav", on); b.setAttribute("aria-pressed", on); if (base === "#/fav" && FV.tab === "p") drawFav(); return; }
     if ("f" in d) { F[d.f] = F[d.f] === d.v ? "" : d.v; F.n = PAGE; return refreshList(); }
@@ -977,12 +957,13 @@
       return go("#/do");
     }
     if ("wzoom" in d) return E.openZoomModal(d.wzoom, "题目配图", b);
-    if ("me" in d) { me[d.me] = d.v; save(KEY.user, me); F[d.me] = d.v; if (d.me === "grade") { if (d.v) R.grade = d.v; try { const sc = JSON.parse(localStorage.getItem("quancheng_study_cfg_v1") || "{}"); if (d.v && GRADES.slice(0, 3).includes(d.v)) { sc.cdGrade = d.v; sc.cdGradeManual = false; sc.pinnedExamKey = ""; sc.dailyGrade = d.v; } localStorage.setItem("quancheng_study_cfg_v1", JSON.stringify(sc)); } catch {} } window.dispatchEvent(new CustomEvent("qc-pref", { detail: { key: d.me, value: d.v } })); const y = window.scrollY; drawMe(); drawNav(); return window.scrollTo({ top: y, behavior: "instant" }); }
-    if ("themeSet" in d) { E.setPref("theme", d.themeSet); const y = window.scrollY; drawMe(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("backup" in d) return backup();
     if ("restore" in d) return restore();
   });
+  // 档案改过以后，这里的年级和地区跟着换
+  window.addEventListener("qc-me", () => { Object.keys(me).forEach((k) => delete me[k]); Object.assign(me, { grade: "", district: "" }, load(KEY.user, {})); F.grade = me.grade; F.district = me.district; if (me.grade) R.grade = me.grade; drawNav(); });
   window.QCApp = {
+    matches,
     openCustomPaper: (paper) => {
       virtual = paper;
       if (location.hash === "#/do") E.openVirtual(virtual);
