@@ -3160,7 +3160,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达身体不适（have a headache）",
-          "stemZh": "A：鲍勃怎么了？\nB：______。"
+          "stemZh": "A：鲍勃怎么了？\nB：______。",
+          "sit": {
+            "en": "He has a headache.",
+            "zh": "他头疼。",
+            "see": "图里有一个人，两手抱着头，表情很难受，头的周围画着表示疼的折线。",
+            "ask": "A 问 What's the matter with Bob?（鲍勃怎么了？）这是问他哪里不舒服。看图可以知道是头疼。\n说的是现在的情况，用一般现在时。主语是 He（他），只有一个人，所以动词用 has。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Bob（鲍勃）。"
+              ],
+              [
+                "has",
+                "",
+                "原形是 have（有）。说哪里疼，英文说“有一个什么病”，用 have a + 病。中文里不说“有”。主语 He 只有一个人，have 要变成 has。"
+              ],
+              [
+                "a headache",
+                "头疼",
+                "head 是“头”，ache 是“疼”，合起来就是“头疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Bob has a headache.",
+                "不用 He，直接写名字"
+              ],
+              [
+                "He has a bad headache.",
+                "bad 在这里是“严重的”，说头疼得厉害"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He have a headache，主语是 He，要用 has；漏掉 a，写成 He has headache。",
+            "k": "说哪里不舒服：主语 + have / has + a + 病",
+            "w": [
+              [
+                "headache",
+                "n.",
+                "头疼"
+              ],
+              [
+                "What's the matter with …?",
+                "phr.",
+                "……怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3181,7 +3228,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉提出请求（Could you please ...?）",
-          "stemZh": "A：______？\nB：没问题。"
+          "stemZh": "A：______？\nB：没问题。",
+          "sit": {
+            "en": "Could you please do the dishes?",
+            "zh": "可以请你洗一下碗吗？",
+            "see": "图里有一个男孩在水池边洗盘子。",
+            "ask": "B 回答 No problem（没问题），这是答应别人的话，说明 A 在请 B 做一件事。看图可以知道，这件事是洗碗。\n请别人做事，用 Could you please + 动词原形，比较客气。",
+            "parts": [
+              [
+                "Could you please",
+                "可以请你",
+                "Could 是“可以、能”，这里不是说过去的事，用它是为了客气。please 是“请”。三个词连在一起，用来请别人做事。"
+              ],
+              [
+                "do",
+                "洗一下",
+                "do the dishes 是一个搭配，意思是“洗碗”，这里的 do 就是“洗”。Could you please 后面的动词用原形。"
+              ],
+              [
+                "the dishes",
+                "碗",
+                "dish 是“盘子”。the dishes 指吃完饭要洗的碗和盘子，不止一个，所以用复数。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please wash the dishes?",
+                "wash 是“洗”，意思一样"
+              ],
+              [
+                "Can you do the dishes?",
+                "can 没有 could 那么客气"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Could you please doing the dishes，please 后面要用动词原形；写成 do the dish，要洗的碗盘不止一个，用复数 dishes。",
+            "k": "请别人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "do the dishes",
+                "phr.",
+                "洗碗"
+              ],
+              [
+                "No problem.",
+                "phr.",
+                "没问题。（答应别人时说）"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3196,7 +3290,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was/were + doing）",
-          "stemZh": "A：昨天这个时候露西正在做什么？\nB：______。"
+          "stemZh": "A：昨天这个时候露西正在做什么？\nB：______。",
+          "sit": {
+            "en": "She was playing the piano.",
+            "zh": "她当时正在弹钢琴。",
+            "see": "图里有一个扎辫子的女孩，坐在凳子上弹钢琴。",
+            "ask": "A 问 What was Lucy doing at this time yesterday?（昨天这个时候露西正在做什么？）看图可以知道，她在弹钢琴。\nA 用了 was … doing 和 yesterday（昨天），说的是过去那个时候正在做的事，所以 B 用 was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Lucy（露西）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "说的是昨天，所以用过去式。主语 She 只有一个人，用 was。was 和后面的 playing 合起来，表示“当时正在”。"
+              ],
+              [
+                "playing",
+                "弹",
+                "play 后面接乐器，是“演奏”。那时正在弹，所以写成 playing。"
+              ],
+              [
+                "the piano",
+                "钢琴",
+                "play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Lucy was playing the piano.",
+                "不用 She，直接写名字"
+              ],
+              [
+                "She was playing the piano at this time yesterday.",
+                "把时间 at this time yesterday（昨天这个时候）也说出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She is playing the piano，说的是昨天，要用 was；漏掉 piano 前面的 the。",
+            "k": "过去那时正在做某事：主语 + was / were + 动词 -ing",
+            "w": [
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "at this time yesterday",
+                "phr.",
+                "昨天这个时候"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3215,7 +3361,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 形容词最高级特殊疑问句（the longest wall）",
-          "stemZh": "A：______？\nB：长城是最长的。"
+          "stemZh": "A：______？\nB：长城是最长的。",
+          "sit": {
+            "en": "What is the longest wall in the world?",
+            "zh": "世界上最长的城墙是什么？",
+            "see": "图里是长城，弯弯曲曲地修在山上。",
+            "ask": "B 回答 The Great Wall is the longest（长城是最长的）。A 要问的就是“长城”这个答案，所以用 What（什么）开头。\nB 的 the longest（最长的）后面省掉了 wall（墙），A 问的时候要说清楚是“最长的城墙”。\n再加上 in the world（世界上），说明是在什么范围里比。",
+            "parts": [
+              [
+                "What is",
+                "是什么",
+                "What 是“什么”，放在句子最前面。B 的句子里用 is，问句也用 is。"
+              ],
+              [
+                "the longest",
+                "最长的",
+                "long 是“长的”，后面加 est，写成 longest，是“最长的”。说“最……的”，前面要加 the。"
+              ],
+              [
+                "wall",
+                "城墙",
+                "wall 是“墙”，这里指长城这样的城墙。最长的只有一座，所以不加 s。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "in the world 是“在世界上”。"
+              ]
+            ],
+            "also": [
+              [
+                "Which wall is the longest in the world?",
+                "先说 Which wall（哪座城墙），后面的 longest 就不用再接 wall"
+              ],
+              [
+                "What is the longest wall?",
+                "省掉 in the world"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，写成 What is longest wall；写成 the most long wall，long 是短词，直接加 est，不用 most。",
+            "k": "问世界上最……的是什么：What is the + 最……的 + 东西 + in the world?",
+            "w": [
+              [
+                "long",
+                "adj.",
+                "长的（最长的是 longest）"
+              ],
+              [
+                "wall",
+                "n.",
+                "墙"
+              ],
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3233,7 +3436,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时一般疑问句（Have you ever read ...?）",
-          "stemZh": "A：______？\nB：没有。我还没读过它。"
+          "stemZh": "A：______？\nB：没有。我还没读过它。",
+          "sit": {
+            "en": "Have you ever read Harry Potter?",
+            "zh": "你曾经读过《哈利·波特》吗？",
+            "see": "图里是一本书，封面上写着 HARRY POTTER（哈利·波特）。",
+            "ask": "B 回答 No. I haven't read it（没有。我还没读过它）。用 haven't 回答，说明 A 是用 Have 开头来问的，问的是“你读过没有”。\nit（它）指图里的书《哈利·波特》，所以 A 问“你曾经读过《哈利·波特》吗”。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 动词的过去分词。B 用 I haven't 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "read",
+                "读过",
+                "read（读）的过去分词还是 read，写法不变，读音和 red（红色）一样。前面有 Have，表示“读过”。"
+              ],
+              [
+                "Harry Potter",
+                "《哈利·波特》",
+                "这是书名，照着封面抄就行。两个词的第一个字母都要大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you read Harry Potter yet?",
+                "yet 放在问句最后，意思是“已经……了吗”"
+              ],
+              [
+                "Have you read the book Harry Potter?",
+                "书名前面加上 the book（这本书）"
+              ],
+              [
+                "Have you ever read Harry Potter and the Cursed Child?",
+                "把封面上的书名写全，中文是《哈利·波特与被诅咒的孩子》"
+              ]
+            ],
+            "e": "不要写成 Did you read Harry Potter? 用 Did 问，就要用 didn't 回答，和 B 的 I haven't read it 对不上。",
+            "k": "问有没有做过：Have you ever + 过去分词 …?",
+            "w": [
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ],
+              [
+                "read",
+                "v.",
+                "读（过去式和过去分词都是 read）"
+              ]
+            ]
+          }
         }
       ]
     },

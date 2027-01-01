@@ -2853,7 +2853,50 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 情态动词 can 一般疑问句",
-          "stemZh": "——______\n——是的，她会。"
+          "stemZh": "——______\n——是的，她会。",
+          "sit": {
+            "en": "Can Amy play the drums?",
+            "zh": "艾米会打鼓吗？",
+            "see": "图里有一个女孩在打一套鼓，左上角写着她的名字 Amy（艾米）。",
+            "ask": "回答是 Yes, she can（是的，她会）。用 can 回答，说明问句是用 Can 开头的，问的是“会不会”。\n回答里的 she（她）指图里的 Amy（艾米）。她在打鼓，所以问“艾米会打鼓吗”。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "can 是“会、能”。问“会不会做”，把 Can 放到最前面。回答用 can，正好对得上。"
+              ],
+              [
+                "Amy",
+                "艾米",
+                "图上写了名字 Amy，问句里要说清楚问的是谁，所以写名字。"
+              ],
+              [
+                "play the drums",
+                "打鼓",
+                "play 后面接乐器，是“演奏”，乐器前面要加 the。drum 是“鼓”，图里是一套鼓，不止一个，所以加 s。前面有 Can，play 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Can Amy play the drum?",
+                "drum 不加 s，说的是一个鼓，也可以"
+              ]
+            ],
+            "e": "常见的错有两个：写成 Can Amy plays the drums?，有 Can，动词就用原形 play；漏掉 drums 前面的 the。",
+            "k": "问某人会不会做某事：Can + 人 + 动词原形 …?",
+            "w": [
+              [
+                "play the drums",
+                "phr.",
+                "打鼓"
+              ],
+              [
+                "drum",
+                "n.",
+                "鼓"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -2872,7 +2915,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 交通方式表达",
-          "stemZh": "——鲍勃怎样去上学？\n——______"
+          "stemZh": "——鲍勃怎样去上学？\n——______",
+          "sit": {
+            "en": "Bob gets to school by bike.",
+            "zh": "鲍勃骑自行车去上学。",
+            "see": "图里有一个男孩背着书包骑自行车，旁边有一所房子，屋顶上插着小旗，是学校。",
+            "ask": "问句是 How does Bob get to school?（鲍勃怎样去上学？）How（怎样）问的是去的方式，看图可以知道是骑自行车。\n问句用的是 does … get，说的是平时的习惯，所以回答用一般现在时。",
+            "parts": [
+              [
+                "Bob",
+                "鲍勃",
+                "问的是 Bob（鲍勃），回答时还用他的名字，也可以用 He（他）。"
+              ],
+              [
+                "gets to school",
+                "去上学",
+                "get to 是“到达”，get to school 是“到学校、去上学”。主语 Bob 是“他”，只有一个人，所以 get 后面加 s，写成 gets。"
+              ],
+              [
+                "by bike",
+                "骑自行车",
+                "by + 交通工具，说明去的方式。by 后面直接写 bike，不加 a，也不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He goes to school by bike.",
+                "go to school 也是“去上学”，go 要写成 goes"
+              ],
+              [
+                "Bob rides a bike to school.",
+                "ride a bike 是“骑自行车”，这时 bike 前面要加 a，后面就不再写 by bike"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 Bob get to school；多写了 a，写成 by a bike。",
+            "k": "说去上学的方式：人 + gets to school + by + 交通工具",
+            "w": [
+              [
+                "by bike",
+                "phr.",
+                "骑自行车"
+              ],
+              [
+                "get to school",
+                "phr.",
+                "到学校；去上学"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -2887,7 +2977,49 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 现在进行时陈述句",
-          "stemZh": "——他们现在正在做什么？\n——______"
+          "stemZh": "——他们现在正在做什么？\n——______",
+          "sit": {
+            "en": "They are watching TV.",
+            "zh": "他们正在看电视。",
+            "see": "图里有一位老爷爷和一位老奶奶坐在沙发上，旁边有一台开着的电视机。",
+            "ask": "问句是 What are they doing now?（他们现在正在做什么？）看图可以知道：他们正在看电视。\n问句用的是 are … doing，还有 now（现在），所以回答用现在进行时，表示“正在做”：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）指图里坐在沙发上的两个人。"
+              ],
+              [
+                "are watching",
+                "正在看",
+                "watch 是“看（电视）”。正在做，所以用 are + watching。主语 They 不止一个人，所以用 are。"
+              ],
+              [
+                "TV",
+                "电视",
+                "TV 是“电视”，两个字母都大写。watch TV 是“看电视”，TV 前面不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "They're watching TV.",
+                "They're 是 They are 的缩写"
+              ],
+              [
+                "They are watching television.",
+                "television 是 TV 的全称"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 are，写成 They watching TV；看电视用 watch，不要写成 They are looking TV。",
+            "k": "说正在做的事：They are + 动词 -ing",
+            "w": [
+              [
+                "watch TV",
+                "phr.",
+                "看电视"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -2908,7 +3040,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 祈使句（校园规则）",
-          "stemZh": "——图片里的校规是什么？\n——______"
+          "stemZh": "——图片里的校规是什么？\n——______",
+          "sit": {
+            "en": "Don't be late for school.",
+            "zh": "上学不要迟到。",
+            "see": "图里老师在问“你为什么迟到？”，一个背书包的学生刚走进门，下面写着“我迟到了”。",
+            "ask": "问句是 What is the school rule in the picture?（图片里的校规是什么？）所以要写一条学校的规定。\n图里说的是学生迟到，所以这条规定是：上学不要迟到。\n说“不要做某事”，用 Don't 开头，后面接动词原形，前面不用写 You（你）。",
+            "parts": [
+              [
+                "Don't",
+                "不要",
+                "Don't 是 Do not 的缩写，放在句子开头，表示“不要”。后面用动词原形。"
+              ],
+              [
+                "be late",
+                "迟到",
+                "late 是“迟到的”，它是形容词，不是动词，所以前面要加 be。be late 合起来是“迟到”。"
+              ],
+              [
+                "for school",
+                "上学",
+                "be late for 是“做……迟到”，for 后面写是什么事迟到了。for school 就是上学这件事。"
+              ]
+            ],
+            "also": [
+              [
+                "We can't be late for school.",
+                "We can't 是“我们不能”，也能说规定"
+              ],
+              [
+                "Don't arrive late for class.",
+                "arrive late 是“到得晚”，for class 是“上课”。arrive 是动词，前面不加 be"
+              ]
+            ],
+            "e": "最容易漏掉 be，写成 Don't late for school。late 不是动词，Don't 后面一定要有动词，所以要写 be。",
+            "k": "说不能做的事：Don't + 动词原形；Don't be late for …",
+            "w": [
+              [
+                "be late for",
+                "phr.",
+                "做……迟到"
+              ],
+              [
+                "rule",
+                "n.",
+                "规定；规则"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -2923,7 +3102,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 特殊疑问句（询问原因）",
-          "stemZh": "——______\n——因为它们很吓人。"
+          "stemZh": "——______\n——因为它们很吓人。",
+          "sit": {
+            "en": "Why don't you like lions?",
+            "zh": "你为什么不喜欢狮子？",
+            "see": "图里有一头狮子趴在地上，皱着眉，露出牙。前面有一个人在看它。",
+            "ask": "回答是 Because they are scary（因为它们很吓人）。Because（因为）说的是原因，所以空格要用 Why（为什么）来问。\n“很吓人”是不喜欢的原因，所以问的是“为什么不喜欢”。they（它们）指图里的动物，也就是狮子。\n回答用的是 are，是一般现在时，所以问句用 don't。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "Why 是“为什么”，问原因。回答用 Because（因为），正好对得上。"
+              ],
+              [
+                "don't",
+                "不",
+                "don't 是 do not 的缩写。问“为什么不……”，don't 要放到 you 前面。"
+              ],
+              [
+                "you",
+                "你",
+                "you（你）指回答问题的那个人。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 don't，动词用原形。"
+              ],
+              [
+                "lions",
+                "狮子",
+                "lion 是“狮子”。回答里用 they（它们），说的是所有狮子，不止一头，所以加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why do you dislike lions?",
+                "dislike 是“不喜欢”，已经有“不”的意思，所以前面用 do，不用 don't"
+              ],
+              [
+                "Why don't you like the lions?",
+                "加了 the，说的就是图里的狮子"
+              ]
+            ],
+            "e": "不要写成 Why do you like lions?（你为什么喜欢狮子？）“吓人”不会是喜欢的原因，意思对不上。也不要把顺序写错，写成 Why you don't like lions?",
+            "k": "问不喜欢的原因：Why don't you like + 复数名词?",
+            "w": [
+              [
+                "lion",
+                "n.",
+                "狮子"
+              ],
+              [
+                "scary",
+                "adj.",
+                "吓人的"
+              ]
+            ]
+          }
         }
       ]
     },

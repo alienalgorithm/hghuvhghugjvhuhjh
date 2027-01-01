@@ -1999,7 +1999,7 @@
         <div class="x-q-b">
           <div class="x-q-l">
             <div class="x-side">
-              <div class="x-stem">${stem}${zh}</div>${fig}
+              <div class="x-stem">${stem.replace(/_{18,60}/g, '<span class="x-ln">$&</span>')}${zh}</div>${fig}
               ${write ? "" : `<div class="x-side-m" style="--need:${need}">${ctrl}</div>`}
             </div>
             ${foot}

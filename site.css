@@ -278,7 +278,7 @@ body.exam-mode-active .site-h, body.exam-mode-active .page, body.exam-mode-activ
 .x-q.is-ok .x-q-n { color: var(--ok); } .x-q.is-bad .x-q-n { color: var(--bad); } .x-q.is-part .x-q-n { color: var(--part); }
 .x-q-b { min-width: 0; }
 .x-stem, .x-ana, .exam-passage { overflow-wrap: anywhere; } .katex.is-wide { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; padding: 3px 0; scrollbar-width: thin; }
-.x-stem { font-size: var(--fs, 17px); line-height: 1.8; hanging-punctuation: allow-end; text-wrap: pretty; }
+.x-stem { font-size: var(--fs, 17px); line-height: 1.8; hanging-punctuation: allow-end; text-wrap: pretty; } .x-ln { display: inline-block; max-width: calc(100% - 2.8em); overflow: hidden; white-space: nowrap; vertical-align: bottom; } /* 写句子的长横线：手机上不折成两段 */
 .x-q-l { container-type: inline-size; min-width: 0; } .x-side-m { container-type: inline-size; min-width: 0; font-size: var(--fs, 17px); }
 /* 题干、图、选项：放得下就并排，放不下图自己换到下一行。--k 是图宽（几个字宽），由图里字的大小量出来，图里的字和题目的字差不多大 */
 .x-fig, .x-opt-pic { --fw: calc(var(--fs, 17px) * var(--k, 24)); }

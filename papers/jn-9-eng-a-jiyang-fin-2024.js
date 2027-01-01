@@ -3414,7 +3414,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问物品归属（Whose ... is this?）",
-          "stemZh": "A：______？\nB：它一定是汤姆的。"
+          "stemZh": "A：______？\nB：它一定是汤姆的。",
+          "sit": {
+            "en": "Whose volleyball is this?",
+            "zh": "这是谁的排球？",
+            "see": "图里是一个排球。",
+            "ask": "B 回答 It must be Tom's（它一定是汤姆的），说的是东西是谁的，所以 A 用 Whose（谁的）来问。\nB 说的 It（它）就是图里的排球。\n排球只有一个，说的是现在的情况，所以用 is。",
+            "parts": [
+              [
+                "Whose",
+                "谁的",
+                "Whose 是“谁的”。B 回答 Tom's（汤姆的），正好对得上。"
+              ],
+              [
+                "volleyball",
+                "排球",
+                "volleyball 是“排球”。Whose 后面直接接东西的名字，中间不加 a，也不加 the。"
+              ],
+              [
+                "is this",
+                "这是",
+                "this 是“这、这个”。变成问句时，is 放到 this 前面。"
+              ]
+            ],
+            "also": [
+              [
+                "Whose is this volleyball?",
+                "把 volleyball 放到 this 后面，问的是“这个排球是谁的”"
+              ],
+              [
+                "Whose volleyball is that?",
+                "that 是“那、那个”"
+              ]
+            ],
+            "e": "不要写成 Who's volleyball is this? Who's 是 Who is（谁是）的缩写，和 Whose（谁的）读音一样，意思不同。",
+            "k": "问东西是谁的：Whose + 东西 + is this?",
+            "w": [
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "volleyball",
+                "n.",
+                "排球"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3429,7 +3476,55 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问音乐偏好（What kind of music do you like?）",
-          "stemZh": "A：______？\nB：我喜欢我能跟着跳舞的音乐。"
+          "stemZh": "A：______？\nB：我喜欢我能跟着跳舞的音乐。",
+          "sit": {
+            "en": "What kind of music do you like?",
+            "zh": "你喜欢哪种音乐？",
+            "see": "图里有一个男孩和一个女孩在跳舞，旁边画着很多音符。",
+            "ask": "B 回答 I like music that I can dance to（我喜欢我能跟着跳舞的音乐），说的是喜欢什么样的音乐，所以 A 问的是“喜欢哪种音乐”。\nB 用的是 like，是一般现在时，所以 A 用 do 来问。",
+            "parts": [
+              [
+                "What kind of",
+                "哪种",
+                "kind 是“种类”，What kind of 是“哪一种、什么样的”，后面接东西的名字。of 不能丢。"
+              ],
+              [
+                "music",
+                "音乐",
+                "music 是“音乐”，不能一个一个数，后面不加 s。"
+              ],
+              [
+                "do you",
+                "你",
+                "B 说 I（我），所以 A 问的是 you（你）。变成问句时，you 前面加 do。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "like 是“喜欢”。前面有 do，用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "What music do you like?",
+                "省掉 kind of，问的是“你喜欢什么音乐”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 do，写成 What kind of music you like?；漏掉 of，写成 What kind music do you like?",
+            "k": "问喜欢哪一种：What kind of + 东西 + do you like?",
+            "w": [
+              [
+                "kind",
+                "n.",
+                "种类"
+              ],
+              [
+                "music",
+                "n.",
+                "音乐"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3442,11 +3537,64 @@ window.JINAN_PAPERS.push({
             "I remember working as a volunteer.",
             "I remember working as a volunteer",
             "I remember volunteering.",
-            "I remember volunteering"
+            "I remember volunteering",
+            "I remember being a volunteer in Grade 7."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 动名词作宾语（remember doing sth.）",
-          "stemZh": "A：关于七年级，你记得什么？\nB：______。"
+          "stemZh": "A：关于七年级，你记得什么？\nB：______。",
+          "sit": {
+            "en": "I remember being a volunteer.",
+            "zh": "我记得当过志愿者。",
+            "see": "图里有一个红色的爱心标志，上面写着“中国青年志愿者”，旁边站着两个穿红马甲、戴红帽子的人。",
+            "ask": "A 问 What do you remember about Grade 7?（关于七年级，你记得什么？）图上写着“志愿者”，所以 B 回答：我记得当过志愿者。\nA 用的是 do you remember，问的是现在记得什么，所以 remember 用一般现在时。\n当志愿者是七年级时已经做过的事，所以 remember 后面用 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "remember",
+                "记得",
+                "remember 是“记得”，照着 A 的话写。主语是 I，用原形。"
+              ],
+              [
+                "being",
+                "当过",
+                "be 在这里是“当、成为”。remember + 动词 -ing 表示“记得做过某事”，所以 be 写成 being。"
+              ],
+              [
+                "a volunteer",
+                "志愿者",
+                "volunteer 在这里是名词，意思是“志愿者”。说自己一个人，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "I remember working as a volunteer.",
+                "work as 是“做……工作”，work 也要写成 working"
+              ],
+              [
+                "I remember volunteering.",
+                "volunteer 也可以当动词，是“做志愿工作”，这里加 ing"
+              ]
+            ],
+            "e": "不要写成 I remember to be a volunteer。remember to do 是“记得要去做”，事情还没做；remember doing 才是“记得做过”。",
+            "k": "说记得做过的事：remember + 动词 -ing",
+            "w": [
+              [
+                "remember doing",
+                "phr.",
+                "记得做过某事"
+              ],
+              [
+                "volunteer",
+                "n.",
+                "志愿者"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3465,11 +3613,68 @@ window.JINAN_PAPERS.push({
             "The river used to be very clean.",
             "The river used to be so clean.",
             "It used to be clean and beautiful.",
-            "It used to be clear."
+            "It used to be clear.",
+            "The river used to be clear."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 过去状态表达（used to be + adj.）",
-          "stemZh": "A：这条河过去是什么样子的？\nB：______。"
+          "stemZh": "A：这条河过去是什么样子的？\nB：______。",
+          "sit": {
+            "en": "It used to be clean.",
+            "zh": "它过去是干净的。",
+            "see": "图里有一条蓝色的河，河里有一条鱼，两边是草地和花，远处有山。",
+            "ask": "A 问 What did the river use to be like?（这条河过去是什么样子的？）图里的河水很蓝，还有鱼，所以 B 回答：它过去是干净的。\nA 问的是过去的样子，所以 B 用 used to be（过去是）来回答。",
+            "parts": [
+              [
+                "It",
+                "它",
+                "It（它）代替 A 说的 the river（这条河）。"
+              ],
+              [
+                "used to be",
+                "过去是",
+                "used to 是“过去常常、过去是”，说的是以前这样，现在不一样了。to 后面用动词原形，所以写 be。"
+              ],
+              [
+                "clean",
+                "干净的",
+                "clean 在这里是形容词，意思是“干净的”，放在 be 后面，说明河是什么样的。"
+              ]
+            ],
+            "also": [
+              [
+                "The river used to be clean.",
+                "不用 It，直接写 The river（这条河）"
+              ],
+              [
+                "It used to be clean and beautiful.",
+                "beautiful 是“美丽的”，多说一点也可以"
+              ],
+              [
+                "It used to be clear.",
+                "clear 是“清澈的”"
+              ]
+            ],
+            "e": "常见的错有两个：照着 A 写成 It use to be clean，A 前面有 did，所以用 use，B 没有 did，要写 used；漏掉 be，写成 It used to clean。",
+            "k": "说过去的样子：… used to be + 形容词",
+            "w": [
+              [
+                "used to",
+                "phr.",
+                "过去常常；过去是"
+              ],
+              [
+                "clean",
+                "adj.",
+                "干净的"
+              ],
+              [
+                "river",
+                "n.",
+                "河"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3484,11 +3689,59 @@ window.JINAN_PAPERS.push({
             "They usually shake hands when they meet.",
             "They are supposed to shake hands.",
             "People in China usually shake hands.",
-            "People in China usually shake hands when they meet."
+            "People in China usually shake hands when they meet.",
+            "They usually shake hands with each other."
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 一般现在时与社交礼仪表达（shake hands）",
-          "stemZh": "A：中国人在见面时通常做什么？\nB：______。"
+          "stemZh": "A：中国人在见面时通常做什么？\nB：______。",
+          "sit": {
+            "en": "They usually shake hands.",
+            "zh": "他们通常握手。",
+            "see": "图里是两只手握在一起。",
+            "ask": "A 问 What do people in China usually do when they meet?（中国人在见面时通常做什么？）看图可以知道是握手。\nA 用的是 do 和 usually（通常），说的是平时的习惯，所以 B 用一般现在时。",
+            "parts": [
+              [
+                "They",
+                "他们",
+                "They（他们）代替 A 说的 people in China（中国人）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，说的是平时的习惯，放在动词 shake 前面。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "shake 是“摇、握”，hand 是“手”，shake hands 是“握手”。握手要两个人的手，所以 hand 加 s。主语 They 不止一个人，shake 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "They are supposed to shake hands.",
+                "be supposed to 是“应该”，说的是见面时应该这样做"
+              ],
+              [
+                "People in China usually shake hands.",
+                "不用 They，直接写 People in China（中国人）"
+              ]
+            ],
+            "e": "不要写成 They usually shake hand。握手是两个人的手握在一起，hand 后面要加 s。",
+            "k": "说平时的习惯：They usually + 动词原形",
+            "w": [
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
+          }
         }
       ]
     },

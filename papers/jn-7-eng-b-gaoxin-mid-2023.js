@@ -2928,11 +2928,60 @@ window.JINAN_PAPERS.push({
           "answer": "Can she play the piano?",
           "accept": [
             "Can she play the piano?",
-            "Can the girl play the piano?"
+            "Can the girl play the piano?",
+            "Can she play the piano well?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 情态动词 can 引导的一般疑问句（play the piano）",
-          "stemZh": "—______？\n—是的，她能弹得很好。"
+          "stemZh": "—______？\n—是的，她能弹得很好。",
+          "sit": {
+            "en": "Can she play the piano?",
+            "zh": "她会弹钢琴吗？",
+            "see": "图里有一个扎辫子的女孩，坐在椅子上弹钢琴。",
+            "ask": "B 回答 Yes, she can play it very well（是的，她能弹得很好）。用 Yes 和 can 回答，说明 A 是用 Can 开头来问的，问的是“她会不会”。\nB 说的 it（它）是一样乐器，看图可以知道是钢琴。所以 A 问“她会弹钢琴吗”。",
+            "parts": [
+              [
+                "Can",
+                "会",
+                "Can 是“会、能”。问“会不会”时，把 Can 放到句子最前面。"
+              ],
+              [
+                "she",
+                "她",
+                "she（她）指图里弹钢琴的女孩。B 回答时用的也是 she。"
+              ],
+              [
+                "play",
+                "弹",
+                "play 后面接乐器，是“演奏”。前面有 Can，动词用原形，所以写 play，不加 s。"
+              ],
+              [
+                "the piano",
+                "钢琴",
+                "play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Can the girl play the piano?",
+                "不用 she，写成 the girl（这个女孩）"
+              ]
+            ],
+            "e": "不要写成 Can she plays the piano? 前面有了 Can，动词就用原形 play。也不要漏掉 piano 前面的 the。",
+            "k": "问会不会做某事：Can + 人 + 动词原形 …?",
+            "w": [
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "piano",
+                "n.",
+                "钢琴"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -2955,7 +3004,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 描述天气状况与现在进行时（It's raining / rainy.）",
-          "stemZh": "—现在济南的天气怎么样？\n—______。"
+          "stemZh": "—现在济南的天气怎么样？\n—______。",
+          "sit": {
+            "en": "It's raining.",
+            "zh": "正在下雨。",
+            "see": "图里有一个女孩打着伞，身边到处是雨点，地上有积水。",
+            "ask": "A 问 How is the weather in Jinan now?（现在济南的天气怎么样？）所以 B 要说天气。看图可以知道在下雨。\nA 句里有 now（现在），说的是现在正在发生的事，所以用 is + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "It's",
+                "正在",
+                "It's 是 It is 的缩写。说天气时，主语用 It，中文里不用翻译出来。is 和后面的 raining 合起来，表示“正在”。"
+              ],
+              [
+                "raining",
+                "下雨",
+                "rain 是“下雨”。正在下，所以写成 raining。"
+              ]
+            ],
+            "also": [
+              [
+                "It's rainy.",
+                "rainy 是形容词（说明样子的词），意思是“下雨的”，前面也要有 is"
+              ],
+              [
+                "It's raining in Jinan now.",
+                "把地点 in Jinan（在济南）和时间 now（现在）也说出来"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 It raining；写成 It's rain。rain 前面有 is，要写成 raining，或者换成 rainy。",
+            "k": "说现在的天气：It's + raining（正在下雨）/ rainy（下雨的）",
+            "w": [
+              [
+                "rain",
+                "v.",
+                "下雨"
+              ],
+              [
+                "rainy",
+                "adj.",
+                "下雨的"
+              ],
+              [
+                "weather",
+                "n.",
+                "天气"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -2976,7 +3072,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般现在时第三人称单数与交通方式表达（by bus / take the bus）",
-          "stemZh": "—约翰怎么到学校？\n—______。"
+          "stemZh": "—约翰怎么到学校？\n—______。",
+          "sit": {
+            "en": "He gets to school by bus.",
+            "zh": "他坐公共汽车到学校。",
+            "see": "图里有一辆蓝色的公共汽车。",
+            "ask": "A 问 How does John get to school?（约翰怎么到学校？）How（怎样）问的是去的方式。看图可以知道是坐公共汽车。\nA 用了 does，说的是平时都这样，所以 B 用一般现在时（说平常的事用的形式）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 John（约翰）。"
+              ],
+              [
+                "gets to",
+                "到",
+                "get to 是“到（某个地方）”。主语 He 只有一个人，所以 get 后面要加 s，写成 gets。"
+              ],
+              [
+                "school",
+                "学校",
+                "说到学校上学，school 前面不加 the。"
+              ],
+              [
+                "by bus",
+                "坐公共汽车",
+                "by + 交通工具，是“坐……”。by 后面不加 a，也不加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "He takes the bus to school.",
+                "take the bus 也是“坐公共汽车”，这时 bus 前面要加 the 或 a"
+              ],
+              [
+                "He goes to school by bus.",
+                "go to school 是“去上学”"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 He get to school by bus；by 后面多写了 the，写成 by the bus。",
+            "k": "回答怎么去：主语 + gets to + 地方 + by + 交通工具",
+            "w": [
+              [
+                "get to",
+                "phr.",
+                "到达（某个地方）"
+              ],
+              [
+                "by bus",
+                "phr.",
+                "坐公共汽车"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -2995,7 +3143,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在进行时陈述句（be + doing）",
-          "stemZh": "—你现在正在做什么？\n—______。"
+          "stemZh": "—你现在正在做什么？\n—______。",
+          "sit": {
+            "en": "I am exercising.",
+            "zh": "我正在锻炼。",
+            "see": "图里有一个戴红领巾的男孩，一只手叉着腰，一只手举过头顶，正在做操。",
+            "ask": "A 问 What are you doing now?（你现在正在做什么？）看图可以知道，图里的男孩在做操锻炼。\nA 问的是 you（你），所以 B 用 I（我）回答。\nA 用了 are doing 和 now（现在），说的是正在做的事，所以 B 用 am + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问“你”，回答就用 I（我）。I 什么时候都要大写。"
+              ],
+              [
+                "am",
+                "正在",
+                "主语是 I，要用 am。am 和后面的 exercising 合起来，表示“正在”。"
+              ],
+              [
+                "exercising",
+                "锻炼",
+                "原形是 exercise（锻炼）。去掉结尾的 e，再加 ing，写成 exercising。"
+              ]
+            ],
+            "also": [
+              [
+                "I am doing morning exercises.",
+                "do morning exercises 是“做早操”，do 写成 doing"
+              ],
+              [
+                "I am doing exercise.",
+                "do exercise 是“做运动”，意思差不多"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 am，写成 I exercising；忘了去掉 e，写成 exerciseing。",
+            "k": "正在做某事：I am + 动词 -ing",
+            "w": [
+              [
+                "exercise",
+                "v.",
+                "锻炼；运动"
+              ],
+              [
+                "do morning exercises",
+                "phr.",
+                "做早操"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3022,7 +3217,68 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般现在时第三人称单数与时刻表达（brushes her teeth at seven o'clock）",
-          "stemZh": "—蒂娜通常几点刷牙？\n—______。"
+          "stemZh": "—蒂娜通常几点刷牙？\n—______。",
+          "sit": {
+            "en": "She usually brushes her teeth at seven o'clock.",
+            "zh": "她通常 7 点钟刷牙。",
+            "see": "图里有一个女孩在刷牙，旁边的钟上是 7 点整。",
+            "ask": "A 问的是 What time（几点），所以 B 要说出时间。看图，钟上的时间是 7 点。\nA 用了 does 和 usually（通常），说的是平时的习惯，所以 B 用一般现在时（说平常的事用的形式）。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 Tina（蒂娜）。"
+              ],
+              [
+                "usually",
+                "通常",
+                "usually 是“通常”，放在动词 brushes 前面。A 句里有这个词，回答时照着用。"
+              ],
+              [
+                "brushes",
+                "刷",
+                "原形是 brush（刷）。主语 She 只有一个人，动词后面要加 s。brush 用 sh 结尾，要加 es，写成 brushes。"
+              ],
+              [
+                "her teeth",
+                "牙",
+                "her 是“她的”，中文里可以不说。tooth 是“一颗牙”，不止一颗时写成 teeth。刷牙刷的不止一颗，所以用 teeth。"
+              ],
+              [
+                "at seven o'clock",
+                "7 点钟",
+                "说“在几点”，前面用 at。o'clock 是“……点钟”，只用在整点后面。"
+              ]
+            ],
+            "also": [
+              [
+                "She usually brushes her teeth at 7:00.",
+                "时间写成数字也可以"
+              ],
+              [
+                "She brushes her teeth at seven.",
+                "省掉 usually 和 o'clock"
+              ],
+              [
+                "Tina usually brushes her teeth at seven o'clock.",
+                "不用 She，直接写名字"
+              ]
+            ],
+            "e": "常见的错有两个：动词没有变，写成 She usually brush；把 teeth 写成 tooths。tooth 的复数是 teeth，要单独记。",
+            "k": "说平时几点做某事：主语 + usually + 动词 + at + 几点",
+            "w": [
+              [
+                "brush one's teeth",
+                "phr.",
+                "刷牙（one's 换成 my、her 这样的词）"
+              ],
+              [
+                "usually",
+                "adv.",
+                "通常"
+              ]
+            ]
+          }
         }
       ]
     },

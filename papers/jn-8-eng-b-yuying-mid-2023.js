@@ -2477,7 +2477,59 @@ window.JINAN_PAPERS.push({
           "answer": "join",
           "score": 1,
           "knowledgePoint": "语法填空 · 固定句型（Why not + 动词原形）",
-          "stemZh": "——为什么不______ (join) 一个英语俱乐部来练习你的英语呢？\n——好主意！"
+          "stemZh": "——为什么不______ (join) 一个英语俱乐部来练习你的英语呢？\n——好主意！",
+          "sit": {
+            "fill": "join",
+            "en": "—Why not join an English club to practice your English? —Good idea!",
+            "zh": "—为什么不加入一个英语俱乐部来练习你的英语呢？—好主意！",
+            "ask": "空格前面是 Why not（为什么不），后面是 an English club（一个英语俱乐部）。空格要填一个动作。\n提示词 join 是“加入”，join a club 就是“加入俱乐部”。B 回答 Good idea（好主意），说明 A 是在提建议。\nWhy not 是 Why don't you（你为什么不）的简短说法，后面直接跟动词原形，也就是不做变化的样子。所以 join 不用变。",
+            "parts": [
+              [
+                "Why not",
+                "为什么不",
+                "why 是“为什么”，not 是“不”。Why not 用来提建议。"
+              ],
+              [
+                "join",
+                "加入",
+                "join 是“加入”。前面有 Why not，所以用原形。"
+              ],
+              [
+                "an English club",
+                "一个英语俱乐部",
+                "English 开头读元音，所以用 an。club 是“俱乐部”。"
+              ],
+              [
+                "to practice your English",
+                "来练习你的英语",
+                "practice 是“练习”。to 在这里说明加入俱乐部是为了什么。"
+              ],
+              [
+                "Good idea",
+                "好主意",
+                "idea 是“主意”。B 同意 A 的建议。"
+              ]
+            ],
+            "e": "不要填 joining，也不要填 to join。How about 后面才用动词 ing，Why not 后面直接用动词原形。",
+            "k": "Why not + 动词原形 …?：为什么不做某事呢？",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入；参加"
+              ],
+              [
+                "practice",
+                "v.",
+                "练习"
+              ],
+              [
+                "why not",
+                "phr.",
+                "为什么不（用来提建议）"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -2485,7 +2537,54 @@ window.JINAN_PAPERS.push({
           "answer": "decision",
           "score": 1,
           "knowledgePoint": "语法填空 · 动词变名词（make a decision）",
-          "stemZh": "你应该学会自己做一个______ (decide)。"
+          "stemZh": "你应该学会自己做一个______ (decide)。",
+          "sit": {
+            "fill": "decision",
+            "en": "You should learn to make a decision by yourself.",
+            "zh": "你应该学会自己做一个决定。",
+            "ask": "空格前面是 make a（做一个），a 后面要跟一个名词，也就是东西或事情的名字。\n提示词 decide 是“决定”，是一个动作，不能直接放在 a 后面。它对应的名词是 decision（决定）。\ndecide 去掉最后的 de，换成 sion，写成 decision。前面有 a，只有一个，所以不加 s。",
+            "parts": [
+              [
+                "You should learn",
+                "你应该学会",
+                "should 是“应该”，后面跟动词原形。learn to do 是“学会做某事”。"
+              ],
+              [
+                "to make a",
+                "做一个",
+                "make 在这里是“做（决定）”。learn 后面跟动作，要先加 to。"
+              ],
+              [
+                "decision",
+                "决定",
+                "decide（决定，动作）变成名词是 decision。make a decision 是“做决定”。"
+              ],
+              [
+                "by yourself",
+                "自己",
+                "by yourself 是“你自己一个人”。前面说的是 You（你），所以用 yourself。"
+              ]
+            ],
+            "e": "不要照抄 decide，a 后面不能跟动词。也要注意拼写，不要写成 decidion 或 desicion，正确的是 decision。",
+            "k": "make a decision：做决定；decide（动词）→ decision（名词）",
+            "w": [
+              [
+                "decision",
+                "n.",
+                "决定"
+              ],
+              [
+                "make a decision",
+                "phr.",
+                "做决定"
+              ],
+              [
+                "decide",
+                "v.",
+                "决定"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -2493,7 +2592,59 @@ window.JINAN_PAPERS.push({
           "answer": "knives",
           "score": 1,
           "knowledgePoint": "语法填空 · 可数名词复数不规则变化（knife → knives）",
-          "stemZh": "安德鲁经常在他的空闲时间用不同的______ (knife) 做 DIY。"
+          "stemZh": "安德鲁经常在他的空闲时间用不同的______ (knife) 做 DIY。",
+          "sit": {
+            "fill": "knives",
+            "en": "Andrew often does DIY with different knives in his free time.",
+            "zh": "安德鲁经常在他的空闲时间用不同的刀做 DIY。",
+            "ask": "空格前面是 with different（用不同的），空格要说的是一样东西。提示词 knife 是“刀”，意思正好。\ndifferent 是“不同的”。前面没有 a，说的又是不同的刀，说明不止一把，所以 knife 要用复数（不止一个的形式）。\nknife 最后是 fe，要把 fe 变成 ve，再加 s，写成 knives。",
+            "parts": [
+              [
+                "Andrew often",
+                "安德鲁经常",
+                "Andrew 是一个人的名字。often 是“经常”。"
+              ],
+              [
+                "does DIY",
+                "做 DIY",
+                "DIY 是“自己动手做”。Andrew 是一个人，说的又是经常做的事，所以 do 变成 does。"
+              ],
+              [
+                "with different",
+                "用不同的",
+                "with 在这里是“用”，后面跟工具。different 是“不同的”。"
+              ],
+              [
+                "knives",
+                "刀",
+                "一把刀是 knife，不止一把是 knives。"
+              ],
+              [
+                "in his free time",
+                "在他的空闲时间",
+                "free 在这里是“空闲的”。his（他的）指 Andrew（安德鲁）的。"
+              ]
+            ],
+            "e": "不要写成 knifes。knife 不能直接加 s，要先把 fe 变成 ve。也不要漏掉开头的 k，这个 k 不发音，但是要写。",
+            "k": "knife（刀）、wife（妻子）、life（生命）：fe 变成 ve，再加 s，写成 knives、wives、lives",
+            "w": [
+              [
+                "knife",
+                "n.",
+                "刀（不止一把是 knives）"
+              ],
+              [
+                "different",
+                "adj.",
+                "不同的"
+              ],
+              [
+                "free time",
+                "phr.",
+                "空闲时间"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -2501,7 +2652,59 @@ window.JINAN_PAPERS.push({
           "answer": "climbing",
           "score": 1,
           "knowledgePoint": "语法填空 · 介词后接动名词（instead of doing）",
-          "stemZh": "这个周末我们去海滩，而不是______ (climb) 山吧。"
+          "stemZh": "这个周末我们去海滩，而不是______ (climb) 山吧。",
+          "sit": {
+            "fill": "climbing",
+            "en": "Let's go to the beach instead of climbing the mountains this weekend.",
+            "zh": "这个周末我们去海滩吧，而不是去爬山。",
+            "ask": "空格前面是 instead of（而不是），后面是 the mountains（山）。空格要说的是不去做的那件事。\n提示词 climb 是“爬”，climb the mountains 就是“爬山”。\nof 是介词（放在名词前面的小词），后面跟动作时，动词要加 ing。所以 climb 写成 climbing。",
+            "parts": [
+              [
+                "Let's go to the beach",
+                "我们去海滩吧",
+                "Let's 是 Let us 的缩写，意思是“让我们……吧”，后面的 go 用原形。beach 是“海滩”。"
+              ],
+              [
+                "instead of",
+                "而不是",
+                "instead of 前面是要做的事，后面是不做的事。"
+              ],
+              [
+                "climbing",
+                "爬",
+                "climb（爬）前面有 of，所以加 ing。b 不发音，但是要写。"
+              ],
+              [
+                "the mountains",
+                "山",
+                "mountain 是“山”，这里说的不止一座，所以加 s。"
+              ],
+              [
+                "this weekend",
+                "这个周末",
+                "this 是“这个”，weekend 是“周末”，前面不加 on。"
+              ]
+            ],
+            "e": "不要填 climb。看到前面的 go 是原形，就想跟着写原形，是最常见的错。go 前面是 Let's，空格前面是 of，of 后面要用 climbing。",
+            "k": "instead of + 动词 ing：而不是做某事",
+            "w": [
+              [
+                "instead of",
+                "phr.",
+                "而不是；代替"
+              ],
+              [
+                "climb",
+                "v.",
+                "爬"
+              ],
+              [
+                "beach",
+                "n.",
+                "海滩"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -2509,7 +2712,59 @@ window.JINAN_PAPERS.push({
           "answer": "completely",
           "score": 1,
           "knowledgePoint": "语法填空 · 形容词变副词（complete → completely）",
-          "stemZh": "我很抱歉，我______ (complete) 忘了昨天是你的生日。"
+          "stemZh": "我很抱歉，我______ (complete) 忘了昨天是你的生日。",
+          "sit": {
+            "fill": "completely",
+            "en": "I'm sorry I completely forgot that it was your birthday yesterday.",
+            "zh": "我很抱歉，我完全忘了昨天是你的生日。",
+            "ask": "空格前面是 I（我），后面是 forgot（忘了）。没有空格，“我忘了”也完整，所以空格是用来说明忘到什么程度。\n提示词 complete 是“完全的、完整的”，用来说东西。\n这里说明的是 forgot（忘了）这个动作，要用副词（说明动作怎么样的词）。complete 后面直接加 ly，e 不去掉，写成 completely（完全地）。",
+            "parts": [
+              [
+                "I'm sorry",
+                "我很抱歉",
+                "I'm 是 I am 的缩写。sorry 是“抱歉的”。"
+              ],
+              [
+                "I",
+                "我#2",
+                "I 是“我”，是忘了生日的人。"
+              ],
+              [
+                "completely",
+                "完全",
+                "complete（完全的）加 ly，变成 completely（完全地），放在 forgot 前面。"
+              ],
+              [
+                "forgot",
+                "忘了",
+                "forget（忘记）的过去式（说过去的事时动词的样子）是 forgot。"
+              ],
+              [
+                "that it was your birthday yesterday",
+                "昨天是你的生日",
+                "that 后面说忘了什么事。it 指昨天那一天。昨天已经过去，所以用 was。"
+              ]
+            ],
+            "e": "常见的错有两个：照抄 complete；把 e 去掉，写成 completly。complete 加 ly 时，最后的 e 要留着。",
+            "k": "副词（常常是形容词加 ly）+ 动词：completely forgot（完全忘了）",
+            "w": [
+              [
+                "completely",
+                "adv.",
+                "完全地"
+              ],
+              [
+                "complete",
+                "adj.",
+                "完全的；完整的"
+              ],
+              [
+                "forget",
+                "v.",
+                "忘记（过去式 forgot）"
+              ]
+            ]
+          }
         },
         {
           "num": 66,
@@ -2517,7 +2772,54 @@ window.JINAN_PAPERS.push({
           "answer": "was taking",
           "score": 1,
           "knowledgePoint": "语法填空 · 过去进行时（While 引导时间状语从句）",
-          "stemZh": "当珍妮在公园里______ (take) 散步时，她看到一些孩子正在那里玩耍。"
+          "stemZh": "当珍妮在公园里______ (take) 散步时，她看到一些孩子正在那里玩耍。",
+          "sit": {
+            "fill": "was taking",
+            "en": "While Jenny was taking a walk in the park, she saw some children playing there.",
+            "zh": "当珍妮正在公园里散步时，她看到一些孩子正在那里玩耍。",
+            "ask": "空格前面是 While Jenny（当珍妮……时），后面是 a walk。提示词 take 和 a walk 合起来是 take a walk（散步）。\n后半句的 saw 是 see（看到）的过去式（说过去的事时动词的样子），说明事情发生在过去。珍妮看到孩子的时候，散步这件事正在进行。\n过去那时正在做的事，用 was / were + 动词 ing。Jenny 是一个人，用 was。take 去掉 e，再加 ing，写成 taking。",
+            "parts": [
+              [
+                "While Jenny",
+                "当珍妮",
+                "while 是“当……的时候”，后面说的事会持续一段时间。"
+              ],
+              [
+                "was taking",
+                "正在",
+                "was + taking 表示那时正在做。Jenny 是一个人，所以用 was。"
+              ],
+              [
+                "a walk",
+                "散步",
+                "take a walk 是一个搭配，意思是“散步”。"
+              ],
+              [
+                "in the park",
+                "公园里",
+                "park 是“公园”，in the park 是“在公园里”。"
+              ],
+              [
+                "she saw some children playing there",
+                "她看到一些孩子正在那里玩耍",
+                "she（她）指 Jenny（珍妮）。see + 人 + 动词 ing 是“看到某人正在做某事”。there（那里）指公园里。"
+              ]
+            ],
+            "e": "常见的错有三个：写成 is taking，后面的 saw 是过去的事，要用 was；漏掉 was，只填 taking；没去掉 e，写成 takeing。",
+            "k": "While + 主语 + was / were + 动词 ing，主语 + 动词过去式：正在做某事时，发生了另一件事",
+            "w": [
+              [
+                "take a walk",
+                "phr.",
+                "散步"
+              ],
+              [
+                "while",
+                "conj.",
+                "当……的时候"
+              ]
+            ]
+          }
         },
         {
           "num": 67,
@@ -2525,7 +2827,59 @@ window.JINAN_PAPERS.push({
           "answer": "disabled",
           "score": 1,
           "knowledgePoint": "语法填空 · 构词法与词性转换（able → disabled）",
-          "stemZh": "我们应该做点什么来帮助那些像盲人或聋人一样的______ (able) 人。"
+          "stemZh": "我们应该做点什么来帮助那些像盲人或聋人一样的______ (able) 人。",
+          "sit": {
+            "fill": "disabled",
+            "en": "We should do something to help those disabled people like the blind or the deaf.",
+            "zh": "我们应该做点什么来帮助那些像盲人或聋人一样的残疾人。",
+            "ask": "空格前面是 those（那些），后面是 people（人）。空格要说明是什么样的人。\n提示词 able 是“能够的”。可是后面举的例子是 the blind or the deaf（盲人或聋人），他们是身体有残疾的人，所以要填“残疾的”。\nable 前面加 dis，意思变成相反的；最后再加 d，写成 disabled（残疾的）。",
+            "parts": [
+              [
+                "We should do something",
+                "我们应该做点什么",
+                "should 是“应该”，后面跟原形 do。something 是“某件事”。"
+              ],
+              [
+                "to help those",
+                "来帮助那些",
+                "to help 说明做事是为了帮助别人。those 是“那些”，后面跟不止一个的人或东西。"
+              ],
+              [
+                "disabled",
+                "残疾",
+                "able 前面加 dis，后面加 d，变成 disabled（残疾的），说明 people（人）。"
+              ],
+              [
+                "people",
+                "人#3",
+                "people 是“人们”，本身就不止一个人，不加 s。"
+              ],
+              [
+                "like the blind or the deaf",
+                "像盲人或聋人一样的",
+                "like 在这里是“像”，不是“喜欢”。the blind 是“盲人”，the deaf 是“聋人”。"
+              ]
+            ],
+            "e": "不要照抄 able，那样意思就反了。也不要填 unable，unable 是“不能做某事的”，不是“残疾的”。还要记得最后的 d，disable 是动词，放在 people 前面要用 disabled。",
+            "k": "dis + able + d → disabled（残疾的）；disabled people：残疾人",
+            "w": [
+              [
+                "disabled",
+                "adj.",
+                "残疾的"
+              ],
+              [
+                "blind",
+                "adj.",
+                "瞎的；看不见的"
+              ],
+              [
+                "deaf",
+                "adj.",
+                "聋的；听不见的"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -3250,7 +3604,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达身体不适（have a toothache）",
-          "stemZh": "A：这个女孩怎么了？\nB：______。"
+          "stemZh": "A：这个女孩怎么了？\nB：______。",
+          "sit": {
+            "en": "She has a toothache.",
+            "zh": "她牙疼。",
+            "see": "图里有一个女孩，皱着眉，手放在嘴边，露着牙，很难受的样子。",
+            "ask": "A 问 What's the matter with the girl?（这个女孩怎么了？）这是问她哪里不舒服。图里的女孩手放在嘴边，露着牙，是牙疼。\n说的是现在的情况，用一般现在时。主语是 She（她），只有一个人，所以动词用 has。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 句里的 the girl（这个女孩）。"
+              ],
+              [
+                "has",
+                "",
+                "原形是 have（有）。说哪里疼，英文说“有一个什么病”，用 have a + 病。中文里不说“有”。主语 She 只有一个人，have 要变成 has。"
+              ],
+              [
+                "a toothache",
+                "牙疼",
+                "tooth 是“牙”，ache 是“疼”，合起来就是“牙疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "The girl has a toothache.",
+                "不用 She，写成 The girl（这个女孩）"
+              ],
+              [
+                "She has a bad toothache.",
+                "bad 在这里是“严重的”，说牙疼得厉害"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She have a toothache，主语是 She，要用 has；漏掉 a，写成 She has toothache。",
+            "k": "说哪里不舒服：主语 + have / has + a + 病",
+            "w": [
+              [
+                "toothache",
+                "n.",
+                "牙疼"
+              ],
+              [
+                "What's the matter with …?",
+                "phr.",
+                "……怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 82,
@@ -3269,7 +3670,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉提出请求（Could you please make the bed?）",
-          "stemZh": "A：______\nB：当然可以，妈妈。"
+          "stemZh": "A：______\nB：当然可以，妈妈。",
+          "sit": {
+            "en": "Could you please make the bed?",
+            "zh": "可以请你整理一下床铺吗？",
+            "see": "图里有一个男孩站在床边，两手抱着被子，正在整理床铺。",
+            "ask": "B 回答 Sure, mom（当然可以，妈妈），说明 A 是妈妈，她在请 B 做一件事。看图可以知道，这件事是整理床铺。\n请别人做事，用 Could you please + 动词原形，比较客气。这是问句，最后要写问号。",
+            "parts": [
+              [
+                "Could you please",
+                "可以请你",
+                "Could 是“可以、能”，这里不是说过去的事，用它是为了客气。please 是“请”。三个词连在一起，用来请别人做事。"
+              ],
+              [
+                "make",
+                "整理一下",
+                "make the bed 是一个搭配，意思是“铺床、整理床铺”，不是“做一张床”。Could you please 后面的动词用原形，所以写 make。"
+              ],
+              [
+                "the bed",
+                "床铺",
+                "bed 是“床”，前面加 the，也可以换成 your（你的）。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please make your bed?",
+                "the 换成 your（你的）"
+              ],
+              [
+                "Can you make the bed?",
+                "can 没有 could 那么客气"
+              ]
+            ],
+            "e": "不要写成 Could you please making the bed，也不要写成 Could you please to make the bed。please 后面直接用动词原形 make。",
+            "k": "请别人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "make the bed",
+                "phr.",
+                "铺床；整理床铺"
+              ],
+              [
+                "Could you please …?",
+                "phr.",
+                "可以请你……吗？"
+              ]
+            ]
+          }
         },
         {
           "num": 83,
@@ -3286,7 +3734,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was/were + doing）",
-          "stemZh": "A：昨晚我给你打电话时，你正在做什么？\nB：______。"
+          "stemZh": "A：昨晚我给你打电话时，你正在做什么？\nB：______。",
+          "sit": {
+            "en": "I was sweeping the floor.",
+            "zh": "我当时正在扫地。",
+            "see": "图里有一个人，两只手握着长把的扫帚，正在扫地。",
+            "ask": "A 问 What were you doing when I called you last night?（昨晚我给你打电话时，你正在做什么？）看图可以知道是在扫地。\nA 问的是 you（你），所以 B 用 I（我）回答。\nA 用了 were … doing，说的是过去那个时候正在做的事，所以 B 用 was + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问“你”，回答就用 I（我）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "说的是昨晚，所以用过去式。主语是 I，用 was，不用 were。was 和后面的 sweeping 合起来，表示“当时正在”。"
+              ],
+              [
+                "sweeping",
+                "扫",
+                "sweep 是“扫”。那时正在扫，所以写成 sweeping。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面、地板”。sweep the floor 就是“扫地”。"
+              ]
+            ],
+            "also": [
+              [
+                "I was cleaning the floor.",
+                "clean 是“打扫、弄干净”"
+              ],
+              [
+                "I was sweeping the floor when you called.",
+                "加上 when you called（你打电话的时候）。A 说 I called，B 要换成 you called"
+              ]
+            ],
+            "e": "常见的错有两个：写成 I am sweeping the floor，说的是昨晚，要用 was；照着 A 写成 I were sweeping，主语是 I，要用 was。",
+            "k": "过去那时正在做某事：I was + 动词 -ing",
+            "w": [
+              [
+                "sweep the floor",
+                "phr.",
+                "扫地"
+              ],
+              [
+                "sweep",
+                "v.",
+                "扫（过去式是 swept）"
+              ]
+            ]
+          }
         },
         {
           "num": 84,
@@ -3318,7 +3818,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 提建议句型（You should communicate with ...）",
-          "stemZh": "A：我父母不允许我和我的朋友们出去玩。我应该怎么办？\nB：______。"
+          "stemZh": "A：我父母不允许我和我的朋友们出去玩。我应该怎么办？\nB：______。",
+          "sit": {
+            "en": "You should communicate with your parents.",
+            "zh": "你应该和你的父母沟通。",
+            "see": "图里有三个人坐在一起说话，像是爸爸、妈妈和女儿。",
+            "ask": "A 说 My parents don't allow me to hang out with my friends（我父母不允许我和我的朋友们出去玩），又问 What should I do?（我应该怎么办？）所以 B 要给 A 出主意。\n图里一家人坐在一起说话，这个主意就是和父母沟通。\nA 用了 should（应该），所以 B 也用 should，后面接动词原形。",
+            "parts": [
+              [
+                "You",
+                "你",
+                "A 问“我应该怎么办”，B 就用 You（你）来回答。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来给别人出主意。"
+              ],
+              [
+                "communicate",
+                "沟通",
+                "communicate 是“沟通、交流”。should 后面的动词用原形。"
+              ],
+              [
+                "with your parents",
+                "和你的父母",
+                "with 是“和”，communicate with 是“和……沟通”。A 说 my parents（我父母），B 要把 my 换成 your（你的）。父母是两个人，parent 后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "You should talk with your parents.",
+                "talk with 是“和……谈谈”。不会拼 communicate 时，可以这样写"
+              ],
+              [
+                "Why don't you communicate with them?",
+                "意思是“你为什么不和他们沟通呢”，也是出主意。them 指你的父母"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 with，写成 communicate your parents；照着 A 写成 my parents。B 说的是 A 的父母，要用 your。",
+            "k": "出主意：You should + 动词原形；communicate with + 人",
+            "w": [
+              [
+                "communicate with",
+                "phr.",
+                "和……沟通"
+              ],
+              [
+                "allow",
+                "v.",
+                "允许"
+              ],
+              [
+                "hang out",
+                "phr.",
+                "出去玩；闲逛"
+              ]
+            ]
+          }
         },
         {
           "num": 85,
@@ -3339,7 +3896,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 形容词最高级提问（the largest/biggest population）",
-          "stemZh": "A：______\nB：中国。"
+          "stemZh": "A：______\nB：中国。",
+          "sit": {
+            "en": "Which country has the largest population?",
+            "zh": "哪个国家人口最多？",
+            "see": "图里是一个地球，上面站着很多很多人。",
+            "ask": "B 回答 China（中国），是一个国家，所以 A 问“哪个国家”，用 Which country 开头。\n图里的地球上挤满了人，说的是人口多。所以 A 问“哪个国家人口最多”。\n说的是一般的情况，用一般现在时。这是问句，最后要写问号。",
+            "parts": [
+              [
+                "Which country",
+                "哪个国家",
+                "which 是“哪个”，country 是“国家”。问的是哪个国家，所以放在句子最前面。"
+              ],
+              [
+                "has",
+                "",
+                "原形是 have（有）。英文说一个国家“有最多的人口”，中文里不说“有”。Which country 指一个国家，所以用 has。"
+              ],
+              [
+                "the largest",
+                "最多",
+                "large 是“大的”。说人口多，英文用 large，不用 many。large 用 e 结尾，只加 st，写成 largest。说“最……的”，前面要加 the。"
+              ],
+              [
+                "population",
+                "人口",
+                "population 是“人口”，说的是一个国家的总人数，这里不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Which country has the biggest population in the world?",
+                "biggest 是 big（大的）变来的，后面加上 in the world（世界上）"
+              ],
+              [
+                "Which country has the most people?",
+                "the most people 是“最多的人”，most 是 many（多的）变来的"
+              ]
+            ],
+            "e": "常见的错有两个：写成 the most population，人口多要用 largest 或 biggest；写成 Which country have，一个国家要用 has。这道题是 2023 年 4 月考的，按联合国的估计，现在人口最多的国家是印度。",
+            "k": "问哪个国家人口最多：Which country has the largest population?",
+            "w": [
+              [
+                "population",
+                "n.",
+                "人口"
+              ],
+              [
+                "country",
+                "n.",
+                "国家"
+              ],
+              [
+                "large",
+                "adj.",
+                "大的（最大的是 largest）"
+              ]
+            ]
+          }
         }
       ]
     },

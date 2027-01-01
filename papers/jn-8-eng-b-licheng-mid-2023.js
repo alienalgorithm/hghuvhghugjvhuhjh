@@ -3026,10 +3026,67 @@ window.JINAN_PAPERS.push({
             "I was playing computer games all weekend.",
             "I was playing games all weekend.",
             "I spent all weekend playing computer games.",
-            "I spent all weekend playing games."
+            "I spent all weekend playing games.",
+            "I spent the whole weekend playing computer games.",
+            "I spent the whole weekend playing games."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 一般过去时与时间状语（all weekend）"
+          "knowledgePoint": "汉译英 · 一般过去时与时间状语（all weekend）",
+          "sit": {
+            "en": "I played computer games all weekend.",
+            "zh": "我一个周末都在玩游戏。",
+            "ask": "先找谁、做什么：说的是“我”，做的事是“玩游戏”。“一个周末都”说的是时间。\n整个周末都在玩，说明周末已经过去了，所以用过去式（说过去的事时动词的样子）。\n英文先说谁做什么，再把“整个周末”放在最后。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "I 是“我”，永远大写。"
+              ],
+              [
+                "played",
+                "在玩",
+                "play 是“玩”。说的是过去的事，所以加 ed，写成 played。"
+              ],
+              [
+                "computer games",
+                "游戏",
+                "computer game 是“电脑游戏”，不止玩一个，所以加 s。中文只说“游戏”，computer 不写也对。"
+              ],
+              [
+                "all weekend",
+                "一个周末都",
+                "all 是“整个”，weekend 是“周末”。all weekend 前面不加 on。"
+              ]
+            ],
+            "also": [
+              [
+                "I played games for the whole weekend.",
+                "只说 games（游戏）也可以；for the whole weekend 也是“整个周末”"
+              ],
+              [
+                "I was playing games all weekend.",
+                "was playing 强调那段时间一直在玩"
+              ],
+              [
+                "I spent all weekend playing games.",
+                "spend 是“花（时间）”，过去式是 spent；后面的 play 要加 ing"
+              ]
+            ],
+            "e": "常见的错有两个：看到“在玩”，就写成 I am playing，那是现在正在玩；照着“一个周末”写成 one weekend，那是“某一个周末”。这里的“一个周末都”是“整个周末”，用 all weekend。",
+            "k": "动词过去式 + all weekend：整个周末都在做某事",
+            "w": [
+              [
+                "all weekend",
+                "phr.",
+                "整个周末"
+              ],
+              [
+                "play computer games",
+                "phr.",
+                "玩电脑游戏"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3045,7 +3102,53 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "汉译英 · 固定短语 make a difference to",
-          "stemZh": "汉译英：Lucky 对我的一生产生影响。"
+          "stemZh": "汉译英：Lucky 对我的一生产生影响。",
+          "sit": {
+            "en": "Lucky makes a difference to my life.",
+            "zh": "Lucky 对我的一生产生影响。",
+            "ask": "先找谁、做什么：说的是 Lucky（一个名字），做的事是“产生影响”，影响的是“我的一生”。\n中文没有“了”，也没有说过去的词，可以用一般现在时（说现在、平时情况的形式）。Lucky 只有一个，所以动词加 s。\n“对……产生影响”用 make a difference to。英文先说 makes a difference，再说对什么。",
+            "parts": [
+              [
+                "Lucky",
+                "Lucky",
+                "Lucky 是一个名字，照抄就行，L 要大写。"
+              ],
+              [
+                "makes a difference",
+                "产生影响",
+                "make a difference 是一个搭配，意思是“产生影响、起作用”。Lucky 只有一个，所以 make 加 s。"
+              ],
+              [
+                "to my life",
+                "对我的一生",
+                "to 在这里是“对”。my life 是“我的生活、我的一生”。"
+              ]
+            ],
+            "also": [
+              [
+                "Lucky has made a big difference to my life.",
+                "has made 说的是从过去到现在已经产生了影响；big 是“大的”"
+              ],
+              [
+                "Lucky made a difference to my life.",
+                "made 是 make 的过去式，把这件事当成过去的事来说"
+              ]
+            ],
+            "e": "常见的错有两个：make 忘了加 s；漏掉 difference 前面的 a。也不要把“对”写成 for，这个搭配里用 to。",
+            "k": "make a difference to + 人或事：对……产生影响",
+            "w": [
+              [
+                "make a difference to",
+                "phr.",
+                "对……产生影响"
+              ],
+              [
+                "life",
+                "n.",
+                "生活；一生"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3062,7 +3165,58 @@ window.JINAN_PAPERS.push({
             "Why not talk about these feelings to your family?"
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · 提建议句型（Why don't you ...?）与 talk about"
+          "knowledgePoint": "汉译英 · 提建议句型（Why don't you ...?）与 talk about",
+          "sit": {
+            "en": "Why don't you talk to your family about these feelings?",
+            "zh": "你为什么不跟你的家人谈论这些感觉呢？",
+            "ask": "先找谁、做什么：说的是“你”，做的事是“跟你的家人谈论这些感觉”。“为什么不……呢”是在给别人提建议。\n“你为什么不……”用 Why don't you + 动词原形（不做变化的样子）。\n“跟某人谈论某事”用 talk to + 人 + about + 事情。",
+            "parts": [
+              [
+                "Why don't you",
+                "你为什么不",
+                "why 是“为什么”，don't 是“不”。英文把 you 放在 don't 后面。"
+              ],
+              [
+                "talk",
+                "谈论",
+                "talk 是“谈话”。前面有 don't，所以用原形。"
+              ],
+              [
+                "to your family",
+                "跟你的家人",
+                "talk to + 人 是“跟某人谈”。family 在这里是“家人”。"
+              ],
+              [
+                "about these feelings",
+                "这些感觉",
+                "about 后面说谈的是什么事。these 是“这些”，所以 feeling（感觉）加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why not talk to your family about these feelings?",
+                "Why not 后面直接跟动词原形，不写 you"
+              ],
+              [
+                "Why don't you talk about these feelings with your family?",
+                "先说谈什么，再说跟谁谈；with 也是“和、跟”"
+              ]
+            ],
+            "e": "常见的错有三个：顺序写错，写成 Why you don't talk；漏掉 about，写成 talk these feelings；these 后面的 feeling 忘了加 s。",
+            "k": "Why don't you + 动词原形 …?：你为什么不……呢？；talk to + 人 + about + 事情",
+            "w": [
+              [
+                "talk to … about …",
+                "phr.",
+                "跟……谈论……"
+              ],
+              [
+                "feeling",
+                "n.",
+                "感觉；感受"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3079,7 +3233,54 @@ window.JINAN_PAPERS.push({
             "She will not be happy if she sees the mess."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · if 引导的条件状语从句（主将从现）"
+          "knowledgePoint": "汉译英 · if 引导的条件状语从句（主将从现）",
+          "sit": {
+            "en": "If she sees this mess, she won't be happy.",
+            "zh": "如果她看到这团糟，她不会开心的。",
+            "ask": "这句话有两半：前一半是条件“如果她看到这团糟”，后一半是结果“她不会开心的”。\n“如果”用 if。她看到也是以后的事，但是 if 这一半不用 will，要用一般现在时（说现在、平时情况的形式）。she 是一个人，see 要加 s。\n结果是以后的事，“不会”用 won't + 动词原形（不做变化的样子）。",
+            "parts": [
+              [
+                "If she sees",
+                "如果她看到",
+                "if 是“如果”，see 是“看到”。she 是一个人，所以写 sees。这一半不用 will。"
+              ],
+              [
+                "this mess",
+                "这团糟",
+                "this 是“这”，mess 是“又脏又乱的样子”。"
+              ],
+              [
+                "she won't",
+                "她不会",
+                "won't 是 will not 的缩写，意思是“将不会”。"
+              ],
+              [
+                "be happy",
+                "开心",
+                "happy 是“开心的”，前面要有 be。won't 后面用原形 be，不用 is。"
+              ]
+            ],
+            "also": [
+              [
+                "She won't be happy if she sees the mess.",
+                "把结果放在前面，中间就不用逗号；the mess 也可以"
+              ]
+            ],
+            "e": "常见的错有三个：写成 If she will see，if 这一半不用 will；see 忘了加 s；漏掉 be，写成 she won't happy。",
+            "k": "If + 主语 + 动词（一般现在时），主语 + won't + 动词原形：如果……，就不会……",
+            "w": [
+              [
+                "mess",
+                "n.",
+                "脏乱；一团糟"
+              ],
+              [
+                "won't",
+                "v.",
+                "将不会（will not 的缩写）"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3093,10 +3294,77 @@ window.JINAN_PAPERS.push({
             "When we heard the news, we were eating dinner in the kitchen.",
             "When we heard the news, we were having dinner in the kitchen.",
             "When we heard the news, we were eating in the kitchen.",
-            "When we heard the news, we were having a meal in the kitchen."
+            "When we heard the news, we were having a meal in the kitchen.",
+            "We were eating dinner in the kitchen when we heard this news.",
+            "We were having dinner in the kitchen when we heard this news.",
+            "We were eating in the kitchen when we heard this news.",
+            "When we heard this news, we were eating dinner in the kitchen.",
+            "When we heard this news, we were having dinner in the kitchen.",
+            "When we heard this news, we were eating in the kitchen."
           ],
           "score": 2,
-          "knowledgePoint": "汉译英 · when 引导的时间状语从句与过去进行时"
+          "knowledgePoint": "汉译英 · when 引导的时间状语从句与过去进行时",
+          "sit": {
+            "en": "We were eating dinner in the kitchen when we heard the news.",
+            "zh": "当我们听到这个消息时，我们正在厨房吃饭。",
+            "ask": "这句话有两件事：“我们听到这个消息”，还有“我们正在厨房吃饭”。听到消息的时候，吃饭这件事正在进行。\n两件事都过去了。正在进行的那件用 was / were + 动词 ing。we（我们）不止一个人，用 were。\n“听到”是一下子的事，用过去式（说过去的事时动词的样子）heard。“当……时”用 when。",
+            "parts": [
+              [
+                "We were",
+                "我们正",
+                "说过去那时正在做的事，We 后面用 were。"
+              ],
+              [
+                "eating dinner",
+                "吃饭",
+                "eat 加 ing，和 were 合起来是“那时正在吃”。dinner 是“晚饭、正餐”，中文只说“吃饭”。"
+              ],
+              [
+                "in the kitchen",
+                "在厨房",
+                "kitchen 是“厨房”，in the kitchen 是“在厨房里”。"
+              ],
+              [
+                "when we heard",
+                "当我们听到",
+                "when 是“当……的时候”。hear（听到）的过去式是 heard。"
+              ],
+              [
+                "the news",
+                "这个消息",
+                "news 是“消息”，最后的 s 是这个词本来就有的，不表示不止一个。"
+              ]
+            ],
+            "also": [
+              [
+                "We were eating in the kitchen when we heard the news.",
+                "只写 eating，不写 dinner，也是“吃饭”"
+              ],
+              [
+                "When we heard the news, we were having dinner in the kitchen.",
+                "把 when 这一半放到前面，后面加逗号；have dinner 也是“吃饭”"
+              ]
+            ],
+            "e": "常见的错有三个：写成 We are eating，事情是过去的，要用 were；把 heard 写成 heared；把 news 写成 new，new 是“新的”。",
+            "k": "主语 + was / were + 动词 ing + when + 动词过去式的句子：……时，正在做某事",
+            "w": [
+              [
+                "hear",
+                "v.",
+                "听到（过去式 heard）"
+              ],
+              [
+                "news",
+                "n.",
+                "消息；新闻"
+              ],
+              [
+                "kitchen",
+                "n.",
+                "厨房"
+              ]
+            ]
+          }
         }
       ]
     },

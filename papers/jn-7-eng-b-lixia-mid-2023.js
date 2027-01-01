@@ -3134,11 +3134,66 @@ window.JINAN_PAPERS.push({
           "answer": "What club does Mike want to join?",
           "accept": [
             "What club does Mike want to join?",
-            "What club does he want to join?"
+            "What club does he want to join?",
+            "Which club does Mike want to join?",
+            "Which club does he want to join?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 特殊疑问句询问社团（What club does ... want to join?）",
-          "stemZh": "A：______？\nB：他想加入国际象棋社团。"
+          "stemZh": "A：______？\nB：他想加入国际象棋社团。",
+          "sit": {
+            "en": "What club does Mike want to join?",
+            "zh": "迈克想加入什么社团？",
+            "see": "图里有一个男孩在下国际象棋，旁边写着他的名字 Mike（迈克）。",
+            "ask": "B 回答 He wants to join the chess club（他想加入国际象棋社团），说出了社团的名字，所以 A 问的是“想加入什么社团”。\nB 说的 He（他）就是图里的 Mike（迈克）。\nB 用的是 wants，是一般现在时。主语是 He（他），只有一个人，所以 A 用 does 来问。",
+            "parts": [
+              [
+                "What club",
+                "什么社团",
+                "What 是“什么”，club 是“社团”。要问的内容放在最前面，What 后面紧跟着 club。"
+              ],
+              [
+                "does Mike",
+                "迈克",
+                "变成问句时，Mike 前面要加 does。Mike 是“他”，只有一个人，所以用 does，不用 do。"
+              ],
+              [
+                "want to",
+                "想",
+                "want to 是“想要做”。B 说的是 wants，问句里已经有 does，want 就用原形，不加 s。"
+              ],
+              [
+                "join",
+                "加入",
+                "join 是“加入”。want to 后面接动词原形，所以写 join。"
+              ]
+            ],
+            "also": [
+              [
+                "What club does he want to join?",
+                "用 he（他）代替 Mike"
+              ]
+            ],
+            "e": "不要写成 What club does Mike wants to join? 前面有 does，want 后面就不再加 s。",
+            "k": "问想加入什么社团：What club does + 人 + want to join?",
+            "w": [
+              [
+                "join",
+                "v.",
+                "加入"
+              ],
+              [
+                "club",
+                "n.",
+                "社团；俱乐部"
+              ],
+              [
+                "chess",
+                "n.",
+                "国际象棋"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3160,7 +3215,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 时刻表达与一般现在时（at 7:00 / seven o'clock）",
-          "stemZh": "A：你早上几点散步？\nB：______。"
+          "stemZh": "A：你早上几点散步？\nB：______。",
+          "sit": {
+            "en": "I take a walk at 7:00 in the morning.",
+            "zh": "我早上 7 点散步。",
+            "see": "图里是一个钟，短针指着 7，长针指着 12，正好是 7 点。",
+            "ask": "A 问 What time do you take a walk in the morning?（你早上几点散步？）What time（几点）问时间，看图可以知道是 7 点。\nA 用的是 do you，说的是平时的习惯，所以 B 也用一般现在时。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "take a walk",
+                "散步",
+                "take a walk 是“散步”，照着 A 的话写就行。主语是 I，take 用原形。"
+              ],
+              [
+                "at 7:00",
+                "7 点",
+                "说“在几点”，前面用 at。"
+              ],
+              [
+                "in the morning",
+                "早上",
+                "in the morning 是“在早上”，说上午、下午、晚上这样的一段时间，用 in the …。A 的话里也有这几个词。"
+              ]
+            ],
+            "also": [
+              [
+                "I take a walk at seven o'clock in the morning.",
+                "7:00 写成 seven o'clock（七点钟）也可以"
+              ],
+              [
+                "I usually take a walk at 7:00 in the morning.",
+                "usually 是“通常”，放在 take 前面"
+              ],
+              [
+                "We take a walk at 7:00 in the morning.",
+                "you 也可以是“你们”，所以能用 We（我们）回答"
+              ]
+            ],
+            "e": "不要写成 in 7:00。几点前面用 at，早上前面用 in the。也不要只写 At 7:00，题目要求写完整的句子。",
+            "k": "说几点做某事：人 + 动词 + at + 几点 + in the morning",
+            "w": [
+              [
+                "take a walk",
+                "phr.",
+                "散步"
+              ],
+              [
+                "in the morning",
+                "phr.",
+                "在早上"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3169,11 +3280,60 @@ window.JINAN_PAPERS.push({
           "answer": "How does Jim get to the park?",
           "accept": [
             "How does Jim get to the park?",
-            "How does he get to the park?"
+            "How does he get to the park?",
+            "How does Jim go to the park?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 特殊疑问句询问交通方式（How does ... get to ...?）",
-          "stemZh": "A：______？\nB：他骑自行车到公园。"
+          "stemZh": "A：______？\nB：他骑自行车到公园。",
+          "sit": {
+            "en": "How does Jim get to the park?",
+            "zh": "吉姆怎样到公园？",
+            "see": "图里有一个男孩背着书包骑自行车，旁边写着他的名字 Jim（吉姆）。",
+            "ask": "B 回答 He gets to the park by bike（他骑自行车到公园）。by bike（骑自行车）说的是去的方式，所以 A 用 How（怎样）来问。\nB 说的 He（他）就是图里的 Jim（吉姆）。\nB 用的是 gets，是一般现在时。主语是 He（他），只有一个人，所以 A 用 does 来问。",
+            "parts": [
+              [
+                "How",
+                "怎样",
+                "How 是“怎样”，问去的方式。"
+              ],
+              [
+                "does Jim",
+                "吉姆",
+                "变成问句时，Jim 前面要加 does。Jim 是“他”，只有一个人，所以用 does，不用 do。"
+              ],
+              [
+                "get to",
+                "到",
+                "get to 是“到达”，后面接地方。B 说的是 gets，问句里已经有 does，get 就用原形。"
+              ],
+              [
+                "the park",
+                "公园",
+                "park 是“公园”，照着 B 的话写 the park。"
+              ]
+            ],
+            "also": [
+              [
+                "How does he get to the park?",
+                "用 he（他）代替 Jim"
+              ]
+            ],
+            "e": "常见的错有两个：写成 How does Jim gets to the park?，有 does，get 不加 s；漏掉 does，写成 How Jim get to the park?",
+            "k": "问怎样到某地：How does + 人 + get to + 地方?",
+            "w": [
+              [
+                "get to",
+                "phr.",
+                "到达"
+              ],
+              [
+                "park",
+                "n.",
+                "公园"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3196,7 +3356,63 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达规章要求（have to be/keep quiet）",
-          "stemZh": "A：你在图书馆里必须做什么？\nB：______。"
+          "stemZh": "A：你们在图书馆里必须做什么？\nB：______。",
+          "sit": {
+            "en": "We have to be quiet.",
+            "zh": "我们必须保持安静。",
+            "see": "图里有三个人在书架旁边，有的拿书，有的看书。右上角的标志写着“保持安静”。",
+            "ask": "A 问 What do you have to do in the library?（你在图书馆里一定要做什么？）图上的标志写着“保持安静”，所以 B 回答要保持安静。\nA 用的是 have to，所以 B 也用 have to 来回答。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "you 可以是“你”，也可以是“你们”。图里不止一个人，所以用 We（我们）回答。"
+              ],
+              [
+                "have to",
+                "必须",
+                "have to 是“一定要做、不得不做”。主语是 We，用 have，不用 has。"
+              ],
+              [
+                "be quiet",
+                "保持安静",
+                "quiet 是“安静的”，它是形容词，不是动词，所以前面要加 be。have to 后面接动词原形，所以写 be。"
+              ]
+            ],
+            "also": [
+              [
+                "We have to keep quiet.",
+                "keep 是“保持”，它是动词，用了 keep 就不再写 be"
+              ],
+              [
+                "I have to be quiet.",
+                "只说自己，用 I（我）"
+              ],
+              [
+                "We must be quiet.",
+                "must 也是“一定要”，后面也接动词原形"
+              ]
+            ],
+            "e": "最容易漏掉 be，写成 We have to quiet。quiet 不是动词，have to 后面一定要有动词，所以要写 be 或 keep。",
+            "k": "说一定要怎么样：have to be + 形容词",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "必须；不得不"
+              ],
+              [
+                "quiet",
+                "adj.",
+                "安静的"
+              ],
+              [
+                "library",
+                "n.",
+                "图书馆"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3215,7 +3431,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在进行时描述正在做的动作（be + doing）",
-          "stemZh": "A：你的妈妈正在做什么？\nB：______。"
+          "stemZh": "A：你的妈妈正在做什么？\nB：______。",
+          "sit": {
+            "en": "She is washing the socks.",
+            "zh": "她正在洗袜子。",
+            "see": "图里有一位女士蹲在水盆前洗东西，旁边的圆圈里画着一双袜子。",
+            "ask": "A 问 What is your mother doing?（你的妈妈正在做什么？）看图可以知道：她正在洗袜子。\nA 用的是 is … doing，所以 B 用现在进行时，表示“正在做”：am / is / are + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 说的 your mother（你的妈妈）。"
+              ],
+              [
+                "is washing",
+                "正在洗",
+                "wash 是“洗”。正在做，所以用 is + washing。主语是 She（她），只有一个人，所以用 is。"
+              ],
+              [
+                "the socks",
+                "袜子",
+                "sock 是“袜子”。一双袜子有两只，所以加 s，写成 socks。"
+              ]
+            ],
+            "also": [
+              [
+                "My mother is washing the socks.",
+                "不用 She，直接写 My mother（我的妈妈）。A 说 your，B 要换成 My"
+              ],
+              [
+                "She is washing my socks.",
+                "my socks 是“我的袜子”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 She washing the socks；袜子忘了加 s，写成 the sock。",
+            "k": "说正在做的事：She is + 动词 -ing",
+            "w": [
+              [
+                "wash",
+                "v.",
+                "洗"
+              ],
+              [
+                "sock",
+                "n.",
+                "袜子（常用复数 socks）"
+              ]
+            ]
+          }
         }
       ]
     },

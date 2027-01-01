@@ -3075,11 +3075,60 @@ window.JINAN_PAPERS.push({
             "Tom has a stomachache.",
             "He has got a stomachache.",
             "He's got a stomachache.",
-            "Tom has got a stomachache."
+            "Tom has got a stomachache.",
+            "He has a bad stomachache.",
+            "He has a stomach ache."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问与表达身体不适（have a stomachache）",
-          "stemZh": "A：汤姆怎么了？\nB：______。"
+          "stemZh": "A：汤姆怎么了？\nB：______。",
+          "sit": {
+            "en": "He has a stomachache.",
+            "zh": "他肚子疼。",
+            "see": "图里有一个男孩低着头，两只胳膊弯到肚子前面。旁边写着他的名字 Tom（汤姆）。",
+            "ask": "A 问 What's the matter with Tom?（汤姆怎么了？）所以 B 要说他哪里不舒服。图上没写他哪里疼，只能看样子：他低着头，胳膊弯到肚子前面，像是在捂肚子，所以写肚子疼。\n说的是现在的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 说的 Tom（汤姆）。"
+              ],
+              [
+                "has",
+                "",
+                "英文说得了什么病，用 have a + 病，have 在这里是“得了、有”。主语是 He（他），只有一个人，所以 have 变成 has。中文里不用说出来。"
+              ],
+              [
+                "a stomachache",
+                "肚子疼",
+                "stomach 是“胃、肚子”，ache 是“疼”，合起来是“肚子疼”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Tom has a stomachache.",
+                "不用 He，直接写名字 Tom"
+              ],
+              [
+                "He has got a stomachache.",
+                "has got 也是“有、得了”，意思和 has 一样"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He have a stomachache，He 后面要用 has；漏掉 stomachache 前面的 a。",
+            "k": "说哪里不舒服：人 + have / has + a + 病",
+            "w": [
+              [
+                "stomachache",
+                "n.",
+                "胃痛；肚子疼"
+              ],
+              [
+                "What's the matter with …?",
+                "phr.",
+                "……怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3096,7 +3145,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was/were + doing）",
-          "stemZh": "A：珍妮昨晚八点正在做什么？\nB：______。"
+          "stemZh": "A：珍妮昨晚八点正在做什么？\nB：______。",
+          "sit": {
+            "en": "She was playing the piano.",
+            "zh": "她当时正在弹钢琴。",
+            "see": "图里有一双手放在钢琴的琴键上，正在弹钢琴。",
+            "ask": "A 问 What was Jenny doing at eight last night?（珍妮昨晚八点正在做什么？）看图可以知道：她正在弹钢琴。\nA 用的是 was … doing，说的是过去的一个时间 at eight last night（昨晚八点），所以 B 用过去进行时，表示“那时正在做”：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 说的 Jenny（珍妮）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "说的是昨晚八点，主语是 She（她），只有一个人，所以用 was。was 和后面的 playing 连在一起，表示“当时正在做”。"
+              ],
+              [
+                "playing",
+                "弹",
+                "play 后面接乐器，是“演奏”，这里就是“弹”。was 后面用 -ing 形式，写成 playing。"
+              ],
+              [
+                "the piano",
+                "钢琴",
+                "piano 是“钢琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "Jenny was playing the piano.",
+                "不用 She，直接写名字 Jenny"
+              ],
+              [
+                "She was playing the piano at eight last night.",
+                "把时间“昨晚八点”也写出来"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She is playing the piano，问的是昨晚，is 要换成 was；漏掉 piano 前面的 the。",
+            "k": "说过去某个时候正在做的事：was + 动词 -ing；play the + 乐器",
+            "w": [
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ],
+              [
+                "piano",
+                "n.",
+                "钢琴"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3115,7 +3216,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 礼貌提出请求（Could you please ...?）",
-          "stemZh": "A：______？\nB：是的，当然。"
+          "stemZh": "A：______？\nB：是的，当然。",
+          "sit": {
+            "en": "Could you please make the bed?",
+            "zh": "请你整理床铺好吗？",
+            "see": "图里有一个人弯着腰，正在整理床，床上放着枕头。",
+            "ask": "B 回答 Yes, sure（是的，当然），是答应别人时说的话，所以 A 是在请 B 做一件事。\n看图可以知道，这件事是整理床铺。\n客气地请别人做事，用 Could you please + 动词原形。",
+            "parts": [
+              [
+                "Could",
+                "好吗",
+                "Could 放在句子开头，是“可以……吗、……好吗”，用来客气地请人做事。"
+              ],
+              [
+                "you",
+                "你",
+                "you（你）指 B。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 后面，听起来更客气。"
+              ],
+              [
+                "make the bed",
+                "整理床铺",
+                "make the bed 是“整理床铺”，不是“做一张床”，这三个词要一起记。前面有 Could，所以 make 用原形。"
+              ]
+            ],
+            "also": [
+              [
+                "Could you please make your bed?",
+                "your bed 是“你的床”"
+              ],
+              [
+                "Can you make the bed?",
+                "Can 也可以，Could 听起来更客气"
+              ]
+            ],
+            "e": "不要写成 Could you please to make the bed? please 后面直接用动词原形 make，不加 to。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "make the bed",
+                "phr.",
+                "整理床铺"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3128,7 +3276,60 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时一般疑问句（Have you ever been to ...?）",
-          "stemZh": "A：______？\nB：是的，我去过。我去年去了长城。"
+          "stemZh": "A：______？\nB：是的，我去过。我去年去了长城。",
+          "sit": {
+            "en": "Have you ever been to the Great Wall?",
+            "zh": "你曾经去过长城吗？",
+            "see": "图里是山上的长城，能看到城墙和城楼。",
+            "ask": "B 回答 Yes, I have（是的，我去过）。用 have 回答，说明 A 是用 Have 开头来问的，问的是“去过没有”。\nB 又说 I went to the Great Wall last year（我去年去了长城），所以问的地方就是图里的长城。",
+            "parts": [
+              [
+                "Have you",
+                "你",
+                "问对方有没有做过某事，用 Have you + 过去分词（和 have 连用的动词形式）。B 用 I have 回答，正好对得上。"
+              ],
+              [
+                "ever",
+                "曾经",
+                "ever 是“曾经”，放在 you 和动词中间。不写 ever，句子也对。"
+              ],
+              [
+                "been to",
+                "去过",
+                "been 是 be 的过去分词。have been to + 地方，是“去过某地”，人已经回来了。"
+              ],
+              [
+                "the Great Wall",
+                "长城",
+                "the Great Wall 是“长城”。前面要有 the，Great 和 Wall 的第一个字母都大写。"
+              ]
+            ],
+            "also": [
+              [
+                "Have you been to the Great Wall?",
+                "省掉 ever，意思差不多"
+              ]
+            ],
+            "e": "不要写成 Have you ever gone to the Great Wall? have gone to 是“去了，还没回来”，have been to 才是“去过”。",
+            "k": "问去没去过某地：Have you ever been to + 地方?",
+            "w": [
+              [
+                "have been to",
+                "phr.",
+                "去过（某地）"
+              ],
+              [
+                "the Great Wall",
+                "phr.",
+                "长城"
+              ],
+              [
+                "ever",
+                "adv.",
+                "曾经"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3138,11 +3339,65 @@ window.JINAN_PAPERS.push({
           "accept": [
             "What's the highest mountain in the world?",
             "What is the highest mountain in the world?",
-            "Which is the highest mountain in the world?"
+            "Which is the highest mountain in the world?",
+            "Which mountain is the highest in the world?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 形容词最高级特殊疑问句（What's the highest mountain ...?）",
-          "stemZh": "A：______？\nB：珠穆朗玛峰。"
+          "stemZh": "A：______？\nB：珠穆朗玛峰。",
+          "sit": {
+            "en": "What's the highest mountain in the world?",
+            "zh": "世界上最高的山是什么？",
+            "see": "图里是一座很高的雪山。",
+            "ask": "B 只回答了 Qomolangma（珠穆朗玛峰），这是一座山的名字，所以 A 问的是哪一座山。\n珠穆朗玛峰是世界上最高的山，图里也是雪山，所以问“世界上最高的山是什么”。\n说的是一直不变的事实，所以用一般现在时 is。",
+            "parts": [
+              [
+                "What's",
+                "是什么",
+                "What's 是 What is 的缩写。山只有一座，所以用 is。"
+              ],
+              [
+                "the highest",
+                "最高的",
+                "high 是“高的”。和世界上所有的山比，说“最高的”，要加 est，写成 highest，前面还要加 the。"
+              ],
+              [
+                "mountain",
+                "山",
+                "mountain 是“山”。最高的只有一座，所以不加 s。"
+              ],
+              [
+                "in the world",
+                "世界上",
+                "in the world 是“在世界上”，说明在多大范围里比。"
+              ]
+            ],
+            "also": [
+              [
+                "Which is the highest mountain in the world?",
+                "Which 是“哪一座”"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 the，写成 What's highest mountain in the world?；写成 the most high，high 是短词，直接加 est。",
+            "k": "问最……的是什么：What's the + 形容词 est + 名词 + in the world?",
+            "w": [
+              [
+                "high",
+                "adj.",
+                "高的（最高的是 highest）"
+              ],
+              [
+                "mountain",
+                "n.",
+                "山"
+              ],
+              [
+                "in the world",
+                "phr.",
+                "在世界上"
+              ]
+            ]
+          }
         }
       ]
     },

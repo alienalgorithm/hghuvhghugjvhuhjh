@@ -2481,7 +2481,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1,
           "knowledgePoint": "语法填空 · 复数名词所有格（20 minutes' walk）",
-          "stemZh": "——从你家到学校有多远？\n——大约是 20 ______ (minute) 的步行路程。"
+          "stemZh": "——从你家到学校有多远？\n——大约是 20 ______ (minute) 的步行路程。",
+          "sit": {
+            "fill": "minutes'",
+            "en": "—How far is it from your home to school? —It is about 20 minutes' walk.",
+            "zh": "—从你家到学校有多远？—大约是 20 分钟的步行路程。",
+            "ask": "空格前面是 20，后面是 walk（步行路程）。空格要说的是“20 分钟的”步行路程。提示词 minute 是“分钟”。\n20 分钟不止一分钟，minute 先加 s，写成 minutes。\n后面还有 walk，要说“……的”。minutes 已经有 s，在 s 后面加一撇就行，写成 minutes'。",
+            "parts": [
+              [
+                "How far is it",
+                "有多远",
+                "how far 是“多远”，用来问距离。"
+              ],
+              [
+                "from your home to school",
+                "从你家到学校",
+                "from … to … 是“从……到……”。your home 是“你家”。"
+              ],
+              [
+                "It is about 20",
+                "大约是 20",
+                "It（它）指从家到学校的路程。about 在这里是“大约”。"
+              ],
+              [
+                "minutes'",
+                "分钟的",
+                "minute（分钟）不止一个，加 s。再加一撇，表示“……的”。"
+              ],
+              [
+                "walk",
+                "步行路程",
+                "walk 在这里是名词，意思是“步行的路程”。"
+              ]
+            ],
+            "e": "常见的错有两个：只写 minutes，漏掉后面的一撇，就没有“的”的意思；写成 minute's，这是“一分钟的”，和前面的 20 对不上。",
+            "k": "数字 + minutes' + walk：几分钟的步行路程",
+            "w": [
+              [
+                "minute",
+                "n.",
+                "分钟"
+              ],
+              [
+                "walk",
+                "n.",
+                "步行；步行的路程"
+              ],
+              [
+                "how far",
+                "phr.",
+                "多远"
+              ]
+            ]
+          }
         },
         {
           "num": 62,
@@ -2489,7 +2541,49 @@ window.JINAN_PAPERS.push({
           "answer": "friendly",
           "score": 1,
           "knowledgePoint": "语法填空 · 词性转换（friend → friendly）",
-          "stemZh": "珍妮对别人______ (friend)，所以每个人都非常喜欢她。"
+          "stemZh": "珍妮对别人______ (friend)，所以每个人都非常喜欢她。",
+          "sit": {
+            "fill": "friendly",
+            "en": "Jenny is friendly to others so everyone likes her very much.",
+            "zh": "珍妮对别人很友好，所以每个人都非常喜欢她。",
+            "ask": "空格前面是 Jenny is（珍妮……），后面是 to others（对别人）。空格要说的是珍妮对别人怎么样。\n提示词 friend 是“朋友”，是名词（人、东西或事情的名字）。后面说每个人都喜欢她，说明她对别人“友好”。\nfriend 后面加 ly，变成 friendly（友好的）。它是形容词，也就是说明人怎么样的词，可以放在 is 后面。",
+            "parts": [
+              [
+                "Jenny is",
+                "珍妮",
+                "Jenny 是一个人，所以用 is。is 后面说她怎么样。"
+              ],
+              [
+                "friendly",
+                "很友好",
+                "friend（朋友）加 ly，变成 friendly（友好的）。"
+              ],
+              [
+                "to others",
+                "对别人",
+                "be friendly to + 人，是“对某人友好”。others 是“别人”。"
+              ],
+              [
+                "so everyone likes her very much",
+                "所以每个人都非常喜欢她",
+                "so 是“所以”，后面跟结果。everyone（每个人）后面的动词要加 s，所以写 likes。her（她）指 Jenny（珍妮）。"
+              ]
+            ],
+            "e": "不要照抄 friend。friend（朋友）能一个一个数，只说一个时前面要有 a。空格前面没有 a，后面又是 to others，说的是她怎么样，所以用 friendly。",
+            "k": "be friendly to + 人：对某人友好",
+            "w": [
+              [
+                "friendly",
+                "adj.",
+                "友好的"
+              ],
+              [
+                "others",
+                "pron.",
+                "别人；其他人"
+              ]
+            ]
+          }
         },
         {
           "num": 63,
@@ -2497,7 +2591,59 @@ window.JINAN_PAPERS.push({
           "answer": "relaxing",
           "score": 1,
           "knowledgePoint": "语法填空 · 形容词词形变化（relaxing 修饰事物）",
-          "stemZh": "对我们来说，在周末去看电影是______ (relax) 的。"
+          "stemZh": "对我们来说，在周末去看电影是______ (relax) 的。",
+          "sit": {
+            "fill": "relaxing",
+            "en": "It is relaxing for us to go to the movies on weekends.",
+            "zh": "对我们来说，在周末去看电影是令人放松的。",
+            "ask": "空格前面是 It is，后面是 for us（对我们来说）。空格要说的是看电影这件事怎么样。\n提示词 relax 是“放松”，是一个动作。is 后面要说“怎么样”，得换成形容词（说明人或东西怎么样的词）。\n事情让人觉得放松，用 relaxing（令人放松的）。relaxed 说的是人自己感到放松，这里说的是看电影这件事，所以不用它。",
+            "parts": [
+              [
+                "It is",
+                "是",
+                "It 先占住主语的位置，指后面 to go to the movies（去看电影）这件事。"
+              ],
+              [
+                "relaxing",
+                "令人放松的",
+                "relax（放松）加 ing，变成 relaxing（令人放松的），用来说事情。"
+              ],
+              [
+                "for us",
+                "对我们来说",
+                "for 是“对……来说”。for 后面的“我们”用 us，不用 we。"
+              ],
+              [
+                "to go to the movies",
+                "去看电影",
+                "go to the movies 是“去看电影”。前面的 to 说明是做哪件事让人放松。"
+              ],
+              [
+                "on weekends",
+                "在周末",
+                "weekend 是“周末”，on weekends 说的是每到周末。"
+              ]
+            ],
+            "e": "不要填 relaxed。人觉得放松，用 relaxed；事情让人放松，用 relaxing。句子里虽然有 us（我们），但是空格说的是看电影这件事。也不要照抄 relax。",
+            "k": "It is + relaxing + for + 人 + to + 动词原形：对某人来说，做某事让人放松",
+            "w": [
+              [
+                "relaxing",
+                "adj.",
+                "令人放松的"
+              ],
+              [
+                "relax",
+                "v.",
+                "放松"
+              ],
+              [
+                "go to the movies",
+                "phr.",
+                "去看电影"
+              ]
+            ]
+          }
         },
         {
           "num": 64,
@@ -2505,7 +2651,49 @@ window.JINAN_PAPERS.push({
           "answer": "them",
           "score": 1,
           "knowledgePoint": "语法填空 · 人称代词宾格（teach sb. sth.）",
-          "stemZh": "米勒先生教______ (they) 英语。他的课非常有趣。"
+          "stemZh": "米勒先生教______ (they) 英语。他的课非常有趣。",
+          "sit": {
+            "fill": "them",
+            "en": "Mr. Miller teaches them English. His classes are very interesting.",
+            "zh": "米勒先生教他们英语。他的课非常有趣。",
+            "ask": "空格前面是 teaches（教），后面是 English（英语）。空格要说的是教谁。\n提示词 they 是“他们”。teach 后面先说教谁，再说教什么。\nthey 放在动词前面，是做事的人。这里“他们”在动词 teaches 后面，是被教的人，所以要换成 them。",
+            "parts": [
+              [
+                "Mr. Miller teaches",
+                "米勒先生教",
+                "Mr. 是“先生”。teach 是“教”。Mr. Miller 是一个人，说的又是平时的事，teach 最后是 ch，所以加 es。"
+              ],
+              [
+                "them",
+                "他们",
+                "they 和 them 都是“他们”。放在动词后面，用 them。"
+              ],
+              [
+                "English",
+                "英语",
+                "English 是“英语”，E 要大写。"
+              ],
+              [
+                "His classes are very interesting",
+                "他的课非常有趣",
+                "His（他的）指 Mr. Miller（米勒先生）的。class 是“课”，不止一节，加 es。"
+              ]
+            ],
+            "e": "不要填 their。their 是“他们的”。老师教的是他们这些人，不是教“他们的英语”。teach 后面说教谁，用 them。",
+            "k": "teach + 人（me / him / her / them）+ 科目：教某人某个科目",
+            "w": [
+              [
+                "them",
+                "pron.",
+                "他们（放在动词后面）"
+              ],
+              [
+                "teach",
+                "v.",
+                "教"
+              ]
+            ]
+          }
         },
         {
           "num": 65,
@@ -2513,7 +2701,59 @@ window.JINAN_PAPERS.push({
           "answer": "quick",
           "score": 1,
           "knowledgePoint": "语法填空 · 词性转换（副词 quickly → 形容词 quick）",
-          "stemZh": "汤姆经常吃一顿______ (quickly) 的早饭，因为他起床晚。"
+          "stemZh": "汤姆经常吃一顿______ (quickly) 的早饭，因为他起床晚。",
+          "sit": {
+            "fill": "quick",
+            "en": "Tom often has a quick breakfast because he gets up late.",
+            "zh": "汤姆经常吃一顿快速的早饭，因为他起床晚。",
+            "ask": "空格前面是 a（一顿），后面是 breakfast（早饭）。空格要说明这是一顿什么样的早饭。\n提示词 quickly 是“很快地”，用来说明动作快不快。\nbreakfast 是东西的名字，前面要用形容词（说明东西怎么样的词）。quickly 去掉 ly，写成 quick（快的）。",
+            "parts": [
+              [
+                "Tom often has",
+                "汤姆经常吃",
+                "have 在这里是“吃”。Tom 是一个人，说的又是经常做的事，所以 have 变成 has。often 是“经常”。"
+              ],
+              [
+                "a",
+                "一顿",
+                "只说“吃早饭”是 have breakfast，不加 a。breakfast 前面有 quick 这样的词，说一顿什么样的早饭时，才加 a。"
+              ],
+              [
+                "quick",
+                "快速的",
+                "quickly 去掉 ly，变成 quick（快的），说明 breakfast（早饭）。"
+              ],
+              [
+                "breakfast",
+                "早饭",
+                "have breakfast 是“吃早饭”。"
+              ],
+              [
+                "because he gets up late",
+                "因为他起床晚",
+                "because 是“因为”。he（他）指 Tom（汤姆）。get up 是“起床”，late 是“晚”。"
+              ]
+            ],
+            "e": "不要照抄 quickly。quickly 要说明动作，比如 eat quickly（吃得快）。这里空格后面是 breakfast（早饭），所以用 quick。",
+            "k": "a + 形容词 + 名词：一顿（一个）……的……",
+            "w": [
+              [
+                "quick",
+                "adj.",
+                "快的"
+              ],
+              [
+                "quickly",
+                "adv.",
+                "很快地"
+              ],
+              [
+                "breakfast",
+                "n.",
+                "早饭"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -3446,7 +3686,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问日常活动时间（What time / When + play the violin）",
-          "stemZh": "A：______？\nB：她通常在晚上 7 点做这件事。"
+          "stemZh": "A：______？\nB：她通常在晚上 7 点做这件事。",
+          "sit": {
+            "en": "What time does she play the violin?",
+            "zh": "她几点拉小提琴？",
+            "see": "图里有一个女孩在拉小提琴，旁边的钟上是 7 点整。",
+            "ask": "B 回答 She usually does it at 7 o'clock in the evening（她通常在晚上 7 点做这件事）。说的是时间，所以 A 问“几点”，用 What time 开头。\nB 说的 it（这件事）是什么，看图可以知道：拉小提琴。\nB 说的是 She（她），又有 usually（通常），是平时的习惯，所以 A 用 does she 来问。",
+            "parts": [
+              [
+                "What time",
+                "几点",
+                "what 是“什么”，time 是“时间”，合起来问“几点”。"
+              ],
+              [
+                "does she",
+                "她",
+                "play（拉）是动词，变成问句时，要在 she 前面加 do。she 只有一个人，所以 do 变成 does。"
+              ],
+              [
+                "play",
+                "拉",
+                "play 后面接乐器，是“演奏”。前面已经有 does，play 用原形，不再加 s。"
+              ],
+              [
+                "the violin",
+                "小提琴",
+                "violin 是“小提琴”。play 后面接乐器时，乐器前面要加 the。"
+              ]
+            ],
+            "also": [
+              [
+                "When does she play the violin?",
+                "When 是“什么时候”，也能问时间"
+              ],
+              [
+                "What time does she usually play the violin?",
+                "加上 usually（通常），和 B 的话对得上"
+              ]
+            ],
+            "e": "不要写成 What time does she plays the violin? 前面的 does 已经变过了，后面的 play 就用原形。也不要漏掉 violin 前面的 the。",
+            "k": "问平时几点做某事：What time does + 人 + 动词原形 …?",
+            "w": [
+              [
+                "play the violin",
+                "phr.",
+                "拉小提琴"
+              ],
+              [
+                "violin",
+                "n.",
+                "小提琴"
+              ]
+            ]
+          }
         },
         {
           "num": 87,
@@ -3467,7 +3759,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 交通方式表达（take the subway / by subway）",
-          "stemZh": "A：张先生在工作日怎样去上班？\nB：______。"
+          "stemZh": "A：张先生在工作日怎样去上班？\nB：______。",
+          "sit": {
+            "en": "He takes the subway to work.",
+            "zh": "他坐地铁去上班。",
+            "see": "图里是地铁站台，旁边停着地铁，车门开着，有人在站台上走。",
+            "ask": "A 问 How does Mr. Zhang go to work on weekdays?（张先生在工作日怎样去上班？）How（怎样）问的是去的方式。看图可以知道是坐地铁。\nA 用了 does，说的是平时都这样，所以 B 用一般现在时（说平常的事用的形式）。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 Mr. Zhang（张先生）。"
+              ],
+              [
+                "takes",
+                "坐",
+                "take 后面接交通工具，是“坐、乘”。主语 He 只有一个人，所以 take 后面加 s，写成 takes。"
+              ],
+              [
+                "the subway",
+                "地铁",
+                "subway 是“地铁”。坐地铁说 take the subway，subway 前面的 the 不能漏。"
+              ],
+              [
+                "to work",
+                "去上班",
+                "to work 是“去上班”。前面已经有动词 takes，所以不用再写 go。"
+              ]
+            ],
+            "also": [
+              [
+                "He goes to work by subway.",
+                "by subway 也是“坐地铁”，by 后面不加 the"
+              ],
+              [
+                "He takes the subway to work on weekdays.",
+                "加上 on weekdays（在工作日）"
+              ]
+            ],
+            "e": "常见的错有两个：忘了加 s，写成 He take the subway；把两种说法混在一起，写成 He takes by subway。take 和 by 只用一个。",
+            "k": "回答怎么去：主语 + takes the + 交通工具 + to + 地方",
+            "w": [
+              [
+                "take the subway",
+                "phr.",
+                "坐地铁"
+              ],
+              [
+                "weekday",
+                "n.",
+                "工作日（周一到周五）"
+              ]
+            ]
+          }
         },
         {
           "num": 88,
@@ -3487,7 +3831,59 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在进行时（be + reading a newspaper）",
-          "stemZh": "A：你爸爸现在正在做什么？\nB：______。"
+          "stemZh": "A：你爸爸现在正在做什么？\nB：______。",
+          "sit": {
+            "en": "He is reading a newspaper.",
+            "zh": "他正在看报纸。",
+            "see": "图里有一个戴眼镜的男人，坐在沙发上看报纸。",
+            "ask": "A 问 What is your father doing now?（你爸爸现在正在做什么？）看图可以知道，他在看报纸。\nA 用了 is … doing 和 now（现在），说的是正在做的事，所以 B 用 is + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 句里的 your father（你爸爸）。"
+              ],
+              [
+                "is",
+                "正在",
+                "主语 He 只有一个人，用 is。is 和后面的 reading 合起来，表示“正在”。"
+              ],
+              [
+                "reading",
+                "看",
+                "看书、看报都用 read。正在看，所以写成 reading。"
+              ],
+              [
+                "a newspaper",
+                "报纸",
+                "newspaper 是“报纸”。图里是一份，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "My father is reading a newspaper.",
+                "不用 He，写成 My father（我爸爸）。A 说 your（你的），B 要换成 my（我的）"
+              ],
+              [
+                "He is reading newspapers.",
+                "写成复数 newspapers，前面就不加 a"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 is，写成 He reading a newspaper；用错动词，写成 He is looking a newspaper。看报纸是为了读上面的字，要用 read。",
+            "k": "正在做某事：He / She is + 动词 -ing",
+            "w": [
+              [
+                "read a newspaper",
+                "phr.",
+                "看报纸"
+              ],
+              [
+                "newspaper",
+                "n.",
+                "报纸"
+              ]
+            ]
+          }
         },
         {
           "num": 89,
@@ -3505,7 +3901,64 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 校园规章表达（have to wear the school uniform）",
-          "stemZh": "A：我们在学校必须做什么？\nB：______。"
+          "stemZh": "A：我们在学校必须做什么？\nB：______。",
+          "sit": {
+            "en": "We have to wear the school uniform.",
+            "zh": "我们必须穿校服。",
+            "see": "图里是一套校服，有上衣和裤子。",
+            "ask": "A 问 What do we have to do at school?（我们在学校一定要做什么？）问的是学校的规定。看图可以知道，规定是穿校服。\nA 用了 have to do，所以 B 也用 have to + 动词原形。",
+            "parts": [
+              [
+                "We",
+                "我们",
+                "A 问的是 we（我们），回答时也用 We。"
+              ],
+              [
+                "have to",
+                "必须",
+                "have to 是“一定要、不得不”，常用来说规定。主语 We 不止一个人，用 have，不用 has。"
+              ],
+              [
+                "wear",
+                "穿",
+                "wear 是“穿（在身上）”。have to 后面的动词用原形。"
+              ],
+              [
+                "the school uniform",
+                "校服",
+                "uniform 是“制服”，school uniform 就是“校服”。前面加 the，指自己学校规定的那种校服。"
+              ]
+            ],
+            "also": [
+              [
+                "We have to wear school uniforms.",
+                "写成复数 uniforms，前面不用加 the"
+              ],
+              [
+                "We have to wear a school uniform at school.",
+                "加上 at school（在学校）"
+              ]
+            ],
+            "e": "常见的错有两个：漏掉 to，写成 We have wear the school uniform；动词变了形式，写成 have to wearing。",
+            "k": "说规定：主语 + have to + 动词原形",
+            "w": [
+              [
+                "have to",
+                "phr.",
+                "一定要；不得不"
+              ],
+              [
+                "wear",
+                "v.",
+                "穿；戴"
+              ],
+              [
+                "school uniform",
+                "phr.",
+                "校服"
+              ]
+            ]
+          }
         },
         {
           "num": 90,
@@ -3514,12 +3967,66 @@ window.JINAN_PAPERS.push({
           "answer": "Why don't you like lions?",
           "accept": [
             "Why don't you like lions?",
-            "Why do not you like lions?",
-            "Why don't you like the lions?"
+            "Why don't you like the lions?",
+            "Why do you not like lions?",
+            "Why do you dislike lions?"
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 询问不喜欢某动物的原因（Why don't you like...?）",
-          "stemZh": "A：______？\nB：因为我认为它们很吓人。"
+          "stemZh": "A：______？\nB：因为我认为它们很吓人。",
+          "sit": {
+            "en": "Why don't you like lions?",
+            "zh": "你为什么不喜欢狮子？",
+            "see": "图里有两头狮子，坐在草地上。",
+            "ask": "B 用 Because（因为）开头，说的是原因，所以 A 问的是“为什么”，用 Why 开头。\nB 说 they are scary（它们很吓人），they（它们）指狮子。吓人是不喜欢的原因，所以 A 问“你为什么不喜欢狮子”。",
+            "parts": [
+              [
+                "Why",
+                "为什么",
+                "Why 是“为什么”，问原因，放在句子最前面。"
+              ],
+              [
+                "don't",
+                "不",
+                "don't 是 do not 的缩写，表示“不”。这是问句，don't 要放到 you 前面。"
+              ],
+              [
+                "you",
+                "你",
+                "B 用 I think（我认为）回答，所以 A 问的是 you（你）。"
+              ],
+              [
+                "like",
+                "喜欢",
+                "前面有 don't，like 用原形。"
+              ],
+              [
+                "lions",
+                "狮子",
+                "B 用 they（它们）来说狮子，说明不止一头，所以 lion 后面加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "Why don't you like the lions?",
+                "加上 the，说的是眼前的这些狮子"
+              ]
+            ],
+            "e": "不要写成 Why do you like lions? 吓人不是喜欢的原因，和 B 的话对不上。也不要写成 Why you don't like lions?，don't 要放到 you 前面。",
+            "k": "问为什么不：Why don't you + 动词原形 …?",
+            "w": [
+              [
+                "lion",
+                "n.",
+                "狮子"
+              ],
+              [
+                "scary",
+                "adj.",
+                "吓人的"
+              ]
+            ]
+          }
         }
       ]
     },

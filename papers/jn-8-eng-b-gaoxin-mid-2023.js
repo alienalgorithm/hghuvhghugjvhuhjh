@@ -3177,11 +3177,60 @@ window.JINAN_PAPERS.push({
             "She has a stomachache.",
             "Linda has a stomachache.",
             "She has a bad stomachache.",
-            "Linda has a bad stomachache."
+            "Linda has a bad stomachache.",
+            "She has got a stomachache.",
+            "She's got a stomachache."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 表达身体不适（have a stomachache）",
-          "stemZh": "A：琳达怎么了？\nB：______。"
+          "stemZh": "A：琳达怎么了？\nB：______。",
+          "sit": {
+            "en": "She has a stomachache.",
+            "zh": "她胃痛。",
+            "see": "图里的人弯着腰，双手捂着肚子，张着嘴，很难受。左边写着“胃痛”。",
+            "ask": "A 问 What's the matter with Linda?（琳达怎么了？）所以 B 要说她哪里不舒服。图上写着“胃痛”。\n说的是现在的情况，所以用一般现在时。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 说的 Linda（琳达）。"
+              ],
+              [
+                "has",
+                "",
+                "英文说得了什么病，用 have a + 病，have 在这里是“得了、有”。主语是 She（她），只有一个人，所以 have 变成 has。中文里不用说出来。"
+              ],
+              [
+                "a stomachache",
+                "胃痛",
+                "stomach 是“胃”，ache 是“疼”，合起来是“胃痛”。前面要加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "Linda has a stomachache.",
+                "不用 She，直接写名字 Linda"
+              ],
+              [
+                "She has a bad stomachache.",
+                "bad 在这里是“厉害的”，说明疼得很厉害"
+              ]
+            ],
+            "e": "常见的错有两个：写成 She have a stomachache，She 后面要用 has；写成 She is a stomachache，说得了什么病用 has，不用 is。",
+            "k": "说哪里不舒服：人 + have / has + a + 病",
+            "w": [
+              [
+                "stomachache",
+                "n.",
+                "胃痛；肚子疼"
+              ],
+              [
+                "What's the matter with …?",
+                "phr.",
+                "……怎么了？"
+              ]
+            ]
+          }
         },
         {
           "num": 77,
@@ -3206,7 +3255,69 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 委婉提出请求（could you please take out the rubbish?）",
-          "stemZh": "A：玛丽，______？\nB：当然，妈妈。我马上就去做。"
+          "stemZh": "A：玛丽，______？\nB：当然，妈妈。我马上就去做。",
+          "sit": {
+            "en": "could you please take out the rubbish?",
+            "zh": "请你把垃圾倒掉好吗？",
+            "see": "图里有一个女孩正把一袋东西往一个大垃圾桶里放。",
+            "ask": "B 回答 Sure, Mom. I will do it at once（当然，妈妈。我马上就去做），说明 A 是妈妈，她在请玛丽做一件事。\n看图可以知道，这件事是倒垃圾。B 说的 it（它）指的也是这件事。\n客气地请别人做事，用 could you please + 动词原形。",
+            "parts": [
+              [
+                "could",
+                "好吗",
+                "could 放在 you 前面，是“可以……吗、……好吗”，用来客气地请人做事。空格前面已经有 Mary 和逗号，could 不在句子开头，所以 c 用小写。"
+              ],
+              [
+                "you",
+                "你",
+                "you（你）指 Mary（玛丽）。"
+              ],
+              [
+                "please",
+                "请",
+                "please 是“请”，放在 you 后面，听起来更客气。"
+              ],
+              [
+                "take out",
+                "倒掉",
+                "take out 是“拿出去”，和垃圾连在一起，就是“倒掉”。前面有 could，所以 take 用原形。"
+              ],
+              [
+                "the rubbish",
+                "垃圾",
+                "rubbish 是“垃圾”，不能一个一个数，后面不加 s。"
+              ]
+            ],
+            "also": [
+              [
+                "could you please take out the trash?",
+                "trash 也是“垃圾”"
+              ],
+              [
+                "can you please take out the rubbish?",
+                "can 也可以，could 听起来更客气"
+              ]
+            ],
+            "e": "不要写成 could you please to take out the rubbish? 或者 could you please taking out the rubbish? please 后面直接用动词原形 take。",
+            "k": "客气地请人做事：Could you please + 动词原形 …?",
+            "w": [
+              [
+                "take out the rubbish",
+                "phr.",
+                "倒垃圾"
+              ],
+              [
+                "rubbish",
+                "n.",
+                "垃圾"
+              ],
+              [
+                "at once",
+                "phr.",
+                "马上"
+              ]
+            ]
+          }
         },
         {
           "num": 78,
@@ -3225,7 +3336,58 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 过去进行时（was/were + doing）",
-          "stemZh": "A：鲍勃，我打电话时你正在做什么？\nB：______。"
+          "stemZh": "A：鲍勃，我打电话时你正在做什么？\nB：______。",
+          "sit": {
+            "en": "I was taking the dog for a walk.",
+            "zh": "我当时正在遛狗。",
+            "see": "图里有一个男孩牵着绳子，绳子另一头是一只狗，他们在往前走。",
+            "ask": "A 问 What were you doing when I called, Bob?（鲍勃，我打电话时你正在做什么？）看图可以知道：他正在遛狗。\nA 用的是 were … doing，说的是过去打电话的那个时候，所以 B 用过去进行时，表示“那时正在做”：was / were + 动词的 -ing 形式。",
+            "parts": [
+              [
+                "I",
+                "我",
+                "A 问 you（你），B 说自己，所以用 I（我）。"
+              ],
+              [
+                "was",
+                "当时正在",
+                "说的是过去那个时候，主语是 I，所以用 was，不用 were。was 和后面的 taking 连在一起，表示“当时正在做”。"
+              ],
+              [
+                "taking the dog for a walk",
+                "遛狗",
+                "take … for a walk 是“带……去散步”，带狗去散步就是“遛狗”。was 后面用 -ing 形式，take 要去掉 e 再加 ing，写成 taking。"
+              ]
+            ],
+            "also": [
+              [
+                "I was walking the dog.",
+                "walk the dog 也是“遛狗”，walk 在这里是“带……走”"
+              ],
+              [
+                "I was taking my dog for a walk.",
+                "my dog 是“我的狗”"
+              ],
+              [
+                "I was taking the dog for a walk when you called.",
+                "when you called 是“你打电话时”，把时间也写出来"
+              ]
+            ],
+            "e": "不要写成 I am taking the dog for a walk。A 用的是 were 和 called，问的是过去，所以 am 要换成 was。",
+            "k": "说过去某个时候正在做的事：I was + 动词 -ing",
+            "w": [
+              [
+                "take … for a walk",
+                "phr.",
+                "带……去散步"
+              ],
+              [
+                "walk the dog",
+                "phr.",
+                "遛狗"
+              ]
+            ]
+          }
         },
         {
           "num": 79,
@@ -3240,11 +3402,65 @@ window.JINAN_PAPERS.push({
             "He should go to see a dentist.",
             "Tom should go to see a dentist.",
             "He should go to the dentist's.",
-            "Tom should go to the dentist's."
+            "Tom should go to the dentist's.",
+            "He should see the dentist.",
+            "He should go to a dentist."
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 情态动词 should 提建议（see a dentist）",
-          "stemZh": "A：汤姆应该做什么？\nB：______。"
+          "stemZh": "A：汤姆应该做什么？\nB：______。",
+          "sit": {
+            "en": "He should see a dentist.",
+            "zh": "他应该去看牙医。",
+            "see": "图里 Tom（汤姆）躺在椅子上，张大嘴露出牙齿。旁边有一位医生正在给他检查牙齿。",
+            "ask": "A 问 What should Tom do?（汤姆应该做什么？）图里医生在检查他的牙齿，所以 B 回答：他应该去看牙医。\nA 用的是 should（应该），所以 B 也用 should，后面接动词原形。",
+            "parts": [
+              [
+                "He",
+                "他",
+                "He（他）代替 A 说的 Tom（汤姆）。"
+              ],
+              [
+                "should",
+                "应该",
+                "should 是“应该”，用来提建议。不管主语是谁，should 都不变。"
+              ],
+              [
+                "see",
+                "去看",
+                "see 在这里是“看（医生）”。should 后面用动词原形，所以写 see，不写 sees。"
+              ],
+              [
+                "a dentist",
+                "牙医",
+                "dentist 是“牙医”。说的是一位牙医，前面加 a。"
+              ]
+            ],
+            "also": [
+              [
+                "He should go to the dentist.",
+                "go to the dentist 也是“去看牙医”"
+              ],
+              [
+                "Tom should see a dentist.",
+                "不用 He，直接写名字 Tom"
+              ]
+            ],
+            "e": "常见的错有两个：写成 He should sees a dentist，should 后面要用原形 see；写成 He should to see a dentist，should 后面不加 to。",
+            "k": "提建议：人 + should + 动词原形",
+            "w": [
+              [
+                "dentist",
+                "n.",
+                "牙医"
+              ],
+              [
+                "see a dentist",
+                "phr.",
+                "看牙医"
+              ]
+            ]
+          }
         },
         {
           "num": 80,
@@ -3263,7 +3479,54 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时（sweep → swept）",
-          "stemZh": "A：简昨天放学后做了什么？\nB：______。"
+          "stemZh": "A：简昨天放学后做了什么？\nB：______。",
+          "sit": {
+            "en": "She swept the floor.",
+            "zh": "她扫了地。",
+            "see": "图里有一个女孩拿着扫帚在扫地，旁边写着“扫地”。",
+            "ask": "A 问 What did Jane do after school yesterday?（简昨天放学后做了什么？）图上写着“扫地”，所以 B 回答：她扫了地。\nA 用的是 did，还有 yesterday（昨天），说的是已经做过的事，所以 B 的动词要用过去式。",
+            "parts": [
+              [
+                "She",
+                "她",
+                "She（她）代替 A 说的 Jane（简）。"
+              ],
+              [
+                "swept",
+                "扫了",
+                "sweep（扫）的过去式是 swept，不能加 ed，要单独记。"
+              ],
+              [
+                "the floor",
+                "地",
+                "floor 是“地面、地板”，前面加 the。sweep the floor 就是“扫地”。"
+              ]
+            ],
+            "also": [
+              [
+                "Jane swept the floor.",
+                "不用 She，直接写名字 Jane"
+              ],
+              [
+                "She cleaned the floor.",
+                "clean the floor 是“把地面弄干净”，clean 的过去式是 cleaned"
+              ]
+            ],
+            "e": "不要写成 She sweeped the floor，sweep 的过去式是 swept。也不要写成 She sweeps the floor，A 问的是昨天的事。",
+            "k": "说昨天做过的事：人 + 动词过去式",
+            "w": [
+              [
+                "sweep",
+                "v.",
+                "扫（过去式 swept）"
+              ],
+              [
+                "floor",
+                "n.",
+                "地面；地板"
+              ]
+            ]
+          }
         }
       ]
     },
