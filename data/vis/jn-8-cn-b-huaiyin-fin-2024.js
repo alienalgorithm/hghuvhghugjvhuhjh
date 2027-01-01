@@ -1,0 +1,1 @@
+QCData.vis({"cn8b_hy_fin24_q15_wusong":"<img src=\"assets/exams/cn8b-hy-fin-24/q15_wusong.webp\" width=\"777\" height=\"641\" alt=\"第15(1)题插图：画面右上角题字“行者武松打虎”，左上角绘有高悬太阳，左下角立着刻有“景阳冈”的石碑，画中人物头戴戒箍、颈挂念珠、右手高举大刀按住老虎\" loading=\"lazy\" decoding=\"async\">"},{});

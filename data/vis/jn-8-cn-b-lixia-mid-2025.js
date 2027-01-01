@@ -1,0 +1,1 @@
+QCData.vis({"cn8b_lx_mid_25_q13_tea_figs":"<img src=\"assets/exams/cn8b-lx-mid-25/q13_tea_figs.webp\" width=\"921\" height=\"458\" alt=\"AI软件为《山泉煎茶有怀》与《雪后煎茶》生成的两幅配图：【甲】诗人坐于山泉柳荫石畔持碗煎茶；【乙】大雪纷飞的庭院中，老者端坐一旁，童子在炉前煮茶，图中无井\" loading=\"lazy\" decoding=\"async\">"},{});
