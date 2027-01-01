@@ -2342,6 +2342,9 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 .zb a { color: var(--brand); font-weight: 500; } .zb a.btn-primary { color: var(--on-brand, #fff); }
 .zb-lead { font-size: 19px; line-height: 1.85; color: var(--ink); max-width: 62em; text-wrap: pretty; } .zb-lead b { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--brand) 22%, transparent) 62%); }
 .zb.zb-main { margin-top: 18px !important; }
+/* 一步一步讲：什么叫指标 → 什么叫指标生 → …… */
+.zb-def { counter-reset: zd; } .zb-def > li { position: relative; counter-increment: zd; padding: 0 0 30px 50px; } .zb-def > li::before { content: counter(zd); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--brand-w); color: var(--brand); font-size: 17px; font-weight: 600; } .zb-def > li:not(:last-child)::after { content: ""; position: absolute; left: 15.5px; top: 42px; bottom: 10px; width: 1px; background: var(--line2); }
+.zb .zb-def h3 { margin: 0 0 6px; font-size: 19px; line-height: 32px; } .zb-def p { font-size: 17px; line-height: 1.9; color: var(--ink2); text-wrap: pretty; } .zb-def p b { color: var(--ink); } .zb-def .is-eg { margin-top: 8px; font-size: 16px; } .zb-def .zb-flow { margin: 18px 0 0; }
 .zb-say { font-size: 16px; line-height: 1.85; color: var(--ink2); max-width: 74em; text-wrap: pretty; } .zb-say b { color: var(--ink); } .zb-say + .btn, .zb-say + p { margin-top: 12px; }
 .zb-sub { margin-top: 12px; font-size: 14px; line-height: 1.8; color: var(--ink3); max-width: 84em; }
 .zb-flow { display: grid; grid-template-columns: minmax(230px, .8fr) minmax(0, 2fr); gap: 46px; align-items: stretch; margin-bottom: 14px; }
