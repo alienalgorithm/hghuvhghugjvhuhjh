@@ -1,0 +1,69 @@
+{
+"id": "jn-9-eng-a-shiyan-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "35c937f4",
+"text": "The coffee shop's business did well, and by 1981 there were three more Starbucks stores in Seattle and they joined into a small company.",
+"ps": "ðə kˈɔfi ʃˈɑps bˈɪznəs dˈɪd wˈɛl , ænd bI nˌIntˈin ˈATi wˈʌn ðɛɹ wɜɹ θɹˈi mˈɔɹ stˈɑɹbʌks stˈɔɹz ɪn siˈæTᵊl ænd ðA ʤˈYnd ˈɪntu ɐ smˈɔl kˈʌmpᵊni .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The coffee shops business did well, and by 1981, there were three more Starbucks stores in Seattle, and they joined into a small company."
+],
+"said": "ð ə k ɑː f i ʃ ɑː p s b ɪ z n ə s d ɪ d w ɛ l æ n d b aɪ n aɪ n t iː n eɪ ɾ i w ʌ n ð ɛ w ɜː θ ɹ iː m ɔːɹ s t ɑːɹ b ʌ k s t oːɹ z ɪ n s iː æ d əl æ n d ð eɪ dʒ oɪ n d ɪ n t uː ɐ s m ɑː l k ʌ m p ə n i",
+"diff": [
+[
+"stˈɑɹbʌks",
+6,
+"s",
+"k",
+-4.9
+]
+],
+"weak": 4.9,
+"bad": [],
+"dur": 8.53,
+"peak": -4.3,
+"level": -21.9,
+"head": -67.7,
+"tail": -86.4,
+"floor": -88.6,
+"pause": 0.54,
+"click": 22.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "aa5b2e89",
+"text": "Fred: With pleasure. Let me think...hmm...I know! The Four Great Inventions!",
+"ps": "fɹˈɛd : wˌɪð plˈɛʒəɹ . lˈɛt mˌi θˈɪŋk . . . hˈʌm . . . ˌI nˈO ! ðə fˈɔɹ ɡɹˈAt ɪnvˈɛnʃənz !",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.022,
+"asr": [
+"Fred with pleasure, let me think. Hum, I know the four great inventions.",
+"Fred, with pleasure, let me think. Hum, I know, the four great inventions."
+],
+"said": "f ɹ ɛ d w ɪ ð p l ɛ ʒ ɚ l ɛ t m i θ ɪ ŋ k h ʌ m aɪ n oʊ ð ə f oːɹ ɡ ɹ eɪ ɾ ɪ n v ɛ n ʃ ə n z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.68,
+"peak": -6.3,
+"level": -22.1,
+"head": -70.0,
+"tail": -84.4,
+"floor": -88.4,
+"pause": 0.34,
+"click": 14.6,
+"blip": 0
+}
+],
+"alt": {
+"s:35c937f4": 35
+}
+}
