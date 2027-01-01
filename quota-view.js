@@ -67,7 +67,8 @@
     if (!j || !j.sum) return "";
     const l = split(j).has, ul = (a) => `<ul class="zb-list">${a.map((i) => `<li>${hName(Q.highs[i])}<b>${j.v[i]}</b></li>`).join("")}</ul>`;
     return `<h3>指标生名额<small>${Q.year} 年</small></h3>
-      <p class="xf-p">${Q.year} 年有 ${l.length} 所高中，从自己的招生名额里拿出一部分，专门留给${esc(j.n)}的学生，一共 <b>${j.sum}</b> 个。报名的学生按中考分数从高到低录取，录上的就叫“指标生”。指标生在统招之前录取，录上了就不用再参加统招。<a href="#/schools/policy?to=zbs">什么是指标生？</a></p>
+      <p class="xf-p">${DEF}</p>
+      <p class="xf-p">${Q.year} 年有 ${l.length} 所高中给了${esc(j.n)}名额，一共 <b>${j.sum}</b> 个。<a href="#/schools/policy?to=zbs">谁能报、怎么录取 →</a></p>
       ${ul(l.slice(0, 9))}${l.length > 9 ? `<details class="xf-fold"><summary>看另外 ${l.length - 9} 所</summary>${ul(l.slice(9))}</details>` : ""}
       <p class="xf-links"><a href="#/schools/quota?s=${encodeURIComponent(j.id)}">看每所高中要考多少分 →</a></p>`;
   }
@@ -75,7 +76,8 @@
   function hsSectionHTML(sc) {
     const i = Q ? Q.highs.findIndex((h) => h.id === sc.id) : -1;
     if (i < 0) return "";
-    return `<section class="xf-sec"><h2>指标生名额</h2><div><p class="xf-p">${highLine(Q.highs[i])}分给哪所初中的名额，就只录取哪所初中的学生；通过这些名额、在统招之前录取的学生，叫指标生。<a href="#/schools/policy?to=zbs">什么是指标生？</a></p>
+    return `<section class="xf-sec"><h2>指标生名额</h2><div><p class="xf-p">${highLine(Q.highs[i])}分给哪所初中的名额，就只录取哪所初中的学生。</p>
+      <p class="xf-p">${DEF}<a href="#/schools/policy?to=zbs">谁能报、怎么录取 →</a></p>
       <details class="xf-fold"><summary>看每所初中分到几个</summary>${groupsHTML(i)}</details></div></section>`;
   }
 
@@ -100,7 +102,7 @@
     if (G.mode === "j" && G.j < 0 && !G.q) G.j = Q.juniors.findIndex((j) => j.id === "lixia-jinanwuzhong");
     if (G.h < 0) G.h = order[0];
     el.innerHTML = `${window.QCHighSchools ? window.QCHighSchools.topTabsHTML("quota") : ""}
-      <header class="xf-h"><h1>指标生名额</h1><p>${LEAD}<a href="#/schools/policy?to=zbs">谁能报、怎么录取 →</a></p></header>
+      <header class="xf-h"><h1>指标生名额</h1><p>${DEF}<a href="#/schools/policy?to=zbs">谁能报、怎么录取 →</a></p></header>
       <section class="panel sc-sec zb zb-main"><div class="zb-seg" role="group" aria-label="查询方式"><button type="button" data-zb-m="j">按初中查</button><button type="button" data-zb-m="h">按高中查</button></div>
         <div class="zb-two"><div class="zb-side"><div id="zbTools"><div class="search sc-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
             <input type="search" id="zbQ" value="${esc(G.q)}" placeholder="输入初中的名字" autocomplete="off" aria-label="输入初中的名字" />
@@ -147,13 +149,16 @@
   }
 
   // ---------- 大白话讲解 ----------
-  const LEAD = "“指标”就是名额：一些高中从自己的招生名额里拿出一部分，提前分给各所初中，专门录取这所初中的学生。通过这些名额，在<b>统招之前</b>就被录取的学生，叫指标生。";
+  // “什么是指标生”的说明，网站主人定的原文，一个字都不要改；所有页面都用这一句（别的文件用 QCQuota.DEF）
+  const DEF = "一些高中把一部分录取名额提前给到一些初中，学生们用中考分数去争自己学校所分到的名额。如果争到了，在统招之前就会被录取，这就是指标生。";
   // 全部用小明一个人的经历讲：名额、日期、分数线都是 2026 年真实的，小明的分数和名次是编的
   function explainHTML() {
     const st = (no, n, t, win) => `<div class="pol-st${win ? " is-win" : ""}"><span>第${no}志愿</span><b>${n}</b><p>${t}</p></div>`;
     const qa = (q, h) => `<details class="xf-qa"><summary><b>${q}</b></summary><div>${h}</div></details>`;
     return `<section class="xf-sec zb" id="polQuota"><h2>什么是指标生</h2><div>
-      <p class="zb-lead">跟着小明走一遍，从头看到尾就明白了。小明在燕山中学读初三，2026 年参加中考。</p>
+      <p class="zb-lead">${DEF}</p>
+      <details class="xf-fold zb-eg"><summary>看一个完整的例子：小明是怎么争到名额的</summary>
+      <p class="zb-say">小明在燕山中学读初三，2026 年参加中考。</p>
       <ol class="zb-def">
         <li><h3>高中把一些名额给了燕山中学<small>6 月 30 日公布</small></h3>
           <p>省实验中学 2026 年一共招 1700 人。它先从里面拿出 946 个名额，分给市区的各所初中。小明所在的燕山中学，分到了 28 个。</p>
@@ -199,8 +204,7 @@
           <p>假如这 3 所高中给燕山中学的名额，都被前面的同学用完了，小明就没有录上指标生。这没有关系，7 月 19 日—20 日他再去报统招，最多填 7 个志愿，和没有报过指标生的同学完全一样。<b>所以报指标生，等于多了一次机会。</b></p></li>
       </ol>
 
-      <p class="zb-lead">小明的经历，连起来就是一句话：<b>高中把一部分名额提前给了各所初中，学生凭中考分数，和本校同学争这些名额；争到了，就是指标生，不用再参加统招。</b></p>
-      <p class="zb-sub">学校、名额、日期和分数线都是 2026 年的，小明和下面的小红，是为了讲明白编的例子。</p>
+      <p class="zb-sub">学校、名额、日期和分数线都是 2026 年的，小明是为了讲明白编的例子。</p></details>
 
       <h3>自己的初中分到几个名额</h3>
       <p class="zb-say">每所初中分到的名额不一样。2026 年有 30 所公办高中拿出名额，一共 13541 个，市区的公办初中、民办初中几乎都分到了。民办高中没有指标生名额。一所高中不会给每所初中都分，所以要先查自己的初中。</p>
@@ -208,7 +212,7 @@
 
       <h3>还想知道的</h3>
       <div class="xf-qas">
-      ${qa("成绩中等，能用指标生吗？", `<p>能。小明的同学小红考了 490 分，上不了省实验中学和山师附中。但是燕山中学还分到了济南七中 20 个名额、济南九中 20 个、济南十一中 13 个、济南回民中学 10 个，小红可以从这些高中里选 3 所。</p><p>2026 年，这四所高中的指标生平均分在 463 到 489 分之间。济南七中统招最低要 513 分，指标生平均 489 分，少了 24 分。</p>`)}
+      ${qa("成绩中等，能用指标生吗？", `<p>能。假如燕山中学有个同学叫小红，考了 490 分，上不了省实验中学和山师附中。但是燕山中学还分到了济南七中 20 个名额、济南九中 20 个、济南十一中 13 个、济南回民中学 10 个，小红可以从这些高中里选 3 所。</p><p>2026 年，这四所高中的指标生平均分在 463 到 489 分之间。济南七中统招最低要 513 分，指标生平均 489 分，少了 24 分。</p>`)}
       ${qa("哪些学生不能报指标生？", `<p>下面四种学生不能报指标生，可以走统招：</p><ul class="zb-note">
         <li>往届生，也就是复读的学生。</li>
         <li>初三才转学过来的学生。跟着父母工作调动转来的，可以报。</li>
@@ -241,5 +245,5 @@
     if (t) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
 
-  window.QCQuota = { ensureLoaded, ready, render, explainHTML, sectionHTML, hsSectionHTML, sumOf };
+  window.QCQuota = { ensureLoaded, ready, render, DEF, explainHTML, sectionHTML, hsSectionHTML, sumOf };
 })();
