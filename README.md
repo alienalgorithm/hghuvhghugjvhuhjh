@@ -34,9 +34,10 @@ node tools/build_pages.js
 | 文件 | 作用 |
 | --- | --- |
 | `index.html` `app.js` | 首页、专项练习、济南学府、错题本、我的、网址路由 |
-| `schools-view.js` `data/schools.js` | 济南初中学府（主八区 220 所初中档案 + 官方精准 3D 交互地图，按需懒加载） |
-| `highschools-view.js` `data/highschools.js` | 济南高中学府（58 所主八区高中 + 2024–2026 官方分数线/位次 + 官方高考拔尖档案 + 6 科分差诊断与 716 套真题精准配卷，按需懒加载） |
-| `zongping-view.js` | 济南推荐生 / 2026 综合评价招生（免中考通道）独立频道（12 校 1,392 名额、3D 地图、官方笔面试考法、资格与把握度评估及补救规划） |
+| `schools-view.js` `data/schools.js` | 济南的初中：名单、地图、对比、每所学校的页面（220 所，用到时才加载） |
+| `admission-view.js` `data/admission.js` | 怎么进初中：对口小学、学区小区、户口和租房的规定（由 `tools/build_admission.js` 生成，现在有历下区） |
+| `highschools-view.js` `data/highschools.js` | 济南的高中：名单、每所学校的页面（58 所，2024～2026 年分数线）、分数能上哪、中考政策 |
+| `zongping-view.js` | 综合评价招生（以前叫推荐生）：谁能报、能报哪几所、怎么考、怎么准备 |
 | `exam-engine.js` | 试卷页：作答、批改、解析、成绩、模拟考试、Word 导出 |
 | `paper-core.js` | 试卷数据整理、配图对应、标点排版 |
 | `qc-data.js` | 按需加载试卷与配图 |

@@ -226,15 +226,15 @@
         { key: "g8_mid1", name: "八年级上学期期中统考",       date: new Date(ayStart, 10, 12, 8, 30), dateText: `${ayStart}年11月中旬`, desc: "物理学科首次大型全区统考，把握力学与光学起点", href: "#/?g=八年级&t=mid", tag: "阶段大考" },
         { key: "g8_fin1", name: "八年级上学期期末统考",       date: new Date(ayEnd, 0, 22, 8, 30),    dateText: `${ayEnd}年1月下旬`,     desc: "初二上全区大考，稳住数学几何与物理分化关键期", href: "#/?g=八年级&t=final", tag: "全区统考", important: true },
         { key: "g8_mid2", name: "八年级下学期期中统考",       date: new Date(ayEnd, 3, 22, 8, 30),    dateText: `${ayEnd}年4月下旬`,     desc: "八下力学压强浮力与英语核心语法阶段检验", href: "#/?g=八年级&t=mid", tag: "阶段大考" },
-        { key: "g8_bg",   name: "八年级生物·地理学业水平会考", date: new Date(ayEnd, 5, 14, 14, 0),   dateText: `${ayEnd}年6月14日下午`, desc: "正式中考等级考，直接关系重点高中统招与综评门槛", href: "#/?g=八年级&s=地理", tag: "正式中考科目", important: true },
+        { key: "g8_bg",   name: "八年级生物·地理学业水平会考", date: new Date(ayEnd, 5, 14, 14, 0),   dateText: `${ayEnd}年6月14日下午`, desc: "中考的一部分，只给等级。等级会影响能报哪些高中", href: "#/?g=八年级&s=地理", tag: "正式中考科目", important: true },
         { key: "g8_fin2", name: "八年级下学期期末统考",       date: new Date(ayEnd, 6, 4, 8, 30),     dateText: `${ayEnd}年7月上旬`,     desc: "升入初三前综合定级，衔接九年级化学与一轮复习", href: "#/?g=八年级&t=final", tag: "学年大考" },
         { key: "g8_zk",   name: `${zkYear} 年济南市中考`,     date: new Date(zkYear, 5, 12, 9, 0),    dateText: `${zkYear}年6月12–14日`, desc: "文化课 600 分 + 体育 60 分 = 满分 660 分（终极目标）", href: "#/?t=zk", tag: "中考目标" }
       ],
       "九年级": [
         { key: "g9_mid1", name: "九年级上学期期中统考",       date: new Date(ayStart, 10, 12, 8, 30), dateText: `${ayStart}年11月中旬`, desc: "化学首次全区期中大考 + 数理英一轮进度摸底", href: "#/?g=九年级&t=mid", tag: "阶段大考" },
         { key: "g9_fin1", name: "九年级上学期期末统考",       date: new Date(ayEnd, 0, 22, 8, 30),    dateText: `${ayEnd}年1月下旬`,     desc: "全区统考定校内排位，检验新课收官与一轮起跑线", href: "#/?g=九年级&t=final", tag: "全区统考", important: true },
-        { key: "g9_m1",   name: "九年级各区一模统考",         date: new Date(ayEnd, 3, 20, 8, 30),    dateText: `${ayEnd}年4月中下旬`,   desc: "指标生排位最关键大考，紧贴当年济南中考命题风向", href: "#/?g=九年级&t=mock", tag: "核心模考", important: true },
-        { key: "g9_zp",   name: "12 所重点高中免中考综合评价招生", date: new Date(ayEnd, 4, 16, 8, 30), dateText: `${ayEnd}年5月16–17日`, desc: "12 所省市重点 1,392 名额提前笔试面试免中考录取", href: "#/zongping", tag: "免中考通道", important: true },
+        { key: "g9_m1",   name: "九年级各区一模统考",         date: new Date(ayEnd, 3, 20, 8, 30),    dateText: `${ayEnd}年4月中下旬`,   desc: "题目最接近当年中考，能看出自己在本校大概排第几", href: "#/?g=九年级&t=mock", tag: "核心模考", important: true },
+        { key: "g9_zp",   name: "综合评价招生（以前叫推荐生）", date: new Date(ayEnd, 4, 16, 8, 30), dateText: `${ayEnd}年5月16–17日`, desc: "12 所高中先考一次，录上了就不用参加中考", href: "#/zongping", tag: "不用中考", important: true },
         { key: "g9_m2",   name: "九年级各区二模统考",         date: new Date(ayEnd, 4, 26, 8, 30),    dateText: `${ayEnd}年5月下旬`,     desc: "考前最后一次全真模拟，精准清零薄弱知识点", href: "#/?g=九年级&t=mock", tag: "考前冲刺" },
         { key: "g9_zk",   name: `${zkYear} 年济南市中考正考`, date: new Date(zkYear, 5, 12, 9, 0),    dateText: `${zkYear}年6月12–14日`, desc: "文化课 600 分 + 体育 60 分 = 满分 660 分", href: "#/?t=zk", tag: "终极决战", important: true }
       ]
@@ -1257,7 +1257,7 @@
           <div class="st-est-rows">
             ${estRows.map((r) => `<div class="st-est-r"><span>${esc(r.sub)}</span><i>${r.real ? `近测 ${r.avg}%` : "待测(按78%估)"}</i><b>${r.pts}/${r.full}</b></div>`).join("")}
           </div>
-          <a class="btn btn-primary btn-sm" href="#/schools/path" style="width:100%">去初升高路径仪看能上哪所高中 →</a>
+          <a class="btn btn-primary btn-sm" href="#/schools/path" style="width:100%">看这个分数能上哪些高中 →</a>
         </div>
       </div>
     </section>`;

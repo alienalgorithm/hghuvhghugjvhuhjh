@@ -61,20 +61,22 @@
   const highHTML = (i) => { const h = Q.highs[i]; return `<div class="zb-rh"><h3>${hName(h)}</h3><p><b>${h.plan}</b> 个名额<span>${Q.year} 年，分给市区的初中</span></p></div><p class="zb-say">${highLine(h)}</p>${groupsHTML(i)}${scoreNote()}`; };
 
   // ---------- 放进学校页的两块 ----------
+  // 初中的学校页：“初三考高中”那一块的上半截
   function sectionHTML(sc) {
     const j = byId(sc.id);
     if (!j || !j.sum) return "";
-    const s = split(j);
-    return `<section class="panel sc-sec zb"><h2>指标生名额<small>${Q.year} 年</small></h2>
-      <p class="zb-say">${Q.year} 年有 ${s.has.length} 所高中一共给了${esc(j.n)} <b>${j.sum}</b> 个名额，只有本校学生能用，按中考分数从高到低录取。<a href="#/schools/policy?to=zbs">什么是指标生？</a></p>
-      <ul class="zb-list">${s.has.map((i) => `<li>${hName(Q.highs[i])}<b>${j.v[i]}</b></li>`).join("")}</ul>
-      <p class="zb-sub"><a href="#/schools/quota?s=${encodeURIComponent(j.id)}">看每所高中要考多少分 →</a></p></section>`;
+    const l = split(j).has, ul = (a) => `<ul class="zb-list">${a.map((i) => `<li>${hName(Q.highs[i])}<b>${j.v[i]}</b></li>`).join("")}</ul>`;
+    return `<h3>指标生名额<small>${Q.year} 年</small></h3>
+      <p class="xf-p">${l.length} 所高中一共给了${esc(j.n)} <b>${j.sum}</b> 个名额，只有本校学生能用，按中考分数从高到低录取。<a href="#/schools/policy?to=zbs">什么是指标生？</a></p>
+      ${ul(l.slice(0, 9))}${l.length > 9 ? `<details class="xf-fold"><summary>看另外 ${l.length - 9} 所</summary>${ul(l.slice(9))}</details>` : ""}
+      <p class="xf-links"><a href="#/schools/quota?s=${encodeURIComponent(j.id)}">看每所高中要考多少分 →</a></p>`;
   }
+  const sumOf = (id) => (byId(id) || {}).sum || 0;
   function hsSectionHTML(sc) {
     const i = Q ? Q.highs.findIndex((h) => h.id === sc.id) : -1;
     if (i < 0) return "";
-    return `<section class="panel sc-sec zb"><h2>指标生名额分给了哪些初中<small>${Q.year} 年</small></h2><p class="zb-say">${highLine(Q.highs[i])}<a href="#/schools/policy?to=zbs">什么是指标生？</a></p>
-      <details class="zb-more"><summary>看每所初中分到几个 ↓</summary>${groupsHTML(i)}</details></section>`;
+    return `<section class="xf-sec"><h2>指标生名额</h2><div><p class="xf-p">${highLine(Q.highs[i])}<a href="#/schools/policy?to=zbs">什么是指标生？</a></p>
+      <details class="xf-fold"><summary>看每所初中分到几个</summary>${groupsHTML(i)}</details></div></section>`;
   }
 
   // ---------- 查询页 ----------
@@ -95,8 +97,10 @@
     if (p.has("s")) { G.mode = "j"; G.q = ""; G.d = ""; G.j = Q.juniors.findIndex((j) => j.id === p.get("s")); }
     if (p.has("h")) { G.mode = "h"; G.h = Q.highs.findIndex((h) => h.id === p.get("h")); }
     const icoX = window.QuanchengExamEngine.ICO.x;
-    el.innerHTML = `<div class="page-t sc-page-t"><div><h1>指标生名额</h1><p>查一查：孩子的初中，能用多少个名额上哪些高中。</p></div>${window.QCHighSchools ? window.QCHighSchools.topTabsHTML("quota") : ""}</div>
-      <section class="panel sc-sec zb"><h2>先用一句话弄懂</h2><p class="zb-lead">${LEAD}</p><p class="zb-sub"><a href="#/schools/policy?to=zbs">谁能报、怎么录取、没录上怎么办，看详细讲解 →</a></p></section>
+    if (G.mode === "j" && G.j < 0 && !G.q) G.j = Q.juniors.findIndex((j) => j.id === "lixia-jinanwuzhong");
+    if (G.h < 0) G.h = order[0];
+    el.innerHTML = `${window.QCHighSchools ? window.QCHighSchools.topTabsHTML("quota") : ""}
+      <header class="xf-h"><h1>指标生名额</h1><p>${LEAD}<a href="#/schools/policy?to=zbs">谁能报、怎么录取 →</a></p></header>
       <section class="panel sc-sec zb zb-main"><div class="zb-seg" role="group" aria-label="查询方式"><button type="button" data-zb-m="j">按初中查</button><button type="button" data-zb-m="h">按高中查</button></div>
         <div class="zb-two"><div class="zb-side"><div id="zbTools"><div class="search sc-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
             <input type="search" id="zbQ" value="${esc(G.q)}" placeholder="输入初中的名字" autocomplete="off" aria-label="输入初中的名字" />
@@ -105,7 +109,7 @@
           <p class="zb-hd"><span></span><span>名额总数</span></p><div id="zbList"></div></div>
         <div class="zb-out" id="zbOut" aria-live="polite"></div></div>
       </section>
-      <p class="sc-note">这是 ${Q.year} 年的名额：30 所高中，分给市区 ${Q.juniors.length} 所初中，一共 ${Q.total.toLocaleString()} 个。名额每年都变，新一年的在 6 月底公布，报志愿时以当年公布的为准。</p>`;
+      <p class="xf-foot">这是 ${Q.year} 年的名额：30 所高中，分给市区 ${Q.juniors.length} 所初中，一共 ${Q.total.toLocaleString()} 个。名额每年都变，新一年的在 6 月底公布，报志愿时以当年公布的为准。</p>`;
     document.title = "指标生名额查询 - 济南学府 - 济南本地题库";
     bind(); paint(true);
   }
@@ -145,8 +149,7 @@
   // ---------- 大白话讲解 ----------
   const LEAD = "每年招生时，高中先拿出一部分名额，提前分给每一所初中。<b>分给哪所初中的名额，就只有那所初中的学生能用。</b>用这种名额考上高中的学生，就叫“指标生”。";
   function explainHTML() {
-    return `<section class="panel pol-sec zb" id="polQuota">
-      <div class="pol-sec-h"><div><h2>二、什么是指标生？</h2></div></div>
+    return `<section class="xf-sec zb" id="polQuota"><h2>什么是指标生</h2><div>
       <p class="zb-lead">${LEAD}</p>
 
       <h3>拿省实验中学举例</h3>
@@ -198,7 +201,7 @@
         <li><b>从 2026 年开始能填 3 所。</b>以前只能填 1 所，没录上就只能走统招。</li>
       </ul>
       <p class="zb-sub">以上是 2026 年市区的规定，章丘、长清、济阳、平阴、商河的名额由本区县另外分配。新一年的规定一般在 5 月公布，报志愿时以当年的为准。从 2027 年起，学籍和户口在济南不同区县的学生，原则上都按学籍所在的区县报名。</p>
-    </section>`;
+    </div></section>`;
   }
 
   // 已经在政策页上时，点“什么是指标生”直接滚过去
@@ -207,5 +210,5 @@
     if (t) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
 
-  window.QCQuota = { ensureLoaded, ready, render, explainHTML, sectionHTML, hsSectionHTML };
+  window.QCQuota = { ensureLoaded, ready, render, explainHTML, sectionHTML, hsSectionHTML, sumOf };
 })();
