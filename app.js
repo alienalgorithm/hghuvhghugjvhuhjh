@@ -48,8 +48,7 @@
   }
   function row(p) {
     const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], fav = favs.has(p.id), f = p.f || "";
-    const isHs = HS_GRADES.includes(p.grade);
-    const tags = [isHs ? { t: `高中 · ${p.grade}`, c: "tag-hs" } : null, f.includes("l") ? { t: "含听力", c: "tag-listen" } : null, f.includes("s") ? { t: p.subject === "语文" ? "逐题精讲" : "分步解答" } : null, f.includes("t") ? { t: "逐句翻译" } : null, f.includes("p") ? { t: "部分答案待补" } : null].filter(Boolean);
+    const tags = [f.includes("l") ? { t: "有听力" } : null, f.includes("s") ? { t: "有精讲" } : null, f.includes("t") ? { t: "有逐句翻译" } : null, f.includes("p") ? { t: "部分答案待补" } : null].filter(Boolean);
     return `<li class="prow s-${esc(p.subject)}"><span class="subj">${esc(p.subject)}</span>
       <div><h3><a href="#/p/${esc(p.id)}">${esc(m.title)}</a></h3>
         <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((x) => `<em${x.c ? ` class="${x.c}"` : ""}>${x.t}</em>`).join("")}</p></div>
@@ -86,7 +85,7 @@
     const gBtn = (v, t, extraCls) => { const n = cnt("grade", v); return `<button type="button" class="${extraCls ? extraCls + " " : ""}${F.grade === v ? "on" : n ? "" : "none"}" data-f="grade" data-v="${esc(v)}" aria-pressed="${F.grade === v}" title="${n} 套">${esc(t)}</button>`; };
     const jrHas = JR_GRADES.filter((g) => PAPERS.some((p) => p.grade === g));
     const hsHas = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g));
-    const gradeRow = `<div class="frow"><span>年级</span><div class="fopts" role="group" aria-label="年级"><button type="button" class="${F.grade ? "" : "on"}" data-f="grade" data-v="">全部</button>${jrHas.length ? `${hsHas.length ? gBtn("初中", "初中", "f-stage") : ""}${jrHas.map((g) => gBtn(g, g)).join("")}` : ""}${hsHas.length ? `<span class="f-sep" aria-hidden="true"></span>${gBtn("高中", "高中", "f-stage is-hs")}${hsHas.map((g) => gBtn(g, g)).join("")}` : ""}</div></div>`;
+    const gradeRow = `<div class="frow"><span>年级</span><div class="fopts" role="group" aria-label="年级"><button type="button" class="${F.grade ? "" : "on"}" data-f="grade" data-v="">全部</button>${jrHas.length ? `${hsHas.length ? gBtn("初中", "初中") : ""}${jrHas.map((g) => gBtn(g, g)).join("")}` : ""}${hsHas.length ? `<span class="f-sep" aria-hidden="true"></span>${gBtn("高中", "高中")}${hsHas.map((g) => gBtn(g, g)).join("")}` : ""}</div></div>`;
     const rowF = (k, name, opts, ext) => `<div class="frow ${ext ? "ext" : ""}"><span>${name}</span><div class="fopts" role="group" aria-label="${name}"><button type="button" class="${F[k] ? "" : "on"}" data-f="${k}" data-v="">全部</button>${opts.map(([v, t]) => { const n = cnt(k, v); return `<button type="button" class="${F[k] === v ? "on" : n ? "" : "none"}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${F[k] === v}" title="${n} 套">${esc(t)}</button>`; }).join("")}</div></div>`;
     const has = (arr, get) => arr.filter((v) => PAPERS.some((p) => get(p) === v || (Array.isArray(get(p)) && get(p).includes(v)))).map((v) => [v, v]);
     const ext = [F.type, F.district, F.year].filter(Boolean).length;
@@ -222,21 +221,21 @@
       ? g.map(([p, x]) => {
           const tStr = fmtShortTime(x.updatedAt);
           const ratio = x.totalCount ? Math.min(100, Math.round((x.answeredCount / x.totalCount) * 100)) : 0;
-          return `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${ratio}%"></i></div><span>已答 ${x.answeredCount}/${x.totalCount}${tStr ? ` · ${esc(tStr)}` : ""}<em>继续</em></span></a>`;
+          return `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${ratio}%"></i></div><span>做到 ${x.answeredCount}/${x.totalCount} 题${tStr ? `，${esc(tStr)}` : ""}<em>继续</em></span></a>`;
         })
       : histAll.slice(0, 3).map((it) => {
           const tStr = fmtShortTime(it.updatedAt);
           const ratio = it.totalCount ? Math.min(100, Math.round((it.answeredCount / it.totalCount) * 100)) : 100;
           const acc = pct(it);
-          const lbl = it.submitted ? (acc === null ? "已交卷" : `已交卷 · ${acc}%`) : `已答 ${it.answeredCount}/${it.totalCount}`;
+          const lbl = it.submitted ? (acc === null ? "做完了" : `正确率 ${acc}%`) : `做到 ${it.answeredCount}/${it.totalCount} 题`;
           const href = it.kind === "paper" ? `#/p/${esc(it.paperId)}` : "#/history";
           return `<a href="${href}"><b>${esc(it.title)}</b><div class="x-track"><i style="width:${ratio}%"></i></div><span>${esc(lbl)}${tStr ? ` · ${esc(tStr)}` : ""}<em>${it.kind === "paper" ? (it.submitted ? "回顾" : "继续") : "查看"}</em></span></a>`;
         });
-    const moreCard = `<a class="cont-more" href="#/history" aria-label="查看全部 ${histAll.length} 条做题历史">${CLOCK_ICO}<div><b>更多历史</b><span>全部 ${histAll.length} 条记录<em>查看 →</em></span></div></a>`;
+
     view.innerHTML = `<h1 class="sr">济南初中真题</h1>
       <div class="search">${SEARCH}<input type="search" id="q" value="${esc(F.q)}" placeholder="搜试卷，比如：历下 八下 物理 期中" autocomplete="off" enterkeyhint="search" aria-label="搜索试卷" /><button type="button" class="x-ic ${F.q ? "" : "hidden"}" data-clearq aria-label="清空搜索">${E.ICO.x}</button></div>
       <div class="filters" id="filters">${filterHTML()}</div>
-      ${histAll.length ? `<section id="going"><div class="sec-h-row"><h2 class="sec-h">${g.length ? "接着做" : "最近做过"}<small>共 ${histAll.length} 条记录</small></h2><a class="sec-more-link" href="#/history">更多历史 →</a></div><div class="cont has-more cont-n-${cards.length}">${cards.join("")}${moreCard}</div></section>` : ""}
+      ${histAll.length ? `<section id="going"><div class="sec-h-row"><h2 class="sec-h">${g.length ? "接着做" : "最近做过"}</h2><a class="sec-more-link" href="#/history">全部做题历史</a></div><div class="cont cont-n-${cards.length}">${cards.join("")}</div></section>` : ""}
       <div id="list">${listHTML()}</div>`;
   }
 
