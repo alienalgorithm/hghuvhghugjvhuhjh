@@ -7,3 +7,8 @@ Thumbs.db
 # 写讲解、译文时的草稿
 work/
 __pycache__/
+tools/words/node_modules/
+tools/words/__pycache__/
+tools/words/*.pkl
+tools/words/dump.json
+tools/words/tag.json

@@ -770,7 +770,7 @@
   }
   const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
   const scrollAt = {};
-  let cur = null, internal = 0, pendingVocabReturn = null;
+  let cur = null, internal = 0, pendingVocabReturn = null, vocabAt = "#/vocab";
   function route() {
     const h = location.hash || "#/", parts = h.slice(2).split("?")[0].split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
     if (cur && !cur.startsWith("#/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
@@ -788,10 +788,10 @@
     base = { history: "#/history", knowledge: "#/knowledge", practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
     if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
     if (base === "#/practice" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); const qs = q.get("s"), qg = q.get("g"); if (qs && SUBJECTS.includes(qs)) R.subject = qs; if (qg && GRADES.includes(qg)) R.grade = qg; }
-    const voc = base === "#/vocab";
+    const voc = base === "#/vocab"; if (voc) vocabAt = h;
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 济南本地题库" : navHit ? `${navHit[1]} - 济南本地题库` : "备考冲刺与诊断 - 济南本地题库";
     if (base === "#/vocab" && pendingVocabReturn) {
@@ -817,8 +817,8 @@
       internal = 0;
       pendingVocabReturn = ctx || {};
       if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
-      if (location.hash === "#/vocab") route();
-      else location.hash = "#/vocab";
+      if (location.hash === vocabAt) route();
+      else location.hash = vocabAt;
     },
     leaveExam: () => { if (internal > 0) { internal = 0; const back = base; history.back(); setTimeout(() => { if (/^#\/(p\/|do)/.test(location.hash)) go(back); }, 250); } else go("#/"); }
   };
