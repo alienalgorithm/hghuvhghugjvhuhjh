@@ -513,7 +513,7 @@
         want = `<p class="xf-big">离${nm} 2026 年的统招线 ${line} 分，还差 <b>${line - score}</b> 分。</p>
           <p class="xf-p">按六科现在的成绩，可以这样一科一科补：</p>
           <div class="xf-tb"><table><thead><tr><th scope="col">科目</th><th scope="col">现在</th><th scope="col">提到</th><th scope="col">总分多几分</th><th scope="col">从哪里下手</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${r.m.name}</th><td>${r.curRaw}</td><td><b>${r.curRaw + r.addRaw}</b></td><td>${r.addW}</td><td class="is-t">${esc(r.m.tip)}${r.m.paperSub ? `<a href="#/?s=${encodeURIComponent(r.m.paperSub)}&g=${encodeURIComponent("九年级")}">做${r.m.name}真题 →</a>` : ""}</td></tr>`).join("")}</tbody></table></div>
-          ${left > 0 ? `<p class="xf-note">这样补还差 ${left} 分。可以同时看一看指标生：只和本校同学比分数，需要的分数一般会少一些。</p>` : ""}`;
+          ${left > 0 ? `<p class="xf-note">这样补还差 ${left} 分。可以同时看一看指标生：只和自己同校的学生竞争名额，需要的分数一般会少一些。</p>` : ""}`;
       }
     }
     if (target && want && isNormal660(target) && lineFor(target, zone) == null && /章丘|长清/.test(target.admissionZone) && target.admissionZone !== zone && !target.lines) want += `<p class="xf-warn">${esc(target.shortName || target.name)}主要招${target.admissionZone.slice(0, 2)}的学生。</p>`;
@@ -579,8 +579,8 @@
           ${when([
       ["5 月", "综合评价招生：不用参加中考", "省实验中学、历城二中、山师附中等 12 所高中，5 月先招一批学生，2026 年一共 1392 人。5 月 11 日—12 日网上报名，5 月 16 日—17 日到高中参加笔试和面试。录上了，不用参加 6 月的中考；没录上，照常参加中考，没有影响。", ["#/zongping", "看 12 所高中的报名条件和考法 →"]],
       ["7 月 9 日—10 日", "艺体特长生和“3+4”", "有音乐、美术、体育特长，并且通过了高中的专业测试，可以报 2 所，文化课分数线一般比统招低。“3+4”是先读 3 年中职，考核合格后再读 4 年本科，可以填 1 个。"],
-      ["7 月 9 日—10 日", "指标生：高中专门留给自己初中的名额", window.QCQuota.DEF + "<br>和上面一起填，最多填 3 所。只和自己初中的同学比分数，不和全市比。录上了，就不用再参加后面的统招。大部分应届初三学生都能报，不是只给成绩最好的学生。", ["#/schools/policy?to=zbs", "谁能报、怎么录取 ↓"]],
-      ["7 月 19 日—20 日", "统招：和全市考生一起比分数", "没有报指标生，或者指标生没录上，都走这一条。最多填 7 个志愿，公办高中、综合高中、民办高中、职业学校可以放在一起填。"],
+      ["7 月 9 日—10 日", "指标生：高中专门留给自己初中的名额", window.QCQuota.DEF + "<br>和上面一起填，最多填 3 所。只和自己同校的学生竞争名额。录上了，就不用再参加后面的统招。大部分应届初三学生都能报，不是只给成绩最好的学生。", ["#/schools/policy?to=zbs", "谁能报、怎么录取 ↓"]],
+      ["7 月 19 日—20 日", "统招：和全市的考生竞争名额", "没有报指标生，或者指标生没录上，都走这一条。最多填 7 个志愿，公办高中、综合高中、民办高中、职业学校可以放在一起填。"],
       ["7 月 27 日", "征集志愿：没招满的学校补招", "前面录完以后，没招满的高中和职业学校会公布还差多少人。还没有录上的学生，最多再填 5 个志愿。"]
     ])}</div></section>
         ${window.QCQuota ? window.QCQuota.explainHTML() : ""}
