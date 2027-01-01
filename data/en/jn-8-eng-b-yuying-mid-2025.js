@@ -1,0 +1,806 @@
+// 英语逐题精讲（写法见 tools/en_guide.md）
+(window.QC_EN = window.QC_EN || {})["jn-8-eng-b-yuying-mid-2025"] = {
+"21": {
+  ask: "问的是：William Smith 怎么了。直接找诊断书上写着 Problems（病情症状）的那一栏。",
+  m: [
+    ["题目|What's the matter", "问的就是病情", 3, "Problems", "题目问 William Smith 怎么了，也就是他生了什么病。第 2 段的 Problems（病情症状）一栏，写的就是他的病情。", "怎么了", "病情症状"],
+    ["B|a cough and a headache", "就是这两个症状", 3, "Catching a cough and having a headache", "这一栏写着 Catching a cough and having a headache（咳嗽并且头疼）。B 选项说的正是这两个症状。", "咳嗽并且头疼", "咳嗽并且头疼"] ],
+  l: "病情症状一栏写着咳嗽并且头疼，所以选 B。",
+  w: {
+    A: "他有咳嗽，但没有发烧。fever（发烧）在 Attention（注意事项）第 3 条里，是如果出现就要停药的情况，不是现在的病情。",
+    B: "和 Problems（病情症状）一栏的 Catching a cough and having a headache（咳嗽并且头疼）一致。",
+    C: "fever（发烧）和 stomachache（胃痛）都在 Attention（注意事项）第 3 条里，是如果出现就要停药的情况，不是现在的症状。",
+    D: "他现在头疼，但没有胃痛。stomachache（胃痛）只是 Attention（注意事项）里的停药提醒。" },
+  k: "细节理解：找病人的症状",
+  e: "容易错选 A、C 或 D，因为注意事项里提到了 fever（发烧）和 stomachache（胃痛），但那是停药提醒。" },
+"22": {
+  ask: "问的是：根据诊断书，William Smith 应该做什么。先找到写着 Advice（医嘱建议）的那一栏。",
+  m: [
+    ["题目|should William Smith do", "就在这一栏里", 4, "Advice", "题目问 William Smith 应该做什么。第 3 段的 Advice（医嘱建议）一栏，写的就是医生让他做的事。", "William Smith 应该做什么", "医嘱建议"],
+    ["C|Take the medicine", "意思相同", 4, "Take some medicine", "这一栏先写了要做什么：Take some medicine（吃点药）。这和 C 选项的 Take the medicine（服药）意思一样。", "服药", "吃点药"],
+    ["C|after every meal", "就是这个时间", 4, "After every meal", "紧接着写了什么时候吃药：After every meal（每顿饭后），和 C 选项完全一样。", "每顿饭后", "每顿饭后"] ],
+  l: "医嘱建议他每顿饭后吃点药，所以选 C。",
+  w: {
+    A: "第 3 段只说 have enough sleep（保证充足睡眠），没有说要早睡早起。",
+    B: "原文没有说每天跑步，只说 Take some medicine（吃点药）、Drink more warm water（多喝温水）和保证充足睡眠。",
+    C: "和 Advice（医嘱建议）里的 Take some medicine（吃点药）和 After every meal（每顿饭后）一致。",
+    D: "原文没有说多吃蔬菜水果，Attention（注意事项）只说别吃 spicy food（辛辣食物）和 anything too cold（太凉的东西）。" },
+  k: "细节理解：找医嘱建议",
+  e: "容易错选 A，把 have enough sleep（保证充足睡眠）当成了“早睡早起”。" },
+"23": {
+  ask: "问的是：Charles Schulz 是谁。先在诊断书里找到这个名字，再看这是什么地方的单子。",
+  m: [
+    ["题目|Charles Schulz", "在这里签名", 9, "Signature (签名): Charles Schulz", "诊断书最后写着 Signature（签名）：Charles Schulz。要弄清签名的人是谁，就要看这份单子是从哪里开的。", "Charles Schulz", "签名：Charles Schulz"],
+    ["A|a doctor", "工作的地方", 1, "Xinxin Hospital", "标题写着 Xinxin Hospital（新欣医院），说明这是医院的诊断书。在医院给病人写医嘱并签名的人，就是医生。", "一名医生", "新欣医院"],
+    ["D|a patient", "另有其人", 2, "Patient (病人) · Name: William Smith", "第 1 段写明 Patient（病人）是 William Smith，不是 Charles Schulz。所以 Charles Schulz 不是病人，而是医生。", "一名病人", "病人信息 — 姓名：William Smith"] ],
+  l: "这是医院的诊断书，病人是 William Smith，在最后签名的是医生，所以选 A。",
+  w: {
+    A: "在 Xinxin Hospital（新欣医院）诊断书上给出医嘱并签名的人，就是医生。",
+    B: "原文没有提到老师，这是一份 Xinxin Hospital（新欣医院）的诊断书。",
+    C: "原文没有提到学生，这是一份 Xinxin Hospital（新欣医院）的诊断书。",
+    D: "第 1 段写明 Patient（病人）是 William Smith，不是 Charles Schulz。" },
+  k: "推断人物身份：看签名位置",
+  e: "容易把病人 William Smith 和签名的医生 Charles Schulz 弄混而错选 D。" },
+"24": {
+  ask: "问的是：William Smith 应该付多少钱。先找到 Cost（费用）那一栏，注意要把所有费用加起来。",
+  m: [
+    ["题目|How much", "问的就是费用", 8, "Cost", "题目里的 How much 是“多少钱”，问的是要付的钱。第 5 段的 Cost（费用）一栏，写着要付的钱。", "多少钱", "费用"],
+    ["D|136 yuan", "第一笔费用", 8, "Medicine: 128 yuan", "费用里第一笔是 Medicine（药费）128 元，这只是要付的一部分。", "136 元", "药费 128 元"],
+    ["D|136 yuan", "第二笔费用", 8, "Service: 8 yuan", "费用里还有第二笔 Service（服务费）8 元。把两笔加起来，128 加 8 正好是 136 元。", "136 元", "服务费 8 元"] ],
+  l: "药费 128 元加上服务费 8 元，一共要付 136 元，所以选 D。",
+  w: {
+    A: "8 元只是 Service（服务费），漏掉了 128 元的药费。",
+    B: "120 元是用 128 减去了 8，但两笔费用应该相加，不能相减。",
+    C: "128 元只是 Medicine（药费），漏掉了 8 元的服务费。",
+    D: "药费 128 元加服务费 8 元，正好等于 136 元。" },
+  k: "细节理解：算总费用",
+  e: "容易只看到前面的 128 yuan（128 元）就选 C，漏掉了后面的 Service: 8 yuan（服务费 8 元）。" },
+"25": {
+  ask: "问的是：从这份诊断书里能了解到什么。四个选项说的事不一样，要一个一个回到诊断书里核对。",
+  m: [
+    ["A|The age of William Smith", "先看出生日期", 2, "Date of birth: July 19th, 1980", "第 1 段写着 William Smith 的 Date of birth（出生日期）是 1980 年 7 月 19 日。知道出生日期，就能算年龄。", "William Smith 的年龄", "出生日期：1980年7月19日"],
+    ["A|The age of William Smith", "再看就诊日期", 9, "Date: April 10th, 2025", "第 5 段写着就诊 Date（日期）是 2025 年 4 月 10 日。对照出生日期，就能算出他当时 44 岁。", "William Smith 的年龄", "日期：2025年4月10日"] ],
+  l: "诊断书上有出生日期和就诊日期，可以算出 William Smith 的年龄，所以选 A。",
+  w: {
+    A: "从 Date of birth（出生日期）1980 年 7 月 19 日和 Date（日期）2025 年 4 月 10 日，能算出他的年龄。",
+    B: "原文没有说他平时的生活方式，只写了生病后的 Advice（医嘱建议）和 Attention（注意事项）。",
+    C: "标题只写了 Xinxin Hospital（新欣医院）的名字，没有写医院在哪里。",
+    D: "标题里的 Number: 21345645（编号：21345645）是诊断书编号，不是 Charles Schulz 的电话号码。" },
+  k: "细节理解：逐项核对信息",
+  e: "容易错选 D，把标题里的 Number: 21345645（编号）当成医生的电话号码。" },
+"26": {
+  ask: "问的是：作者是怎样开启这篇文章的。直接看第 1 段的开头写了什么内容。",
+  m: [
+    ["题目|start the passage", "看开头这一句", 2, "On the evening of 18 February", "题目问怎样开启文章，要先看第 1 段开头。作者一上来就写出 2 月 18 日晚发生的事。", "开启这篇文章", "2月18日晚"],
+    ["C|a fact", "这就是事实", 2, "topped 12.319 billion yuan", "这一句说《哪吒 2》票房 topped 12.319 billion yuan（突破 123.19 亿元人民币）。这是已经发生的真实情况，也就是一个事实。", "一个事实", "突破123.19亿元人民币"],
+    ["3|This", "指的是", 2, "topped 12.319 billion yuan", "第 1 段接着的 This（这），指的是票房突破 123.19 亿元这件事。这句话说影片成了全球动画票房冠军，说的还是事实。", "这", "突破123.19亿元人民币"] ],
+  l: "文章一开头就给出了票房破纪录这个真实情况，是通过陈述一个事实开篇的，所以选 C。",
+  w: {
+    A: "第 1 段没有说“比如”或举某个例子，而是直接报出 topped 12.319 billion yuan（突破 123.19 亿元）的票房成绩。",
+    B: "第 1 段全是句号，没有提出任何问题。",
+    C: "开头直接写出 topped 12.319 billion yuan（突破 123.19 亿元）并成了冠军，这是在陈述一个事实。",
+    D: "第 1 段没有讲电影情节或某个故事，只写了票房和 foreign audiences（外国观众）的反应。" },
+  k: "文章写法：看开头用了什么方式",
+  e: "容易错选 A 或 D，觉得写一部电影就是在举例子或讲故事，但这里报的是真实票房事实。" },
+"27": {
+  ask: "问的是：根据第 1 段，能了解《哪吒 2》的什么情况。注意只看第 1 段，不要拿后面段落的内容来选。",
+  m: [
+    ["3|This", "指的是", 2, "topped 12.319 billion yuan", "第 1 段这一句的 This（这），指的是上一句说的《哪吒 2》票房突破 123.19 亿元人民币这件事。", "这", "突破123.19亿元人民币"],
+    ["3|it", "指的是", 2, "NeZha 2: Demon Child Conquers the Sea", "同一句里的 it（它），指的是上一句提到的 NeZha 2: Demon Child Conquers the Sea（《哪吒之魔童闹海》）。", "它", "《哪吒之魔童闹海》"],
+    ["D|the global box office champion for animated films in film history", "说法完全一样", 3, "the global box office champion for animated (动画的) films in film history", "这一句说票房成绩让它成为电影史上全球动画电影票房冠军，和 D 选项完全一致。", "影史上全球动画电影票房冠军", "电影史上全球动画电影票房冠军"] ],
+  l: "第 1 段明确写出《哪吒 2》已成为影史上全球动画电影票房冠军，所以选 D。",
+  w: {
+    A: "第 1 段没有说已经在全球上映，第 4 段也只说在 North America（北美）等 overseas markets（海外市场）上映。",
+    B: "第 1 段写的是 12.319 billion yuan（123.19 亿元人民币），不是超过 95.1 亿美元。",
+    C: "原文没有提到春节，也没有说有 100 亿名观众。",
+    D: "和第 1 段的 global box office champion for animated films in film history（影史上全球动画电影票房冠军）一致。" },
+  k: "细节理解：只看第 1 段核对",
+  e: "容易错选 B，没看清数字和单位是 yuan（人民币），不是美元。" },
+"28": {
+  ask: "问的是：第 2 段开头的横线上可以填哪句话。看空格后面都在回答什么问题，就能选出开头的问句。",
+  m: [
+    ["B|Why", "回答原因", 5, "due to", "B 选项用 Why（为什么）提问，问的是原因。空格后面说 it's due to（这是因为），it（这）指电影受欢迎，接着给出故事精彩等原因。", "为什么", "因为"],
+    ["B|Why", "也在回答原因", 6, "because", "第 2 段接着用 because（因为）给出另一个原因：中国电影产业不断进步。两句都在回答“为什么”。", "为什么", "因为"],
+    ["B|so popular", "说的是同一件事", 4, "excited to see the movie and spoke highly of it", "第 1 段最后说，许多外国观众很兴奋地看这部电影，并高度评价《哪吒 2》（it 指这部电影）。大家都爱看，说明它很受欢迎。", "如此受欢迎", "兴奋地观看这部电影，并对它给予了高度评价"] ],
+  l: "空格后面连续用“因为”解释《哪吒 2》受欢迎的原因。所以开头问的是它为什么如此受欢迎，选 B。",
+  w: {
+    A: "第 2 段没有回答是谁创作了这部电影，Director Yang Yu（导演杨宇）到第 3 段才出现。",
+    B: "空格后面连续用 due to（因为）和 because（因为）解释原因，正好回答 Why（为什么）。",
+    C: "第 2 段只说有 exciting story（精彩的故事），没有讲电影具体讲了什么故事。",
+    D: "第 2 段只说 hard work（辛勤付出），没有讲制作过程具体难在哪里。" },
+  k: "补全句子：看后文在回答什么",
+  e: "容易错选 C 或 D，但后文连着出现 due to（因为）和 because（因为），都是在回答“为什么”。" },
+"29": {
+  ask: "问的是：根据第 3 段，杨宇导演最可能同意哪句话。只看第 3 段他说的两点想法，再和选项对上号。",
+  m: [
+    ["9|he", "指的是", 8, "Director Yang Yu", "第 3 段里的 he（他），指的是本段开头提到的 Director Yang Yu（导演杨宇）。后面两点都是他的看法。", "他", "导演杨宇"],
+    ["C|catch their opportunities", "意思一致", 9, "provides great chances for creators", "第一点说，当下这个时代为创作者提供了极好的机遇。opportunities（机遇）和 chances（机遇）意思一样，their（他们的）指动画创作者。", "抓住机遇", "为创作者提供了极好的机遇"],
+    ["C|spare no efforts", "意思相同", 10, "putting full effort", "第二点说，在每个项目里全力以赴很重要。spare no efforts（不遗余力）和 putting full effort（全力以赴）意思一样。", "不遗余力", "全力以赴"] ],
+  l: "杨宇导演看重时代给的机遇和全力以赴。这和 C 选项说的抓住机遇、不遗余力一致，所以选 C。",
+  w: {
+    A: "第 3 段没有说成功在于人们对这个角色的喜爱，只说了 great chances（极好的机遇）和全力以赴。",
+    B: "第 3 段没有说用现代技术制作动画很困难，只说了创作者的机遇和努力。",
+    C: "抓住机遇对应 great chances（极好的机遇），不遗余力对应 putting full effort（全力以赴）。",
+    D: "traditional culture（传统文化）是在第 4 段由作者总结的，不是第 3 段里杨宇导演自己说的观点。" },
+  k: "细节理解：找第 3 段导演观点",
+  e: "容易错选 D，因为第 4 段确实提到了传统文化，但题目限定只看第 3 段。" },
+"30": {
+  ask: "问的是：最有可能在哪个网站读到这篇文章。注意看每个网址最后斜杠后面的栏目名，再对照全文主题。",
+  m: [
+    ["A|movie", "意思相同", 3, "animated (动画的) films", "A 选项网址最后是 movie（电影）。第 1 段说《哪吒 2》成了全球动画电影票房冠军，film（电影）和 movie（电影）意思一样。", "电影", "动画电影"],
+    ["A|movie", "就是这个词", 6, "movie", "第 2 段提到 Chinese movie industry（中国电影产业），直接用到了 movie（电影）这个词。", "电影", "电影"],
+    ["A|topnews", "像新闻报道", 2, "On the evening of 18 February", "网址里的 topnews（头条新闻）是新闻板块。文章一开头就报出 2 月 18 日晚 topped 12.319 billion yuan（票房突破 123.19 亿元），整篇像新闻报道。", "头条新闻", "2月18日晚"] ],
+  l: "全文都在报道动画电影《哪吒 2》的票房和幕后消息。它最可能出现在新闻网站的电影板块，所以选 A。",
+  w: {
+    A: "topnews（头条新闻）和 movie（电影），和全文报道《哪吒 2》电影新闻一致。",
+    B: "book（图书）指的是书，但全文讲的是动画电影《哪吒 2》，不是一本书。",
+    C: "naturelovers（自然爱好者）和 activity（活动）都和自然活动有关，全文没有讲这些。",
+    D: "story（故事）指故事板块，但文章在报道电影票房、原因和导演理念，不是在讲故事。" },
+  k: "文章出处：看网址的栏目名",
+  e: "容易因为文章提到中华传统文化就错选 D，忘了看网址末尾是 story（故事），不是 movie（电影）。" },
+"31": {
+  ask: "问的是：Jen Justiniano 最初在石头上画画的目的是什么。先在第 2 段找到她的名字，看她一开始为什么画石头。",
+  m: [
+    ["题目|drawing rocks", "意思相同", 3, "painting rocks", "题目问 Jen Justiniano 最初画石头的目的。第 2 段开头说她 began painting rocks（开始通过画石头），答案就在这一句。", "在石头上画画", "画石头"],
+    ["题目|purpose", "引出目的", 3, "to deal with", "题目问的是 purpose（目的）。这一句里的 as a way to deal with（作为应对……的方式），后面接的就是她的目的。", "目的", "来应对"],
+    ["D|after-hurricane", "意思相同", 3, "following a hurricane (飓风)", "D 选项的 after-hurricane（飓风过后的）和原文的 following a hurricane（一场飓风过后），说的是同一个时间。", "飓风过后的", "一场飓风过后"],
+    ["D|anxiety", "就是这个词", 3, "anxiety (焦虑)", "原文说她画石头是为了 deal with anxiety（应对焦虑），D 选项说的 get out of（摆脱）焦虑和她最初的目的相同。", "焦虑", "焦虑"] ],
+  l: "Jen Justiniano 一开始画石头，是为了应对飓风后的焦虑，也就是摆脱飓风过后的焦虑，所以选 D。",
+  w: {
+    A: "following a hurricane（一场飓风过后）是说在飓风之后，不是去 fight with（对抗）一场大飓风。",
+    B: "把温暖和善意传给别人是后来建群发展起来的效果，不是她 in the first place（最初）的目的。",
+    C: "posting photos of her creations（发作品照片）是画完后的举动，画石头本身的目的是 deal with anxiety（应对焦虑）。",
+    D: "和第 2 段的 deal with anxiety following a hurricane（一场飓风过后应对焦虑）一致。" },
+  k: "细节理解：找最初的目的",
+  e: "容易错选 A 或 C，把 following a hurricane（飓风过后）看成对抗飓风，或把发照片当成最初目的。" },
+"32": {
+  ask: "问的是：这两位女士为什么创建了 Brevard Rocks FL 群组。先找到第 4 段建群的那一句，再往前看她们想做什么。",
+  m: [
+    ["题目|create Brevard Rocks FL", "就是这一句", 6, "create a private Facebook group called Brevard Rocks FL", "第 4 段说，两位女士最终决定创建 Brevard Rocks FL 群组。要找原因，就要看前面两段她们在做什么、说了什么。", "创建了 Brevard Rocks FL", "创建一个名为 Brevard Rocks FL 的私密脸书群组"],
+    ["A|show their kindness", "几乎一样", 5, "show some kindness", "第 3 段里，Cerve 说她觉得那天就是 show some kindness（表达善意）的日子。随后两人就建了群，说明最初想法就是表达善意。", "表达自己的善意", "表达善意"],
+    ["A|show their kindness", "意思一致", 4, "spread kindness", "第 2 段也说，Cerve 在平台上分享积极信息，鼓励大家 spread kindness（传播善意）。两人建群正是为了表达和传递善意。", "表达自己的善意", "传播善意"] ],
+  l: "两位女士想表达善意、鼓励大家传播善意，才创建了这个群组，所以选 A。",
+  w: {
+    A: "和第 3 段的 show some kindness（表达善意）以及第 1 段的 a small act of kindness（一个小善举）一致。",
+    B: "第 3 段的 make a difference（带来改变）是提醒读者“一个人也能带来改变”。这不是两人建群最直接的原因。",
+    C: "原文没有说她们想变出名，她们建的甚至是一个 private Facebook group（私密脸书群组）。",
+    D: "原文没有说她们期待拥有更多粉丝。群组壮大反倒让她们很惊讶，原文说的是 To their surprise（令她们惊讶的是）。" },
+  k: "细节理解：找建群的原因",
+  e: "容易错选 B，因为第 3 段出现了 make a difference（带来改变），但那是说给普通人听的提醒。" },
+"33": {
+  ask: "问的是：第 5 段结尾的横线上可以填哪一项。先看前面和后面是顺着说还是转折，再看第 6、7 段紧接着举了什么例子。",
+  m: [
+    ["9|them", "指的是", 9, "Those who find the rocks", "第 5 段最后这一句里的 them（他们），指的是前半句的 Those who find the rocks（捡到石头的人）。", "他们", "捡到石头的人"],
+    ["B|and", "顺着往下说", 9, "feel a strong sense of gratitude (感激)", "捡到石头的人往往很感激，促使他们加入群组并接着做一件事。前后顺着说，要用 and（并），不用转折的 but（但）。", "并", "油然而生强烈的感激之情"],
+    ["13|she", "指的是", 10, "Coleen Carlson", "第 7 段的 she（她），指的是第 6 段开头提到的 Coleen Carlson。她是被这场行动打动的人之一。", "她", "Coleen Carlson"],
+    ["B|share their stories", "后面举的例子", 14, "kept the rock for several years", "第 6、7 段紧接着写了 Carlson 捡到石头、保存几年再送给朋友的经历，都是她亲口讲的。这说明加入群组后会分享自己的故事。", "分享他们的故事", "把这块石头保存了好几年"] ],
+  l: "捡到石头的人心怀感激，加入群组并分享自己的故事。前后顺着往下说，又接上了后面的例子，所以选 B。",
+  w: {
+    A: "新加入群组的人是为了讲自己的经历，不是去 show their members（展示他们的成员）。",
+    B: "用 and（并）顺着接上加入群组的动作，后面的分享故事也正好引出第 6、7 段 Carlson 的经历。",
+    C: "but（但）表示转折，和前面的 gratitude（感激）不搭。捡石头的人加入后也不是为了 win more members（赢得更多成员）。",
+    D: "but（但）表示转折，前面说心怀感激、加入群组，后面说 stay happy and excited（保持开心和兴奋），前后并不相反。" },
+  k: "补全句子：看连词和后文例子",
+  e: "容易错选 A，因为用了 and（并），但 show their members（展示他们的成员）意思不合常理。" },
+"34": {
+  ask: "问的是：关于 Carlson 能推出哪几条。题目给了 ①②③④ 四句话，要逐条回到第 6、7 段去核对对错。",
+  m: [
+    ["题目|Love gave her strength and courage", "正符合 ①", 12, "The message encouraged her deeply", "第 6 段说，Carlson 在艰难时期捡到彩绘石头，这句寄语深深鼓舞了她。这说明善意和爱给了她力量和勇气，① 对。", "爱给了她力量和勇气", "这句寄语深深鼓舞了她"],
+    ["题目|warrior", "正符合 ④", 11, "Warrior (勇士)", "第 6 段说，她在人生艰难时期捡到一块写着 Warrior（勇士）的石头，深受鼓舞并走了过来。她成了自己生活中的“勇士”，④ 对。", "勇士", "勇士"],
+    ["题目|passed it on to others", "正符合 ②", 15, "gave her the rock", "第 7 段说，她保存石头几年后送给了困难中的朋友，句中的 her（她）指那位朋友。题目里的 it（它）指善意，她收获后又传给了别人，② 对。", "把它传递给了他人", "把石头送给了她"],
+    ["题目|with her friend's help", "和原文相反", 14, "had a friend going through a hard time too", "第 7 段说，她有一位朋友也在 going through a hard time（经历艰难时期），于是她把石头送给朋友。不是朋友帮她渡过难关，所以 ③ 错。", "在朋友的帮助下", "有一位朋友也在经历一段艰难的时期"] ],
+  l: "①②④ 都能从第 6、7 段推出来，只有 ③ 把帮助的方向说反了，排除 ③ 就只剩 ①②④，所以选 B。",
+  w: {
+    A: "包含了错误的 ③。原文是 Carlson 用石头去鼓励遇到困难的朋友，不是朋友帮她渡过难关。",
+    B: "① 对应 encouraged her deeply（深深鼓舞了她），② 对应 gave her the rock（把石头送给朋友），④ 对应 Warrior（勇士），三条都对。",
+    C: "包含了错误的 ③。石头是她送给朋友的，不是朋友帮她渡过难关。",
+    D: "包含了错误的 ③。只要看出 ③ 和原文事实相反，就可以排除 A、C、D。" },
+  k: "组合推断：先排除明显错的一条",
+  e: "容易没看清 ③ 里谁帮了谁，把“她帮朋友”当成了“朋友帮她”。" },
+"35": {
+  ask: "问的是：哪一个最适合当这篇文章的标题。标题要同时说出文章的两个重点：做什么事、为了传递什么。",
+  m: [
+    ["A|Pass kindness", "标题说的就是", 1, "Painting Kindness", "原文标题写着 Painting Kindness（彩绘善意），点明了整篇文章的核心就是传递善意。", "传递善意", "彩绘善意"],
+    ["A|painting colorful rocks", "就是这样开始的", 17, "painted rocks", "第 8 段说，这场行动最初是从几块 painted rocks（彩绘石头）开始的，正好对应画彩色的石头。", "画彩色的石头", "彩绘石头"],
+    ["A|Pass kindness", "也在说传递爱", 17, "spreading love", "第 8 段还说，这场行动正在鼓舞人心、spreading love（传播爱）。把画彩色石头和传递善意合起来，最能说出全文在讲什么。", "传递善意", "传播爱"] ],
+  l: "全文讲的是大家在彩色石头上画画、写寄语来传递善意，所以最佳标题选 A。",
+  w: {
+    A: "既说出了“画彩色的石头”，又说出了“传递善意”，把全文重点都说全了。",
+    B: "“爱无处不在”说得太大，漏掉了全文最重要的东西：painted rocks（彩绘石头）。",
+    C: "全文重点是用彩绘石头传递善意，不是教大家怎样细心画石头来绘就精彩人生。",
+    D: "第 5、6 段说石头上写的是 messages（简短寄语），比如“心怀善意”“爱”“勇士”，不是写满 stories（故事）。" },
+  k: "选最佳标题：抓住两个核心词",
+  e: "容易错选 D，因为文章提到了分享故事，但石头上写的是简短寄语，不是写满故事。" },
+"36": {
+  ask: "问的是：动物有时发出好像在笑的声音，是因为它们想要做什么。先到第 3 段找到和题目一样的话。",
+  m: [
+    ["题目|as if they are laughing", "一字不差", 13, "as if they are laughing", "第 3 段里直接出现了 make sound as if they are laughing（发出好像在笑的声音），答案就在这一句的后半句。", "好像在笑", "好像在笑"],
+    ["13|it", "指的是", 13, "sound", "同一句里的 it（这种声音），指的是前面提到的动物发出的 sound（声音）。", "这种声音", "声音"],
+    ["D|warn animals that may eat them", "意思一致", 13, "fight with animals that may eat them", "后半句说它们其实处于危险中，或者 perhaps（也许）正在用这种声音对抗可能捕食它们的动物。这也就是警告可能吃掉它们的动物。", "警告可能吃掉它们的动物", "对抗可能捕食它们的动物"] ],
+  l: "动物处于危险时，也许会用这种像笑的声音对抗、警告可能捕食它们的动物，所以选 D。",
+  w: {
+    A: "原文没有说动物要隐藏真实感受，只说它们可能处于 in danger（危险之中）或对抗捕食者。",
+    B: "原文没有说捉弄伙伴，第 3 段强调 not all of these are connected to playing（并非所有这些声音都与玩耍有关）。",
+    C: "原文没有说吸引更多伙伴加入，这里说的是动物处于 in danger（危险之中）的情况。",
+    D: "和第 3 段的 fight with animals that may eat them（对抗可能捕食它们的动物）意思一致。" },
+  k: "细节理解：找第 3 段的原因",
+  e: "容易忘了第 3 段开头的转折，以为动物发笑全是为了玩耍，而错选 B 或 C。" },
+"37": {
+  ask: "问的是：第 4 段里的 panting 最接近哪个词的意思。不认识没关系，看它紧跟着的解释就能猜出来。",
+  m: [
+    ["15|panting", "后面在解释", 15, "out of breath", "第 4 段说小猴子一起玩时会发出 panting 的声音，后面紧跟着解释：几乎像 out of breath（上气不接下气）一样。", "气喘吁吁的", "上气不接下气"],
+    ["15|panting", "也在说明", 17, "heavy breathing", "第 4 段最后还说，研究者认为笑声来自玩耍时的 heavy breathing（急促的呼吸）。这也说明 panting 和急促喘气有关。", "气喘吁吁的", "急促的呼吸"],
+    ["C|breathless", "意思最接近", 15, "out of breath", "C 选项的 breathless 由 breath（呼吸）和 less（没有）组成，意思是“气喘吁吁的”，和 out of breath（上气不接下气）意思最接近。", "气喘吁吁的", "上气不接下气"] ],
+  l: "紧跟在后面的解释是“上气不接下气”和“急促的呼吸”，所以 panting 的意思是气喘吁吁的，选 C。",
+  w: {
+    A: "这一句最后说，这种喘气声让人想起 quiet laughter（轻柔的笑声），说明不是 loud（大声的）。",
+    B: "quiet（安静的）是用来形容 laughter（笑声）的，不是解释 panting 的；解释 panting 的是 out of breath（上气不接下气）。",
+    C: "breathless（气喘吁吁的）和紧跟在后面的 out of breath（上气不接下气）意思最接近。",
+    D: "calm-breathing（呼吸平静的）和 heavy breathing（急促的呼吸）正好相反。" },
+  k: "猜词义：看紧跟后面的解释",
+  e: "容易被同一句末尾的 quiet laughter（轻柔的笑声）带偏而错选 B，其实解释 panting 的是 out of breath（上气不接下气）。" },
+"38": {
+  ask: "问的是：关于动物的笑声，从文章里能了解到什么。四个选项说的不是同一段，要逐个回到原文核对。",
+  m: [
+    ["B|It", "指的是", 20, "Laughter", "B 选项开头的 It（它），指的是题目问的 animal laughter（动物的笑声），对应第 5 段这一句开头的 Laughter（笑声）。", "它", "笑声"],
+    ["B|stop harmful act", "一字不差", 20, "stop harmful act", "第 5 段说，笑声成了动物在彼此交流时 stop harmful act（阻止伤害行为）的一种方式。这和 B 选项一致。", "阻止伤害行为", "阻止伤害行为"] ],
+  l: "第 5 段明确写出，笑声可以成为动物阻止伤害行为的一种方式，所以选 B。",
+  w: {
+    A: "第 2 段只说 some animals（一些动物）和 65 种或 65 类动物，不是 All kinds of animals（所有种类的动物）。",
+    B: "和第 5 段的 Laughter becomes a way for animals to stop harmful act（笑声成了动物阻止伤害行为的一种方式）一致。",
+    C: "第 6 段说 humans laugh much more loudly（人类的笑声响亮得多），动物玩耍时的声音大多 very quiet（非常轻），正好相反。",
+    D: "第 5 段最后说，Some animals（有些动物）用 play face（玩耍表情）表明开心、没生气，不是笑声。原文也没说 usually（通常）。" },
+  k: "细节理解：逐项回原文核对",
+  e: "容易错选 D，因为第 5 段有 happy and not angry（开心而不是生气），但那是“玩耍表情”的作用，不是笑声。" },
+"39": {
+  ask: "问的是：作者为什么在最后一段提到人类笑声和动物笑声的差异。看最后一段写完差异后，最后落到了什么话题上。",
+  m: [
+    ["题目|the difference", "就是这个区别", 22, "One big difference", "第 6 段开头指出一个巨大区别：人类笑声响亮得多，动物玩耍时的声音大多 very quiet（非常轻）。", "这种差异", "一个巨大区别"],
+    ["26|These special parts of animal laughter", "指的是", 23, "Most sounds animals make during play are very quiet", "最后一句的 These special parts of animal laughter（动物笑声的这些独特之处），指的就是前面刚说的特点。比如动物玩耍时声音很轻，却有 similar function（相似的功能）。", "动物笑声的这些独特之处", "动物在玩耍时发出的大多数声音都非常轻"],
+    ["A|future research on laughter", "意思相同", 26, "future study", "最后一句说，这些独特之处将成为 future study（未来研究）的重要领域。study（研究）和 research（研究）意思一样，提到差异正是为了引出未来研究。", "未来关于笑声研究", "未来研究"] ],
+  l: "最后一段先写出动物笑声轻柔等独特之处。接着引出它们将成为 future study（未来研究）的重要领域，所以选 A。",
+  w: {
+    A: "最后一句用动物笑声的独特之处引出 future study（未来研究），和 A 选项一致。",
+    B: "动物玩耍时笑声的功能主要是第 5 段讲的内容，不是最后一段写 difference（差异）的目的。",
+    C: "loud laughter is a sign（响亮的笑声是属于群体的标志）只是最后一段里的对比细节。它不是写整段差异的目的。",
+    D: "原文没有建议人类去训练动物发笑，只说动物笑声的独特之处将成为 future study（未来研究）的重要领域。" },
+  k: "写作目的：看段落最后引出什么",
+  e: "容易错选 C，因为最后一段里确实写了这句话，但它只是对比细节，最后引出的是 future study（未来研究）。" },
+"40": {
+  ask: "问的是：可以在哪里读到这篇文章。先看整篇文章写的是真实科学研究还是虚构故事，再看四个选项。",
+  m: [
+    ["D|science", "讲的是科学研究", 9, "Scientists at the University of California, Los Angeles (UCLA)", "第 2 段提到加州大学洛杉矶分校的 Scientists（科学家）做了研究。这说明文章介绍的是真实的科学发现。", "科学", "加州大学洛杉矶分校（UCLA）的科学家"],
+    ["D|science", "也有科学家观察", 14, "a scientist studying animal behavior", "第 4 段还介绍了研究动物行为的科学家 Sasha Winkler 的观察。整篇文章在科普动物为什么会笑，最可能登在科学杂志上。", "科学", "研究动物行为的科学家"],
+    ["D|science", "还有未来研究", 26, "an important area for future study", "文章最后说，动物笑声的独特之处将成为 future study（未来研究）的重要领域。这说明这是一篇真实的科普文章。", "科学", "未来研究的重要领域"] ],
+  l: "文章引用了多位科学家对动物笑声的真实研究，是一篇科普文章。它最可能出现在科学杂志上，所以选 D。",
+  w: {
+    A: "science fiction（科幻小说）讲的是虚构的故事，但这篇文章介绍的是真实的科学研究。",
+    B: "原文没有介绍旅游景点和出行，和 travel magazine（旅游杂志）没有关系。",
+    C: "原文没有讲怎么做菜，和 special recipe（特色菜谱）没有关系。",
+    D: "文章用科学家和动物行为学者的研究介绍动物笑声，符合 science magazine（科学杂志）的内容。" },
+  k: "文章出处：分清科普和科幻",
+  e: "容易错选 A，看到了 science（科学）就选，没分清 science fiction（科幻小说）和 science magazine（科学杂志）。" },
+"41": {
+  ask: "这一空在第 1 段中间。上一句说良好的人际沟通很重要，下一句说要给提升沟通技巧的建议。中间要有一句话把两头连起来。",
+  z: "但是我们怎样才能更好地与他人沟通呢",
+  m: [
+    ["B|But", "顺着往下问", 2, "important for building strong relationships with others", "上一句说，良好的人际沟通对与他人建立稳固的关系非常重要。既然重要，本句用 But（但是）自然引出一个问题：怎样才能沟通得更好。", "但是", "对于与他人建立稳固的关系非常重要"],
+    ["B|communicate with others better", "下一句来回答", 4, "provide some advice on improving communication skills", "下一句说，这里会提供一些提升沟通技巧的建议。这正好是在回答本句问的“怎样才能更好地与他人沟通”。", "更好地与他人沟通", "提供一些提升沟通技巧的建议"] ],
+  l: "上一句说沟通很重要，下一句说要给提升建议。中间用问句“但是我们怎样才能更好地与他人沟通呢”来引出下文，所以选 B。",
+  w: {
+    A: "A 里的 unbelievable（令人难以置信的）意思说不通，和全文鼓励好好沟通相反，是多出来的选项。",
+    B: "提出“怎样更好地与他人沟通”的问题，正好引出下一句的提升沟通技巧建议。",
+    C: "In this way（这样一来）和 they（他们）在这里都找不到前面对应的做法和人，填在第 3 段的第 43 空。",
+    D: "Firstly（首先）要放在第 2 段开头，和第 3 段的 Secondly（其次）、第 4 段的 Thirdly（第三）对应，填在第 42 空。",
+    E: "“用友好语言沟通的方法”是第 4 段里的具体一点，还没到讲具体方法的时候，填在第 45 空。",
+    F: "Another important way（另一个重要方式）前面还没有讲过任何方式，且全文没有讲 solving problems（解决问题），是多出来的选项。",
+    G: "“谨慎选择用词”是第 4 段里的具体做法，不能放在第 1 段引出全文，填在第 44 空。" },
+  k: "七选五：用问句引出下文建议",
+  e: "容易错选 D，忘了第 1 段还在开头引出话题，Firstly（首先）应该留在第 2 段开头。" },
+"42": {
+  ask: "这一空在第 2 段开头。先看第 3、4 段开头分别用了什么顺序词，再看下一句开头的 It（它）指的是什么。",
+  z: "首先，让我们来看看人际沟通的意义",
+  m: [
+    ["D|Firstly", "后面的顺序词", 9, "Secondly", "第 3 段开头是 Secondly（其次），所以第 2 段开头应该用 Firstly（首先），把要点按顺序排下来。", "首先", "其次"],
+    ["D|Firstly", "接着往下排", 12, "Thirdly", "第 4 段开头是 Thirdly（第三），正好和第 2 段的 Firstly（首先）、第 3 段的 Secondly（其次）一一对应。", "首先", "第三"],
+    ["D|interpersonal communication", "下一句用它代替", 6, "It", "下一句开头说 It plays a main role（它起着主要作用）。这个 It（它），指的就是本句里的 interpersonal communication（人际沟通）。", "人际沟通", "它"],
+    ["D|meaning", "下一句在解释", 6, "plays a main role in understanding each other", "下一句说它在彼此理解中起着主要作用，后面还说这能让人们更轻松地生活和工作。这讲的正是 meaning（意义）。", "意义", "在彼此理解中起着主要作用"] ],
+  l: "按“首先、其次、第三”排下来，又要引出下一句 It（它）所说的人际沟通和它的意义，所以选 D。",
+  w: {
+    A: "A 里的 unbelievable（令人难以置信的）意思不通，是多出来的选项。",
+    B: "提问“怎样更好地与他人沟通”，应该放在第 1 段的第 41 空。",
+    C: "In this way（这样一来）放在一段开头，前面没有做法可以接上，填在第 3 段的第 43 空。",
+    D: "既用 Firstly（首先）对应后两段的 Secondly（其次）和 Thirdly（第三），又引出本段讲的人际沟通的意义。",
+    E: "“用友好语言沟通的方法”是第 4 段的内容，和本段讲的意义对不上，填在第 45 空。",
+    F: "这里刚开始讲第一点，不能说 Another important way（另一个重要方式），是多出来的选项。",
+    G: "“谨慎选择用词”讲的是怎么选词，和下一句说的“彼此理解中的作用”接不上，填在第 44 空。" },
+  k: "七选五：抓 Firstly 和代词 It",
+  e: "容易只看下一句而不看后面两段的开头，其实抓住 Secondly（其次）和 Thirdly（第三）就能定出 Firstly（首先）。" },
+"43": {
+  ask: "这一空在第 3 段最后。先看前面两句都在讲什么做法，再看这种做法会带来什么结果。",
+  z: "这样一来，他们可能会觉得我们在关心他们",
+  m: [
+    ["C|In this way", "指的是", 9, "listening to others actively", "In this way（这样一来）指的是这一段说的做法：积极倾听他人。听别人的意见，而不是只等自己发言。", "这样一来", "积极倾听他人"],
+    ["C|they", "指的是", 10, "other people", "C 选项里的 they（他们）和 them（他们），指的都是上一句里的 other people（别人）。认真听别人说话，他们就可能觉得我们在关心他们。", "他们", "别人"] ],
+  l: "前两句说要积极倾听别人的意见，这一句接着说明这样做带来的好结果，所以选 C。",
+  w: {
+    A: "A 里的 unbelievable（令人难以置信的）意思不通，和倾听无关，是多出来的选项。",
+    B: "问“怎样更好地与他人沟通”是第 1 段引出全文的句子，填在第 41 空。",
+    C: "In this way（这样一来）接前文的倾听做法，they（他们）指上一句的 other people（别人），放在本段最后很自然。",
+    D: "Firstly（首先）是第 2 段开头，填在第 42 空。",
+    E: "“用友好语言沟通的方法”说的是自己怎么说，而本段讲的是怎样听，填在第 45 空。",
+    F: "本段一直在讲积极倾听，没有提到 solving problems（解决问题），是多出来的选项。",
+    G: "“谨慎选择用词”说的是怎么说，和本段讲的倾听无关，填在第 44 空。" },
+  k: "七选五：找代词对应的前文",
+  e: "容易没注意本段主题是“听”不是“说”，其实抓住 they（他们）指 other people（别人）就很容易选对。" },
+"44": {
+  ask: "这一空在第 4 段中间。上一句说沟通要真诚得体，下一句又提到“我们的言辞”。中间要填和用词有关的句子。",
+  z: "谨慎选择我们的用词非常重要",
+  m: [
+    ["G|carefully", "对应前面说的", 12, "truthful and proper", "上一句说，我们应该以真诚、得体的方式沟通。要做到真诚得体，选词时就要 carefully（谨慎）。", "谨慎", "真诚、得体"],
+    ["G|our words", "下一句接着说", 14, "our words", "下一句说，此外还要留意肢体语言，因为它可能传递出和 our words（我们的言辞）不同的信息。这里再一次提到用词，正好接上本句。", "我们的用词", "我们的言辞"],
+    ["14|it", "指的是", 14, "our body language", "下一句里的 it（它），指的是同一句里的 our body language（自己的肢体语言）。本句先讲用词，下一句用 Also（此外）补充肢体语言。", "它", "自己的肢体语言"] ],
+  l: "上一句讲真诚得体，下一句又提到 our words（我们的言辞）。所以中间要填和谨慎选词有关的句子，选 G。",
+  w: {
+    A: "虽然提到 proper language（恰当的语言），但 unbelievable（难以置信的）意思说不通。",
+    B: "问“怎样更好地与他人沟通”放在第 1 段，填在第 41 空。",
+    C: "“他们可能会觉得我们在关心他们”讲的是倾听的效果，填在第 3 段的第 43 空。",
+    D: "Firstly（首先）放在第 2 段开头，填在第 42 空。",
+    E: "这一空后面紧接着说 our words（我们的言辞），先讲谨慎选词更紧密；E 填在第 45 空。",
+    F: "下一句说的是肢体语言和言辞，没有提到 solving problems（解决问题），是多出来的选项。",
+    G: "既接上上一句的 truthful and proper（真诚、得体），又引出下一句的 our words（我们的言辞），前后最连贯。" },
+  k: "七选五：抓 our words 前后衔接",
+  e: "容易错选 A，因为看到 proper（得体的、恰当的）一词就选了，却忽略了 unbelievable（难以置信的）意思不对。" },
+"45": {
+  ask: "这一空在第 4 段后半部分。看下一句让我们不要做什么、应该做什么，就能知道这一空在引出哪类沟通方法。",
+  z: "有一些用友好语言与他人沟通的方法",
+  m: [
+    ["E|in friendly language", "具体做法", 16, "try to find common interests and ideas", "下一句说，我们应该努力寻找共同的兴趣和观点。多找共同点，正是用友好语言与他人沟通的做法。", "用友好语言", "努力寻找共同的兴趣和观点"],
+    ["E|in friendly language", "避免这样做", 16, "Instead of arguing or refusing others", "下一句还提醒，不要与他人争吵或拒绝他人。不争吵、不拒绝，同样是用友好语言沟通的表现。", "用友好语言", "而不是与他人争吵或拒绝他人"],
+    ["17|This", "指的是", 16, "try to find common interests and ideas", "再下一句说 This（这）需要沟通与理解。这里的 This（这）指的就是前面说的努力寻找共同的兴趣和观点。", "这", "努力寻找共同的兴趣和观点"] ],
+  l: "这一空仍在第 4 段内，后面紧接着讲不争吵、找共同点等友好沟通的做法，所以选 E。",
+  w: {
+    A: "A 里的 unbelievable（令人难以置信的）意思不通，是多出来的选项。",
+    B: "问“怎样更好地与他人沟通”放在第 1 段，填在第 41 空。",
+    C: "“这样一来，他们可能会觉得我们在关心他们”填在第 3 段的第 43 空。",
+    D: "Firstly（首先）放在第 2 段开头，填在第 42 空。",
+    E: "用友好语言与他人沟通的方法，正好引出下一句“不争吵、不拒绝，努力寻找共同点”。",
+    F: "F 说的是 solving problems well（妥善解决问题），可后面两句没提 problems（问题）。而且这一空还在第 4 段里，没另起新段。",
+    G: "“谨慎选择用词”已经填在前面第 44 空，紧接下一句的 our words（我们的言辞）。" },
+  k: "七选五：紧扣后文具体做法",
+  e: "容易错选 F，因为 Another important way（另一个重要方式）看着很像，但后面两句并没有讲“解决问题”。" },
+"46": {
+  ask: "这一空是 A 问 Cindy 的问题。直接看下一句 B 回答了什么内容，就能反推出 A 问了什么。",
+  z: "你什么时候开始学它的",
+  m: [
+    ["B|When", "下一句的回答", 5, "when I was 10", "下一句 B 回答说：我 10 岁时开始学拉小提琴。回答的是时间，所以本句要用 When（什么时候）提问。", "什么时候", "我 10 岁时"],
+    ["B|start to learn", "同样的说法", 5, "started to learn", "下一句用的是 started to learn（开始学），说明问句里问的也是 start to learn（开始学）。", "开始学", "开始学"],
+    ["B|it", "指的是", 5, "the violin", "B 选项最后的 it（它），指的是下一句里的 the violin（小提琴），也就是对话开头提到的拉小提琴。", "它", "小提琴"] ],
+  l: "下一句回答的是 10 岁时开始学小提琴，所以这一空问的是什么时候开始学的，选 B。",
+  w: {
+    A: "Where（哪里）问的是地点，但下一句回答的是 when I was 10（我 10 岁时）这个时间。",
+    B: "问“你什么时候开始学它的”，正好对应下一句的 started to learn the violin when I was 10（我 10 岁时开始学拉小提琴）。",
+    C: "问“你过去喜欢听什么”，但下一句回答的是什么时候开始学小提琴。",
+    D: "问“你为什么帮我做这件事”，和对话里讨论学拉小提琴没有关系。" },
+  k: "补全对话：根据时间回答选 When",
+  e: "" },
+"47": {
+  ask: "这一空是 A 问 Cindy 的第二个问题。看下一句 B 开头用了什么词来回答，就能确定问句。",
+  z: "你为什么学拉小提琴",
+  m: [
+    ["A|Why", "下一句的回答", 7, "Because of a CD", "下一句 B 一开口就说 Because of a CD（因为一张 CD）。回答的是原因，所以本句要用 Why（为什么）提问。", "为什么", "因为一张 CD"],
+    ["A|learn the violin", "意思相同", 7, "learning to play the violin", "下一句最后还说，因为非常喜欢小提琴音乐，于是开始学习拉小提琴。这正好回答了“你为什么学拉小提琴”。", "学拉小提琴", "学习拉小提琴"] ],
+  l: "下一句用 Because of（因为）解释了学拉小提琴的原因，所以这一空问的是为什么学，选 A。",
+  w: {
+    A: "问“你为什么学拉小提琴”，和下一句的 Because of a CD（因为一张 CD）对应。",
+    B: "问“谁教你下国际象棋”，可整段对话都在说 the violin（小提琴），没有提到 chess（国际象棋）。",
+    C: "How（怎么）问的是学习方法，而下一句用 Because of（因为）回答的是原因。",
+    D: "How many（多少）问的是数量，但下一句是在解释因为一张 CD 爱上小提琴。" },
+  k: "补全对话：答原因用 Why 提问",
+  e: "容易错选 D，因为下一句里出现了 CD，但前面是 Because of（因为），回答的是原因，不是数量。" },
+"48": {
+  ask: "这一空是 A 问 Cindy 练琴的问题。先看下一句 B 回答的 every day（每天）表示什么，再选对应的问句。",
+  z: "你多久练习一次",
+  m: [
+    ["B|How often", "下一句的回答", 9, "every day", "下一句 B 回答说 every day（每天），说的是练习的次数有多频繁。问“多久一次”，固定用 How often。", "多久", "每天"],
+    ["B|practice", "就是这个词", 9, "practice", "下一句说 I practice every day（我每天都练习），用的正是 practice（练习）这个词。", "练习", "练习"] ],
+  l: "下一句回答的是“我每天都练习”，问多久练习一次用 How often（多久一次），所以选 B。",
+  w: {
+    A: "问“为什么不玩游戏呢”，和下一句回答 I practice every day（我每天都练习）接不上。",
+    B: "问“你多久练习一次”，和下一句回答 I practice every day（我每天都练习）对应。",
+    C: "问“你拉什么音乐”，要回答曲目或音乐类型，不是回答 every day（每天）。",
+    D: "问“你的小提琴多少钱”，要回答价格，不是回答 every day（每天）。" },
+  k: "补全对话：问频率用 How often",
+  e: "" },
+"49": {
+  ask: "这一空是 B 对 A 感叹的回应。先看上一句 A 说了什么，再看本句后面 B 讲的经历是赞同还是反对。",
+  z: "确实如此",
+  m: [
+    ["B|That", "指的是", 10, "It's really difficult to keep practicing every day", "B 选项里的 That（如此、那），指的是上一句 A 说的话：每天坚持练习真的很难。", "如此", "每天坚持练习真的很难"],
+    ["____", "后面在举例说明", 11, "Sometimes I just want to stop practicing", "本句后面 B 接着说，自己没有多少时间玩，有时真想停下来不练了。这是在用亲身经历说明练琴确实很难，也就是赞同 A 的话。", "", "有时我真想停下来不练了"] ],
+  l: "A 说每天坚持练习很难，B 说有时真想停下来不练了。这说明她赞同 A 的话，所以选 B：确实如此。",
+  w: {
+    A: "“没问题”用来答应别人的请求，这里 A 是在感叹练琴难，不是请她帮忙。",
+    B: "“确实如此”表示赞同 A 的话，和后面说“有时真想停下来不练了”连得上。",
+    C: "“我不知道”不合常理，B 自己每天练琴，当然知道难不难。",
+    D: "“我不同意”和后面说“没有多少时间玩、有时想停下来”正好相反。" },
+  k: "补全对话：表示赞同对方的看法",
+  e: "" },
+"50": {
+  ask: "这一空是 A 听了 B 妈妈的办法后说的话。看上一句 B 刚夸了谁、下一句 B 又怎么笑着回应，答案就在里面。",
+  z: "你妈妈真聪明啊",
+  m: [
+    ["C|your mom", "上一句刚提到", 11, "my mom", "上一句 B 刚说完自己妈妈想的好办法：每天练琴，周末就可以和朋友打球。所以本句 A 感叹的正是 your mom（你妈妈）。", "你妈妈", "我妈妈"],
+    ["C|smart", "下一句的回应", 13, "smarter", "下一句 B 笑着说妈妈们总是 smarter（更聪明）。后面用了“更聪明”，说明本句正好在夸妈妈 smart（聪明）。", "聪明", "更聪明"] ],
+  l: "上一句说到妈妈的好办法，下一句又笑着说妈妈们总是 smarter（更聪明）。所以这一空在夸你妈妈真聪明，选 C。",
+  w: {
+    A: "上一句讲的是 my mom（我妈妈），不是老师，下一句说的也是 Moms（妈妈们）。",
+    B: "上一句说的是妈妈让每天练琴换周末打球，没有提到妈妈做饭。",
+    C: "夸“你妈妈真聪明啊”，既接上一句妈妈的办法，又直接对上后一句的 smarter（更聪明）。",
+    D: "每天练琴周末就能和朋友打球是个好办法，B 下一句还在哈哈笑，不是 bad news（坏消息）。" },
+  k: "补全对话：看下一句里的 smarter",
+  e: "" },
+"51": {
+  z: "震惊",
+  m: [
+    ["what I saw", "看到的画面", 4, "Mother sat on the couch, crying", "本句的 what I saw（眼前的一幕），指的就是下一句看到的画面：母亲坐在沙发上哭泣。", "眼前的一幕", "母亲坐在沙发上哭泣着"],
+    ["5|that", "指的是", 4, "Mother sat on the couch, crying", "再下一句说 I had never seen that（我从来没有见过那样的情景），that（那样的情景）指母亲坐在沙发上哭泣。从来没见过，突然看到心里自然很震惊。", "那样的情景", "母亲坐在沙发上哭泣着"],
+    ["____", "完全没想到", 5, "never seen", "作者原本蹦跳着放学回家，却看到从来没见过的母亲落泪。没有心理准备，所以感到震惊。", "", "从来没有见过"] ],
+  l: "突然看到从没见过的母亲在沙发上哭，作者非常意外，所以选 shocked（震惊的）。",
+  r: "shocked 是形容词，放在 be 动词 was 后面作表语，说明主语 I（我）当时的感受。be shocked by… 表示“被……震惊”。",
+  w: {
+    A: ["adj.", "be scared of… 害怕……；be scared to do sth. 害怕做某事", "The little boy was scared by the loud thunder outside.", "窗外响亮的雷声让这个小男孩感到{害怕}。", "看到母亲在客厅哭，作者并不是觉得有危险而害怕，而是感到意外和震惊。"],
+    B: ["adj.", "be shocked by… 被……震惊；be shocked to see… 看到……很震惊", "Everyone was shocked by the sudden news of his leaving.", "大家听到他突然离开的消息，都感到{震惊}。", "从来没见过母亲哭，突然看到这一幕，心里感到震惊最合适。"],
+    C: ["adj.", "be pleased with… 对……满意、高兴；be pleased to do sth. 高兴做某事", "My teacher was very pleased with my careful work today.", "老师今天对我认真的作业感到很{高兴}。", "看到母亲坐在沙发上哭，作者不可能觉得高兴。"],
+    D: ["adj.", "be moved by… 被……感动", "All of us were deeply moved by her warm smile.", "我们所有人都被她温暖的微笑深深{感动}了。", "作者这时还不知道发生了什么事，突然看到母亲哭泣，第一反应是震惊，不是感动。"] },
+  k: "形容词辨析：看后文从未见过",
+  e: "容易错选 A，但 scared（害怕的）是害怕有危险，看到一向坚强的母亲落泪应是 shocked（震惊的）。" },
+"52": {
+  z: "哭泣着",
+  m: [
+    ["____", "后面说到流泪", 8, "wiped away tears", "第 2 段说，母亲 wiped away tears（擦去眼泪）。脸上有眼泪要擦，说明她刚才正坐在沙发上哭泣。", "", "擦去眼泪"],
+    ["____", "也在说流泪", 18, "in tears", "第 5 段又写到母亲 in tears（泪流满面），进一步说明母亲当时在哭泣。", "", "泪流满面"] ],
+  l: "后面写到母亲擦去眼泪，说明她正坐在沙发上哭泣，所以选 crying（哭泣）。",
+  r: "crying 是动词 cry（哭）的现在分词，放在 sat on the couch（坐在沙发上）后面，补充说明母亲坐着时同时在做的动作。cry 直接加 ing。",
+  w: {
+    A: ["v.", "think about… 思考……；think of… 想到……", "She sat by the window, thinking about her next plan.", "她坐在窗边，{思考}着下一步的计划。", "后面写到母亲擦去眼泪，说明她不是在安静地思考。"],
+    B: ["v.", "talk with sb. 和某人交谈；talk about… 谈论……", "The two friends sat under the tree, talking softly together.", "两个朋友坐在树下，轻声{交谈}着。", "母亲一个人坐在沙发上，房间里没有别人和她交谈。"],
+    C: ["v.", "cry loudly 大声哭；cry for help 呼救", "The little girl sat on the steps, crying for her mother.", "小女孩坐在台阶上，{哭泣}着找妈妈。", "母亲坐在沙发上哭泣，和后面的“擦去眼泪”正好对得上。"],
+    D: ["v.", "complain about… 抱怨……", "He walked out of the classroom, complaining about too much homework.", "他走出教室，{抱怨}作业太多了。", "母亲后面还勉强挤出微笑说“没什么大事”，并没有在抱怨。"] },
+  k: "动词辨析：看后文的擦去眼泪",
+  e: "" },
+"53": {
+  z: "没什么",
+  m: [
+    ["____", "神情在提示", 8, "managed a weak smile", "上一句说，母亲擦去眼泪，managed a weak smile（勉强挤出一丝微笑）。她不想让孩子担心，所以轻描淡写地说“没什么大事”。", "", "勉强挤出一丝微笑"],
+    ["____", "顺着往下说", 10, "Just", "下一句开头用 Just（只是），说“只是我快要丢掉电台的工作了”。前面说“没什么大事”，后面接“只是……”，语气正好连贯。", "", "只是"] ],
+  l: "母亲勉强笑着安慰孩子，说“没什么大事”，所以选 Nothing（没什么）。",
+  r: "Nothing 是不定代词，意思是“没有什么”。形容词修饰不定代词要放在后面，所以说 Nothing important（没什么大事）。",
+  w: {
+    A: ["pron.", "something important 重要的事（形容词放在后面）", "Something strange happened in the quiet room late last night.", "昨晚深夜，安静的房间里发生了{某件}奇怪的事。", "母亲在安慰孩子，说“有重要的事”会更让孩子担心，也接不上后面的 Just（只是）。"],
+    B: ["pron.", "not… anything 什么都不……；anything else 别的什么", "Anything difficult becomes much easier when you practice every day.", "只要每天练习，{任何}困难的事都会变得容易得多。", "“任何重要的事”放在这里意思不通，也不合安慰孩子的语气。"],
+    C: ["pron.", "nothing important 没什么大事；nothing new 没什么新鲜事", "Nothing serious happened, so please do not worry about me.", "{没什么}严重的事发生，所以请别为我担心。", "母亲勉强笑着说“没什么大事”，和后面的“只是……”衔接自然。"],
+    D: ["pron.", "everything is ready 一切准备就绪；作主语时谓语用单数", "Everything important is written clearly in this little green notebook.", "{一切}重要的事都清清楚楚地写在这个绿色小本子里。", "说“一切都很重要”，和母亲想安慰孩子、说“只是……”的语气相反。"] },
+  k: "不定代词辨析：Nothing",
+  e: "" },
+"54": {
+  z: "打字",
+  m: [
+    ["____", "下一句直接提到", 12, "practicing typing on your green typewriter", "下一句作者说，母亲最近一直在绿色打字机上练习 typing（打字）。这说明母亲面临丢工作，正是因为打字不够快。", "", "在那台绿色打字机上练习打字"],
+    ["____", "后文再次出现", 23, "learning to type", "第 7 段又写到房间里有一位女性在 learning to type（学习打字），用的正是 type（打字）这个词。", "", "学习打字"] ],
+  l: "母亲一直在打字机上练习打字，丢工作的原因正是打字不够快，所以选 type（打字）。",
+  r: "type 是动词，意思是“打字”。前面有 can't（不能），can 和 can't 后面的动词都要用原形，所以填 type。",
+  w: {
+    A: ["v.", "copy down 抄下来；copy the notes 抄笔记", "You can copy the new words into your notebook now.", "你现在可以把这些生词{抄写}到笔记本里。", "下一句说的是在打字机上练习打字，不是抄写。"],
+    B: ["v.", "write down 写下；write an article 写文章", "I can write a short letter to my grandparents tonight.", "我今晚可以给爷爷奶奶{写}一封短信。", "write（写）通常指用笔写，这里说的是用打字机打字，用 type（打字）更准确。"],
+    C: ["v.", "read aloud 大声朗读；read a newspaper 看报纸", "My little brother can read simple English stories by himself.", "我弟弟能自己{读}简单的英语故事了。", "下一句说的是在打字机上练习打字，和阅读速度没有关系。"],
+    D: ["v.", "type fast 打字快；type a letter 打一封信", "After months of practice, my sister can type fast now.", "经过几个月的练习，我姐姐现在{打字}很快了。", "和下一句在绿色打字机上练习打字一致。"] },
+  k: "动词辨析：看下一句的打字机",
+  e: "" },
+"55": {
+  z: "只要",
+  m: [
+    ["could do anything", "需要这个条件", 13, "you set your mind to it", "前半句说“就能做到任何事”，后半句说“你下定决心”，句中的 it（它）指前面的 anything（任何事）。下定决心是条件，要用“如果、只要”。", "就能做到任何事", "你下定决心"] ],
+  l: "“你下定决心”是“做到任何事”的条件，所以用表示条件的连词 if（如果、只要）。",
+  r: "if 是连词，意思是“如果、只要”，后面接做到任何事需要满足的条件：you set your mind to it（你下定决心）。",
+  w: {
+    A: ["conj.", "原因 + so + 结果；不和 because 同时用", "It rained heavily outside, so we stayed at home together.", "外面下着大雨，{所以}我们一起待在家里。", "下定决心是条件，不是结果，填“所以”意思就反了。"],
+    B: ["conj.", "though 虽然，前后意思相反时用；不和 but 同时用", "She kept practicing every evening, though she felt very tired.", "她每天晚上都坚持练习，{虽然}她觉得非常累。", "“虽然下定决心，就能做到任何事”，前后意思不相反，不能用“虽然”。"],
+    C: ["conj.", "both… and… ……和……；and 连接并列的词或句子", "He finished his work early, and his sister made dinner.", "他早早完成了工作，{并且}妹妹做好了晚饭。", "这里不是先后做两件事，而是“只要下定决心”这个前提条件。"],
+    D: ["conj.", "if 如果、只要，引导条件", "You will make great progress if you keep trying hard.", "{如果}你一直努力尝试，你就会取得很大进步。", "“只要下定决心，就能做到任何事”，条件关系非常通顺。"] },
+  k: "连词辨析：if 引出条件",
+  e: "" },
+"56": {
+  z: "仍然",
+  m: [
+    ["in most things", "和后面对比", 15, "but", "后半句用 but（但）一转，说这件事做不到。前后相反，说明前半句表示她还觉得自己能行，不能选否定的 seldom（很少）或 never（从不）。", "在大多数事情上", "但"],
+    ["this", "指的是", 11, "type", "本句后半句的 this（这件事），指的是前面母亲说的打字这件事。她只是觉得打字做不到，别的事仍然有信心。", "这件事", "打字"],
+    ["____", "延续以前的想法", 13, "always said", "前面作者刚提醒母亲：你总是说自己能做到任何事。母亲顺着回答，在大多数事上她现在“仍然”这么觉得。", "", "总是说"] ],
+  l: "以前总是相信自己能行，现在在大多数事上仍然这么觉得。只是打字这件事做不到，所以选 still（仍然）。",
+  r: "still 是副词，意思是“仍然”，放在主语 I（我）和动词 think（觉得）之间，修饰 think，表示以前的想法还在继续。",
+  w: {
+    A: ["adv.", "seldom talk 很少谈论；本身表否定，不再加 not", "My father seldom talks about his work problems at home.", "我爸爸在家{很少}谈论自己工作上的问题。", "seldom（很少）表示否定，填进去变成“我很少觉得自己能行”，和后面的 but（但）就构不成转折了。"],
+    B: ["adv.", "even if 即使；not even 甚至不", "She even practiced typing late at night after finishing housework.", "她做完家务后，{甚至}在深夜里还在练习打字。", "“我甚至觉得在大多数事上能行”，和前面的“你总是说”以及后面的转折连不上。"],
+    C: ["adv.", "never give up 从不放弃；本身表否定，不再加 not", "My mother never gives up when she faces a hard problem.", "遇到难题时，我妈妈{从不}放弃。", "never（从不）表示否定，放进前半句就和后半句的“但这件事我做不到”失去转折关系。"],
+    D: ["adv.", "still think 仍然觉得；still remember 仍然记得", "After many years, I still keep that small wooden box.", "这么多年过去，我{仍然}留着那个小木盒。", "“在大多数事情上我仍然觉得自己能行，但这件事我做不到”，前后转折自然。"] },
+  k: "副词辨析：看 but 前后的转折",
+  e: "容易错选 A 或 C，但 seldom（很少）和 never（从不）都表示否定，放进去就和 but（但）冲突了。" },
+"57": {
+  z: "伤心地",
+  m: [
+    ["____", "说话时的内容", 15, "I can't do this", "母亲面临丢掉电台的工作，说着“这件事我做不到”，句中的 this（这件事）指打字，心里非常难过。", "", "这件事我做不到"],
+    ["____", "下一句的反应", 16, "broke", "下一句说 She broke then（就在那时，她情绪崩溃了），接着把脸靠在作者肩上。都要情绪崩溃了，说话时自然是很伤心的。", "", "情绪崩溃"] ],
+  l: "说完“这件事我做不到”就情绪崩溃了，说明她是伤心地说的，所以选 sadly（伤心地）。",
+  r: "sadly 是副词，由形容词 sad（伤心的）直接加 ly 变来，放在动词 said（说）后面，修饰 said，说明她说话时的心情。",
+  w: {
+    A: ["adv.", "take sth. seriously 认真对待某事", "The doctor spoke to us seriously about taking the medicine.", "医生{严肃地}对我们讲了吃药的事。", "母亲紧接着就情绪崩溃靠在肩上，这时是伤心难过，不是严肃地说话。"],
+    B: ["adv.", "say sadly 伤心地说；由形容词 sad 加 ly 变来", "She looked at the empty desk and shook her head sadly.", "她看着空空的书桌，{伤心地}摇了摇头。", "说自己做不到、接着情绪崩溃，说明她是伤心地说出这句话的。"],
+    C: ["adv.", "wait nervously 紧张地等待；由 nervous 加 ly 变来", "He waited nervously outside the room before his first speech.", "第一次演讲前，他在房间外面{紧张地}等待着。", "母亲正在为要丢掉工作而难过落泪，不是在紧张地等什么事。"],
+    D: ["adv.", "shout angrily 生气地大喊；angry 变 y 为 i 加 ly", "He closed the door angrily after arguing with his friend.", "和朋友争吵以后，他{生气地}关上了门。", "母亲是在为自己打字不够快而难过，并没有生谁的气。"] },
+  k: "副词辨析：看下一句的情绪崩溃",
+  e: "" },
+"58": {
+  z: "靠在",
+  m: [
+    ["____", "搭配这个动作", 17, "put her face", "母亲情绪崩溃，把脸贴靠在作者的肩膀上。表示“倚靠着、紧贴着”，要用介词 against。", "", "把脸"],
+    ["____", "靠在这个位置", 17, "my shoulder", "母亲伤心哭泣，把脸靠在 my shoulder（我的肩膀）上寻求安慰。紧贴在肩膀上，用 against 最准确。", "", "我的肩膀"],
+    ["____", "当时的心情", 16, "broke", "上一句说母亲 broke（情绪崩溃了），紧接着把脸靠在作者肩上哭泣。", "", "情绪崩溃"] ],
+  l: "“把脸靠在我的肩膀上”，表示倚靠、紧贴着要用介词 against（倚、靠），所以选 against。",
+  r: "against 在这里是介词，意思是“倚靠、紧贴着”，后面接名词 my shoulder（我的肩膀），说明脸靠在什么地方。",
+  w: {
+    A: ["prep.", "put… against… 把……靠在……上；lean against 倚靠着", "The tired boy leaned his back against the big tree.", "疲惫的男孩把后背{靠在}大树上。", "“把脸靠在我的肩膀上”，用 against（靠在）表示紧贴、倚靠，画面和意思都准确。"],
+    B: ["prep.", "keep off 远离；fall off 从……掉下", "Please keep your feet off the clean white couch.", "请让你的脚{离开}这张干净的白色沙发。", "off（离开、脱落）和母子抱在一起依偎安慰的动作正好相反。"],
+    C: ["prep.", "around the room 在房间周围；put one's arms around 抱住", "The children sat around the table and listened to grandpa.", "孩子们坐在桌子{周围}，听爷爷讲话。", "around（在……周围）不合动作，脸没办法围在肩膀周围。"],
+    D: ["prep.", "over the bridge 在桥上方；all over the world 全世界", "A bright rainbow appeared over the quiet town after the rain.", "雨后，安静的小镇{上方}出现了一道明亮的彩虹。", "over（在……上方）是悬在上面，没有靠在一起，不合依偎哭泣的画面。"] },
+  k: "介词辨析：against 表示倚靠",
+  e: "容易只记得 against（反对），忘了它还有“倚、靠、紧贴着”的意思。" },
+"59": {
+  z: "理解",
+  m: [
+    ["____", "后面的具体体会", 19, "a person like me, capable of fear and hurt and failure", "下一段作者说，母亲不止是母亲，也是一个像自己一样的人，会害怕、受伤和失败。作者慢慢懂了母亲的不容易，这就是“理解”。", "", "一个像我一样的人，也会害怕、受伤，也会经历失败"],
+    ["____", "也能感同身受", 20, "feel her pain", "再下一句说 I could feel her pain（我能感受到她的痛苦）。能体会到母亲的痛苦，正是因为开始理解她的压力。", "", "感受到她的痛苦"],
+    ["____", "慢慢体会", 18, "very slowly", "本句说 very slowly（非常缓慢地）。孩子看到母亲哭，是慢慢体会和理解她的压力，不是一下就能把压力消除。", "", "非常缓慢地"] ],
+  l: "看到母亲泪流满面，作者慢慢体会到她的不容易和痛苦。这就是开始理解她的压力，所以选 understand（理解）。",
+  r: "understand 是动词，意思是“理解”。前面有 began … to，构成 begin to do sth.（开始做某事），to 后面要用动词原形。",
+  w: {
+    A: ["v.", "doubt sth. 怀疑某事；no doubt 毫无疑问", "I had no reason to doubt what my friend told me.", "我没有理由去{怀疑}朋友告诉我的话。", "母亲都泪流满面了，压力是真实存在的，作者不是在怀疑。"],
+    B: ["v.", "remove sth. from… 把某物从……移开；remove stress 消除压力", "The worker tried hard to remove the heavy stone from the road.", "工人努力想把沉重的石头从路上{移开}。", "作者还是个放学回家的孩子，只能慢慢理解母亲，没办法立刻消除她工作上的压力。"],
+    C: ["v.", "understand sb. / sth. 理解某人、某事", "Talking with my parents helped me to understand their hard work.", "和父母聊天帮我{理解}了他们的辛苦工作。", "后面说作者意识到母亲也是普通人、能感受到她的痛苦，正是“理解”。"],
+    D: ["v.", "forget to do sth. 忘记要做某事；forget doing sth. 忘了做过某事", "I tried to forget the bad result and look ahead.", "我努力想{忘记}那个糟糕的结果，继续向前看。", "后面两句作者一直在体会母亲的痛苦，并没有忘记她的压力。"] },
+  k: "动词辨析：看后文感受她的痛苦",
+  e: "容易错选 B，但孩子没办法立刻 remove（消除）母亲的失业压力，只能慢慢去 understand（理解）。" },
+"60": {
+  z: "失败",
+  m: [
+    ["____", "并列的同类词", 19, "fear and hurt", "and（和）把三个词并列在一起：fear（害怕）、hurt（受伤）和这一空。前两个都是不好的经历，这一空也要选不好的经历。", "", "害怕、受伤"],
+    ["____", "后文直接出现", 27, "her failure", "文章最后一句说，留在我心中的不是 her failure（她的失败），而是她继续前行的意志。这里直接用到了 failure（失败）这个词。", "", "她的失败"],
+    ["____", "指的这件事", 10, "lose the job at the radio station", "第 2 段说母亲快要丢掉电台的工作了，这是她在工作上遇到的一次失败。", "", "丢掉电台的工作"] ],
+  l: "既和害怕、受伤同属不好的经历，又和文章最后一句的 her failure（她的失败）前后一致，所以选 failure（失败）。",
+  r: "failure 是名词，和 fear（害怕）、hurt（受伤）并列，一起作介词 of 的宾语。这里泛指失败这种经历，用不可数名词，不加 s。",
+  w: {
+    A: ["n.", "in peace 平静地；peace of mind 内心的平静", "Everyone in the small village hoped to live in peace.", "小村庄里的每个人都希望能生活在{平静}之中。", "平静是好的状态，和前面的害怕、受伤不是一类词。"],
+    B: ["n.", "have confidence in… 对……有信心；full of confidence 充满信心", "Her warm encouragement gave me a lot of confidence.", "她温暖的鼓励给了我很大的{自信}。", "自信是好的感受，和前面的害怕、受伤不是一类词。"],
+    C: ["n.", "with regret 遗憾地；feel regret 感到后悔", "She spoke about her past mistake with deep regret.", "她带着深深的{遗憾}谈起了自己过去的错误。", "母亲是因为打字慢丢了工作，属于工作上的失败，而且文章最后直接提到了 failure（失败）。"],
+    D: ["n.", "end in failure 以失败告终；learn from failure 从失败中学习", "She was never afraid of failure and kept trying hard.", "她从不害怕{失败}，一直努力尝试。", "和害怕、受伤同属不好的经历，也和文末的 her failure（她的失败）一致。"] },
+  k: "名词辨析：看并列词和文末提示",
+  e: "容易错选 C，因为 regret（遗憾）也是不好的感受，但文末直接写着 her failure（她的失败）。" },
+"61": {
+  z: "我的痛苦",
+  m: [
+    ["____", "前后对照", 20, "her pain", "前半句说 I could feel her pain（我能感受到她的痛苦）。后半句用 as（正如）对照，说母亲一定也曾感受到“我的痛苦”。", "", "她的痛苦"],
+    ["____", "说的是谁的痛苦", 20, "I had found comfort in her arms", "后面说“我在她怀里得到安慰”。是“我”在母亲怀里寻求安慰，所以母亲当年感受到的是 my pain（我的痛苦），用 mine（我的）代替。", "", "我在她怀里得到安慰"] ],
+  l: "“我”感受到母亲的痛苦，正如母亲当年在怀里安慰“我”时感受到“我的痛苦”，所以选 mine（我的）。",
+  r: "mine 是名词性物主代词，作动词 felt（感受到）的宾语。它相当于 my pain（我的痛苦），后面不再加名词，避免重复写 pain（痛苦）。",
+  w: {
+    A: ["pron.", "hers = her + 名词，如 finished hers 写完她的（作业）", "I finished my homework early, and she finished hers before dinner.", "我早早写完了作业，她也在晚饭前写完了{她的}。", "这里主语是 she（母亲），后面说的是“我”在她怀里得到安慰，母亲感受的是“我的”，不是“她的”。"],
+    B: ["pron.", "mine = my + 名词，如 understood mine 理解我的（担忧）", "She understood my sister's worry, just as she understood mine.", "她理解姐姐的担忧，正如她也理解{我的}一样。", "mine（我的）相当于 my pain（我的痛苦），和前半句的 her pain（她的痛苦）正好对照。"],
+    C: ["pron.", "his = his + 名词，如 lent me his 把他的（笔记本）借给我", "I left my notebook at home, so Tom lent me his.", "我把笔记本忘在家里了，所以汤姆把{他的}借给了我。", "句子里只有“我”和“母亲”，没有提到男性，不能用“他的”。"],
+    D: ["pron.", "yours = your + 名词，如 borrow yours 借一下你的（钢笔）", "I forgot to bring my pen, so may I borrow yours?", "我忘了带钢笔，能借一下{你的}吗？", "这里是作者在回忆自己和母亲的事，不是在跟“你”说话，不能用“你的”。"] },
+  k: "代词辨析：mine 代替 my pain",
+  e: "容易看到前面的 she（她）就错选 A 项 hers（她的），其实主语是母亲，她当年感受的是“我的”痛苦。" },
+"62": {
+  z: "继续",
+  m: [
+    ["but", "前后转折", 21, "took a job selling dry goods", "前半句说母亲找了卖布匹和服装的新工作，接着用 but（但）一转。这说明虽然换了工作，但晚上练打字并没有停。", "但", "找了一份卖布匹和服装的工作"],
+    ["____", "下一句有提示", 22, "heard her tapping away", "下一句说，作者夜晚路过母亲房门，还能听见她不停敲击键盘的声音。这说明她每晚的打字练习仍在继续。", "", "听见她不停敲击键盘的声音"] ],
+  l: "换了新工作但晚上依然敲打字机，说明练习还在继续，所以选 continued（继续）。",
+  r: "continued 是谓语动词，主语是 the evening practice sessions（每晚的练习时段）。讲过去的事，用一般过去时，continue（继续）以 e 结尾直接加 d。",
+  w: {
+    A: ["v.", "continue doing / to do sth. 继续做某事；也可单独作谓语", "Even after the heavy rain started, the football match continued.", "即使下起了大雨，足球比赛还是{继续}进行着。", "换了新工作，但每晚练习打字仍在继续，和下一句听见敲键盘的声音一致。"],
+    B: ["v.", "work hard 努力工作；work well 效果好", "My uncle worked at a small local library ten years ago.", "十年前，我叔叔在当地一家小图书馆{工作}。", "练习时段是继续进行，不说“练习时段工作了”。"],
+    C: ["v.", "change a lot 变化很大；change into 变成", "Our small town changed a lot after the new bridge opened.", "新桥通车后，我们的小镇{改变}了很多。", "这里强调的是换工作后仍然坚持练打字，没有说练习发生了什么改变。"],
+    D: ["v.", "develop a habit 养成习惯；develop fast 发展得快", "The small local bookshop developed fast during its first two years.", "当地这家小书店在头两年里{发展}得很快。", "文章没有说练习时段不断扩大发展，只说她每晚一直坚持继续练。"] },
+  k: "动词辨析：看下一句还在敲键盘",
+  e: "" },
+"63": {
+  z: "旧的",
+  m: [
+    ["____", "过了很多年", 24, "Several years later", "上一句说“几年后”母亲成了报社记者，本句又说到 now（如今）。这台打字机用了这么多年，已经很旧了。", "", "几年后"],
+    ["____", "现在的样子", 25, "unrepaired", "本句最后说它 unrepaired（未曾修理），说明已经老旧未修。它不可能是全新的，也不是强调现在有多好用。", "", "未曾修理"] ],
+  l: "用了很多年又一直未曾修理，说明这台绿色打字机是旧的，所以选 old（旧的）。",
+  r: "old 是形容词，放在 green typewriter（绿色打字机）前面修饰它，说明这台打字机年代已久、很旧了。",
+  w: {
+    A: ["adj.", "be useful to sb. 对某人有用；a useful tool 有用的工具", "This dictionary is a useful tool for learning new English words.", "这本词典是学习英语生词的{有用的}工具。", "本句最后说它一直未曾修理，放在办公室里更多是激励自己，不是强调它现在很有用。"],
+    B: ["adj.", "an old friend 老朋友；an old machine 旧机器", "My grandfather still keeps an old clock in his bedroom.", "我爷爷至今还在卧室里留着一台{旧的}钟表。", "过了很多年又未曾修理，说明这台打字机是旧的。"],
+    C: ["adj.", "in common 共同的；a common mistake 常见错误", "It looked like a common notebook, but it meant a lot.", "它看起来像一个{普通的}笔记本，却意义非凡。", "这台机器承载着母亲永不放弃的精神，对作者意义特别，不是一台普通的打字机。"],
+    D: ["adj. phr.", "completely adv. 完全地 + new adj. 新的", "My parents bought a completely new desk for my bedroom.", "父母给我的卧室买了一张{全新的}书桌。", "这是母亲当年用过、如今未曾修理的机器，不可能是全新的。"] },
+  k: "形容词辨析：看后文未修理",
+  e: "容易漏掉句末的 unrepaired（未曾修理）而错选 A（有用的）或 D（全新的）。" },
+"64": {
+  z: "放弃",
+  m: [
+    ["____", "遇到这种情况", 26, "having trouble writing an article", "and（和）前面说，写文章遇到困难。遇到困难时人容易打退堂鼓，也就是想要放弃。", "", "写文章遇到困难"],
+    ["____", "反过来激励自己", 27, "go ahead", "下一句说，那时留在作者心中的是母亲 go ahead（继续前行）的意志。本来想放弃，但想起母亲的坚持，又继续写下去了。", "", "继续前行"] ],
+  l: "写文章遇到困难时想要放弃，然后借母亲的打字机重新振作继续写，所以选 giving up（放弃）。",
+  r: "giving up 是动词短语 give up（放弃）加 ing 变来的。前面有介词 about，介词后面的动词要加 ing；give 去掉末尾不发音的 e 再加 ing。",
+  w: {
+    A: ["v. phr.", "give up doing sth. 放弃做某事；never give up 永不放弃", "She finished the long race without giving up halfway.", "她跑完了这场长跑，中途没有{放弃}。", "写文章遇到困难时想要放弃，然后借母亲的精神坚持下来，意思通顺。"],
+    B: ["v. phr.", "cheer up 振作起来；cheer sb. up 使某人振作", "Instead of cheering up, he sat quietly in his room alone.", "他没有{振作起来}，而是独自安静地坐在房间里。", "写文章遇困难时，说想着振作起来再去艰难敲字，不如“想要放弃”贴合后文的坚持前行。"],
+    C: ["v. phr.", "put up 张贴、搭建；put up a tent 搭帐篷", "They prepared for the show by putting up colorful posters.", "他们通过{张贴}彩色海报来为演出做准备。", "张贴或搭建，和写文章遇到困难没有关系。"],
+    D: ["v. phr.", "speak up 大声说出；勇敢表达", "She was never afraid of speaking up when something was wrong.", "遇到不对的事时，她从不害怕{大声说出来}。", "这里是自己在办公室写文章，不是在人群里大声发言。"] },
+  k: "动词短语辨析：up 类短语",
+  e: "容易把带 up 的短语记混：give up（放弃）、cheer up（振作起来）、put up（张贴或搭建）。" },
+"65": {
+  z: "意志",
+  m: [
+    ["____", "要做的事", 27, "to go ahead", "空格后面是 to go ahead（继续前行）。遇到失败还不退缩、坚持往前走，靠的是坚强的意志。", "", "继续前行"],
+    ["not her failure", "前后对照", 27, "but", "not… but… 表示“不是……而是……”。留在我心中的不是她的失败，而是她面对失败依然坚持下去的意志。", "不是她的失败", "而是"],
+    ["____", "前文的表现", 21, "continued", "第 7 段写母亲虽然换了工作，但每晚仍继续练习打字，几年后当上了报社记者。这正体现了她不服输的意志。", "", "继续"] ],
+  l: "留在我心中的不是母亲的失败，而是她坚持继续前行的意志，所以选 will（意志）。",
+  r: "will 在这里是名词，意思是“意志、决心”，不是助动词“将要”。它放在物主代词 her（她的）后面，构成 her will to go ahead（她继续前行的意志）。",
+  w: {
+    A: ["n.", "the ability to do sth. 做某事的能力", "Everyone admired her ability to solve difficult math problems quickly.", "大家都很佩服她快速解决数学难题的{能力}。", "文章强调的是母亲遇到失败不放弃的精神，不是她原本就有的打字能力。"],
+    B: ["n.", "in memory of… 为了纪念……；a sweet memory 美好的回忆", "I will never forget my sweet memory of that summer.", "我永远不会忘记那个夏天的美好{记忆}。", "“她继续前行的记忆”意思不通，这里说的是激励作者坚持下去的精神力量。"],
+    C: ["n.", "with one's support 在某人的支持下", "With her support, I finally finished the hard writing task.", "在她的{支持}下，我终于完成了这项艰难的写作任务。", "“继续前行的支持”意思不通，这里强调的是母亲自己不服输的意志。"],
+    D: ["n.", "Where there is a will, there is a way. 有志者事竟成", "Her strong will helped her get through the hardest days.", "她坚强的{意志}帮她渡过了最艰难的日子。", "will 作名词是“意志、决心”，和 to go ahead（继续前行）搭配非常贴合主题。"] },
+  k: "名词辨析：will 作名词表意志",
+  e: "容易不敢选 D，因为只记得 will（将要）是助动词，不知道它作名词时意思是“意志、决心”。" },
+"66": {
+  ask: "括号里给的是动词 be（是）。要做的事：看空格前面的 used，决定 be 要变成什么形式。",
+  z: "是",
+  m: [
+    ["____", "固定搭配", 3, "used", "空格前面是 used，主语 this boy（这个男孩）后面没有 be 动词。used to do sth. 是固定搭配，意思是“过去常常、曾经是”。", "", "曾经"],
+    ["____", "说明是以前", 3, "Before being sent away", "句首说在被送走之前，说明讲的是以前的情况。所以用 used to be（曾经是），表示过去是班里最好的学生。", "", "在被送走之前"] ],
+  l: "“曾经是”固定说 used to be，所以填 to be。",
+  r: "to be 和前面的 used 组成 used to be（曾经是），一起作句子的谓语，主语是 this boy（这个男孩）。used to 后面接动词原形，所以 be 不变形。",
+  k: "固定搭配：used to do 曾经是",
+  e: "容易错填 being，因为把 used to do（曾经）和 be used to doing（习惯于）弄混了，这里前面没有 be 动词。" },
+"67": {
+  ask: "括号里给的是动词 compete（竞争）。要做的事：看空格前面的 every（每一个），决定要变成什么词性、用单数还是复数。",
+  z: "竞赛",
+  m: [
+    ["____", "后面接单数名词", 4, "every", "空格前面是 every（每一个），every 后面要接单数可数名词。动词 compete（竞争）要先变成名词“竞赛”。", "", "每一次"],
+    ["He", "指的是", 3, "this boy", "本句开头的 He（他），指的是上一句提到的 this boy（这个男孩）。他在每一次竞赛中都名列前茅。", "他", "这个男孩"] ],
+  l: "every（每一个）后面接单数名词，compete（竞争）变成名词是 competition，所以填 competition（竞赛）。",
+  r: "competition 是名词，作介词 in 的宾语。动词 compete（竞争）去掉末尾的 e 再加 ition，变成名词 competition；前面有 every，用单数。",
+  k: "词性转换：动词变单数名词",
+  e: "容易照抄动词 compete（竞争），或者在 competition 后面多加复数 s，忘了 every（每一个）后面只能接单数。" },
+"68": {
+  ask: "这一空没有给词，要自己想。先看前文和本句意思是不是相反，再注意空格后面紧跟着一个逗号。",
+  z: "然而",
+  m: [
+    ["things changed", "和前面相反", 4, "at the top", "上一句说男孩以前每次竞赛都名列前茅，本句说去新学校后情况变了。前后意思相反，需要表示转折的词。", "情况发生了变化", "名列前茅"],
+    ["____", "具体怎样变了", 6, "started dropping", "下一句说他的成绩开始下降，和以前是最优秀的学生正好相反。空格在句首且后面有逗号，要填 However（然而），不能填 But（但是）。", "", "开始下降"] ],
+  l: "前后意思相反，空格在句首且后面紧跟逗号，所以填 However（然而）。",
+  r: "However 是副词，意思是“然而”，用来表示前后转折。它放在句首，后面用逗号隔开，首字母 H 要大写。",
+  k: "转折副词：句首带逗号用 However",
+  e: "容易错填 But（但是），但 but 后面一般不紧跟逗号，句首带逗号表示转折要用 However（然而）。" },
+"69": {
+  ask: "括号里给的是动词 drop（下降）。要做的事：看空格前面的 started（开始），决定 drop 要变成什么形式，注意拼写。",
+  z: "下降",
+  m: [
+    ["____", "固定搭配", 6, "started", "空格前面是动词 started（开始）。英语里“开始做某事”说 start doing sth. 或 start to do sth.，所以不能直接照抄原形。", "", "开始"],
+    ["____", "同样的用法", 13, "started asking", "第 3 段也有同样的写法 started asking（开始询问），也是 start（开始）后面接动词 ing 形式。", "", "开始询问"] ],
+  l: "start（开始）后面可以接动词 ing 形式，drop（下降）要双写 p 再加 ing，所以填 dropping（也可以填 to drop）。",
+  r: "dropping 是动词 drop（下降）加 ing 变来的，放在 started（开始）后面作宾语。drop 结尾是“一个元音 o 加一个辅音 p”，要双写 p 再加 ing；填 to drop 也可以。",
+  k: "固定搭配：start doing",
+  e: "容易忘了双写字母 p，错拼成 droping。" },
+"70": {
+  ask: "括号里给的是代词 he（他）。要做的事：看空格前面的介词 by 和主语是谁，决定把 he 变成什么形式。",
+  z: "亲自",
+  m: [
+    ["____", "说的是谁亲自去", 11, "his dad", "空格前面有介词 by，构成固定搭配 by oneself（亲自、独自）。主语是 his dad（他爸爸），男性单数，对应的反身代词就是 himself（他自己）。", "", "他爸爸"],
+    ["him", "指的是", 3, "this boy", "本句 with him（和他）里的 him（他），指的是第 1 段的 this boy（这个男孩），爸爸决定亲自去和男孩谈一谈。", "他#2", "这个男孩"] ],
+  l: "“亲自、独自”用 by oneself，主语是他爸爸，所以填反身代词 himself（他自己）。",
+  r: "himself 是反身代词，放在介词 by 后面，组成 by himself（亲自、独自）。主语 his dad（他爸爸）是男性单数，所以 he 变成 himself。",
+  k: "反身代词：by oneself 亲自",
+  e: "容易看到介词 by 就错填宾格 him（他），其实 by himself（亲自、独自）才对。" },
+"71": {
+  ask: "这一空没有给词，要自己想。先看下一句男孩回答了什么，再看爸爸后面怎样解释自己来学校的目的。",
+  z: "为什么",
+  m: [
+    ["____", "下一句的回答", 15, "To check my grades", "下一句男孩回答说：为了检查我的成绩。用 To…（为了……）来回答原因，说明爸爸问的是“为什么”来这里。", "", "为了检查我的成绩"],
+    ["____", "爸爸自己说出原因", 16, "to make you understand", "第 5 段爸爸又说出自己来的真正原因：我是来让你明白你对我最重要。前后都在说原因，所以这一空填 why（为什么）。", "", "想让你明白"] ],
+  l: "男孩和爸爸都在说来学校的原因，而且空格在句子中间要小写，所以填 why（为什么）。",
+  r: "why 意思是“为什么”，放在动词 know（知道）后面，引出爸爸问的问题：今天为什么来这里。它在句子中间，首字母小写。",
+  k: "宾语从句：问原因用 why",
+  e: "容易把句子中间的 why（为什么）错写成大写 Why，或者填成 what（什么）。" },
+"72": {
+  ask: "括号里给的是名词 importance（重要性）。要做的事：先看空格后面是什么词，再看爸爸的话表达了多高的程度。",
+  z: "最重要的",
+  m: [
+    ["____", "修饰这个名词", 16, "person", "空格后面是名词 person（人），修饰名词要用形容词。名词 importance（重要性）要先变成形容词 important（重要的）。", "", "人"],
+    ["____", "程度到了最高", 21, "You are my life", "第 5 段最后爸爸说 You are my life（你就是我的生命），前面还说没有什么比你的快乐更珍贵。这说明儿子对爸爸来说是“最重要的”人。", "", "你就是我的生命"],
+    ["____", "同样在说最重要", 19, "I care about you", "爸爸说自己不在乎成绩，只说 I care about you（我在乎的是你），说明儿子是他心里最重要的人。", "", "我在乎的是你"] ],
+  l: "先把 importance（重要性）变成形容词 important（重要的），再用最高级“最重要的”，所以填 the most important。",
+  r: "the most important 是形容词最高级，修饰后面的名词 person（人）。先将名词 importance（重要性）变成形容词 important（重要的），它是多音节词，最高级在前面加 the most。",
+  k: "形容词最高级：the most + 原级",
+  e: "容易漏掉最高级前面的 the，或者忘了把名词 importance（重要性）变成形容词 important（重要的）。" },
+"73": {
+  ask: "括号里给的是不定代词 something（某事）。要做的事：看后面的比较级和下一句的话，决定要把 something 改成什么词。",
+  z: "没有什么",
+  m: [
+    ["____", "和比较级连用", 20, "more valuable", "后面是比较级 more valuable（更珍贵）。英语里常用“Nothing + 比较级”表示“没有什么比……更……”，意思就是“……最珍贵”。", "", "更珍贵"],
+    ["____", "表达最高程度", 21, "You are my life", "下一句爸爸说“你就是我的生命”，说明儿子的快乐最珍贵。没有什么能比得上，所以要把 something（某事）变成否定的 Nothing（没有什么）。", "", "你就是我的生命"] ],
+  l: "“没有什么比你的快乐更珍贵”要用否定的 Nothing（没有什么），而且在句首首字母要大写，所以填 Nothing。",
+  r: "Nothing 是不定代词，作句子的主语，意思是“没有什么”。把括号里的 something（某事）改成否定的 Nothing，放在句首，首字母 N 要大写。",
+  k: "不定代词：Nothing + 比较级",
+  e: "容易直接照抄 something（某事），或者忘了句首字母要大写而写成小写的 nothing。" },
+"74": {
+  ask: "括号里给的是形容词 deep（深的）。要做的事：看这一空在句子里修饰谁，再决定变成什么词。",
+  z: "深深地",
+  m: [
+    ["____", "修饰这个动作", 25, "cared about him", "这一空放在句末，用来说明前面的动词短语 cared about him（关心着他）的程度有多深。修饰动词要用副词，把 deep（深的）变成 deeply（深深地）。", "", "关心着他"],
+    ["someone", "指的是", 16, "his dad", "本句的 someone（一个人）指的是前面来学校看他的 his dad（他爸爸）。爸爸的关心是感情上的，所以表示“深深地”要用 deeply。", "一个人", "他爸爸"] ],
+  l: "修饰动词短语、表示感情上的程度很深，要用副词，所以填 deeply（深深地）。",
+  r: "deeply 是副词，修饰动词短语 cared about him（关心着他），表示感情上的程度很深。形容词 deep（深的）直接加 ly 变成副词 deeply。",
+  k: "形容词变副词：deeply 表情感程度",
+  e: "容易照抄 deep（深的），其实 deep 多指空间上的深，表示感情上的“深深地”要用 deeply（深深地）。" },
+"75": {
+  ask: "括号里给的是动词 mean（意味着）。要做的事：看前一句和后一句用的都是什么时态，再把 mean 变成对应的形式。",
+  z: "就是",
+  m: [
+    ["____", "时态要一致", 25, "knew", "上一句用的动词是过去式 knew（知道），讲的是过去发生的故事。所以本句的谓语动词也要用一般过去时。", "", "知道"],
+    ["____", "下一句也是过去", 27, "felt confident", "下一句的动词也是过去式 felt（感到，和 confident 合译作“充满了信心”）。整段都在讲过去的事，mean（意味着）要变成过去式 meant。", "", "充满了信心"],
+    ["He", "指的是", 25, "the boy", "本句的主语 He（他）指的是上一句的 the boy（男孩），someone（某个人）指他爸爸。mean the world to sb. 是“对某人来说就是全世界”。", "他", "男孩"] ],
+  l: "全文讲的是过去的事，mean（意味着）的过去式是不规则变化 meant，所以填 meant。",
+  r: "meant 是谓语动词，主语是 He（他）。讲过去的事，用一般过去时；mean（意味着）的过去式是不规则变化，变成 meant。",
+  k: "一般过去时：不规则动词 meant",
+  e: "容易把 mean（意味着）的过去式错拼成规则变化的 meaned，要记住它是 meant。" },
+zw: {
+  "sec-read-a|4|advice": "医嘱建议",
+  "sec-read-a|4|medicine": "药",
+  "sec-read-b|1|conquer": "",
+  "sec-read-b|2|billion": "",
+  "sec-read-b|7|frame": "帧",
+  "sec-read-b|7|talented": "才华横溢的",
+  "sec-read-b|9|present": "当下",
+  "sec-read-b|10|effort": "全力",
+  "sec-read-c|4|positive": "积极正面的",
+  "sec-read-c|7|to one's surprise": "令她们惊讶的是",
+  "sec-read-c|7|amazing": "惊人的",
+  "sec-read-c|8|powerful": "充满力量",
+  "sec-read-c|9|lead sb. to do": "促使",
+  "sec-read-c|10|movement": "行动",
+  "sec-read-c|13|burst into tears": "热泪盈眶",
+  "sec-read-c|13|be meant for": "为我准备的",
+  "sec-read-c|17|lift spirits": "鼓舞人心",
+  "sec-read-d|1|laughter": "笑",
+  "sec-read-d|13|in danger": "处于危险之中",
+  "sec-read-d|17|heavy breathing": "急促的呼吸",
+  "sec-read-d|20|harmful": "伤害",
+  "sec-read-d|22|loudly": "响亮",
+  "sec-75|4|improve": "提升",
+  "sec-75|6|play a main role in": "起着主要作用",
+  "sec-75|18|both ... and ...": "既",
+  "sec-dialogue|5|start to do": "开始",
+  "sec-dialogue|8|how often": "多久",
+  "sec-dialogue|10|keep doing": "坚持",
+  "sec-dialogue|11|stop doing": "停下来",
+  "sec-cloze|2|burst into": "冲进了",
+  "sec-cloze|10|radio station": "电台",
+  "sec-cloze|12|catch on": "熟练起来",
+  "sec-cloze|17|against": "靠在",
+  "sec-cloze|18|in tears": "泪流满面",
+  "sec-cloze|19|capable of": "会#1",
+  "sec-cloze|24|accept": "获得了",
+  "sec-cloze|25|unrepaired": "未曾修理",
+  "sec-cloze|26|have trouble doing": "遇到困难",
+  "sec-grammar-fill|2|force": "强行",
+  "sec-grammar-fill|22|be filled with": "热泪盈眶",
+  "sec-grammar-fill|26|mean the world to sb.": "就是全世界",
+  "sec-grammar-fill|27|from then on": "从那以后",
+  "sec-grammar-fill|27|confident": "信心",
+  "sec-writing|6|responsible": "有责任感",
+  "sec-writing|8|keep doing": "坚持" }
+};

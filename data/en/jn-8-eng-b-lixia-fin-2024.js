@@ -1,0 +1,805 @@
+// 英语逐题精讲（写法见 tools/en_guide.md）
+(window.QC_EN = window.QC_EN || {})["jn-8-eng-b-lixia-fin-2024"] = {
+"21": {
+  ask: "问的是：男孩们需要为这场比赛做什么。到第 1 段里找写着 need（需要）的那一句。",
+  m: [
+    ["3|them","指的是",2,"some boys","第 1 段里 Each one of them（他们每个人）中的 them（他们），指的是上一句的 some boys（几个男孩）。","他们","几个男孩"],
+    ["题目|need","就是这个词",3,"needed","题目问男孩们 need（需要）做什么，第 1 段这一句正好写着 needed（需要），答案就在它后面。","需要","需要"],
+    ["B|Bring things for the game","意思相同",3,"bring something for the game","这一句说，每个男孩都要 bring something for the game（为比赛带一样东西），比如足球、哨子。B 选项说的就是为比赛带东西。","为比赛带东西","为比赛带一样东西"] ],
+  l: "第 1 段说每个男孩都需要为比赛带一样东西，所以选 B。",
+  w: {
+    A: "原文没有说打扫学校，第 1 段只说他们要 bring something for the game（为比赛带一样东西）。",
+    B: "和第 1 段的 bring something for the game（为比赛带一样东西）意思一致。",
+    C: "原文没有提到老师，只说几个男孩决定 play a football game（踢一场足球赛）并各自带东西。",
+    D: "argued over the matter（就这件事争吵了起来）是后来发生的矛盾，不是为比赛需要做的事。" },
+  k: "细节理解：找比赛前要做的事",
+  e: "容易错选 D，因为第 1 段最后写了 argued over（争吵），但题目问的是 need to do（需要做什么）。" },
+"22": {
+  ask: "问的是：没有哨子时，裁判不得不做什么。先找到把哨子放到一边的地方，再看第 3 段写裁判的那一句。",
+  m: [
+    ["题目|didn't have a whistle","对应这里",8,"put the whistle to one side","第 2 段说，男孩们 put the whistle to one side（把哨子放到了一边）。所以开踢后裁判手里没有哨子。","没有哨子","把哨子放到了一边"],
+    ["题目|the referee","就是这个人",12,"the referee","第 3 段这一句正好写到担任 referee（裁判）的男孩，要找的动作就在这一句里。","裁判","裁判"],
+    ["题目|have to","意思相同",12,"needed to","题目里的 have to 和这一句里的 needed to 都是“不得不”的意思。","不得不","不得不"],
+    ["C|Shout","就是这个动作",12,"shout out","这一句说，裁判不得不一直 shout out（大声叫喊）。C 选项的 Shout（大喊）说的就是这个动作。","大喊","大声叫喊"] ],
+  l: "没有哨子时，担任裁判的男孩不得不一直大声叫喊，所以选 C。",
+  w: {
+    A: "原文没有说裁判没哨子时要奔跑，第 3 段只说他不得不一直 shout out（大声叫喊）。",
+    B: "原文没有说裁判要跳跃，第 3 段只说他没有哨子时一直 shout out（大声叫喊）。",
+    C: "和第 3 段的 needed to shout out all the time（不得不一直大声叫喊）一致。",
+    D: "原文没有说唱歌，第 3 段只说裁判没有哨子时不得不一直 shout out（大声叫喊）。" },
+  k: "细节理解：找裁判的动作",
+  e: "" },
+"23": {
+  ask: "问的是：没有必需的物品时，男孩们对这场比赛感觉如何。到第 3 段里找写着 necessary things（必需品）的那几句。",
+  m: [
+    ["题目|without the necessary things","意思相同",15,"without the ball and other necessary things","第 3 段说，男孩们意识到 without the ball and other necessary things（没有足球和其他必需品），就踢不了一场好球。","没有必需的物品","没有足球和其他必需品"],
+    ["A|Bored","同一个词变来的",16,"boring","下一句说，一场精彩的比赛变成了 something boring（一件无聊的事情）。boring（无聊的）用来形容比赛，Bored（感到无聊）用来形容男孩们的感受。","感到无聊","无聊的"] ],
+  l: "没有必需品时，比赛变得无聊了，所以男孩们感到无聊，选 A。",
+  w: {
+    A: "第 3 段说比赛变成了 something boring（无聊的事情），男孩们自然感到 Bored（感到无聊）。",
+    B: "had fun（玩得很开心）是第 4 段换回真正的足球和哨子以后的事，不是没有必需品时。",
+    C: "原文没有说男孩们害怕，第 3 段只说比赛变成了 something boring（无聊的事情），他们不得不停下来。",
+    D: "第 3 段说比赛 didn't go well（进行得不顺利）而且 boring（无聊的），和 Excited（兴奋）相反。" },
+  k: "细节理解：由比赛无聊推感受",
+  e: "容易分不清 boring 和 bored。boring（令人无聊的）说的是比赛，Bored（感到无聊）说的是人。" },
+"24": {
+  ask: "问的是：为什么比赛一开始进行得不顺利。到第 3 段里找说明原因的句子，再结合第 1 段看男孩们是怎么想的。",
+  m: [
+    ["题目|Why","原因在这里",16,"Because of","题目用 Why（为什么）问原因。第 3 段的 Because of（由于）后面，直接写出了比赛变糟的原因。","为什么","由于"],
+    ["D|only thought about themselves","意思相同",16,"selfish","这一句说，是因为 their（他们的，指男孩们）selfish（自私的）想法，好比赛才变得无聊。自私，就是 only thought about themselves（只考虑他们自己）。","只考虑他们自己","自私的"],
+    ["D|only thought about themselves","第 1 段的表现",5,"everyone thought that they brought the most important thing","第 1 段说，everyone thought that they brought the most important thing（每个人都认为自己带的东西是最重要的）。这正是只考虑自己的表现。","只考虑他们自己","每个人都认为自己带的东西是最重要的"] ],
+  l: "男孩们因为自私、只考虑自己，把哨子和足球都放到了一边，比赛才不顺利，所以选 D。",
+  w: {
+    A: "原文没有说一开始不顺利是因为有人犯规，broke the rules（犯规）是在第 4 段重新开赛后才提到的。",
+    B: "原文没有说男孩们不擅长踢足球，第 3 段只说没有足球和必需品，couldn't play a good game（踢不了一场好球）。",
+    C: "原文没有说裁判不公平，第 3 段只说裁判没有哨子，不得不一直 shout out（大声叫喊）到喉咙痛。",
+    D: "和第 3 段的 selfish（自私的）意思一致，第 1 段大家争抢自己带的东西最重要也说明了这一点。" },
+  k: "细节理解：理解 selfish 的意思",
+  e: "如果不认识 selfish（自私的），可以回看第 1 段，每个人只顾自己带的东西，就能懂它的意思。" },
+"25": {
+  ask: "问的是：我们能从这篇文章中学到什么道理。道理一般写在故事的最后，先看第 4 段总结的那几句。",
+  m: [
+    ["A|Everything should be used in a proper way","意思相同",21,"Everything was used in its right way","第 4 段说，Everything was used in its right way（每样东西都在以正确的方式发挥作用）。right way（正确的方式）和 A 选项的 proper way（恰当的方式）意思一样。","每样东西都应该以恰当的方式使用","每样东西都在以正确的方式发挥作用"],
+    ["22|it","指的是",18,"The game","下一句说 In the end, it turned out to be a great game（最终，这变成了一场非常精彩的比赛）。这里的 it（这）指的是第 4 段开头重新开始的 The game（比赛）。","这","比赛"],
+    ["22|a great game","带来的好结果",23,"had fun","每样东西都用对了地方，变成了 a great game（一场非常精彩的比赛），所有男孩都 had fun（玩得很开心）。这就是故事想告诉我们的道理。","一场非常精彩的比赛","玩得很开心"] ],
+  l: "用对足球和哨子后，每样东西发挥了正确作用，比赛才变得精彩，所以选 A。",
+  w: {
+    A: "和第 4 段的 Everything was used in its right way（每样东西都在以正确的方式发挥作用）一致。",
+    B: "文章重点讲的是 Everything was used in its right way（每样东西以正确方式发挥作用），不只是踢足球有趣。",
+    C: "used an old bottle instead（改用一个旧瓶子来代替）只是故事里的一个例子，不是整篇文章要讲的道理。",
+    D: "原文没有讲大家都要公平，第 4 段只讲每样东西要 in its right way（以正确的方式）使用。" },
+  k: "主旨大意：看结尾点出的道理",
+  e: "容易错选 C，因为原文确实写了用瓶子代替足球，但那只是具体小事，不是全文的道理。" },
+"26": {
+  ask: "问的是：Speeder（飞速者）是什么。到第 1 段里找直接介绍 Speeder 是什么的那一句。",
+  m: [
+    ["题目|Speeder","就是这个词",6,"Speeder","题目问的是 Speeder（飞速者），第 1 段这一句直接写着 Speeder is…，答案就在后面。","飞速者","飞速者"],
+    ["B|A flying motorbike","一字不差",6,"a flying motorbike","这一句直接说明 Speeder 是 a flying motorbike（一辆飞行摩托车），和 B 选项一字不差。","一辆飞行摩托车","一辆飞行摩托车"] ],
+  l: "第 1 段直接写着 Speeder 是一辆飞行摩托车，所以选 B。",
+  w: {
+    A: "第 1 段说它是 a flying motorbike（一辆飞行摩托车），不是 common bike（普通自行车）。",
+    B: "和第 1 段的 Speeder is a flying motorbike（“飞速者”是一辆飞行摩托车）完全一致。",
+    C: "第 4 段把它和 plane（飞机）作比较，第 1 段也明说它是飞行摩托车，不是飞机。",
+    D: "原文没有提到火车，第 1 段只说它是 the world's first flying motorbike（世界上第一辆飞行摩托车）。" },
+  k: "细节理解：找事物的定义",
+  e: "" },
+"27": {
+  ask: "问的是：一辆 Speeder（飞速者）有几个轮子。到第 2 段介绍性能的那几条里找 wheels（轮子）。",
+  m: [
+    ["11|It","指的是",10,"Speeder","第 2 段这一条开头的 It（它），指的是上一行标题里的 Speeder（飞速者）。","它","飞速者"],
+    ["题目|wheels","就是这个词",11,"wheels","题目问有几个 wheels（轮子），第 2 段第一条正好写着 wheels（轮子）。","轮子","轮子"],
+    ["A|0","意思一致",11,"doesn't have","这一句说它 doesn't have（没有）轮子。没有轮子，数量就是 0 个。","0","没有"] ],
+  l: "第 2 段明确写着它没有轮子，也就是有 0 个轮子，所以选 A。",
+  w: {
+    A: "和第 2 段的 It doesn't have wheels（它没有轮子）一致，没有就是 0 个。",
+    B: "普通摩托车有 2 个轮子，但海报明确写着 It doesn't have wheels（它没有轮子）。",
+    C: "海报写着 It doesn't have wheels（它没有轮子），不是 3 个。",
+    D: "海报写着 It doesn't have wheels（它没有轮子），不是 4 个。" },
+  k: "细节理解：按海报原文找数字",
+  e: "容易凭平时印象选 B（2 个轮子），但题目考的是海报内容，海报明说它没有轮子。" },
+"28": {
+  ask: "问的是：四个人里，谁有可能骑 Speeder（飞速者）。到第 3 段“Want to ride Speeder?”下面找到 4 个必须条件，一个个对照。",
+  m: [
+    ["B|with a pilot's licence","符合第 2 条",22,"have a pilot's licence","第 2 条要求必须 have a pilot's licence（持有飞行员证件）。B 选项的玛丽正好持有飞行员证件，也没有违反其他条件，所以她有可能骑。","持有飞行员证件","持有飞行员证件"],
+    ["A|more than 120 kg","不符合第 4 条",24,"less than 109 kg","第 4 条要求体重 less than 109 kg（低于 109 公斤）。A 选项的杰克超过 120 公斤，太重了，不符合。","超过 120 公斤","低于 109 公斤"],
+    ["C|without training","不符合第 3 条",23,"take the training class","第 3 条要求 take the training class（参加培训课程）并通过考试。C 选项的鲍勃没有接受过培训，不符合。","没有接受过培训","参加培训课程"],
+    ["D|eighteen years old","不符合第 1 条",21,"over 20 years old","第 1 条要求 over 20 years old（超过 20 岁）。D 选项的吉娜只有 18 岁，年纪不够，不符合。","18 岁","超过 20 岁"] ],
+  l: "杰克太重，鲍勃没参加培训，吉娜不满 20 岁，只有持有飞行员证件的玛丽有可能骑，所以选 B。",
+  w: {
+    A: "第 3 段第 4 条要求 weigh less than 109 kg（体重低于 109 公斤），超过 120 公斤不符合。",
+    B: "玛丽符合第 3 段第 2 条 have a pilot's licence（持有飞行员证件），没有不合条件之处，所以有可能骑。",
+    C: "第 3 段第 3 条要求 take the training class and pass the exam（参加培训课程并通过考试），没培训不符合。",
+    D: "第 3 段第 1 条要求 be over 20 years old（超过 20 岁），18 岁还不到 20 岁，不符合。" },
+  k: "细节理解：逐条核对四个条件",
+  e: "容易把 less than 109 kg（低于 109 公斤）看成超过，或把 over 20（超过 20 岁）看漏。" },
+"29": {
+  ask: "问的是：骑行者在 Speeder（飞速者）上怎样找路。到第 2 段里找写着 find their way（找路）的那一句。",
+  m: [
+    ["题目|find his/her way","意思相同",17,"find their way","题目里的 find his/her way 和第 2 段的 find their way 都是“找路”的意思，答案就在这一句里。","找路","找路"],
+    ["C|the app","就是这个词",17,"the app","这一句说，骑行者通过在屏幕上搜索 the app（应用程序）来找路。C 选项说的正是用应用程序。","应用程序","应用程序"],
+    ["B|using the phone","海报禁止",18,"Don't use the phone","下一句警示说，骑行时 Don't use the phone（切勿使用手机），所以 B 选项肯定不对。","使用手机","切勿使用手机"] ],
+  l: "骑行者通过在屏幕上搜索应用程序来找路，所以选 C。",
+  w: {
+    A: "原文没有说和它说话就能找路，第 2 段只说要 searching the app on the screen（在屏幕上搜索应用程序）。",
+    B: "第 2 段最后明确警告 Don't use the phone（切勿使用手机），和这个选项正好相反。",
+    C: "和第 2 段的 by searching the app on the screen（通过在屏幕上搜索应用程序）一致。",
+    D: "原文没有说打电话给客服，而且第 2 段警告骑行时 Don't use the phone（切勿使用手机）。" },
+  k: "细节理解：找导航找路的方法",
+  e: "容易错选 B，以为平时用手机导航这里也用手机，但海报下面明令禁止骑行时用手机。" },
+"30": {
+  ask: "问的是：骑 Speeder（飞速者）走 120 公里要多久。先在第 2 段找到它的飞行速度，再用路程除以速度算时间。",
+  m: [
+    ["13|It","指的是",10,"Speeder","第 2 段这一条开头的 It（它），指的是前面小标题里的 Speeder（飞速者）。","它","飞速者"],
+    ["题目|120 km","用它除以速度",13,"240 km/h","这一句说 Speeder 的飞行速度是 240 km/h（每小时 240 公里）。题目给的路程是 120 公里，用 120 除以 240，正好是 0.5 小时。","120 公里","每小时 240 公里"] ],
+  l: "每小时飞 240 公里，飞 120 公里正好需要半小时，也就是 0.5 小时，所以选 B。",
+  w: {
+    A: "以每小时 240 公里飞 0.25 小时，只能飞 60 公里，不够 120 公里。",
+    B: "120 公里除以每小时 240 公里，正好等于 0.5 小时，也就是 30 分钟。",
+    C: "每小时飞 240 公里，飞 1 小时是 240 公里，比 120 公里多了一倍。",
+    D: "飞 2 小时就是 480 公里，远远超过 120 公里。" },
+  k: "细节理解：按速度算时间",
+  e: "不要把上一句的每次飞行 10 到 32 分钟拿来算，要看每小时 240 公里的速度。" },
+"31": {
+  ask: "问的是：华夏古乐团成立多长时间了。先在第 2 段找到它哪一年成立，再用 2024 年减去成立年份。",
+  m: [
+    ["题目|Huaxia Ancient Music Orchestra","指的是同一支乐团",3,"the orchestra","第 2 段这一句的 the orchestra（这支乐团），指的就是第 1 段提到的华夏古乐团。","华夏古乐团","这支乐团"],
+    ["题目|set up","就是这个词组",3,"set up","题目和第 2 段这一句都用了 set up（成立），所以要找的年份就在这一句里。","成立","成立"],
+    ["题目|How long","从这一年算起",3,"In 2000","这一句说乐团 In 2000（2000 年）成立。这份 2024 年的试卷出题时，2024 减去 2000 正好是 24 年。","多长时间","2000 年"] ],
+  l: "乐团 2000 年成立，到 2024 年正好成立了 24 年，所以选 B。",
+  w: {
+    A: "第 2 段说乐团 In 2000（2000 年）成立，到 2024 年是 24 年，不是 10 年。",
+    B: "第 2 段说乐团 In 2000（2000 年）成立，用 2024 减去 2000，正好是 24 年。",
+    C: "1000 多件是第 2 段说的 reproduced（复制）的古代乐器数量，不是成立的年数。",
+    D: "In 2000（2000 年）是乐团成立的年份，不是已经成立了 2000 年。" },
+  k: "细节理解：由成立年份算时长",
+  e: "容易看到 2000 就错选 D，但 In 2000 是“在 2000 年”，不是“2000 年之久”。" },
+"32": {
+  ask: "问的是：从第 2 段里我们能了解到什么。只看第 2 段的三句话，把每一句讲的事合起来看。",
+  m: [
+    ["4|It","指的是",3,"the orchestra","第 2 段这一句开头的 It（它），指的是上一句里的 the orchestra（这支乐团）。下一句里的 it 同样指这支乐团。","它","这支乐团"],
+    ["B|has done","做过的第一件事",4,"has reproduced","这一句说乐团 has reproduced（已经复制了）1000 多件中国古代乐器，这是它做过的事情。","已经做过","已经复制了"],
+    ["B|has done","做过的第二件事",5,"has discovered and performed","下一句说乐团 has discovered and performed（发掘并演奏了）近 200 首古曲，这也是它做过的事情。","已经做过","发掘并演奏了"] ],
+  l: "第 2 段先说成立时间，接着讲乐团复制乐器和发掘演奏古曲，都是乐团做过的事，所以选 B。",
+  w: {
+    A: "第 2 段没有说去哪里找乐器，只说乐团 has reproduced（已经复制了）1000 多件古代乐器。",
+    B: "复制 1000 多件乐器、发掘并演奏近 200 首古曲，都是乐团 has done（已经做过）的事情。",
+    C: "演出时间 twice a day（每天两场）和周末三场写在第 5 段，不在第 2 段。",
+    D: "第 2 段只说了 In 2000, the orchestra was set up（2000 年成立），没有说成立的原因。" },
+  k: "段落大意：概括第 2 段内容",
+  e: "容易错选 C，因为文章确实写了演出时间，但那在第 5 段，题目只问第 2 段。" },
+"33": {
+  ask: "问的是：第 4 段画线的单词 combine 是什么意思。不认识这个词没关系，看它前面举的例子和后面连着的东西。",
+  m: [
+    ["14|it","指的是",13,"Huaxia Ancient Music Orchestra","第 4 段这一句里的 it（乐团），指的是上一句里的 Huaxia Ancient Music Orchestra（华夏古乐团）。","乐团","华夏古乐团"],
+    ["题目|combine","用古代乐器演奏",14,"some ancient instruments","这一句前面举例说，乐团用的是 some ancient instruments（一些古代乐器）。","combine","一些古代乐器"],
+    ["题目|combine","演奏现代的乐曲",14,"playing pop music and classical music","古代乐器却用来 playing pop music and classical music（演奏流行音乐和古典音乐），把古今合在了一起。","combine","演奏流行音乐和古典音乐"],
+    ["14|combine","连着这两对东西",14,"the ancient with the modern","combine 后面跟着 the ancient with the modern（古代与现代），后面还跟着中国与西方。用 with 把两样东西连在一起，意思就是“结合”。","结合起来","古代与现代"] ],
+  l: "用古代乐器演奏现代流行音乐，是把古代和现代合在一起，所以 combine 是“结合”，选 C。",
+  w: {
+    A: "用古代乐器演奏流行音乐是把古今融在一起，不是把它们“区分”开。",
+    B: "“把古代和现代操作起来”意思说不通，这里不是在说操作机器。",
+    C: "用古乐器演流行乐、古典乐，正是把古代与现代、中国与西方“结合”起来。",
+    D: "“把古代和现代删除”和前文乐团创新演奏的做法完全相反。" },
+  k: "猜词义：结合例子和 with 搭配",
+  e: "记住固定搭配 combine A with B（把 A 和 B 结合起来），遇到类似句型就能认出它。" },
+"34": {
+  ask: "问的是：如果迈克下周日去河南博物院，哪一件事可能不会发生。注意题目里的 NOT（不），把四个选项和原文核对。",
+  m: [
+    ["17|It","指的是",16,"The orchestra","第 5 段这一句开头的 It（它），指的是上一句里的 The orchestra（这支乐团）。","","这支乐团"],
+    ["D|Not too many people","意思相反",17,"a full house","第 5 段说，乐团几乎每一场演出都是 a full house（座无虚席），说明来看演出的人很多。D 选项说“没有太多人”，和原文正好相反。","没有太多人","座无虚席"],
+    ["A|twice","周日共有三场",16,"three times on weekends","上一句说，乐团 three times on weekends（周末演出三场）。周日属于周末，共有三场，迈克看 twice（两场）是有可能的。","两场","周末演出三场"] ],
+  l: "乐团几乎场场座无虚席，所以“没有太多人观看”可能不会发生，选 D。",
+  w: {
+    A: "第 5 段说 three times on weekends（周末演出三场），周日去看其中两场是有可能的。",
+    B: "第 3 段说乐团有古代乐器 Se（瑟），第 4 段说乐团会用一些古乐器演奏 classical music（古典音乐），所以也许能听到。",
+    C: "第 3 段说乐手袁佳音经常演奏 traditional song（传统乐曲），所以有可能听到。",
+    D: "第 5 段说几乎每一场都 a full house（座无虚席），看的人很多，所以这件事可能不会发生。" },
+  k: "判断正误：抓 NOT 和座无虚席",
+  e: "容易错选 A，觉得周末演三场就不能只看两场，但一共三场里看两场完全可以发生。" },
+"35": {
+  ask: "问的是：这篇文章可能登在报纸的哪个版块。先想整篇文章主要在讲什么，再看它属于哪个栏目。",
+  m: [
+    ["B|Culture","全文讲的是古乐",1,"Huaxia Ancient Music Orchestra","标题和全文都在介绍华夏古乐团，讲他们复原古乐器、演奏古曲，这些都属于传统文化。","文化","华夏古乐团"],
+    ["B|Culture","文中说到文化瑰宝",7,"cultural treasures","第 3 段把古代乐器称作 cultural treasures（文化瑰宝），说的还是文化。","文化","文化瑰宝"],
+    ["B|Culture","这里直接说到文化",18,"make culture stay alive","第 5 段团长说要 make culture stay alive（让文化保持鲜活），后面还说让游客 learn culture（学习文化），直接点出了主题。","文化","让文化保持鲜活"] ],
+  l: "整篇文章都在讲古乐团复原古乐器、推广传统文化，所以出自文化版块，选 B。",
+  w: {
+    A: "原文没有讲饮食、运动或治病，全文围绕华夏古乐团和 culture（文化）展开，和健康版块无关。",
+    B: "全文讲华夏古乐团复原古代乐器、推广 culture（文化），和文化版块完全一致。",
+    C: "原文没有讲体育比赛或锻炼，只讲乐团和传统文化，和体育版块无关。",
+    D: "原文没有讲自然保护或天气变化，只讲乐团和传统文化，和环境版块无关。" },
+  k: "文章出处：看全文的主题词",
+  e: "" },
+"36": {
+  ask: "问的是：根据第 1 段，什么能带来真正的幸福。直接到第 1 段里找写着 brings true happiness（带来真正幸福）的那一句。",
+  m: [
+    ["题目|bring true happiness","就是这几个词",4,"brings true happiness","第 1 段最后一句正好写着 brings true happiness（带来真正幸福），答案就在这句话里。","带来真正的幸福","带来真正幸福"],
+    ["C|Progress","就是这个词",4,"progress","这一句明确说，是 progress（进步）带来真正的幸福，和 C 选项是同一个词。","进步","进步"],
+    ["B|Goal","原文明确排除",4,"not meeting a goal","这句话中间特意写了 not meeting a goal（而不是达成目标），把目标排除了。","目标","而不是达成目标"] ],
+  l: "第 1 段最后说，带来真正幸福的是进步，不是达成目标，所以选 C。",
+  w: {
+    A: "第 1 段说 Dreams（梦想）用来 help us measure progress（帮助我们衡量进步），不是直接带来真正幸福的东西。",
+    B: "第 1 段明确写了 not meeting a goal（而不是达成目标），说明目标本身不是答案。",
+    C: "和第 1 段的 progress … is what brings true happiness（带来真正幸福的是进步）一致。",
+    D: "第 2 段说满足感 not from big wins（并非来自巨大的胜利），和原文相反。" },
+  k: "细节理解：看清否定部分找答案",
+  e: "容易错选 B，因为第 1 段多次提到 goal（目标），却漏掉了后面的 not meeting a goal（而不是达成目标）。" },
+"37": {
+  ask: "问的是：作者为什么在第 2 段举存钱的例子。举例子是为了说明前面的观点，先看 For example（例如）紧前面那一句。",
+  m: [
+    ["题目|the example of saving money","就是这个例子",9,"save $10,000","第 2 段最后一句用 save $10,000（存一万美元）举例，说明这就是题目问的存钱的例子。","存钱的例子","存一万美元"],
+    ["9|For example","举例说明上一句",8,"often excited about improvement","For example（例如）用来解释上一句的话。上一句说，人类似乎 often excited about improvement（常常为提升而感到兴奋）。","例如","常常为提升而感到兴奋"],
+    ["A|improvement can bring happiness","例子里说的正是",9,"what makes me happy is that I save more this week than last week","例子里说，让人快乐的不是存满一万美元，而是这周比上周存得多。比上周多就是提升，它能带来快乐。","提升能带来幸福","让我感到快乐的是，我这周比上周存得更多"] ],
+  l: "存钱的例子紧跟在“人们常为提升而兴奋”后面，用来说明提升能带来幸福，所以选 A。",
+  w: {
+    A: "和 For example 前一句的 excited about improvement（为提升而兴奋）以及例子里的快乐一致。",
+    B: "存钱只是用来举例说明 improvement（提升）让人兴奋，作者并没有讲存钱有多重要。",
+    C: "第 2 段说满足感来自 progress（进步），不是来自目标本身，和这个选项意思相反。",
+    D: "原文没有要求大家花更多时间做小事，只说 progress（进步）和 improvement（提升）让人快乐。" },
+  k: "举例目的：看例子前一句",
+  e: "容易看到 saving money（存钱）就错选 B，但举例子的目的要看它前面要证明的观点。" },
+"38": {
+  ask: "问的是：在实现目标之前和之后，多巴胺是怎样变化的。到第 4 段找到写着 Dopamine（多巴胺）的那一句，再对照四张曲线图。",
+  m: [
+    ["题目|dopamine","就是这个词",16,"Dopamine","第 4 段这一句直接讲 Dopamine（多巴胺）的变化，答案就看这一句。","多巴胺","多巴胺"],
+    ["16|that","指的是",16,"achieve a goal","句尾 after that 里的 that（那），指的是前面刚说的 achieve a goal（实现目标）。","那","实现目标"],
+    ["题目|change","先这样变",16,"rises","这句话前半部分说，before you achieve a goal（在你实现目标之前），多巴胺 rises（上升）。所以在虚线 Goal（目标）的左边，曲线要往上走。","变化","上升"],
+    ["题目|change","再这样变",16,"falls","这句话后半部分说，after that（在那之后），多巴胺 falls（回落）。所以在虚线 Goal（目标）的右边，曲线要往下走。","变化","回落"] ],
+  l: "实现目标前多巴胺上升，实现目标后回落，图 C 正好是先升后降，所以选 C。",
+  w: {
+    A: "图 A 在虚线 Goal（目标）左边下降、右边上升，是先降后升，和原文先 rises（上升）再 falls（回落）正好相反。",
+    B: "图 B 的曲线从左到右一直在上升，没有体现实现目标后的 falls（回落）。",
+    C: "图 C 在虚线 Goal 左边上升、右边下降，和原文的先 rises（上升）再 falls（回落）一致。",
+    D: "图 D 的曲线从左到右一直在下降，没有体现实现目标前的 rises（上升）。" },
+  k: "图文转换：找多巴胺的升降变化",
+  e: "容易看反成图 A。注意虚线 Goal 左边是“实现前”，要先上升；右边是“实现后”，要下降。" },
+"39": {
+  ask: "问的是：第 4 段画线的单词 shift 可能是什么意思。注意它前面的 This（这种），到前面两句找它指的是什么。",
+  m: [
+    ["19|This","指的是",18,"begin to see each step as a learning experience","画线词前面的 This（这种），指的是上一句说的态度转变。上一句说 begin to see each step as a learning experience（开始把每一步都视作一次学习经历），学会庆祝小胜利。","这种","开始把每一步都视作一次学习经历"],
+    ["题目|shift","就在这一句",19,"shift","第 4 段画线词 shift 前面紧跟着 This（这种），说明它说的就是前面刚刚发生的这种变化。","shift","转变"],
+    ["B|change","意思相同",17,"changes","第 4 段前面说，专注于过程和进步时，对待目标的态度 changes（发生了变化）。shift 就是这种变化，和 B 选项的 change 意思一样。","改变；转变","发生了变化"] ],
+  l: "This shift 指的是前面说的对待目标的态度发生变化，所以 shift 的意思是“改变；转变”，选 B。",
+  w: {
+    A: "research（研究）是第 2、3 段研究人员（researchers）做的事，这里没有说新的研究。",
+    B: "和前面说的 attitude towards goals changes（对待目标的态度发生了变化）意思一致。",
+    C: "problem（问题）是第 4 段开头说的空虚、沮丧，后面已经转折，这里带来的是 positive view（积极的人生观）。",
+    D: "hope（希望）和前面态度的改变（changes）对不上，也不是这里说的意思。" },
+  k: "猜词义：顺着 This 往前找",
+  e: "遇到 This + 生词，不要硬猜，顺着 This 往前看一两句，就能找到它的意思。" },
+"40": {
+  ask: "问的是：作者写这篇文章的主要目的是什么。先看最后一段用 So（所以）引出的结论和提醒。",
+  m: [
+    ["C|enjoy","就是这个动作",20,"enjoying","最后一段开头说，要通过 enjoying（享受）过程和庆祝进步，来感受满足感。C 选项用的就是这个词。","享受","享受"],
+    ["C|the process","就是这个词",20,"the process","这一句明确说要享受的是 the process（过程），和 C 选项一字不差。","过程","过程"],
+    ["C|along the way","一字不差",21,"along the way","最后一句说，真正的幸福蕴含在你 along the way（一路走来）取得的进步里。C 选项也用了这个词组。","一路前行","一路走来"],
+    ["C|advise","末尾在提醒大家",21,"remember","作者最后用 So（所以）和 remember（请记住）来提醒读者别只盯最终目标，这就是在 advise（建议）人们。","建议","请记住"] ],
+  l: "最后一段提醒大家记住幸福在沿途的进步里，要享受过程，所以作者的目的是选 C。",
+  w: {
+    A: "“有意义生活的方法”说得太大了，文章主要围绕 goal（目标）、process（过程）和 progress（进步）来讲。",
+    B: "felt nothing（毫无感觉）只是第 3 段举的朋友的例子，不是写整篇文章的主要目的。",
+    C: "和最后一段的 enjoying the process（享受过程）和 along the way（一路走来）一致。",
+    D: "原文重点是教大家通过享受过程、celebrating the progress（庆祝进步）获得幸福，不是找无法幸福的原因。" },
+  k: "写作目的：看最后一段的建议",
+  e: "容易错选 B，因为第 3、4 段解释了达成目标后的空虚，但那是引出最后“享受过程”的建议。" },
+"41": {
+  ask: "这一空在第 2 段的最后。前两句都在讲糖画在明朝、清朝的历史，要选一句顺着时间往下接的话。",
+  z: "而现在在中国的许多地区依然能见到它",
+  m: [
+    ["C|And now","时间转到现在",4,"At that time","上一句用 At that time（那时）讲过去人们靠糖画谋生。本句用 And now（而现在）把时间转到现在，前后正好衔接。","而现在","那时"],
+    ["C|it","指的是",3,"Sugar painting","C 选项里的 it（它），指的是第 2 段开头说的 Sugar painting（糖画）。","它","糖画"],
+    ["C|still","从过去延续到现在",3,"started from the Ming Dynasty","第 2 段开头说糖画 started from the Ming Dynasty（起源于明朝），并在清朝流行起来。C 选项的 still（依然）说明这项老手艺一直流传到现在。","依然","起源于明朝"] ],
+  l: "前面讲明清时期和“那时”，这里顺着时间转到“而现在”，所以填 C。",
+  w: {
+    A: "“糖画与普通绘画非常不同”讲的是画法，不是历史延续，填在第 4 段的第 43 空。",
+    B: "“糖画艺人的数量越来越少”讲的是现状危机，用来引出第 5 段的转折，填在第 45 空。",
+    C: "用 And now（而现在）接住上一句的 At that time（那时），it 也正好指糖画。",
+    D: "“用勺子做糖画非常简单”和第 4 段说 have to make the work very quickly（必须非常快地完成作品）对不上，是多出来的选项。",
+    E: "“付完钱后转动箭头”是选图案的步骤，第 2 段还没有说到转盘，填在第 42 空。",
+    F: "“越来越多的孩子喜欢做糖画”，原文没有提到孩子做糖画，是多出来的选项。",
+    G: "“作画前先把糖加热”讲的是制作糖浆的方法，填在第 4 段的第 44 空。" },
+  k: "七选五：抓时间词衔接上下句",
+  e: "容易错选 B，以为第 2 段结尾也可以说现在艺人变少了，但第 5 段后面才有 However（然而）来接 B。" },
+"42": {
+  ask: "这一空在第 3 段中间。前面说了带可旋转箭头的木盘，下一句说箭头指向的图案，中间缺了让箭头转起来的那一步。",
+  z: "付完钱后，人们转动箭头并等待它停下来",
+  m: [
+    ["E|turn","正好能转",7,"revolvable","前面说木盘上有一个 revolvable（可旋转）的箭头。既然可以旋转，人们就可以去 turn（转动）它。","转动","可旋转"],
+    ["E|the arrow","下一句接着说它",10,"the arrow","下一句说，the arrow（箭头）指向的图案就是艺人要画的糖画。本句里也有 the arrow（箭头），前后紧扣。","箭头","箭头"],
+    ["E|wait until it stops","停下才指到图案",10,"pointed to","选项里的 it（它）指的是 the arrow（箭头）。只有等箭头停下来，才能看出它 pointed to（指向）哪个图案。","等待它停下来","指向"] ],
+  l: "先转动箭头、等它停下，下一句才说箭头指向的图案，步骤完全连贯，所以填 E。",
+  w: {
+    A: "“糖画与普通绘画不同”是在讲作画工具，不是转盘选图案，填在第 4 段的第 43 空。",
+    B: "“糖画艺人数量变少”和转盘选图案没有关系，填在第 5 段的第 45 空。",
+    C: "“现在在中国许多地区还能见到它”承接的是第 2 段的历史，填在第 41 空。",
+    D: "“用勺子制作糖画很简单”和这一段讲的转盘选图案无关，是多出来的选项。",
+    E: "先转动箭头并等待它停下，正好接在介绍转盘之后、箭头指向图案之前。",
+    F: "“越来越多的孩子喜欢做糖画”和选图案的步骤没有关系，是多出来的选项。",
+    G: "“先把糖加热来做糖浆”讲的是熬糖浆，第 3 段还没讲到制作过程，填在第 44 空。" },
+  k: "七选五：按动作顺序找缺的步骤",
+  e: "" },
+"43": {
+  ask: "这一空在第 4 段开头，要能概括整段内容。先看下一句怎样介绍糖画用的工具，再选句子。",
+  z: "糖画与普通的绘画非常不同",
+  m: [
+    ["A|Sugar painting","说的就是糖画",12,"The sugar painters","下一句接着说 The sugar painters（糖画艺人）怎么画画，正好承接本句开头提到的糖画。","糖画","糖画艺人"],
+    ["A|very different from normal painting","下一句讲哪里不同",12,"use syrup (糖浆) as the material, a spoon as the \"paintbrush\", and a smooth slab (台面) as the \"paper\"","下一句说，艺人用 syrup（糖浆）当材料、用 spoon（勺子）当“画笔”、用 smooth slab（光滑台面）当“画纸”。这三样和普通画画用的颜料、笔、纸完全不一样，正说明它与普通绘画非常不同。","与普通的绘画非常不同","以糖浆作材料，以勺子作“画笔”，以光滑的台面作“画纸”"] ],
+  l: "下一句用糖浆、勺子、台面说明糖画画法特别，所以第 4 段开头填 A：糖画与普通绘画非常不同。",
+  w: {
+    A: "下一句说用糖浆、勺子和台面作画，正好说明它和普通绘画非常不同。",
+    B: "“糖画艺人数量变少”讲的是传承问题，和第 4 段讲的制作工具无关，填在第 45 空。",
+    C: "“现在在中国许多地区还能见到它”接在第 2 段的历史后面，填在第 41 空。",
+    D: "第 4 段后面说糖浆冷却后可能变硬、艺人 have to make the work very quickly（必须非常快地完成），没说很简单，是多余项。",
+    E: "“转动箭头并等待它停下”属于第 3 段的转盘选图，填在第 42 空。",
+    F: "“越来越多的孩子喜欢做糖画”，这一段没有写孩子，是多出来的选项。",
+    G: "“为了制作糖浆先把糖加热”太具体，且第 4 段开头还没提到糖浆，填在第 44 空。" },
+  k: "七选五：段落开头概括全段",
+  e: "容易错选 D，因为后面出现了 spoon（勺子），但原文说必须画得很快，没有说用勺子做很简单。" },
+"44": {
+  ask: "这一空在第 4 段中间。上一句提到了糖浆，下一句说糖浆冷却后会变硬，看看中间要补上哪一步。",
+  z: "为了制作糖浆，他们在作画前必须先把糖加热",
+  m: [
+    ["G|the syrup","承接上一句",12,"syrup","上一句刚提到糖画艺人用 syrup（糖浆）作材料，本句立刻说 To make the syrup（为了制作糖浆），前后接得很紧。","糖浆","糖浆"],
+    ["G|they","指的是",12,"The sugar painters","G 选项里的 they（他们），指的是上一句开头的 The sugar painters（糖画艺人）。","他们","糖画艺人"],
+    ["G|make sugar hot","和下一句冷热相对",14,"if it cools","下一句里的 it（它）指的是 the syrup（糖浆），说 if it cools（冷却后）may become solid（可能变硬成为固体）。本句先 make sugar hot（把糖加热）熬成热糖浆，下一句才会有冷却的问题。","把糖加热","冷却后"] ],
+  l: "本句先说把糖加热做成糖浆，下一句才接着说糖浆冷却会变硬，前后紧扣，所以填 G。",
+  w: {
+    A: "“糖画与普通绘画非常不同”放在第 4 段开头，用来引出整段，填在第 43 空。",
+    B: "“糖画艺人数量变少”讲的是传承问题，和熬糖浆无关，填在第 45 空。",
+    C: "“现在在中国许多地区还能见到它”承接第 2 段的历史，填在第 41 空。",
+    D: "这一空后面讲的是糖浆冷却变硬，不是在说用勺子画画简单，是多出来的选项。",
+    E: "“转动箭头并等待它停下”是第 3 段选图案的步骤，填在第 42 空。",
+    F: "“越来越多的孩子喜欢做糖画”和熬糖浆无关，是多出来的选项。",
+    G: "前接上一句的 syrup（糖浆），后接下一句的 if it cools（冷却后），两边严丝合缝。" },
+  k: "七选五：抓“加热”和“冷却”呼应",
+  e: "" },
+"45": {
+  ask: "这一空在第 5 段开头。下一句用 However（然而）开头，还有 them（他们），要找一句意思相反、且提到一群人的句子。",
+  z: "糖画艺人的数量正在变得越来越少",
+  m: [
+    ["____","下一句用转折词",18,"However","下一句开头是 However（然而），说明本句和下一句的意思正好相反。","","然而"],
+    ["B|getting smaller","和下一句意思相反",18,"still continue to keep this art","下一句说，仍有一些人坚持传承这项艺术。前面应该先说令人担心的现状：艺人的数量 getting smaller（变得越来越少），这样才会有转折。","变得越来越少","仍在坚持传承这项艺术"],
+    ["B|sugar painters","下一句用它代替",18,"them","下一句 some of them（他们中的一些人）里的 them（他们）是复数，指的就是本句里的 sugar painters（糖画艺人）。","糖画艺人","他们"] ],
+  l: "本句先说糖画艺人越来越少，下一句用“然而”转折并用“他们”指代糖画艺人，所以填 B。",
+  w: {
+    A: "“糖画与普通绘画不同”说的是画法，和下一句的坚持传承构不成转折，填在第 43 空。",
+    B: "既有复数名词 sugar painters（糖画艺人）对应 them，又和下一句的坚持传承构成转折。",
+    C: "“现在在中国许多地区还能见到它”是第 2 段的历史延续，填在第 41 空。",
+    D: "“用勺子制作糖画很简单”里没有人，下一句的 them（他们）找不到指谁，是多出来的选项。",
+    E: "“转动箭头并等待它停下”是第 3 段选图案的步骤，填在第 42 空。",
+    F: "“越来越多的孩子喜欢做糖画”是好消息。它和下一句 However（然而）后的坚持传承不相反，是多出来的选项。",
+    G: "“为了制作糖浆先把糖加热”讲的是制作方法，填在第 4 段的第 44 空。" },
+  k: "七选五：看转折和 them 指代",
+  e: "容易错选 F，因为它里也有复数人群 kids（孩子），但“越来越多人喜欢”和 However（然而）后面的意思不相反。" },
+"46": {
+  ask: "这一空是金（A）说的话。先看金前面说想做什么，再看下一句李明（B）给他推荐了什么。",
+  z: "我可以给他们买什么呢",
+  m: [
+    ["D|them","指的是",2,"my family","D 选项里的 them（他们），指的是前一句里的 my family（家人）。","他们","家人"],
+    ["D|buy","前一句想做的事",2,"choose some gifts","前一句金说想给家人 choose some gifts（挑些礼物），接着自然会问可以买什么。","买","挑些礼物"],
+    ["____","下一句的回答",3,"such as tea and silk","下一句李明推荐了杭州的特产，such as tea and silk（比如茶叶和丝绸）。既然李明在推荐买什么，金问的就是“我可以给他们买什么”。","","比如茶叶和丝绸"] ],
+  l: "金想给家人挑礼物，李明接着推荐了茶叶和丝绸，所以金问的是“我能给他们买什么呢”，选 D。",
+  w: {
+    A: "“最近怎么样”是打招呼问近况，下一句李明是在推荐特产，不是回答近况。",
+    B: "“我能帮你做什么”是主动帮别人时说的话，可这里是金在向李明请教。",
+    C: "“你的旅行怎么样”用来问已经开始或结束的旅行，可金说 next week（下周）才去杭州，还没出发。",
+    D: "问“我能给他们买什么呢”，正好接住前一句给家人挑礼物，也引出下一句的推荐。" },
+  k: "补全对话：向朋友请教买什么礼物",
+  e: "容易错选 B，但 What can I do for you? 是“我能帮你什么”，这里是金请李明帮忙，方向反了。" },
+"47": {
+  ask: "这一空是金（A）的问句，李明（B）在下一句回答他。看李明回答了什么，就能推出金问了什么。",
+  z: "你最喜欢什么茶",
+  m: [
+    ["____","上一句刚提到",3,"tea","上一句李明刚推荐了杭州的 tea（茶叶）和丝绸，这一句金接着顺着茶来问。","","茶叶"],
+    ["C|What's your favourite tea","下一句的回答",5,"I like green tea best","下一句李明回答 I like green tea best（我最喜欢绿茶）。like … best 和 favourite 都是“最喜欢”的意思，一问一答正好对上。","你最喜欢什么茶","我最喜欢绿茶"] ],
+  l: "李明回答说最喜欢绿茶，所以金问的是“你最喜欢什么茶”，选 C。",
+  w: {
+    A: "问“你多久喝一次茶”，要回答频率，下一句李明只说了 I like green tea best（我最喜欢绿茶），没说频率。",
+    B: "问“品茶最好的地方在哪里”，要回答地点，下一句李明先回答的是 I like green tea best（我最喜欢绿茶）。",
+    C: "问“你最喜欢什么茶”，正好和下一句的 I like green tea best（我最喜欢绿茶）对上。",
+    D: "问“你为什么喜欢喝茶”，要回答原因，李明没有说喜欢喝茶的原因。" },
+  k: "补全对话：问最喜欢什么茶",
+  e: "容易错选 B，因为下一句提到了 near the West Lake（西湖附近），但那是说明龙井茶产在哪里，不是品茶的地方。" },
+"48": {
+  ask: "这一空是金（A）说的话。注意空格后面紧跟着 I think they'll like it（我想他们会喜欢的），找出 they 和 it 指的是什么。",
+  z: "我要给家人买一些",
+  m: [
+    ["D|my family","后一句用它代替",6,"they","空格后面说 they'll like it（他们会喜欢的）。这里的 they（他们）是复数，指的就是 D 选项里的 my family（家人）。","家人","他们"],
+    ["it","指的是",5,"green tea","空格后面的 it（它）是单数，指的是上一句李明介绍的 green tea（绿茶），也就是 Longjing（龙井茶）。","","绿茶"],
+    ["D|some","指要买的东西",5,"Longjing","D 选项的 some（一些）指的就是一些 Longjing（龙井茶）。买了给家人，才会有后面“我想他们会喜欢的”。","一些","龙井茶"] ],
+  l: "空格后有 they（他们）指家人，所以这一空要说给家人买一些茶叶，选 D。",
+  w: {
+    A: "“采茶很难”里没有提到家人，后面的 they（他们）找不到指谁。",
+    B: "“我要去欣赏一场茶艺表演”里没有提到家人，后面的 they（他们）也找不到指谁。",
+    C: "“买绿茶很容易”里没有提到家人，后面的 they（他们）同样找不到指谁。",
+    D: "“我要给家人买一些”，既提到家人对应 they，又照应开头给家人挑礼物的计划。" },
+  k: "补全对话：看后面 they 指谁",
+  e: "做这类题一定要看空格后紧跟着的代词，只有 D 选项提到了家人，能接上后面的 they（他们）。" },
+"49": {
+  ask: "这一空是李明（B）说的话。先看上一句金想了解什么，再看空格后面的 there（那里）和下一句的 visit it（参观它）。",
+  z: "那里有一座丝绸博物馆",
+  m: [
+    ["C|a silk museum","回应上一句的要求",8,"learn more about silk","上一句金说想 learn more about silk（了解更多关于丝绸的知识）。李明推荐 a silk museum（一座丝绸博物馆），正好可以去了解丝绸。","一座丝绸博物馆","了解更多关于丝绸的知识"],
+    ["C|a silk museum","后一句用它代替",9,"there","后一句说 You can find out how silk is made there（你可以在那里了解丝绸是怎么制作出来的）。句尾的 there（那里）指的就是本句的丝绸博物馆。","一座丝绸博物馆","那里#2"],
+    ["C|a silk museum","下一句用它代替",10,"it","下一句金说 I can't wait to visit it（我迫不及待想去参观了）。这里的 it（它）是单数地点，指的也是丝绸博物馆。","一座丝绸博物馆",""] ],
+  l: "既能了解丝绸，又能被后文的 there（那里）和 visit it（参观它）指代，只有丝绸博物馆，选 C。",
+  w: {
+    A: "A 项是 a water park（水上乐园），和了解丝绸无关，在那里也看不到丝绸是怎么制作的。",
+    B: "“丝绸摸起来很柔软”说的是手感，不是一个地方，接不上后面的 there（那里）和 visit it（参观它）。",
+    C: "“那里有一座丝绸博物馆”，既能了解丝绸制作，又正好对应后面的 there 和 visit it。",
+    D: "“丝绸又好又便宜”说的不是地方，接不上后面的 there（那里）和 visit it（参观它）。" },
+  k: "补全对话：按后文线索找地点",
+  e: "容易错选 B 或 D，因为它们都提到了 silk（丝绸），但它们都不是可以“去参观”的地点。" },
+"50": {
+  ask: "这一空是李明（B）最后说的话。看上一句金对李明说了什么，选出礼貌的回应。",
+  z: "不客气",
+  m: [
+    ["____","回应上一句的道谢",10,"Thanks for your help","上一句金说 Thanks for your help（谢谢你的帮助）。别人向你道谢，礼貌的回答就是“不客气”。","","谢谢你的帮助"] ],
+  l: "回应别人的感谢要说“不客气”，也就是 You're welcome，所以选 A。",
+  w: {
+    A: "You're welcome（不客气）是回答别人感谢的常用语，和上一句完全对应。",
+    B: "“好主意”用来回应别人的建议，上一句金是在道谢，不是提建议。",
+    C: "“你应该快点”是催促别人，用来回答道谢不合常理。",
+    D: "“听到这个消息我很难过”用来安慰遇到坏事的人，和道谢无关。" },
+  k: "补全对话：回应别人的感谢",
+  e: "" },
+"51": {
+  z: "安静",
+  m: [
+    ["____","下一句在说明",4,"No one spoke","下一句说 No one spoke（没有人说话）。大家都不说话，说明观众席变得很安静。","","没有人说话"],
+    ["____","再下一句也在说明",5,"Everyone held their breath","再下一句说 Everyone held their breath（每个人都屏住了呼吸），连大气都不敢出，更说明全场安静下来了。","","每个人都屏住了呼吸"] ],
+  l: "没人说话、人人屏住呼吸，说明观众席变得安静下来，所以选 quiet（安静的）。",
+  r: "quiet 是形容词，放在系动词 became（变得）后面作表语，说明观众席当时的状态。",
+  w: {
+    A: ["adj.","a noisy street 吵闹的街道；be noisy 吵闹的","The sports hall became very noisy when the final race began.","决赛开始时，体育馆变得非常{吵闹}。","吵闹的和下一句 No one spoke（没有人说话）正好相反。"],
+    B: ["adj.","keep quiet 保持安静；be quiet 安静的","The whole playground became quiet before the 100-meter race started.","百米赛跑开始前，整个操场变得{安静}下来。","“观众席变得安静下来”，和后面的 No one spoke（没人说话）、held their breath（屏住呼吸）一致。"],
+    C: ["adj.","feel bored 感到无聊；be bored with… 对……厌倦","Some students felt bored while waiting for the long race to start.","等待长跑开始时，一些学生感到{无聊}。","后文说大家 held their breath（屏住呼吸）、目光集中在两位选手身上，不是无聊。"],
+    D: ["adj.","a stupid mistake 愚蠢的错误；be stupid 愚蠢的","He thought it was stupid to give up just before the finish line.","他觉得快到终点线时放弃是{愚蠢的}。","观众席变得“愚蠢”，意思说不通。"] },
+  k: "形容词辨析：看后两句的描写",
+  e: "" },
+"52": {
+  z: "目光",
+  m: [
+    ["All","固定搭配",6,"on two runners","All eyes were on… 是常用说法，意思是“所有人的目光都集中在……身上”。这里说大家都在看两位选手。","所有的","在两位选手身上"],
+    ["____","大家在看这两位",6,"Mark, the favourite for the winner, and a newcomer, Jim","冒号后面写出了大家关注的对象：夺冠热门马克和新人吉姆。观众看着他们，集中的自然是“目光”。","","夺冠热门马克，以及新人吉姆"] ],
+  l: "“所有的目光都集中在两位选手身上”，固定用 All eyes were on…，所以选 eyes（眼睛；目光）。",
+  r: "eyes 是可数名词 eye 的复数，作句子的主语。前面有 All（所有的），后面的谓语动词是复数 were，所以 eye 直接加 s。",
+  w: {
+    A: ["n.","shake hands 握手；give sb. a hand 帮某人一把","All hands were raised when the coach asked for help.","教练求助时，所有的{手}都举了起来。","观众坐在看台上，不可能把所有的“手”放到两位选手身上。"],
+    B: ["n.","take risks 冒险；at the risk of… 冒着……的风险","Many health risks come from running without a proper warm-up.","不充分热身就跑步会带来许多健康{风险}。","“所有的风险都在两位选手身上”，和观众屏息观赛的画面对不上。"],
+    C: ["n.","all eyes are on… 所有的目光都集中在……；keep an eye on… 照看……","All eyes were on the young runner near the finish line.","终点线附近，所有的{目光}都集中在这位年轻选手身上。","“所有的目光都集中在两位选手身上”，搭配和意思都完全正确。"],
+    D: ["n.","play with toys 玩玩具；a toy car 玩具车","All the toys were put away before the boys went running.","男孩们去跑步前，所有的{玩具}都收好了。","正式的男子 3000 米赛跑现场，不会说“所有的玩具都在两位选手身上”。"] },
+  k: "名词辨析：all eyes on 搭配",
+  e: "" },
+"53": {
+  z: "最优秀的",
+  m: [
+    ["Mark","上一句也夸他",6,"the favourite for the winner","上一句介绍马克是 the favourite for the winner（夺冠热门），说明他水平非常高。","马克","夺冠热门"],
+    ["____","说明他实力强",7,"very experienced","前半句说马克 very experienced（经验十分丰富），被大家看作全国顶尖的长跑运动员。所以要选夸他实力最好的词。","","经验十分丰富"] ],
+  l: "马克是夺冠热门又经验丰富，被认为是全国最优秀的长跑运动员，所以选 finest（最优秀的）。",
+  r: "finest 是形容词 fine 的最高级，修饰后面的名词短语 3000 meters runner。前面有 the，后面有范围 in the country（在全国），所以用最高级；fine 以 e 结尾，直接加 st。",
+  w: {
+    A: ["adj.","the finest + 名词 最优秀的……","She is one of the finest runners in our city.","她是我们市{最优秀的}跑步选手之一。","全国“最优秀的”长跑运动员，正好对应夺冠热门和经验丰富。"],
+    B: ["adj.","at worst 最坏情况下；the worst + 名词 最差的……","That rainy afternoon was the worst day for an outdoor race.","那个下雨的下午是户外比赛{最差的}一天。","马克是夺冠热门，不可能是全国“最差的”运动员。"],
+    C: ["adj.","be busy with… 忙于……；the busiest 最忙的","Saturday is usually the busiest day at the city sports center.","周六通常是市体育中心{最忙的}一天。","说他是全国“最忙的”长跑运动员，和夺冠热门、经验丰富接不上。"],
+    D: ["adj.","at a high speed 高速；the highest score 最高分","Tom got the highest score in the school sports test.","汤姆在学校体育测试中拿到了{最高的}分数。","high 一般用来形容高度或分数，不用来说运动员水平优秀。"] },
+  k: "形容词最高级辨析：finest 含义",
+  e: "容易不认识 finest，它是 fine（优秀的、好的）的最高级，意思是“最优秀的”。" },
+"54": {
+  z: "但",
+  m: [
+    ["he","指的是",8,"Jim","本句的 he（他），指的是上一句里的 Jim（吉姆）。","他#1","吉姆"],
+    ["amazed sports fans","和上一句意思相反",8,"almost unknown","上一句说几个月前吉姆还 almost unknown（几乎默默无闻）。本句说他把别人远远甩在身后，amazed sports fans（令体育迷们惊叹不已）。前后变化很大、意思相反，要用转折词。","令体育迷们惊叹不已","几乎默默无闻"] ],
+  l: "以前默默无闻，后来却令体育迷惊叹不已，前后意思转折，所以选 But（但是）。",
+  r: "But 是并列连词，放在句首表示转折，引出和上一句相反的情况。因为位于句首，首字母要大写。",
+  w: {
+    A: ["conj.","whether … or not 是否……；whether … or… 无论……还是……","Whether he can join the race depends on his health.","他{是否}能参加比赛取决于他的身体状况。","Whether 表示“是否”，填进去句子不完整，也没有转折意思。"],
+    B: ["conj.","if + 条件句 如果……","If you practice every morning, you will run much faster.","{如果}你每天早上练习，你就会跑得快得多。","If 表示“如果”，这里讲的是已经发生的真实表现，不是假设。"],
+    C: ["conj.","but 表转折，不和 although / though 连用","Leo was new to the team. But he surprised everyone there.","利奥是队里的新人。{但是}他让那里的每个人都大吃一惊。","前面默默无闻，后面令体育迷惊叹，用 But（但是）转折最恰当。"],
+    D: ["conj.","A or B ……或者……；祈使句 + or… 否则……","You can run in the morning, or you can train after school.","你可以早上跑步，{或者}放学后去训练。","Or 表示“或者”或“否则”，这里不是选择，也不是提醒后果。"] },
+  k: "连词辨析：前后转折用 But",
+  e: "" },
+"55": {
+  z: "激动人心的",
+  m: [
+    ["It","指的是",1,"The Men's 3000 Meters Race","本句开头的 It（这），指的是标题里的 The Men's 3000 Meters Race（男子 3000 米赛跑）。","这","男子 3000 米赛跑"],
+    ["____","顶尖老将出场",7,"the finest 3000 meters runner in the country","第 2 段先说马克是全国最优秀的 3000 米长跑运动员。","","全国最优秀的 3000 米长跑运动员"],
+    ["____","黑马新人紧追",9,"amazed sports fans","接着又说新人吉姆连连甩开对手，令体育迷们惊叹不已。","","令体育迷们惊叹不已"],
+    ["____","大家都在期待结果",10,"finish second or maybe third","上一句说许多人认为吉姆能 finish second or maybe third（拿到第二名或者也许第三名）就已经很出色。本句末尾用了感叹号，说明大家对比赛很期待。","","拿到第二名或者也许第三名"] ],
+  l: "顶尖老将遇上黑马新人，观众充满期待，这将是一场激动人心的比赛，所以选 exciting（令人激动的）。",
+  r: "exciting 是形容词，放在名词 race（比赛）前面作定语。exciting 用来形容比赛让人激动，excited 才用来形容人感到激动。",
+  w: {
+    A: ["adj.","an exciting game 一场激动人心的比赛","We watched an exciting football match on the playground yesterday.","昨天我们在操场上看了一场{令人激动的}足球比赛。","顶尖老将对上黑马新人，正是一场“令人激动的”比赛。"],
+    B: ["adj.","a boring movie 一部无聊的电影","Nobody wants to watch a boring game on a sunny weekend.","没人想在晴朗的周末看一场{无聊的}比赛。","全场屏息期待高手对决，和“无聊的”正好相反。"],
+    C: ["adj.","be dangerous to do sth. 做某事很危险","Running on a wet track can be a dangerous activity.","在湿滑的跑道上跑步可能是一项{危险的}活动。","赛前大家期待的是精彩对决，原文没有说 3000 米赛跑很危险。"],
+    D: ["adj.","modern life 现代生活；a modern city 现代城市","Our city built a modern stadium for big sports games.","我们城市为大型体育赛事建了一座{现代的}体育场。","这里形容的是 race（比赛），不是在夸赛场或生活有多现代。"] },
+  k: "形容词辨析：看前文高手对决",
+  e: "括号里的 an(a) 是出题人故意这样写的，避免直接从 an 猜出元音开头的词，还是要看意思来选。" },
+"56": {
+  z: "开始了",
+  m: [
+    ["____","枪响前的动作",12,"raised his pistol","前面说发令员 raised his pistol（举起了发令枪），这是开跑前的准备动作。","","举起了发令枪"],
+    ["____","发令枪响了",13,"Bang","上一句只有一个拟声词 Bang!（砰！），这是发令枪响的声音。枪声一响，比赛就开始了。","","砰"],
+    ["____","下一句开始跑了",15,"For the first half","下一句接着写 For the first half（前半程中）两人奔跑的情况，可见这里正是比赛开始。","","前半程中"] ],
+  l: "发令员举枪、“砰”的一声枪响，紧接着比赛就开始了，所以选 started（开始）。",
+  r: "started 是谓语动词，主语是 The race（比赛）。整篇故事讲的是过去发生的事，用一般过去时；start 直接加 ed，变成 started。",
+  w: {
+    A: ["v.","finish doing sth. 完成做某事","The runners finished the long race in twelve minutes.","选手们在十二分钟内{结束}了这场长跑比赛。","发令枪刚响，还没开始跑，不可能立刻就“结束”了。"],
+    B: ["v.","start to do / start doing sth. 开始做某事","The school sports meeting started at eight o'clock this morning.","学校运动会今天早上八点{开始}了。","发令枪一响，比赛“开始”了，顺着时间顺序完全合理。"],
+    C: ["v.","fight for… 为……而战；fight with… 与……搏斗","The brave soldiers fought hard to protect their hometown.","勇敢的士兵们奋力{战斗}以保卫家乡。","“比赛战斗了”意思说不通，主语是比赛，不会去战斗。"],
+    D: ["v.","record a video 录视频；record the score 记录成绩","The coach recorded every runner's time with a watch.","教练用表{记录}了每位选手的成绩。","“比赛记录了”意思说不通，发令枪响后是比赛开始。"] },
+  k: "动词辨析：按赛场时间顺序",
+  e: "" },
+"57": {
+  z: "落后",
+  m: [
+    ["Jim","上一句并肩领先",15,"in the leading group","上一句说前半程吉姆和马克一起 in the leading group（在领先集团中）奔跑，两人离得很近。","吉姆","在领先集团中"],
+    ["____","说明两人的名次",16,"in second place","本句说在 1700 米处，吉姆 in second place（位居第二）。马克领跑在前，吉姆排第二，就在马克后面大约一米。","","位居第二"] ],
+  l: "吉姆排在第二名，自然是在领跑的马克后面大约一米，所以选 behind（在……后面）。",
+  r: "behind 是介词，放在人名 Mark 前面，说明吉姆的位置在马克后面、落后于马克。",
+  w: {
+    A: ["prep.","fall behind 落后；behind sb. 在某人后面","Tom ran right behind his teammate during the whole race.","整场比赛中，汤姆一直紧跑在队友{后面}。","吉姆排第二，落后马克一米，也就是在马克“后面”，意思完全对得上。"],
+    B: ["prep.","sit opposite sb. 坐在某人对面","The new sports center sits right opposite our middle school.","新的体育中心就在我们中学{对面}。","跑步时大家都朝同一个方向跑，不会在马克“对面”一米处。"],
+    C: ["prep.","including + 名词 包括……在内","Ten boys joined the race, including my deskmate Peter.","十个男孩参加了比赛，{包括}我的同桌彼得。","“吉姆排第二，包括马克大约一米”，意思完全说不通。"],
+    D: ["prep.","during the race 在比赛期间；during the holiday 在假期期间","The crowd cheered loudly for the runners during the race.","比赛{期间}，观众为选手们大声欢呼。","during 后面要接一段时间，不能放在人名 Mark 前面。"] },
+  k: "介词辨析：按名次判断前后位置",
+  e: "" },
+"58": {
+  z: "突然",
+  m: [
+    ["were cheering","气氛突然反转",17,"fell silent again","本句前半部分说人群原本 were cheering（正在欢呼），后半部分说他们 fell silent again（再次陷入了寂静）。声音一下子消失，说明发生了意想不到的事。","正在欢呼","再次陷入了寂静"],
+    ["____","下一句说出意外",18,"Mark fell down","下一句紧接着交代原因：Mark fell down（马克摔倒了）。跑得好好的却摔倒，这是一件很突然的意外。","","马克摔倒了"] ],
+  l: "正欢呼着却一下子安静下来，因为马克意外摔倒了，所以选 Suddenly（突然）。",
+  r: "Suddenly 是副词，由形容词 sudden 加 ly 变来，放在句首修饰整句话，说明后面的事发生得很突然。位于句首，首字母要大写。",
+  w: {
+    A: ["adv.","luckily 位于句首常加逗号，修饰整句话","Luckily, the young runner was not hurt in the fall.","{幸运的是}，那位年轻选手在摔倒时没有受伤。","马克摔倒受了重伤，这不是幸运的事，不能用“幸运地”。"],
+    B: ["adv.","rain heavily 下大雨；breathe heavily 沉重地喘气","He breathed heavily after finishing the 3000-meter race.","跑完三千米后，他{沉重地}喘着气。","“沉重地、猛烈地”不能用来引出人群一下子安静下来的意外。"],
+    C: ["adv.","hardly ever 几乎从不；本身表否定，不和 not 连用","The shy newcomer hardly talked to anyone before the big race.","大赛开始前，这位害羞的新人{几乎不}和任何人交谈。","“人群几乎没有再次安静”，和下一句马克摔倒、全场寂静正好相反。"],
+    D: ["adv.","all of a sudden 突然；suddenly 突然","Suddenly, a dark cloud covered the sun over the playground.","{突然}，一朵乌云遮住了操场上空的太阳。","用来引出马克意外摔倒、人群瞬间安静的场面，最贴切。"] },
+  k: "副词辨析：引出赛场突发意外",
+  e: "" },
+"59": {
+  z: "站起来",
+  m: [
+    ["He","指的是",18,"Mark","本句开头的 He（他），指的是上一句摔倒的 Mark（马克）。","他","马克"],
+    ["____","上一句摔倒了",18,"fell down","上一句说马克 fell down（摔倒了）。摔倒在跑道上，接下来想做的动作自然是“站起来”，可惜失败了。","","摔倒"] ],
+  l: "马克摔倒了，试着站起来却没能成功，所以选 get up（站起来；起身）。",
+  r: "get up 是动词短语。前面是 tried to（试图去……），to 后面的动词用原形，所以是 get up，不变形。",
+  w: {
+    A: ["v. phr.","get up 起床；站起来","After falling on the track, he tried to get up quickly.","在跑道上摔倒后，他努力想快点{站起来}。","摔倒之后试图“站起来”，和上一句的 fell down（摔倒）完全衔接。"],
+    B: ["v. phr.","wake up 醒来；wake sb. up 叫醒某人","I set an alarm to wake up early for morning practice.","我定了闹钟，好早点{醒来}参加晨练。","马克是在跑步时摔倒，不是睡着了，不需要“醒来”。"],
+    C: ["v. phr.","take up a hobby 开始一项爱好；take up space 占地方","My sister decided to take up running to keep healthy.","我姐姐决定{开始从事}跑步来保持健康。","“他试图开始从事，但失败了”，后面没有接事情，意思也不通。"],
+    D: ["v. phr.","call sb. up 给某人打电话","Please remember to call up your coach after the match.","比赛结束后，请记得给你的教练{打电话}。","在赛场上摔倒后不是要“打电话”，后面也没有接人。"] },
+  k: "动词词组辨析：四个 up 短语",
+  e: "容易把 get up（站起来；起床）和 wake up（醒来）弄混，摔倒后起身用的是 get up。" },
+"60": {
+  z: "退出",
+  m: [
+    ["He","指的是",18,"Mark","本句的 He（他），指的还是前面摔倒的 Mark（马克）。","他","马克"],
+    ["____","上一句站不起来",19,"failed","上一句说马克试着站起来，却 failed（失败了），根本没法接着跑。","","失败了"],
+    ["____","因为伤得太重",20,"hurt seriously","前半句说他 hurt seriously（伤得很重），所以不得不退出这场比赛。","","伤得很重"] ],
+  l: "马克站不起来又伤得很重，只能退出比赛，所以选 leave（离开；退出）。",
+  r: "leave 是动词。前面是 had to（不得不），had to 后面接动词原形，所以用 leave，不变成 left。",
+  w: {
+    A: ["v.","return to… 返回某地；return sth. 归还某物","He had to return to the classroom for his sports shoes.","他不得不{返回}教室去拿他的运动鞋。","马克伤得站不起来，没法“返回”比赛，而且 return 表示返回某地要加 to。"],
+    B: ["v.","continue to do / continue doing sth. 继续做某事","After a short rest, we decided to continue our training.","短暂休息后，我们决定{继续}我们的训练。","他伤得很重又站不起来，不可能“继续”比赛。"],
+    C: ["v.","achieve one's dream 实现梦想；achieve a goal 实现目标","She works hard every day to achieve her running dream.","她每天刻苦训练，只为{实现}自己的跑步梦想。","比赛不能说“实现”，而且他受伤后根本完不成比赛。"],
+    D: ["v.","leave the race 退出比赛；leave for… 动身去……","Because of a bad knee, he had to leave the game.","因为膝盖有伤，他不得不{退出}比赛。","伤得很重不得不“退出”比赛，和上一句起不来完全一致。"] },
+  k: "动词辨析：受伤后的必然结果",
+  e: "" },
+"61": {
+  z: "推倒",
+  m: [
+    ["they","指的是",21,"The crowd","本句后半句的 they（他们），指的是前面刚提到的 The crowd（观众们）。","","观众们"],
+    ["____","吉姆紧跟在身后",16,"about a metre behind Mark","前面说过，吉姆 about a metre behind Mark（落后马克大约一米），离得非常近。","","落后马克大约一米"],
+    ["____","马克之前摔倒了",18,"Mark fell down","接着 Mark fell down（马克摔倒了）。观众不知道他是腿抽筋，就误以为是身后的吉姆动了手。","","马克摔倒了"],
+    ["____","观众的反应",21,"shout at him angrily","后半句说观众们 shout at him angrily（愤怒地朝他大喊），这里的 him（他）指吉姆。只有以为吉姆做了坏事，观众才会这么生气。","","愤怒地朝他大喊"] ],
+  l: "吉姆紧跟在马克身后，马克摔倒后观众愤怒大喊，说明大家以为是吉姆推倒了马克，选 pushed（推；推倒）。",
+  r: "pushed 是谓语动词，动作发出者是吉姆，宾语是马克。故事讲的是过去的事，用一般过去时；push 直接加 ed，变成 pushed。",
+  w: {
+    A: ["v.","challenge sb. 挑战某人；challenge the record 挑战纪录","The newcomer challenged the school record in the 1000-meter race.","这位新人在一千米赛跑中{挑战}了校纪录。","赛场上向高手发起挑战是正常比赛，不会让观众愤怒大喊。"],
+    B: ["v.","protect sb. from… 保护某人免受……","The thick helmet protected the young rider during the race.","比赛时，厚实的头盔{保护}了这位年轻骑手。","保护马克是好事，观众不会因为吉姆保护马克而愤怒朝他大喊。"],
+    C: ["v.","push sb. 推某人；push the door 推门","A careless boy pushed my friend on the crowded playground yesterday.","昨天在拥挤的操场上，一个粗心的男孩{推}了我朋友一下。","观众以为是吉姆“推倒”了马克，才愤怒地朝他大喊，合情合理。"],
+    D: ["v.","laugh at sb. 嘲笑某人","The two friends laughed happily when they met after training.","训练后碰面时，两位朋友开心地{大笑}起来。","laugh 后面不能直接加人名 Mark，意思也解释不了马克为什么摔倒。"] },
+  k: "动词辨析：按观众的误会推动作",
+  e: "容易不注意 laugh 的用法，laugh 后面接某人必须加 at，不能直接说 laughed Mark。" },
+"62": {
+  z: "掉队",
+  m: [
+    ["____","前面原本排第二",16,"in second place","前面说在 1700 米处，吉姆 in second place（位居第二），一直跟在最前面。","","位居第二"],
+    ["____","前半句说没心思跑",23,"the race was over for Jim too","本句开头说 the race was over for Jim too（对吉姆来说比赛其实也结束了），说明他被冤枉后没心思再冲刺了。","","对吉姆来说比赛其实也结束了"],
+    ["____","名次滑到第七",23,"finished in seventh place","后面说他 finished in seventh place（最终获得第七名）。从第二掉到第七，空格后是 back，和 drop 组成 drop back（落后；掉队）。","","最终获得第七名"] ],
+  l: "从第二名慢慢落到第七名，固定词组 drop back 是“落后；掉队”，所以选 dropped。",
+  r: "dropped 是谓语动词，主语是 he（指吉姆）。讲的是过去的事，用一般过去时；drop 末尾是重读的一个元音加一个辅音，要双写 p 再加 ed，变成 dropped。",
+  w: {
+    A: ["v.","sit down 坐下；sit back 靠背坐着放松","After the long run, the tired boy sat on the grass.","长跑结束后，疲惫的男孩{坐}在草地上。","吉姆还在跑着完成比赛，不是“坐”回去。"],
+    B: ["v.","search for… 搜寻……","He searched his sports bag for his lost running shoes.","他在运动包里{搜寻}丢失的跑鞋。","search back 意思说不通，吉姆没有在跑道上找东西。"],
+    C: ["v.","fear sth. 害怕某事；fear to do sth. 害怕做某事","At first, the young player feared he might lose the game.","起初，这位年轻选手{害怕}自己可能会输掉比赛。","英语里没有 fear back 这种用法，也接不上掉到第七名。"],
+    D: ["v.","drop back 落后；掉队；drop off 掉落","Halfway through the race, Tom dropped from second to fifth place.","比赛进行到一半时，汤姆从第二名{落}到了第五名。","dropped back 是“落后掉队”，正好说明他从第二名掉到第七名。"] },
+  k: "动词搭配：drop back 落后掉队",
+  e: "记住赛跑里的常用词组 drop back（落后；掉队），不要只记得 drop 是“掉落”。" },
+"63": {
+  z: "难过",
+  m: [
+    ["____","遭到观众冤枉大喊",21,"shout at him angrily","前面观众误以为吉姆推倒了马克，shout at him angrily（愤怒地朝他大喊），him（他）指吉姆。被观众冤枉大骂，心里会很不好受。","","愤怒地朝他大喊"],
+    ["____","名次跌到第七",23,"finished in seventh place","吉姆受到影响，从第二名掉到 finished in seventh place（最终获得第七名），比赛也毁了。","","最终获得第七名"],
+    ["____","后来查清后才放松",26,"felt relieved","下一段裁判查清真相后，吉姆才 felt relieved（松了一口气）。可见在查清之前，他心里一直很难过。","","松了一口气"] ],
+  l: "被观众冤枉又只拿了第七名，吉姆对发生的一切感到非常难过，所以选 upset（难过的；沮丧的）。",
+  r: "upset 是形容词，放在系动词 was 后面作表语，说明吉姆当时的心情。",
+  w: {
+    A: ["adj.","a peaceful village 宁静的村庄；feel peaceful 感到平静","The small park was very peaceful in the early morning.","清晨，这座小公园非常{平静}。","被观众冤枉大骂，又没跑出好成绩，心里不会平静。"],
+    B: ["adj.","be upset about / by… 对……感到难过","Linda felt very upset after she lost the final race.","输掉决赛后，琳达感到非常{难过}。","对手受伤、自己被冤枉又痛失好名次，感到“难过”非常合理。"],
+    C: ["adj.","be crazy about… 对……着迷；go crazy 变得疯狂","The sports fans went crazy when their favorite team won.","心爱的球队获胜时，体育迷们变得{疯狂}起来。","原文没有说吉姆发狂，后文只说他 worried about Mark（担心马克）并去看望他。"],
+    D: ["adj.","feel relaxed 感到放松","After finishing the last race, all the runners felt relaxed.","跑完最后一场比赛后，所有选手都感到{放松}。","下一段查清真相后吉姆才放松下来，这时还没有查清，不会放松。"] },
+  k: "形容词辨析：结合前后心情变化",
+  e: "" },
+"64": {
+  z: "毫无",
+  m: [
+    ["they","指的是",25,"the judges","本句里的 they（他们），指的是前面刚提到的 the judges（裁判们）。","","裁判们"],
+    ["____","下一句吉姆的感受",26,"felt relieved","下一句说吉姆 felt relieved（松了一口气）。说明裁判看了录像后还了他清白，意外和他没关系。","","松了一口气"],
+    ["____","马克说不是他的错",27,"It's not your mistake","后面马克直接告诉吉姆 It's not your mistake（这不是你的错），It（这）指摔倒的意外，your（你的）指吉姆的。这说明吉姆和意外毫无关系。","","这不是你的错"] ],
+  l: "录像证明意外和吉姆无关，固定词组 have nothing to do with 是“与……毫无关系”，所以选 nothing。",
+  r: "nothing 是不定代词，作动词 had 的宾语。have nothing to do with… 是固定搭配，意思是“与……毫无关系”。",
+  w: {
+    A: ["pron.","not … anything 什么都不……；常用在否定句和疑问句里","Before the race, he did not say anything to others.","赛前，他没有对别人说{任何事}。","have anything to do with 一般用在否定句或疑问句里，这里没有 not。"],
+    B: ["pron.","have nothing to do with… 与……毫无关系","The cold rain had nothing to do with his mistake.","冰冷的雨和他的失误{毫无}关系。","have nothing to do with the accident 就是“与这起意外毫无关系”，和后文一致。"],
+    C: ["pron.","everything is ready 一切准备就绪","The coach prepared everything for the boys before the race.","赛前，教练为男孩们准备好了{一切}。","填进去变成“与这起意外有全部关系”，和还吉姆清白正好相反。"],
+    D: ["pron.","have something to do with… 与……有关","He wanted to tell the coach something about his sore leg.","关于他酸痛的腿，他想告诉教练{某件事}。","have something to do with 是“与……有关”，和后文吉姆松了口气相反。"] },
+  k: "不定代词：nothing 固定搭配",
+  e: "容易和 have something to do with（与……有关）混在一起，记住 nothing 才是“毫无关系”。" },
+"65": {
+  z: "我",
+  m: [
+    ["Such a thing","指的是",28,"a cramp (抽筋) in my leg","本句开头的 Such a thing（这种事），指的是上一句马克说的 a cramp in my leg（腿抽筋）。","这种事","腿抽筋"],
+    ["____","说话的人是马克",30,"Mark smiled","下一句引号外面写着 Mark smiled（马克就微笑着说道），说明这几句话都是马克亲口对吉姆说的。","","马克就微笑着说道"],
+    ["____","上一句用第一人称",28,"I","上一句马克用第一人称 I（我）说“我跑步时腿抽筋了”。紧接着说这种事几乎从没发生在我身上，同样要用第一人称。","","我"] ],
+  l: "引号里是马克在说自己腿抽筋，介词 to 后面用“我”的宾格，所以选 me。",
+  r: "me 是人称代词 I（我）的宾格，放在介词 to 后面作宾语。介词后面的人称代词要用宾格，所以用 me，不用 I。",
+  w: {
+    A: ["pron.","happen to me 发生在我身上；listen to me 听我说","Good luck finally came to me in the last race.","在最后一场比赛中，好运终于降临到了{我}身上。","这是马克在说自己，介词 to 后面用宾格 me（我），完全正确。"],
+    B: ["pron.","for you 给你的；talk with you 和你聊天","I brought a bottle of water for you after the race.","赛后我给{你}带了一瓶水。","腿抽筋的是马克自己，不是吉姆，所以不能说发生在“你”身上。"],
+    C: ["pron.","talk with him 和他说话；help him 帮他","The friendly coach walked over and talked with him quietly.","亲切的教练走过去，轻声和{他}聊了起来。","引号里是马克直接说的话，说自己要用 me，不用第三人称 him（他）。"],
+    D: ["pron.","cheer for them 为他们加油；join them 加入他们","Everyone cheered loudly for them at the school sports meeting.","在学校运动会上，大家大声为{他们}加油。","腿抽筋的是马克一个人，不是复数的“他们”。"] },
+  k: "人称代词辨析：直接引语看说话人",
+  e: "容易忘了看引号，以为是作者在转述马克而错选 him，但引号里是马克自己在说话，要用 me。" },
+"66": {
+  ask: "括号里给的是动词 clean（打扫）。要做的事：看句尾表示时间的词和上一句的时态，决定用什么时态。",
+  z: "已经打扫",
+  m: [
+    ["He","指的是",2,"Jim Smith","本句开头的 He（他），指的是上一句开头的 Jim Smith（吉姆·史密斯）。","他","吉姆·史密斯"],
+    ["____","现在仍在学校",2,"is","上一句用一般现在时 is（是），说明吉姆现在依然是格林小学的一员，工作一直持续到现在。","","是"],
+    ["____","持续了 15 年",3,"for 15 years","句尾的 for 15 years（15 年了）表示动作从过去一直持续到现在，一般用现在完成时：have / has + 过去分词。","","15 年了"] ],
+  l: "动作持续了 15 年到现在，用现在完成时；主语 He 是单数，所以填 has cleaned。",
+  r: "has cleaned 是句子的谓语，主语是 He（他，指吉姆）。现在完成时是“have / has + 过去分词”；主语是“他”这样的单数，用 has；clean 直接加 ed，变成 cleaned。",
+  k: "现在完成时：for 15 years",
+  e: "容易填成一般过去时 cleaned，漏看了 for 15 years 和上一句表示现在的 is；也不要把 has 写成 have。" },
+"67": {
+  ask: "这一空没有给词，要自己想。先看逗号前后两句话的意思，判断它们是什么关系。",
+  z: "尽管",
+  m: [
+    ["he is deaf","和后半句意思相反",4,"he never complains","前后两个 he（他）都指第 1 段开头说的吉姆。前半句说 he is deaf（他失聪），后半句说 he never complains（他从不抱怨）。前后意思相反，句首要用“尽管”。","他失聪","他从不抱怨"],
+    ["he never complains","下一句补充说明",5,"with a smile","下一句接着说，he（他，指吉姆）反而微笑着（with a smile）向每个孩子和老师问好。这更说明前半句和后半句是转折关系。","他从不抱怨","微笑着"] ],
+  l: "失聪却从不抱怨，前后意思相反，且空格在句首，所以填 Although（尽管），也可以填 Though。",
+  r: "Although 是连词，放在句首引出意思相反的前半句。位于句首首字母要大写。注意：英语里用了 Although 或 Though，后半句就不能再加 but。",
+  k: "连词 Although：前后意思相反",
+  e: "容易忘了句首要大写首字母，写成 although；也不要错填 Because（因为）。" },
+"68": {
+  ask: "这一空没有给词，要自己想。看空格后面跟着的是一年、一月，还是具体某一天，再选时间介词。",
+  z: "在",
+  m: [
+    ["____","后面是具体的一天",8,"the day Jim turned 60","空格后面是 the day Jim turned 60（吉姆年满 60 岁的那一天）。这是具体到某一天的日期，前面要用介词 on。","","吉姆年满 60 岁的那一天"] ],
+  l: "表示在具体某一天，前面固定用 on，又在句首，所以填 On。",
+  r: "On 是时间介词，放在表示具体某一天的短语前面。因为空格在句首，首字母要大写，写成 On。",
+  k: "时间介词 On：具体某一天",
+  e: "容易错填 In 或 At。记清：年、月、季节用 in，几点钟用 at，具体某一天用 on，且句首大写。" },
+"69": {
+  ask: "括号里给的是动词 celebrate（庆祝）。要做的事：先看句子里有没有谓语动词，再看唱生日歌是为了什么。",
+  z: "来庆祝",
+  m: [
+    ["____","句子已有谓语动词",9,"started","这句话的主语是 a group of children（一群孩子），谓语动词是 started（开始）。句子已经有了谓语，celebrate 不能直接放进去。","","开始"],
+    ["____","唱生日歌的目的",9,"his birthday","孩子们用手语唱《生日快乐》，目的是庆祝 his birthday（他的生日，his 指吉姆的）。表示“为了做某事”，要在动词原形前面加 to。","","他的生日"] ],
+  l: "句子已有谓语，这里表示唱生日歌的目的，要在动词原形前加 to，所以填 to celebrate。",
+  r: "to celebrate 表示目的，说明孩子们唱生日歌是为了做什么。to 后面的动词用原形，所以 celebrate 保持原形，不加 d 或 ing。",
+  k: "to do 表目的：为了庆祝",
+  e: "容易受前面 started 影响而填成 celebrated，但句子已有谓语动词 started，这里要用 to celebrate。" },
+"70": {
+  ask: "括号里给的是动词 go（去；这里和 on 连用表示“发生”）。要做的事：看整句是什么时间，再看当时动作是不是正在进行。",
+  z: "正在发生",
+  m: [
+    ["He","指的是",9,"Jim","本句里的 He 和 he（他），都指的是上一句走进教室的 Jim（吉姆）。","他#2","吉姆"],
+    ["____","说的是过去的事",10,"realized","本句里的 got 和 realized（意识到）都是过去式，说明这是过去发生的事。","","意识到"],
+    ["____","当时正在发生的事",9,"started singing \"Happy birthday\" in sign language","上一句说吉姆走进教室时，孩子们 started singing \"Happy birthday\" in sign language（开始用手语“唱”起《生日快乐》）。所以他当时意识到的是那一刻“正在发生”的事，要用过去进行时。","","开始用手语“唱”起《生日快乐》"],
+    ["____","主语看作单数",10,"what","空格前面是 what（什么），它作后面的主语，当作单数来看，所以 be 动词用 was，不用 were。","","什么"] ],
+  l: "过去那一刻正在发生什么，用过去进行时；主语 what 当作单数，所以填 was going。",
+  r: "was going 是 what 后面的谓语，和 on 组成 go on（发生）。过去进行时是“was / were + 动词 ing”；what 当作单数用 was，go 直接加 ing。",
+  k: "过去进行时：was + 动词 ing",
+  e: "容易背熟口语 what's going on 而错填 is going，忘了前面 realized 是过去式，要用 was going。" },
+"71": {
+  ask: "括号里给的是可数名词 teacher（老师）。要做的事：看它前面的修饰词，决定用单数还是复数。",
+  z: "老师",
+  m: [
+    ["____","后面要接复数名词",11,"A few","空格前面是 A few（几位、一些）。a few 专门用来修饰可数名词复数，所以 teacher 要变成复数。","","几位"] ],
+  l: "a few 后面要接可数名词复数，所以把 teacher 变成 teachers。",
+  r: "teachers 是可数名词 teacher 的复数，作句子的主语。因为前面有 A few（几位），所以要用复数，teacher 直接加 s 变成 teachers。",
+  k: "名词复数：a few + 可数名词复数",
+  e: "" },
+"72": {
+  ask: "括号里给的是 be 动词。要做的事：看主语是单数还是复数，再看句子说的是现在还是过去。",
+  z: "",
+  m: [
+    ["____","主语是复数",15,"The children","空格前面的主语是 The children（孩子们）。children 是 child 的复数，不止一个孩子，要用复数对应的 be 动词。","","孩子们"],
+    ["____","并列动词是过去式",15,"made","and（并且）后面并列的动词是 made（制作了），是一般过去时。所以这一空也要用过去式。","","制作了"] ],
+  l: "主语孩子们是复数，句子又是过去时，所以 be 动词填 were。",
+  r: "were 是 be 动词的过去式，作句子的谓语，连接主语 The children（孩子们）和形容词 happy（开心的）。复数主语在一般过去时里用 were，不用 was 或 are。",
+  k: "一般过去时：复数主语用 were",
+  e: "容易忘了 children 是复数而错填 was，或者没看后面的 made 而错填成现在的 are。" },
+"73": {
+  ask: "这一空没有给词，要自己想。看空格后面的名词 birthday video（生日视频）是不是前面已经提到过。",
+  z: "这段",
+  m: [
+    ["birthday video","上一句刚提到过",15,"a birthday video","上一句刚说过，孩子们制作了 a birthday video（一段生日视频）。本句再说到这段生日视频，指的就是上一句那一段，前面要用 the。","生日视频","一段生日视频"] ],
+  l: "再次提到上一句刚说过的那段生日视频，前面用定冠词 the（这段），所以填 the。",
+  r: "the 是定冠词，放在名词短语 birthday video（生日视频）前面，表示特指前面已经说过的那一段视频。",
+  k: "冠词 the：再次提到前面说过的事物",
+  e: "容易照抄上一句再填一个 a，但第一次介绍用 a，第二次再提到同一件东西要用 the。" },
+"74": {
+  ask: "括号里给的是形容词 popular（受欢迎的）。要做的事：看空格后面的关键词，决定要不要变成比较级。",
+  z: "更受欢迎",
+  m: [
+    ["it","指的是",16,"the birthday video","本句里的 it（它），指的是前半句刚说过的 the birthday video（这段生日视频）。","它","这段生日视频"],
+    ["____","后面的词提示比较",16,"than","空格后面紧跟着 than（比）。看到 than，前面的形容词就要变成比较级，表示“更……”。","","比"],
+    ["____","和这些视频作比较",16,"any other video of the school","这段生日视频正在和 any other video of the school（学校其他任何视频）作比较，所以要用“更受欢迎”。","","学校其他任何视频"] ],
+  l: "后面有 than（比），popular 是多音节词，变比较级要在前面加 more，所以填 more popular。",
+  r: "more popular 是形容词 popular 的比较级，放在系动词 became（变得）后面作表语。popular 音节多，变比较级不能加 er，要在前面加 more。",
+  k: "形容词比较级：more + 多音节词",
+  e: "容易看到“比其他任何视频都受欢迎”就错填最高级 most popular，但后面有 than（比），必须用比较级。" },
+"75": {
+  ask: "括号里给的是人称代词 we（我们）。要做的事：看空格后面有没有名词，决定把 we 变成什么形式。",
+  z: "我们#2",
+  m: [
+    ["____","后面跟着名词",17,"faces","空格后面是名词 faces（脸）。名词前面表示“我们的”，不能直接用 we，要把 we 变成 our。","","脸"],
+    ["____","说的是同一群人",17,"we","前半句说 we（我们，指安娜·米勒和学校师生）让吉姆露出笑容。后半句说今天 he（他，指吉姆）让我们脸上绽放笑容，说的还是这群人。","","我们#1"],
+    ["____","和前半句结构一样",17,"his","前半句说 on his face（在他的脸上），face 前面用了 his（他的）。这里 faces 前面结构一样，也要用“我们的” our。","","他#2"] ],
+  l: "名词 faces（脸）前面要表示“我们的”，把 we 变成 our，所以填 our。",
+  r: "our 表示“我们的”，放在名词 faces（脸）前面，说明是谁的脸。we（我们）作主语，放在名词前面表示“我们的”时要变成 our。",
+  k: "代词变形：名词前用 our",
+  e: "容易错填 us 或 ours。记住：后面有名词 faces 时，表示“我们的”只能用 our。" },
+zw: {
+  "sec-read-a|2|decide to do": "决定",
+  "sec-read-a|6|argue over": "争吵",
+  "sec-read-a|11|go well": "顺利",
+  "sec-read-a|21|in its right way": "以正确的方式",
+  "sec-read-a|22|turn out": "变成",
+  "sec-read-a|23|have fun": "玩得很开心",
+  "sec-read-b|11|wheel": "轮子",
+  "sec-read-b|22|pilot's licence": "飞行员证件",
+  "sec-read-b|24|weigh": "体重",
+  "sec-read-c|3|set up": "成立",
+  "sec-read-c|12|recreate": "再创",
+  "sec-read-c|14|as well as": "也",
+  "sec-read-d|21|lie in": "蕴含在",
+  "sec-read-d|21|along the way": "一路走来",
+  "sec-gap75|3|dynasty": "朝#1",
+  "sec-gap75|4|set up": "摆起",
+  "sec-gap75|6|wooden": "木",
+  "sec-dialogue|3|fantastic": "很棒的",
+  "sec-dialogue|10|can't wait to do": "迫不及待",
+  "sec-cloze|3|crowd": "观众席",
+  "sec-cloze|5|hold one's breath": "屏住了呼吸",
+  "sec-cloze|7|experienced": "经验十分丰富",
+  "sec-cloze|8|unknown": "默默无闻",
+  "sec-cloze|9|amaze": "惊叹不已",
+  "sec-cloze|11|exciting": "激动人心的",
+  "sec-cloze|16|behind": "落后",
+  "sec-cloze|17|fall silent": "陷入了寂静",
+  "sec-cloze|20|seriously": "很重",
+  "sec-cloze|23|drop back": "落后掉队",
+  "sec-cloze|26|relieved": "松了一口气",
+  "sec-cloze|29|hardly": "几乎从来没",
+  "sec-read-fill|11|guide": "领着",
+  "sec-writing|2|be interested in": "产生了兴趣",
+  "sec-writing|2|classic": "经典",
+  "sec-writing|8|fail an exam": "考试失利",
+  "sec-writing|9|learn from": "学习" }
+};

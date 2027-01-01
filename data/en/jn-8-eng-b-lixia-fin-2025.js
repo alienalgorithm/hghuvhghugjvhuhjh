@@ -1,0 +1,806 @@
+// 英语逐题精讲（写法见 tools/en_guide.md）
+(window.QC_EN = window.QC_EN || {})["jn-8-eng-b-lixia-fin-2025"] = {
+"21": {
+  ask: "问的是：《当世界重归荒野》这本书是谁写的。先找到这本书的标题，再看下面写着 Writer（作者）的那一行。",
+  m: [
+    ["题目|Where the World Turns Wild","先找这本书",1,"Where the World Turns Wild","题目问的是《当世界重归荒野》这本书。先在原文里找到同名的这一栏标题。","《当世界重归荒野》","《当世界重归荒野》"],
+    ["题目|Who wrote","找作者这一行",3,"Writer","题目里的 Who wrote 是“谁写的”，问的是作者。这本书下面的 Writer 就是“作者”，答案写在它后面。","是谁写的","作者"],
+    ["D|Nicola Penfold","就是这位作者",3,"Nicola Penfold","Writer（作者）后面写着 Nicola Penfold。D 选项和这个名字一字不差。","Nicola Penfold","Nicola Penfold"] ],
+  l: "《当世界重归荒野》这一栏的作者写着 Nicola Penfold，所以选 D。",
+  w: {
+    A: "Wilbur Smith 是第三本书 Cloudburst（《暴雨突袭》）的作者之一，不是《当世界重归荒野》的作者。",
+    B: "L. D. Lapinski 是第二本书 The Strangeworlds Travel Agency（《奇异世界旅行社》）的作者，不是这本书的作者。",
+    C: "Lucy Owen 是第四本书 The Sea House（《海洋之屋》）的作者，不是这本书的作者。",
+    D: "和第一栏 Writer（作者）后面的 Nicola Penfold 完全一致。" },
+  k: "细节理解：找书的作者",
+  e: "容易看串行错选别的作者，一定要先对准书名，再看它下面的 Writer（作者）。" },
+"22": {
+  ask: "问的是：Flick 是怎样去新世界的。先找到写着 Flick 的那一栏，看她怎么去不同的世界。",
+  m: [
+    ["题目|Flick","先找到这个人",10,"Flick","题目问的是 Flick。在《奇异世界旅行社》这一栏里，能看到 12 岁的 Flick。","Flick","Flick"],
+    ["11|she","指的是",10,"Flick","下一句里的 she（她），指的是上一句刚提到的 Flick。","她","Flick"],
+    ["题目|visit the new worlds","意思相同",11,"visit the different worlds","题目说前往新世界，原文说 visit the different worlds（造访一个个不同的世界），说的是同一件事。","前往新世界","造访一个个不同的世界"],
+    ["C|getting into the box","意思相同",11,"jumps into the right boxes","这一句说，她 jumps into the right boxes（跳进正确的箱子里）去造访不同世界。跳进箱子，就是进入箱子里。","进入箱子里","跳进正确的箱子里"] ],
+  l: "Flick 是跳进正确的箱子里去造访不同世界的，也就是通过进入箱子里，所以选 C。",
+  w: {
+    A: "原文没有提到 special key（特殊的钥匙），只说她 jumps into the right boxes（跳进正确的箱子里）。",
+    B: "标题里有 magical（奇幻的），但原文没有说她 learning some magic（学习一些魔法）。",
+    C: "和原文的 jumps into the right boxes（跳进正确的箱子里）意思一致。",
+    D: "Jonathan 是老店的 owner（店主），原文没有说他有 plane（飞机）。" },
+  k: "细节理解：找前往新世界的方式",
+  e: "容易看到标题里的 magical（奇幻的）就错选 B，其实原文没有说她学魔法。" },
+"23": {
+  ask: "问的是：关于《暴雨突袭》哪一句说得对。先找到这本书，再把四个选项一个一个和原文核对。",
+  m: [
+    ["题目|Cloudburst","先找这本书",12,"Cloudburst","题目问的是《暴雨突袭》这本书。先在原文里找到同名的这一栏。","《暴雨突袭》","《暴雨突袭》"],
+    ["B|It","指的是",12,"Cloudburst","B 选项开头的 It（它），指的是题目问的这本书 Cloudburst（《暴雨突袭》）。","它","《暴雨突袭》"],
+    ["B|the thickest book of the four","页数最多",13,"400 pages","四本书的页数分别是 352 页、384 页、400 页和 114 页。这本书有 400 pages（400 页），页数最多，也就是四本里最厚的。","四本书中最厚的一本","400 页"] ],
+  l: "四本书里《暴雨突袭》有 400 页，页数最多，所以它是最厚的一本，选 B。",
+  w: {
+    A: "这一栏的 Writer（作者）是 Wilbur Smith 和 Chris Wakling，Lucy Owen 是 The Sea House（《海洋之屋》）的作者。",
+    B: "400 pages（400 页）比另外三本的 352 页、384 页、114 页都多，是四本中最厚的。",
+    C: "原文说 Jack 是 together with two friends（和两位朋友一起）救父母，不是 alone（独自一人）。",
+    D: "原文说 Jack 去非洲是 for an animal meeting（参加一场动物会议），不是 trip（旅游）。" },
+  k: "细节理解：对比四本书的页数",
+  e: "容易漏看页数对比，或错选 C、D，其实原文是和朋友一起去参加 animal meeting（动物会议）。" },
+"24": {
+  ask: "问的是：《海洋之屋》这本书的主题是什么。先找到这本书的介绍，看故事讲了什么。",
+  m: [
+    ["题目|The Sea House","先找这本书",18,"The Sea House","题目问的是《海洋之屋》。先在原文里找到同名的这一栏。","《海洋之屋》","《海洋之屋》"],
+    ["D|underwater","就是这个词",21,"underwater","这一句说，Coral 醒来发现家里有一个奇幻的 underwater（水下）世界。D 选项里也有这个词。","水下","水下"],
+    ["D|fear","意思相近",22,"scary","这一句说，其中一些生物也是 scary（令人害怕的）。句中的 some（一些）指上一句说的 sea life（海洋生物）。","恐惧","令人害怕的"],
+    ["D|Facing","面对的方式",23,"needs to be brave","下一句说，Coral needs to be brave（需要勇敢）。遇到令人害怕的生物要勇敢，也就是直面恐惧。","直面","需要勇敢"] ],
+  l: "故事发生在水下世界，遇到令人害怕的生物需要勇敢面对，所以主题是在水下直面恐惧，选 D。",
+  w: {
+    A: "into the wild（深入荒野）是第一本书《当世界重归荒野》的内容。",
+    B: "save his parents（救出他的父母）是第三本书《暴雨突袭》的内容。",
+    C: "visit the different worlds（造访一个个不同的世界）是第二本书《奇异世界旅行社》的内容。",
+    D: "和原文的 underwater（水下）、scary（令人害怕的）、brave（勇敢的）完全一致。" },
+  k: "细节理解：找故事的主题",
+  e: "A、B、C 分别是另外三本书的内容，看清书名《海洋之屋》就不会选串。" },
+"25": {
+  ask: "问的是：哪本书能提醒你保护自然。到四本书的介绍里找哪一本讲到了 nature（自然）。",
+  m: [
+    ["A|Where the World Turns Wild","就是这本书",1,"Where the World Turns Wild","第一本书叫《当世界重归荒野》，先看它的标题和介绍。","《当世界重归荒野》","《当世界重归荒野》"],
+    ["题目|save nature","标题提到自然",1,"beauty and danger of nature","这本书的标题写着对 nature（自然）之美与危险的探寻，直接和自然有关。","保护自然","自然之美与危险"],
+    ["题目|save nature","为什么要保护",4,"nature has been destroyed because of a deadly illness","介绍里说，nature has been destroyed（大自然被摧毁了），原因是一场致命疾病。自然被破坏了，正能提醒大家去保护自然。","保护自然","大自然因一场致命疾病而被摧毁"] ],
+  l: "只有《当世界重归荒野》讲到了自然之美与自然被摧毁，能提醒大家保护自然，所以选 A。",
+  w: {
+    A: "标题和正文都写到了 nature（自然），还写到 nature has been destroyed（大自然被摧毁），能提醒人们保护自然。",
+    B: "这本书讲的是跳进箱子去 visit the different worlds（造访不同世界）的奇幻冒险，没有讲保护自然。",
+    C: "这本书讲的是 Jack 和朋友在热带雨林 save his parents（救父母）的故事，没有讲保护自然。",
+    D: "这本书讲的是 Coral 在 underwater world（水下世界）勇敢面对 scary（令人害怕的）生物的故事，没有讲保护自然。" },
+  k: "细节理解：找与自然有关的书",
+  e: "" },
+"26": {
+  ask: "问的是：什么可能激发了 Dean 对古董的兴趣。到第 1 段找他爱上古董的原因。",
+  m: [
+    ["题目|interest in antiques","说的是同一件事",2,"fell in love with antiques","第 1 段开头说，Dean 最近 fell in love with antiques（爱上了古董），这就是对古董产生了兴趣。","对古董的兴趣","爱上了古董"],
+    ["3|it","指的是",2,"fell in love with antiques","下一句里的 it（它），指的就是上一句说的这件事：Dean 爱上了古董。","","爱上了古董"],
+    ["题目|might","意思相同",3,"maybe","题目里的 might 是“可能”。原文在提到卖花瓶前用了 maybe（也许），说明这只是猜测的可能。","可能","也许#2"],
+    ["D|A high-priced vase sale","说的是同一件事",3,"someone sold an ancient vase (花瓶) for 100,000 dollars","原文说，也许是因为 someone sold an ancient vase for 100,000 dollars（有人把一只古代花瓶卖了 10 万美元）。10 万美元是高价，这就是一次高价花瓶出售事件。","一次高价花瓶出售事件","有人把一只古代花瓶卖了 10 万美元"] ],
+  l: "有人高价卖出古代花瓶，可能是让 Dean 爱上古董的原因，所以选 D。",
+  w: {
+    A: "原文只说店里有 European artworks（欧洲艺术品），没有说 Dean 去过欧洲旅行。",
+    B: "原文提到的是 TV antique shows（电视鉴宝节目），没有说关于古董的 books（书）。",
+    C: "朋友是在第 3、4 段才给他提建议的，那时他已经买了那些物件，不是一开始产生兴趣的原因。",
+    D: "和第 1 段的 someone sold an ancient vase for 100,000 dollars（有人把一只古代花瓶卖了 10 万美元）一致。" },
+  k: "细节理解：找产生兴趣的原因",
+  e: "容易错选 C，因为朋友确实给了建议，但那是在买完之后，不是激发兴趣的原因。" },
+"27": {
+  ask: "问的是：Dean 在哪里寻找古董。到第 2 段找他出发去了什么地方。",
+  m: [
+    ["B|a small town","就是这个地方",5,"a small town","第 2 段开头说，Dean 决定去 117 号公路沿线的 a small town（一座小镇）。B 选项用的就是这个词。","一个小镇","一座小镇"],
+    ["题目|antiques","看到这个招牌",6,"ANTIQUES","下一句说，Dean 每看到写着 ANTIQUES（古董）的招牌就停下来。可见他就在这座小镇里找古董。","古董","古董"],
+    ["题目|look for","意思相同",7,"searched for","紧接着这一句的 searched for（搜寻），和题目里的 look for（寻找）意思一样。","寻找","搜寻"] ],
+  l: "Dean 去了 117 号公路沿线的一座小镇，在那里寻找古董，所以选 B。",
+  w: {
+    A: "原文没有提到 big market（大市场），只说他去了 a small town（一座小镇）。",
+    B: "和第 2 段的 visit a small town（探访一座小镇）完全一致。",
+    C: "原文没有说 on the Internet（在互联网上）找古董，他是去小镇看招牌找的。",
+    D: "第 4 段说收藏绝不像 shopping at a mall（在商场里购物），他并没有去购物中心找古董。" },
+  k: "细节理解：找寻找古董的地点",
+  e: "容易错选 D，因为第 4 段出现了 shopping at a mall（在商场购物），但那是朋友拿来做对比的。" },
+"28": {
+  ask: "问的是：起初 Dean 对自己买到的物件是什么感受。注意 at first（起初），只看刚买到的时候。",
+  m: [
+    ["12|them","指的是",11,"an Indian vase, a Chinese tea set, a European painting and some Canadian coins","这一句的 them（它们），指的是上一句里 Dean bought（买下）的花瓶、茶具、画和硬币这些物件。","","一只印度花瓶、一套中国茶具、一幅欧洲画和一些加拿大硬币"],
+    ["题目|at first","就是这个时候",12,"As soon as","at first 是“起初”。As soon as（一……就……）说明刚拿到手的时候，正好就是起初。","起初","一"],
+    ["C|Excited","意思一致",12,"couldn't wait to invite his friends to share the joy of his collection","一拿到手，他就 couldn't wait（迫不及待）地请朋友 share the joy（分享喜悦），这正是兴奋的样子。","兴奋的","迫不及待地邀请朋友们来分享他的收藏之喜"],
+    ["C|Excited","前面也说过",7,"excited","第 2 段也写过，他在寻找宝物时感到十分 excited（兴奋）。","兴奋的","兴奋"] ],
+  l: "刚买到物件时，Dean 迫不及待地想和朋友分享喜悦，心里很兴奋，所以选 C。",
+  w: {
+    A: "第 5 段说 Dean was a bit upset（有点儿沮丧），那是听完朋友的话以后的感受，不是起初的。",
+    B: "原文没有说 Dean 感到 nervous（紧张），只说他很兴奋，后来听完真相有点沮丧。",
+    C: "原文写他寻宝时 excited（兴奋），一拿到手就 couldn't wait（迫不及待）分享喜悦，和起初的感受一致。",
+    D: "原文没有说 Dean 感到 surprised（惊讶），只说他想和朋友分享喜悦。" },
+  k: "细节理解：抓住 at first 找心情",
+  e: "容易错选 A，因为第 5 段有 upset（沮丧的），但那是听完朋友的话以后的心情，不是起初。" },
+"29": {
+  ask: "问的是：Dean 的朋友看到这些“宝贝”之后做了什么。到第 3 段最后找这位朋友说的话。",
+  m: [
+    ["题目|seeing the treasures","意思相同",14,"looked at Dean's treasures","题目说看到这些“宝贝”，原文说 looked at Dean's treasures（看了看 Dean 的“宝贝”），紧接着就是朋友说的话。","看到这些“宝贝”","看了看 Dean 的“宝贝”"],
+    ["A|most","说的就是",14,"five out of six of his objects","朋友告诉 Dean，five out of six（六件里有五件）物品都是新的。六件里有五件，就是 most（大多数）。","大多数","他的六件物品中有五件"],
+    ["14|They","指的是",14,"five out of six of his objects","后半句的 They（它们），指的就是前面那五件 new（新的）物品。","它们","他的六件物品中有五件"],
+    ["A|not real","意思相同",14,"not antiques","朋友接着说，它们 not antiques（不是古董）。买古董却买到新做的东西，也就是大多数都不是真的。","不是真的","不是古董"] ],
+  l: "朋友告诉 Dean，六件东西里有五件是新的，不是真古董，也就是大多数都不是真的，所以选 A。",
+  w: {
+    A: "five out of six（六件中有五件）是新的、not antiques（不是古董），就是“解释说大多数都不是真的”，和原文一致。",
+    B: "原文没有说朋友推荐了 antique shop（古董店），只说他指出其中五件不是古董，并讲了收藏需要知识。",
+    C: "原文没有说朋友要买下这些物件，只说他指出其中五件不是古董。",
+    D: "原文没有说朋友 compared（比较）了这些物件，只说他指出其中五件不是古董。" },
+  k: "细节理解：读懂“六分之五”",
+  e: "容易看不懂 five out of six 是“六件里有五件”，也就是 most（大多数）。" },
+"30": {
+  ask: "问的是：我们能从这篇文章里学到什么道理。看第 4 段朋友的忠告和第 5 段 Dean 的决定。",
+  m: [
+    ["C|knowledge","就是这个词",15,"knowledge","第 4 段朋友说，收藏家必须具备历史、艺术等方面的 knowledge（知识）。C 选项用的就是这个词。","知识","知识"],
+    ["C|knowledge","再次强调",16,"the right knowledge","下一句又强调，正是 the right knowledge（正确的知识）和一双慧眼，才让人成为古董收藏家。","知识","正确的知识"],
+    ["C|practice","意思是去实践",20,"continue his journey","第 5 段说，Dean 决定多学习知识，并 continue his journey（继续自己的收藏之旅）。一边学一边继续去走，就是在实践中积累经验。","实践","继续自己的收藏之旅"] ],
+  l: "想成为真正的收藏家、找到珍品，既要学知识，又要继续实践，所以选 C。",
+  w: {
+    A: "Only（只有）说得太绝对了。第 5 段说新手 Dean 多学习后，也依然 hopes to find an amazing piece（希望能寻得珍品）。",
+    B: "原文第 1 段只提到有人把古代花瓶卖了 10 万美元，并没有说收藏古董就能让人 become rich（致富）。",
+    C: "朋友强调必须有 knowledge（知识），Dean 决定多学习并 continue his journey（继续收藏之旅），正说明成功需要知识和实践。",
+    D: "always（总是）说得太绝对了。文中只讲了 Dean 一位朋友的事，不是文章想讲的道理。" },
+  k: "主旨道理：从经历中总结经验",
+  e: "容易错选 D，因为朋友确实帮了 Dean，但 always（总是）说得太满，文章重点在知识和实践。" },
+"31": {
+  ask: "问的是：鼠海豚和海豚在哪个方面不一样。先在第 1 段找对比这两种动物的句子。",
+  m: [
+    ["8|Kylie","就是一只海豚",4,"a dolphin named Kylie","第 1 段前面说，Kylie 是 a dolphin（一只海豚）。所以拿鼠海豚和 Kylie 比，就是在和海豚比。","Kylie","一只名叫 Kylie 的海豚"],
+    ["A|bigger in size","反过来说就是",8,"much smaller","第 1 段最后说，这些鼠海豚 much smaller（小得多），two-thirds the size（体型大约只有三分之二）。鼠海豚更小，反过来就是海豚体型更大。","体型更大","小得多"] ],
+  l: "鼠海豚比海豚 Kylie 小得多，反过来就是海豚的体型更大，所以选 A。",
+  w: {
+    A: "原文说鼠海豚 much smaller（小得多），体型大约只有海豚 Kylie 的三分之二，说明海豚体型更大。",
+    B: "原文没有提到海豚 jump out of the water（跃出水面）这件事。",
+    C: "第 1 段说它们生活在苏格兰 west seaside（西部海滨）的克莱德湾，那是海里，不是 fresh waters（淡水）。",
+    D: "原文只提到这里有 thousands of porpoises（数千只鼠海豚），没有把 living in groups（群居）当作两者的区别。" },
+  k: "细节理解：把比较反过来理解",
+  e: "原文写鼠海豚 much smaller（小得多），选项换成海豚 bigger（更大），意思完全一样。" },
+"32": {
+  ask: "问的是：Kylie 是怎样和鼠海豚交流的。到第 2 段找写到 communicate（交流）的那一句。",
+  m: [
+    ["13|she","指的是",12,"Kylie","这一句的 she（她），指的是上一句刚提到的 Kylie。","她","Kylie"],
+    ["题目|communicate","就是这个词",13,"communicate","题目问怎样 communicate（交流），这一句正好有 communicate（交流），答案就在它前面。","交流","交流"],
+    ["C|giving out clicks","意思相同",13,"using short, high clicks","这一句说，Kylie 像鼠海豚一样，用短促高频的 clicks（咔嗒声）来交流。发出咔嗒声，就是 C 选项的意思。","发出咔嗒声","用短促高频的咔嗒声"] ],
+  l: "Kylie 用短促高频的咔嗒声和鼠海豚交流，也就是通过发出咔嗒声，所以选 C。",
+  w: {
+    A: "原文说 Kylie 用短促高频的 clicks（咔嗒声）交流，没有说 speaking quietly（轻声说话）。",
+    B: "原文没有说 Kylie 靠 touching（身体触碰）和鼠海豚交流，只说用 clicks（咔嗒声）。",
+    C: "和第 2 段的 using short, high clicks to communicate（用短促高频的咔嗒声来交流）一致。",
+    D: "原文说的是 short, high clicks（短促高频的咔嗒声），不是制造 loud noise（巨大噪音）。" },
+  k: "细节理解：找交流的方式",
+  e: "第 2 段提到普通海豚会吹口哨，但 Kylie never whistles（从不吹口哨），她是靠咔嗒声交流。" },
+"33": {
+  ask: "问的是：科学家为什么要把录音放慢 100 倍播放。到第 3 段找 100 times slower（放慢 100 倍）这一句。",
+  m: [
+    ["题目|play the recordings 100 times slower","就是这一句",21,"play the recordings 100 times slower","第 3 段最后一句原样出现了 play the recordings 100 times slower（把录音放慢 100 倍播放）。原因就在前半句。","把录音放慢 100 倍播放","把录音放慢 100 倍播放"],
+    ["题目|Why","目的在前面",21,"To hear these NBHF clicks clearly","句首的 To 表示目的：“为了听清这些 NBHF 咔嗒声”。这里的 these（这些）指上一句说的 NBHF 咔嗒声。","为什么","为了听清这些 NBHF 咔嗒声"],
+    ["B|porpoises","发声的是它们",20,"porpoises","上一句说，是 porpoises（鼠海豚）总是发出这种叫作 NBHF clicks（NBHF 咔嗒声）的特殊高速咔嗒声。","鼠海豚","鼠海豚"],
+    ["B|NBHF clicks","就是这种声音",20,"NBHF clicks","要听清的正是鼠海豚发出的 NBHF clicks（NBHF 咔嗒声），和 B 选项一致。","NBHF 咔嗒声","NBHF 咔嗒声"] ],
+  l: "放慢 100 倍播放录音，是为了听清鼠海豚的 NBHF 咔嗒声，所以选 B。",
+  w: {
+    A: "放慢录音不是为了听海豚的 whistling sounds（哨声），而是为了听清 NBHF clicks（NBHF 咔嗒声）。",
+    B: "和第 3 段末两句说的 To hear these NBHF clicks clearly（为了听清这些 NBHF 咔嗒声）完全一致。",
+    C: "原文没有说放慢录音是为了欣赏 beautiful sounds of the sea（美妙的大海声音），只说为了听清 NBHF 咔嗒声。",
+    D: "原文没有说放慢录音是为了找 Kylie 出现的地点，只说为了 hear these NBHF clicks clearly（听清这些 NBHF 咔嗒声）。" },
+  k: "细节理解：找放慢录音的原因",
+  e: "容易错选 A，因为上一句也提到了海豚吹口哨，但放慢播放听的是鼠海豚的 NBHF 咔嗒声。" },
+"34": {
+  ask: "问的是：根据短文，下面哪一句说得对。四个选项讲了不同的事，要逐个回到原文核对。",
+  m: [
+    ["B|friendship","关系很亲密",10,"relation with porpoises is closer than scientists ever imagined","第 2 段说，Kylie 与 porpoises（鼠海豚）的关系比科学家以往想的更亲密，说明她和鼠海豚处得像朋友。","友谊","与鼠海豚的关系比科学家们以往想象的还要亲密"],
+    ["B|dolphins","文中这样统称",15,"different dolphin species","第 2 段专家把 Kylie 和鼠海豚统称为 different dolphin species（不同的海豚物种），B 选项也是按这种宽泛说法写的。","海豚","不同的海豚物种"],
+    ["B|friendship","意思相同",26,"be friends","第 4 段最后说，科学家相信 Kylie 还有许多关于不同动物如何 be friends（成为朋友）的故事。成为朋友，就是建立了友谊。","友谊","成为朋友"] ],
+  l: "A 原文没说，C、D 都和原文相反。原文写 Kylie 和鼠海豚关系亲密，第 2 段又统称它们为不同海豚物种，所以选 B。",
+  w: {
+    A: "第 1 段只说 14 年来没见过 Kylie 和 other common dolphins（其他普通海豚）一起游，没有说她 afraid of（害怕）它们。",
+    B: "原文写她和 porpoises（鼠海豚）关系亲密，第 2 段专家把它们统称为 different dolphin species（不同的海豚物种）。第 4 段也说不同动物能 be friends（成为朋友）。",
+    C: "第 2 段说新研究带来了 surprising findings（令人惊讶的发现），并不是“对科学研究毫无影响”。",
+    D: "第 4 段说科学家 want to search for Kylie（想寻找 Kylie），并没有 given up（放弃）。" },
+  k: "判断正误：逐项核对原文",
+  e: "原文写的是 Kylie 和鼠海豚交朋友，但第 2 段宽泛称作不同海豚物种；排除错误的 A、C、D 就能选 B。" },
+"35": {
+  ask: "问的是：这篇文章可能登在报纸的哪个版块。先想全文主要写了什么，再选最贴合的版块。",
+  m: [
+    ["D|Nature","讲的是动物",1,"the Dolphin Who Speaks Like Porpoises","标题讲的是像鼠海豚一样“说话”的海豚。海豚和鼠海豚都是大自然里的动物。","自然","像鼠海豚一样“说话”的海豚"],
+    ["D|Nature","发生在自然界",15,"in the wild","第 2 段说，这项研究展示了不同海豚物种 in the wild（在野外）的互动，讲的正是自然界。","自然","在野外"],
+    ["D|Nature","主题是动物",26,"different animals","第 4 段最后说，故事讲的是 different animals（不同动物）如何成为朋友，属于自然版块。","自然","不同动物"] ],
+  l: "整篇文章都在讲海豚和鼠海豚在野外的相处与交流，属于自然方面的内容，所以选 D。",
+  w: {
+    A: "原文没有讲各地的风俗或 Culture（文化），只讲 dolphin（海豚）和 porpoises（鼠海豚）的生活与交流。",
+    B: "原文没有讲任何 Sports（体育）运动或比赛，只讲海豚和鼠海豚的故事。",
+    C: "第 3 段虽然提到用 special tool（特殊设备）录音，但只是为了研究动物，全文不是在介绍 Technology（科技）。",
+    D: "全文讲的是海豚、鼠海豚和 in the wild（在野外）的动物互动，最适合登在 Nature（自然）版块。" },
+  k: "文章出处：看全文主题",
+  e: "容易看到第 3 段的 special tool（特殊设备）录音就错选 C，但全文核心是海洋动物，属于自然版块。" },
+"36": {
+  ask: "问的是：王汉林为什么决定从事和老年人打交道的工作。到第 2 段找他说过的话。",
+  m: [
+    ["B|comfort","同一个词变来的",7,"comfortable","第 2 段里王汉林说，和老年人待在一起让他感到非常 comfortable（舒适）。comfort（舒适感）就是由它变来的。","舒适感","舒适"],
+    ["B|them","指的是",7,"older people","B 选项里的 them（他们），指的是王汉林说的 older people（老年人）。","老人","老年人"],
+    ["8|This feeling","指的是",7,"comfortable","下一句的 This feeling（这种感觉），指的就是上一句和老人待在一起时的舒适感。","这种感觉","舒适"],
+    ["B|special","为什么说特别",8,"never experienced","他说，这种感觉是和孩子或其他群体工作时 never experienced（从未体验过的）。别处没有，所以是特别的。","特别的","从未体验过的"] ],
+  l: "王汉林和老人在一起时有一种从未体验过的舒适感，因此决定服务老人，所以选 B。",
+  w: {
+    A: "第 2 段只说他和 children（孩子）工作时没体验过那种舒适感，没有说服务老人比和孩子工作 easier（更容易）。",
+    B: "和第 2 段他说和老人在一起非常 comfortable（舒适）、从未在别处体验过完全一致。",
+    C: "only（只）说得太满。第 2 段只说他大二 in a class（在一堂课上）了解到可以为老人用音乐疗法，不是大学只培训这个。",
+    D: "原文没有说这份工作能 improve his music skills（提高他的音乐技能），只说他想用音乐帮老人。" },
+  k: "细节理解：找选择这份工作的原因",
+  e: "容易错选 C，但原文只是说他在一堂课上学到了给老人用音乐疗法，不是大学只教这个。" },
+"37": {
+  ask: "问的是：第 3 段画线的 session 可能是什么意思。先看它上一句刚说了什么活动，再猜这个词的意思。",
+  m: [
+    ["14|session","指的就是这节课",13,"relaxation class","上一句说，王汉林每周教一节 relaxation class（放松课）。这一句紧接着说每次 session 结束后，可见 session 指的就是这节活动课。","活动课","放松课"],
+    ["14|them","指的是",13,"older people","这一句里的 them（他们），指的是上一句里的 older people（老年人）。","老人","老年人"],
+    ["B|Some time for an activity","意思一致",13,"relaxation class","第 3 段的 relaxation class（放松课）就是用来做放松活动的一段时间。下一句说每次课后 many of them（许多老人）都会进入放松状态，和 B 选项意思一致。","用于某项活动的一段时间","放松课"] ],
+  l: "上一句刚说每周一节放松课，紧接着说每次 session 后许多老人都进入放松状态。可见 session 指某项活动的一段时间，选 B。",
+  w: {
+    A: "上一句说的是帮助老人改善睡眠的 relaxation class（放松课），不是关于音乐的 test（测试）。",
+    B: "和上一句的 relaxation class（放松课）接得上，指进行某项活动的一段时间。",
+    C: "音乐工具是 instruments（乐器），下一句才提到，和 After each session（每次……结束后）配不上。",
+    D: "如果 session 是一群老年人，After each session（每次……结束后）意思就说不通了。" },
+  k: "猜词义：紧扣上一句的词",
+  e: "猜词时不要离开上下文瞎猜，紧挨着的上一句刚说了 relaxation class（放松课），就是最直接的线索。" },
+"38": {
+  ask: "问的是：王汉林怎样帮助有记忆问题的老年人。先在第 4 段找到 memory problems（记忆问题），看他用了什么办法。",
+  m: [
+    ["题目|older people with memory problems","就是这些人",16,"older people who have memory problems","第 4 段开头直接写着 older people who have memory problems（有记忆问题的老年人），答案就在这一句。","有记忆问题的老年人","有记忆问题的老年人"],
+    ["C|write songs","意思相同",16,"songwriting","这一句说，他用 songwriting（歌曲创作）来帮助这些老人。歌曲创作，就是写歌、创作歌曲。","创作歌曲","歌曲创作"],
+    ["C|encouraging","就是这个词",17,"encouraged","下一句又说，得知有些老人正经历不愉快的情绪时，他 encouraged（鼓励）他们把不舒服的感受写进歌里。","鼓励","鼓励"],
+    ["17|them","指的是",17,"some people","下一句里的 them（他们），指的是前面正经历不愉快情绪的 some people（有些老人）。","他们","有些老人"] ],
+  l: "王汉林通过歌曲创作、鼓励老人把感受写进歌里来帮助他们，所以选 C。",
+  w: {
+    A: "原文没有说他为这些老人 playing special music（播放特别音乐），说的是 songwriting（歌曲创作）。",
+    B: "第 3 段提到帮助老人唱歌，没有说 sing loudly（大声唱歌），也不是帮助有记忆问题老人的办法。",
+    C: "和第 4 段的 songwriting（歌曲创作）和 encouraged them to write... into a song（鼓励他们写进歌里）一致。",
+    D: "原文第 3 段说的是上 relaxation class（放松课），没有说提供 relaxing rooms（令人放松的房间）。" },
+  k: "细节理解：找帮助老人的方法",
+  e: "不要把第 3 段一起唱歌、弹乐器的做法混进来。题目问的是有记忆问题的老人，要看第 4 段。" },
+"39": {
+  ask: "问的是：王汉林对自己的工作是什么看法。到第 5 段看他亲口说了什么。",
+  m: [
+    ["B|personal growth","意思相同",21,"push you to go forward","第 5 段里王汉林说，和老人相处、陪伴他们、建立亲密关系，都会 push you to go forward（推动你不断前行）。不断前行，就是个人成长。","个人成长","推动你不断前行"],
+    ["22|This kind of treasure","指的是",21,"push you to go forward","最后一句里的 This kind of treasure（这种宝贵财富），指的是上一句和老人相处并推动人前行的收获。","这种宝贵财富","推动你不断前行"],
+    ["B|treasures","意思一致",22,"more important than money","他说这种 treasure（宝贵财富）more important than money（比金钱更重要）。B 选项的 treasures 在这里是动词“珍视”，意思一致。","珍视","比金钱更重要"] ],
+  l: "王汉林觉得这份工作能推动人不断前行，而且比金钱更珍贵。可见他珍视工作带来的个人成长，所以选 B。",
+  w: {
+    A: "原文没有说他想靠这份工作 become famous（成名），只说这份收获比金钱更重要。",
+    B: "和第 5 段的 push you to go forward（推动你不断前行）和 more important than money（比金钱更重要）意思一致。",
+    C: "原文没有说他觉得完成这份工作 challenging（有挑战性），只说不真正热爱可能做不好。",
+    D: "原文说的是陪伴老人带来的成长，不是为了 get more about music（了解更多音乐）。" },
+  k: "细节理解：读懂人物说的话",
+  e: "容易只知道 treasure 是名词“财富”，不认识它在 B 选项里是动词，意思是“珍视”。" },
+"40": {
+  ask: "问的是：写这篇文章主要是为了什么。看标题，再把第 3、4 段讲的内容合起来看。",
+  m: [
+    ["D|music therapy","标题讲的就是",1,"Music Therapy","标题就写着王汉林用 Music Therapy（音乐治疗）给老人带去快乐，整篇文章围绕的都是音乐治疗。","音乐治疗","音乐治疗"],
+    ["D|older people","服务的对象",1,"Older People","标题和每一段写的都是 Older People（老年人），服务的对象非常明确。","老年人","老年人"],
+    ["D|how","第 3 段讲做法",13,"teaches a \"relaxation class\"","第 3 段介绍了他怎么帮老人：开设 relaxation class（放松课）、一起演奏音乐、组建音乐小组、唱歌和演奏乐器。","如何","开设一节“放松课”"],
+    ["D|how","第 4 段讲做法",16,"using songwriting","第 4 段又介绍他用 songwriting（歌曲创作）帮助有记忆问题和情绪不好的老人。这两段合起来都在讲“如何帮助”。","如何","通过歌曲创作"] ],
+  l: "全文从标题到各段，都在介绍音乐治疗是如何帮助老年人的，所以选 D。",
+  w: {
+    A: "A 选项写的是 for us（对我们）为什么重要，范围太大了，全文只讲了对 older people（老年人）的帮助。",
+    B: "第 3 段只提了一句在养老院和在 hospital（医院）不同，没有具体比较不同地方的音乐治疗方式。",
+    C: "原文没有展示这份工作有哪些 challenges（挑战），主要讲的是音乐治疗怎样帮到老人。",
+    D: "标题和正文都在介绍音乐治疗师王汉林如何用 music therapy（音乐治疗）帮助 older people（老年人），和全文一致。" },
+  k: "写作目的：看标题和主要段落",
+  e: "容易错选 A，但 A 写的是 for us（对我们），而全文讲的都是帮助 older people（老年人）。" },
+"41": {
+  ask: "这一空在第 1 段的最后。上一句刚给出一个研究结果，这里要选一句能接着把这个结果说得更具体的句子。",
+  z: "例如，年轻人喜欢把最多的钱花在有趣的活动上",
+  m: [
+    ["B|For example","举例说明",4,"six in ten people","上一句说，研究表明 six in ten people（十分之六的人）更愿意花钱做事情。本句用 For example（例如）举出年轻人的例子来说明。","例如","十分之六的人"],
+    ["B|spending","意思相同",4,"pay for","上一句的 pay for（花钱）和本句的 spending（花钱），说的都是花钱。","花","花钱"],
+    ["B|fun activities","具体例子",4,"something to do","上一句说十分之六的人更愿意为 something to do（做点什么）花钱。fun activities（有趣的活动）正是做点什么的具体例子。","有趣的活动","“做点什么”"] ],
+  l: "上一句说大多数人更愿意为做事花钱，本句举出年轻人把钱花在有趣活动上的例子，所以填 B。",
+  w: {
+    A: "“很快我们甚至可能会因为舍弃某些旧物而难过”，这里还没有讲到 old things（旧物），是多出来的选项。",
+    B: "用 For example（例如）举出年轻人把钱花在有趣活动上的例子，紧接上一句的研究结果。",
+    C: "“很难选择如何合理花钱”，和上一句大多数人更愿意花钱做事的结论接不上，是多出来的选项。",
+    D: "“然而，这可能是看待事物的错误方式”，这里没有转折，它填在第 2 段的第 42 空。",
+    E: "“几乎没有物质财产的人可能会从物品获得更大快乐”，这里还没讲到拥有多少财产，填在第 45 空。",
+    F: "“我们经常把拥有的东西和别人比较”，这一段还没讲到和别人比较，填在第 43 空。",
+    G: "“物品会变旧，回忆却永存”，第 1 段还没有讲到回忆，它填在第 3 段的第 44 空。" },
+  k: "七选五：举例说明上一句",
+  e: "容易看到第 1 段开头有问句就错选 C，但上一句已经给出了研究结论，这里要接着举例。" },
+"42": {
+  ask: "这一空在第 2 段中间。上一句说很多人觉得物品能留很久，下一句说物品带来的快乐可能很快会消失。中间需要转折。",
+  z: "然而，这可能是看待事物的错误方式",
+  m: [
+    ["D|This","指的是",6,"material possessions (物质财产) can last for many years, while experiences are short","本句开头的 This（这），指的是上一句里很多人的想法：物质财产能留存很多年，而体验是短暂的。","这","物质财产可以留存很多年，而体验是短暂的"],
+    ["D|however","表示转折",6,"Many people think","上一句说“许多人认为”物质财产更持久，本句用 however（然而）一转，说明这种看法可能不对。","然而","许多人认为"],
+    ["D|the wrong way","下一句在反驳",8,"can disappear quickly","下一句说教授发现，物品带来的快乐 can disappear quickly（可能很快就会消失）。这正说明前面的看法可能是错的。","错误方式","可能很快就会消失"] ],
+  l: "上一句和下一句的意思正好相反，中间需要用 This（这）和 however（然而）来转折，所以填 D。",
+  w: {
+    A: "“可能会因为舍弃某些旧物而难过”，和下一句说物品的快乐可能很快消失接不上。这是多出来的选项。",
+    B: "年轻人把钱花在有趣活动上，是对第 1 段研究结果的举例，填在第 41 空。",
+    C: "“很难选择如何合理花钱”，和前后两句讨论物品快乐是否持久没有关系，是多出来的选项。",
+    D: "This（这）指上一句的看法，however（然而）引出下一句的反驳，前后严丝合缝。",
+    E: "拥有很少财产的人可能会从物品获得更大快乐，是第 4 段讨论的内容，填在第 45 空。",
+    F: "把自己的东西和别人比较，要放在说“受他人影响”之后，填在第 43 空。",
+    G: "物品会变旧而美好回忆永存，是第 3 段讲记忆的内容，填在第 44 空。" },
+  k: "七选五：用 however 转折前后句",
+  e: "做题时要同时看上一句和下一句，发现两句想法相反，就马上找带 however（然而）的句子。" },
+"43": {
+  ask: "这一空在第 2 段靠近结尾。上一句说感受会受别人影响。下一句说别人东西更好，我们可能就不喜欢自己的了，看中间缺什么。",
+  z: "我们经常把自己拥有的东西和别人作比较",
+  m: [
+    ["F|other people","意思相同",10,"others","上一句说我们的感受会受到 others（他人）的影响，本句的 other people（别人）说的也是他人。","别人","他人"],
+    ["F|what we have","意思相同",12,"what we own","本句说 what we have（自己拥有的东西），下一句说 what we own（自己拥有的东西），意思完全一样。","自己拥有的东西","自己拥有的东西"],
+    ["F|compare","引出下一句结果",12,"So if someone else has better things","正因为我们经常和别人 compare（作比较），下一句才会用 So（因此）引出结果。看到别人有更好的东西，我们可能就不再喜欢自己的了。","作比较","因此，如果别人拥有更好的东西"] ],
+  l: "上一句说感受会受别人影响，下一句说别人有更好的我们可能就不喜欢自己的了。中间正好是“和别人作比较”，所以填 F。",
+  w: {
+    A: "“可能会因为舍弃某些旧物而难过”，和上一句的“受他人影响”没有关系，是多出来的选项。",
+    B: "年轻人花钱在有趣活动上，是第 1 段的例子，填在第 41 空。",
+    C: "“很难选择如何合理花钱”，没有解释为什么会受别人影响，是多出来的选项。",
+    D: "“然而，这可能是错误方式”，用来转折第 2 段开头，填在第 42 空。",
+    E: "财产少的人可能会从物品获得更大快乐，是第 4 段的内容，填在第 45 空。",
+    F: "既用 other people（别人）接上一句，又引出下一句 So（因此）后面的攀比结果。",
+    G: "物品变旧而回忆永存，是第 3 段讲记忆的内容，填在第 44 空。" },
+  k: "七选五：连接原因和结果",
+  e: "抓住上一句的 others（他人）、本句的 other people（别人）和下一句的 someone else（别人），就能定下来。" },
+"44": {
+  ask: "这一空在第 3 段的最后。上一句说关于体验的记忆会成为生活的一部分，这里要选一句接着讲记忆的句子。",
+  z: "一件物品会随着时间推移变旧变差，而美好的回忆却永远留存",
+  m: [
+    ["G|sweet memories","说的是同一件事",16,"Memories of our experiences","上一句刚说到 Memories of our experiences（关于我们体验的记忆），本句接着说 sweet memories（美好的回忆）。","美好的回忆","关于我们体验的记忆"],
+    ["G|always stay","意思一致",16,"become part of our life","上一句说记忆会 become part of our life（成为我们生活的一部分），本句说美好的回忆会 always stay（永远留存），都在说回忆长久。","永远留存","成为我们生活的一部分"],
+    ["G|An object gets worse over time","和体验对比",13,"the happiness can last much longer","第 3 段开头就说，体验的 the happiness can last much longer（快乐能持续久得多）。本句拿物品随时间变旧来对比，让这一段收尾更完整。","一件物品会随着时间推移变旧变差","其中的快乐却能持续久得多"] ],
+  l: "上一句在讲体验的记忆，本句紧接着把变旧的物品和永远留存的美好回忆作对比，所以填 G。",
+  w: {
+    A: "“可能会因为舍弃某些旧物而感到难过”讲的是留恋物品。第 3 段夸的是体验和回忆长久，方向不对，是多出来的选项。",
+    B: "年轻人花钱在有趣活动上，是第 1 段的例子，填在第 41 空。",
+    C: "“很难选择如何合理花钱”，和这一段讲记忆没有关系，是多出来的选项。",
+    D: "“然而，这可能是错误方式”，填在第 2 段的第 42 空。",
+    E: "财产少的人可能会从物品获得更大快乐，是第 4 段的内容，填在第 45 空。",
+    F: "把东西和别人作比较，是第 2 段的内容，填在第 43 空。",
+    G: "紧扣上一句的 Memories（记忆），并把物品和回忆对比，自然结束第 3 段。" },
+  k: "七选五：找和上一句同词的句子",
+  e: "容易错选 A，因为 A 也有 old things（旧物），但这一段讲的是体验的 memories（记忆）比物品更长久。" },
+"45": {
+  ask: "这一空在第 4 段中间。前面说了两个影响快乐的因素，上一句刚讲完第一个，这里要找讲第二个因素的句子。",
+  z: "而那些几乎没有什么物质财产的人，可能会从物品中获得更大的快乐",
+  m: [
+    ["20|A shy person","先讲第一点",19,"your personality","第 4 段前面说，快乐可能取决于两点：your personality（你的性格）和已有多少财产。上一句写害羞的人，先讲了第一点性格。","害羞的人","你的性格"],
+    ["E|few possessions","照应第二点",19,"how many possessions you already have","第一点讲完了，本句就要讲第二点：how many possessions you already have（你已经拥有多少物质财产）。E 项正好讲了几乎没有财产的人。","几乎没有什么物质财产","你已经拥有多少物质财产"],
+    ["E|may get greater joy from objects","前后相对",20,"may get less joy from social activities","上一句说害羞的人从社交活动获得的快乐可能较少（less joy）。本句说财产少的人可能从物品获得更大的快乐（greater joy），前后正好对应。","可能会从物品中获得更大的快乐","从社交活动中获得的快乐可能较少"] ],
+  l: "前面先讲性格，本句接着讲拥有多少物质财产，句式也和上一句对应，所以填 E。",
+  w: {
+    A: "“可能会因为舍弃旧物而难过”，没有对应前面的“拥有多少物质财产”，是多出来的选项。",
+    B: "年轻人花钱在有趣活动上，是第 1 段的例子，填在第 41 空。",
+    C: "“很难选择如何合理花钱”，没有回应前文提到的两个因素，是多出来的选项。",
+    D: "“然而，这可能是错误方式”，填在第 2 段的第 42 空。",
+    E: "接着讲前文提到的 possessions（物质财产），说完前面列出的第二个因素。",
+    F: "把东西和别人作比较，是第 2 段的内容，填在第 43 空。",
+    G: "物品变旧而回忆永存，是第 3 段的内容，填在第 44 空。" },
+  k: "七选五：按前文两点依次展开",
+  e: "注意第 4 段前面用 and 连接了两个因素，上一句讲了第一个，这一空就顺着找第二个 possessions（财产）。" },
+"46": {
+  ask: "这一空是西蒙回答艾米的话。先看艾米在上一句给了哪两个选择，再看西蒙后面说想做什么。",
+  z: "两个都不是",
+  m: [
+    ["B|them","指的是",2,"Having a party or having a trip","B 选项里的 them（它们），指的是上一句艾米提到的两个选择：开派对还是去旅行。","两个","开派对还是去旅行"],
+    ["____","说明两样都不选",3,"do something different","西蒙接着说，今年想 do something different（做点不一样的）。既然要做不一样的，说明开派对和去旅行两个都不选。","","做点不一样的"] ],
+  l: "艾米问开派对还是去旅行，西蒙想做点不一样的，也就是两个都不是，所以选 B。",
+  w: {
+    A: "So do I（我也是）用来表示和别人情况一样，不能用来回答二选一的问题。",
+    B: "Neither of them（两个都不是）表示开派对和去旅行都不选，和后面 do something different（做点不一样的）完全一致。",
+    C: "Both of them（两个都是）说的是两样都选，和后面 do something different（做点不一样的）正好相反。",
+    D: "Neither does he（他也不是）说的是别人，这里艾米问的是西蒙自己的生日打算。" },
+  k: "补全对话：两者都不选",
+  e: "容易错选 C，记住 neither 是“两者都不”，both 才是“两者都”。" },
+"47": {
+  ask: "这一空是艾米问西蒙的话。看西蒙在下一句回答了什么，就能知道艾米问了什么。",
+  z: "你决定做什么",
+  m: [
+    ["C|decide to","下一句也用这个词",5,"decide to","下一句西蒙回答说 I decide to（我决定）……问句和答句用的是同一个词组 decide to（决定）。","决定","决定"],
+    ["C|What","回答的是这件事",5,"give away my old things to a children's hospital","西蒙回答的是他要做的事：give away my old things（把旧东西捐出去）给儿童医院。回答“做什么事”，问的就是 What（什么）。","什么","把我的旧东西捐给一家儿童医院"] ],
+  l: "西蒙回答的是他决定把旧东西捐给儿童医院，所以艾米问的是“你决定做什么”，选 C。",
+  w: {
+    A: "Which one（哪一个）问的是挑选物品，西蒙回答的是决定做什么事，答非所问。",
+    B: "How（怎么）问的是去医院的交通方式，这时候西蒙还没提到 hospital（医院），答非所问。",
+    C: "“你决定做什么”和下一句的 I decide to（我决定）直接对应，意思通顺。",
+    D: "When（什么时候）问的是时间，西蒙回答的是做什么，没有说时间。" },
+  k: "补全对话：看回答找问句",
+  e: "此时对话里还没提到医院和时间，所以 B 和 D 都可以直接排除。" },
+"48": {
+  ask: "这一空是艾米提的问题。看西蒙在下一句先说了 No（不会），又说了会留几件最喜欢的，就能知道艾米问了什么。",
+  z: "你会把你所有的玩具都捐出去吗",
+  m: [
+    ["C|Will you","下一句这样回答",7,"No, I'll","西蒙回答说 No, I'll（不会，我会）……I'll 就是 I will（我将），说明上一句是用 Will you 问的。","你会","不会，我会"],
+    ["C|give away all your toys","和下一句相对",7,"keep a few of my favorites such as my favorite toy car","西蒙说不会，他会 keep a few（保留几件）最喜欢的，比如玩具小汽车。留下几件，说明艾米问的是不是“全部捐出去”。","把你所有的玩具都捐出去","保留几件最喜欢的，比如我最爱的玩具小汽车"] ],
+  l: "西蒙说不会，他会留几件最喜欢的玩具。说明艾米问的是会不会把所有玩具都捐掉，所以选 C。",
+  w: {
+    A: "Do you have any nice things（你有什么好东西吗）和西蒙回答的“保留几件最喜欢的”对不上。",
+    B: "Are there any toys（有一些玩具吗）不是在问捐不捐，西蒙不会回答“不会，我会保留几件”。",
+    C: "Will you（你会……吗）对应答句的 I'll（我会），all your toys（你所有的玩具）对应答句的 keep a few（保留几件），完全合拍。",
+    D: "前面西蒙已经说过是 give away（捐赠），不是 sell（卖掉），所以 D 不对。" },
+  k: "补全对话：问是否全部捐出去",
+  e: "四个选项都能用 Yes 或 No 回答，要抓住答句里的 keep a few（保留几件）和 I'll 来定 C。" },
+"49": {
+  ask: "这一空是艾米问西蒙的话。先看西蒙下一句回答的时间，再看句中的 it（它）指什么。",
+  z: "你拥有它多久了",
+  m: [
+    ["A|it","指的是",7,"my favorite toy car","A 选项和下一句里的 it（它），指的都是上一句里西蒙提到的 my favorite toy car（我最爱的玩具小汽车）。","它","我最爱的玩具小汽车"],
+    ["A|How long","下一句的回答",9,"since my fourth birthday","下一句西蒙说 since my fourth birthday（从四岁生日起），这是一段时间。问持续了多久，要用 How long（多久）。","多久","从四岁生日起"],
+    ["A|have you had","下一句也这样说",9,"have had","下一句西蒙用 I have had（一直拥有）来回答，问句里正好也是 have you had（你拥有）。","你拥有","一直拥有"] ],
+  l: "西蒙回答“从四岁生日起就一直拥有它了”，所以艾米问的是“你拥有它多久了”，选 A。",
+  w: {
+    A: "How long（多久）问时间长短，have you had（你拥有）对应答句的 have had（一直拥有），前后完全一致。",
+    B: "How often（多久一次）问的是频率，西蒙回答的是从四岁生日起一直拥有，对不上。",
+    C: "How far（有多远）问的是到学校的距离，和玩具小汽车没有关系。",
+    D: "前面西蒙说的是 toy car（玩具小汽车），不是 bike（自行车），而且 have had it since（从……起一直拥有）回答的是多久，不是什么时候得到。" },
+  k: "补全对话：How long 问多久",
+  e: "看到答句里有 have had 和 since（自从），就要马上想到用 How long have you had 提问。" },
+"50": {
+  ask: "这一空是艾米回答西蒙的邀请。看上一句西蒙在邀请她做什么，再看她后面接着说了什么。",
+  z: "当然，我很乐意",
+  m: [
+    ["____","回答这个邀请",11,"would you like to join me","上一句西蒙发出邀请：你愿意和我一起去吗？别人用 would you like to（你愿意……吗）邀请时，答应常说 Sure, I'd love to.（当然，我很乐意。）","","你愿意和我一起去吗"],
+    ["____","说明答应去了",12,"I can give away some old toys, too","艾米接着说，她也可以 give away some old toys（捐一些旧玩具）。连要捐的东西都想好了，说明她很乐意一起去。","","我也可以捐一些旧玩具"] ],
+  l: "西蒙邀请艾米一起去，艾米接着说也能捐旧玩具，说明她愉快答应了，所以选 B。",
+  w: {
+    A: "Sorry, I can't（抱歉，我去不了）是拒绝邀请，和后面说“我也可以捐一些旧玩具”前后矛盾。",
+    B: "Sure, I'd love to（当然，我很乐意）是答应 would you like to（你愿意……吗）邀请的常用说法，也和后一句连得上。",
+    C: "That's a good idea（那是个好主意）用来夸别人的主意，这里西蒙是在邀请艾米一起去，用 B 更合适。",
+    D: "You're welcome（不客气）用来回答别人的感谢，这里西蒙没有说谢谢。" },
+  k: "补全对话：接受别人的邀请",
+  e: "容易错选 C，但夸主意前面已经说过 What a great idea!（多棒的主意啊！）了，回答邀请要用 B。" },
+"51": {
+  z: "做准备",
+  m: [
+    ["They","指的是",2,"robotics club students","本句开头的 They（他们），指的是上一句的 robotics club students（机器人社团的学生们）。","他们","机器人社团的学生们"],
+    ["____","固定搭配",3,"for a robotics competition","空格后面是 for a robotics competition（为一场机器人竞赛）。英语里“为……做准备”固定说 prepare for。","","为一场机器人竞赛"],
+    ["____","后面也在说准备",7,"not be ready in time","第 2 段队长说我们可能 not be ready in time（来不及准备好了），也在说他们正在准备比赛。","","来不及准备好"] ],
+  l: "“为一场机器人竞赛做准备”固定用 prepare for，所以选 preparing（准备）。",
+  r: "preparing 是动词 prepare（准备）的 ing 形式，主语是 They（他们）。它和前面的 were 构成过去进行时，表示那时正在准备。prepare 以不发音的 e 结尾，去掉 e 再加 ing。",
+  w: {
+    A: ["v.","provide sth. for sb. 为某人提供某物；provide sb. with sth. 给某人提供某物","Our science teacher is providing useful tools for our club today.","我们的科学老师今天正在为社团{提供}有用的工具。","provide 后面要说提供什么东西，直接接 for a robotics competition（为一场机器人竞赛）意思说不通。"],
+    B: ["v.","prepare for… 为……做准备；prepare to do sth. 准备做某事","The students were preparing for next week's school science fair together.","学生们当时正在一起为下周的校园科技节做{准备}。","prepare for 是“为……做准备”，和后文 not be ready in time（来不及准备好）也一致。"],
+    C: ["v.","press the button 按下按钮；press down 向下按压","He was pressing the red button to start the small robot.","他当时正在{按压}红色按钮来启动这台小机器人。","“为一场比赛按压”，意思完全说不通。"],
+    D: ["v.","protect… from… 保护……免受……","They were protecting the new machine from rain with a cover.","他们当时正在用罩子{保护}这台新机器不被雨淋湿。","比赛不是需要保护的东西，protect 后面也不接 for 表示“为……保护”。"] },
+  k: "动词辨析：prepare for 搭配",
+  e: "容易不看后面的介词 for 就乱选，记住“为比赛做准备”固定用 prepare for。" },
+"52": {
+  z: "沮丧",
+  m: [
+    ["____","原因之一",3,"still didn't work","前面说机器人的导航系统 still didn't work（依然失灵），遇到了大麻烦。","","依然失灵"],
+    ["4|It","指的是",3,"their robot's navigation system","上一句开头的 It（它），指的是前面说的 their robot's navigation system（他们机器人的导航系统）。","它","他们机器人的导航系统"],
+    ["____","原因之二",4,"went off course and missed targets","上一句说导航系统常常 went off course（偏离路线）、missed targets（错过目标），问题一直没解决。","","偏离路线并错过目标"],
+    ["____","还有时间压力",5,"With the competition near","本句开头又说 With the competition near（随着比赛临近），时间紧迫，队员们感到很沮丧。","","随着比赛临近"] ],
+  l: "比赛快到了，机器人还老出问题，队员们感到非常沮丧，所以选 upset。",
+  r: "upset 是形容词，放在动词 felt（感到）后面，说明主语 the team（队员们）当时的心情。",
+  w: {
+    A: ["adj.","feel lonely 感到孤独；a lonely boy 一个孤独的男孩","He felt lonely after his best friend moved to another city.","最好的朋友搬到另一个城市后，他感到很{孤独}。","全队很多队员在一起准备比赛，大家并不孤独，只是因为机器人出问题而沮丧。"],
+    B: ["adj.","feel relaxed 感到放松；look relaxed 看起来很放松","Everyone felt relaxed after the robot finally passed the last test.","机器人终于通过最后一次测试后，大家都感到很{放松}。","比赛临近但机器人还没修好，队员们这时候不可能感到放松。"],
+    C: ["adj.","be moved by… 被……感动；feel deeply moved 深感感动","All the club members were deeply moved by Mr. Carter's kindness.","所有社团成员都被卡特先生的善意深深{感动}了。","这里写的是机器人出故障，没有任何让人感动的事。"],
+    D: ["adj.","feel upset 感到沮丧；be upset about… 为……感到沮丧","Emily was upset because their robot failed twice in the lab.","艾米丽很{沮丧}，因为他们的机器人在实验室里失败了两次。","比赛临近却还没修好机器人，队员们感到沮丧，完全合情合理。"] },
+  k: "形容词辨析：结合困境判断心情",
+  e: "先排除表示好心情的 B 和 C，再注意全队在一起并不孤独，所以选 upset（沮丧的）。" },
+"53": {
+  z: "一切",
+  m: [
+    ["but","前后意思相反",6,"nothing works","but（但）后面说 nothing works（什么都不管用）。前面说试过了“一切”，后面说“什么都不管用”，前后形成鲜明对比。","但","什么都不管用"],
+    ["____","试了还是不行",7,"may not be ready in time","下一句说我们 may not be ready in time（可能来不及准备好了），可见能想到的办法都已经试遍了。","","可能来不及准备好了"] ],
+  l: "“试过了一切，但什么都不管用”，和后面的 nothing（没有什么）正好相对，所以选 everything。",
+  r: "everything 是代词，作动词 tried（试过）的宾语，意思是“一切办法”。",
+  w: {
+    A: ["pron.","try everything 试过一切；everything goes well 一切顺利","We checked everything on the list before the science contest started.","科学竞赛开始前，我们检查了清单上的{一切}。","“试过了一切，但什么都不管用”，和后面的 nothing（没有什么）正好形成对比。"],
+    B: ["pron.","something new 新鲜的事；try something different 试试不一样的","He wanted to ask me something after the science class ended.","科学课结束后，他想问我{某件事}。","something 是“某件事”，只试了某一件，配不上后面着急的语气。"],
+    C: ["pron.","not… anything 什么都不……；常用在否定句和疑问句里","We did not touch anything on Mr. Carter's lab desk yesterday.","昨天我们没有碰卡特先生实验桌上的{任何东西}。","前半句是肯定句，一般不用 anything（任何事）来表示“试过了一切”。"],
+    D: ["pron.","nothing is impossible 没有什么是不可能的；have nothing 没有什么","We had nothing to worry about once the robot worked well.","机器人一运转良好，我们就{没有什么}可担心的了。","“我们什么都没试，但什么都不管用”，前后意思自相矛盾。"] },
+  k: "不定代词：前后意思相反",
+  e: "容易看到后面有 nothing 就去选 C，但前半句是肯定句，要和 nothing 相对用 everything。" },
+"54": {
+  z: "兴奋",
+  m: [
+    ["His","指的是",8,"Mr. Carter","本句开头的 His（他的），指的是上一句刚提到的 Mr. Carter（卡特先生）。","他的","卡特先生"],
+    ["____","下一句的表现",10,"Let's think differently","下一句卡特先生没有灰心，马上提议 Let's think differently（让我们换个思路想一想）。看得出他很想一起攻克这个难题。","","让我们换个思路想一想"],
+    ["____","下一句的鼓励",10,"Good ideas can come from anywhere","他又说 Good ideas can come from anywhere（好主意可能来自任何地方），接着立刻带大家做头脑风暴，说明眼里带着兴奋。","","好主意可能来自任何地方"] ],
+  l: "卡特先生虽然担心，但又很期待和大家换思路找新办法，所以眼里既有担忧又有兴奋，选 excitement。",
+  r: "excitement 是不可数名词，由动词 excite（使兴奋）加 ment 变来，和 worry（担忧）并列，作动词 showed（流露出）的宾语。",
+  w: {
+    A: ["n.","an amusement park 游乐园；for amusement 为了消遣","Playing chess with friends is my favorite amusement on rainy weekends.","雨天周末和朋友下棋是我最喜欢的{消遣}。","学生们遇到了大难题，老师眼里不会是玩乐消遣的神情。"],
+    B: ["n.","the development of… ……的发展；rapid development 快速发展","Our teacher talked about the rapid development of modern robot technology.","老师谈到了现代机器人技术的快速{发展}。","“眼里流露出发展”，意思说不通，眼睛里看不出发展。"],
+    C: ["n.","in excitement 兴奋地；be full of excitement 充满兴奋","The students' eyes were full of excitement before the robot match.","机器人比赛前，学生们的眼里充满了{兴奋}。","老师马上鼓励大家换思路找主意，眼里既有担忧又有迎接挑战的兴奋。"],
+    D: ["n.","a sense of achievement 成就感；a great achievement 伟大的成就","Winning the school science prize was a great achievement for her.","赢得校园科学奖对她来说是一项了不起的{成就}。","这时候问题刚刚提出来，还没解决，还没有取得什么成就。"] },
+  k: "名词辨析：看下一句老师的反应",
+  e: "容易错选 D，觉得老师很自信就是有成就感，但这时候难题还没解决，不能选 achievement（成就）。" },
+"55": {
+  z: "板",
+  m: [
+    ["____","后面直接写了",16,"board","第 4 段直接写了 the white board（这块白板），里面用的就是 board 这个词。","","板"],
+    ["____","在上面画和写",12,"drawing a circle in the middle and writing \"Navigation System\" inside it","下一句说，卡特先生在中间画圆，还在里面写下“导航系统”。句中的 it（它）指的是前面说的 a circle（一个圆）。能画能写供大家看，正是白板。","","在中间画了一个圆，并在里面写下“导航系统”"] ],
+  l: "卡特先生在上面画圆、写字，第 4 段也明确写了白板，所以选 board。",
+  r: "board 是可数名词，和前面的 white 一起表示“白板”，作 took out（拿出）的宾语；前面有 a，所以用单数。",
+  w: {
+    A: ["n.","on the board 在板上；a white board 一块白板","Our teacher wrote the three main steps on the board today.","老师今天在{板}上写下了三个主要步骤。","第 4 段直接出现了 white board（白板），而且老师还在上面画圆写字。"],
+    B: ["n.","read a book 读书；open the book 打开书","Jake borrowed a book about robots from our school library yesterday.","杰克昨天从学校图书馆借了一本关于机器人的{书}。","全队一起头脑风暴写想法，不会写在书上，后面也明确写了是 white board（白板）。"],
+    C: ["n.","take photos with a camera 用相机拍照","She brought a camera to record the robot during the match.","她带了一台{相机}，准备在比赛期间拍下机器人。","相机是用来拍照的，不能在上面画圆、写下大家的想法。"],
+    D: ["n.","write a report 写报告；a science report 科学报告","Each group must hand in a short report after the test.","测试结束后，每个小组都必须交一份简短的{报告}。","英语里不说“白色的报告”，后面也明确写了 white board（白板）上写满了想法。"] },
+  k: "名词辨析：向后找一模一样的词",
+  e: "做完形时一定要往后多看几句，第 4 段里直接写着 white board（白板）。" },
+"56": {
+  z: "如何",
+  m: [
+    ["____","要找的是办法",13,"daily navigation","前半句说想想 daily navigation（日常导航）。导航讲究的是找路的方法，所以后面问的是“怎样”找到路。","","日常导航"],
+    ["____","后面的动作",13,"find their way","空格后面的 find their way（找到路）主语和宾语都齐全，只差表示方式的“如何”。","","找到路"] ],
+  l: "想想日常导航，比如迷路的人或鸟儿是“如何”找到路的，表示方式，所以选 how。",
+  r: "how 是副词，引出后面“迷路的人或飞翔的鸟儿如何找到路”这半句话，表示方式：“如何、怎样”。",
+  w: {
+    A: ["adv.","the reason why… ……的原因；know why 知道为什么","Nobody knew why the small robot kept turning to the left.","没有人知道这台小机器人{为什么}老是往左转。","why（为什么）问的是原因，这里要借鉴的是找路的办法，不是找路的原因。"],
+    B: ["pron.","what to do 做什么；know what… 知道……是什么","Please tell me what we should bring to the lab tomorrow.","请告诉我我们明天应该带{什么}去实验室。","后面有主语也有宾语 their way（他们的路），不缺“什么”，填 what 句子不通。"],
+    C: ["adv.","how to do sth. 怎么做某事；know how… 知道怎样……","The teacher showed us how the new machine worked so smoothly.","老师向我们展示了这台新机器是{如何}顺畅运转的。","前面说 daily navigation（日常导航），后面接着说人和鸟儿“如何”找到路，意思通顺。"],
+    D: ["pron.","ask who… 问谁……；know who… 知道谁……","Do you know who built the fastest robot in our school?","你知道我们学校是{谁}造出了最快的机器人吗？","后面已经有了主语 lost people or flying birds（迷路的人或飞翔的鸟儿），不需要再问“谁”。"] },
+  k: "疑问词辨析：表示方式用 how",
+  e: "容易错选 what，但 find their way（找到路）成分已经完整，缺的是表示方式的 how（如何）。" },
+"57": {
+  z: "分享",
+  m: [
+    ["them","指的是",14,"ideas","本句后半句里的 them（它们），指的是前面学生们说出来的 ideas（想法）。","它们","想法"],
+    ["____","大家都在说",15,"Emily talked about GPS, Jake recommended using landmarks, and Sarah advised to use machine learning","下一句具体写了三个同学轮流发言：艾米丽提 GPS，杰克建议用地标，萨拉提议机器学习。把自己的想法说出来，就是“分享”。","","艾米丽提到了 GPS，杰克建议使用地标，萨拉提议采用机器学习"] ],
+  l: "三位同学轮流说出自己的点子，老师一一记下，可见大家在“分享”想法，所以选 share。",
+  r: "share 是动词，放在 started to（开始做……）后面；to 后面的动词用原形，所以 share 不加 s 也不加 ed。",
+  w: {
+    A: ["v.","lead a team 带领团队；lead to… 导致……","Emily was chosen to lead the school robotics team this term.","艾米丽这学期被选来{带领}学校机器人队。","lead 是“带领”，一般带领人或队伍，不能说“带领想法”。"],
+    B: ["v.","train for… 为……训练；train sb. to do sth. 训练某人做某事","Mr. Carter stayed late to train the new club members carefully.","卡特先生留到很晚，认真{训练}社团的新成员。","train 是“训练”，一般训练人或动物，不能说“训练想法”。"],
+    C: ["v.","regard… as… 把……看作……","Students began to regard the quiet lab as their second home.","学生们开始把安静的实验室{看作}他们的第二个家。","regard 一般要和 as 一起用，意思是“把……看作……”，这里没有 as。"],
+    D: ["v.","share ideas 分享想法；share sth. with sb. 和某人分享某物","Everyone had a chance to share a plan at the meeting.","会上每个人都有机会{分享}一个计划。","share ideas（分享想法）是常用搭配，和下一句大家轮流发言完全一致。"] },
+  k: "动词辨析：分享想法",
+  e: "" },
+"58": {
+  z: "写满了",
+  m: [
+    ["____","之前做了这事",14,"wrote them all down","第 4 段开头说，学生们分享 ideas（想法），卡特先生 wrote them all down（把它们一一记录下来）。句中的 them（它们）指的就是这些想法。","","把它们一一记录下来"],
+    ["different thoughts","就是这些想法",15,"Emily talked about GPS, Jake recommended using landmarks, and Sarah advised to use machine learning","上一句列出了大家各种不同的想法，老师全都写上去了，所以白板很快就“写满了”想法。","不同的想法","艾米丽提到了 GPS，杰克建议使用地标，萨拉提议采用机器学习"] ],
+  l: "大家说了那么多想法，老师全都记在白板上，白板很快就“写满了”，所以选 full of。",
+  r: "full of 是形容词短语，和前面的 was 组成 be full of，意思是“充满、写满”，后面接名词 different thoughts（不同的想法）。",
+  w: {
+    A: ["adj. phr.","be made of… 由……制成（能看出原材料）","The light body of our robot was made of strong plastic.","我们机器人轻巧的机身是{由}结实的塑料{制成}的。","白板不是用想法做成的材料，be made of 是“由……制成”，意思不对。"],
+    B: ["adj. phr.","be full of… 充满……；装满……","Our classroom was full of laughter after we finished the project.","完成项目后，我们的教室里{充满}了欢声笑语。","老师把大家的点子全记下来，白板很快“写满了”不同的想法，意思通顺。"],
+    C: ["prep. phr.","be in control of… 掌管……；控制……","Our team leader was in control of the whole testing plan.","我们的队长当时{掌管}着整个测试计划。","白板是一件物品，不可能去“掌管”或“控制”大家的想法。"],
+    D: ["adv. phr.","kind of + 形容词 有点儿……","Jake felt kind of nervous before his turn on the stage.","轮到自己上台前，杰克觉得{有点儿}紧张。","kind of 是“有点儿”，后面一般接形容词，不能直接接名词 different thoughts（不同的想法）。"] },
+  k: "短语辨析：be full of 充满",
+  e: "容易把 be made of（由……制成）和 be full of（充满）记混，看清后面是写上去的想法，选 full of。" },
+"59": {
+  z: "解决",
+  m: [
+    ["the problem","就是这个难题",2,"a big problem","这里的 the problem（问题），就是第 1 段开头说的那个大难题：机器人导航系统失灵。","问题","一个大难题"],
+    ["____","后面也用这个词",26,"solving difficult problems","文章最后一句也说了 solving difficult problems（解决难题），用的正是 solve 这个动词。","","解决难题"] ],
+  l: "大家已经有全部要素来“解决”这个难题，固定搭配是 solve the problem，所以选 solve。",
+  r: "solve 是动词，前面有 to，一起说明前面的 parts（要素）是用来做什么的；to 后面要用动词原形。",
+  w: {
+    A: ["v.","cause a problem 引起问题；cause trouble 惹麻烦","We did not want a loose wire to cause another problem.","我们不想让松动的电线再{引起}另一个问题。","大家想办法是为了处理难题，不是为了“引起”问题。"],
+    B: ["v.","solve a problem 解决问题；solve a puzzle 解开谜题","Working together is the best way to solve this hard problem.","一起合作是{解决}这个难题的最好办法。","solve the problem（解决问题）是常用搭配，文章最后一句也用了这个说法。"],
+    C: ["v.","raise money 筹钱；raise a question 提出问题","Our club held a book sale to raise money for parts.","我们社团办了一场旧书义卖，来为零件{筹集}资金。","难题早就摆在眼前了，这里不是要“提出”问题，也不是“筹集”。"],
+    D: ["v.","own a house 拥有一栋房子；on one's own 独自","She hopes to own a small science lab in the future.","她希望将来能{拥有}一间属于自己的小科学实验室。","“拥有问题”意思说不通，而且前面已经用了 have（拥有）。"] },
+  k: "动词辨析：解决问题",
+  e: "" },
+"60": {
+  z: "新",
+  m: [
+    ["them","指的是",18,"all the parts","本句里的 them（它们），指的是上一句说的 all the parts（全部要素）。","它们","全部要素"],
+    ["____","前面就提议了",10,"think differently","第 2 段卡特先生就提议 think differently（换个思路想一想），说明不能再用老办法。","","换个思路想一想"],
+    ["____","下一段这样做",21,"made a new plan","第 5 段开头说队员们 made a new plan（制定了新计划），用的也是 new（新的）这个词。","","制定了新计划"],
+    ["____","最后也总结了",26,"thinking creatively","文章最后总结说要 thinking creatively（创造性思考），把已有要素用“新”方式组合，正体现了创意。","","创造性思考"] ],
+  l: "要换个思路、发挥创意，把要素用一种“新”方式组合起来，所以选 new。",
+  r: "new 是形容词，放在名词 way（方式）前面，说明要用什么样的方式把这些想法组合起来。",
+  w: {
+    A: ["adj.","a new way 一种新方式；try something new 尝试新事物","Sarah thought of a new method to test the robot's speed.","萨拉想出了一种{新}方法来测试机器人的速度。","前面说换个思路想，后面又制定新计划、讲创造性思考，用“新”方式最合适。"],
+    B: ["adj.","old friends 老朋友；the old way 旧方法","They fixed the old computer and used it in the lab.","他们修好了那台{旧}电脑，并在实验室里使用它。","以前试过的办法都不管用，所以这里要换思路，不能再用“旧”方式。"],
+    C: ["adj.","a common mistake 常见错误；have… in common 有共同点","This is a common tool that almost every science classroom has.","这是一种几乎每间科学教室都有的{普通}工具。","普通的办法解决不了这个难题，老师强调的是换个思路、发挥创意。"],
+    D: ["adj.","an easy question 简单的问题；be easy to do 容易做","That was an easy task, so the team finished it fast.","那是一项{容易的}任务，所以全队很快就完成了。","后面队员们一遍又一遍地测试改进，说明这并不是什么“容易的”方式。"] },
+  k: "形容词辨析：结合换思路和创意",
+  e: "空前写了 a/an 是为了不泄露开头读音，别靠冠词猜，要看上下文的“换思路”和“新计划”。" },
+"61": {
+  z: "它们",
+  m: [
+    ["____","指的是",20,"special marks","前面的动词 notice（注意）后面是 special marks（特殊标记），后面接着说“借助它们来移动”。空格指的就是这些特殊标记。","","特殊标记"] ],
+  l: "special marks（特殊标记）是复数，放在动词 use（借助）后面要用复数形式，所以选 them。",
+  r: "them 是代词 they（它们）放在动词后面的形式，作动词 use（借助）的宾语。它指的是复数 special marks（特殊标记），所以用 them，不用单数 it。",
+  w: {
+    A: ["pron.","use it 使用它；代替单数事物或不可数名词","Jake found a small map and put it on the desk.","杰克找到一张小地图，把{它}放在了课桌上。","it（它）只能代替单数，可前面的 special marks（特殊标记）后面有 s，是复数。"],
+    B: ["pron.","use them 使用它们；help them 帮助他们","We painted bright lines on the floor and checked them twice.","我们在地板上画了亮色的线，并把{它们}检查了两遍。","special marks（特殊标记）是复数，在动词 use（借助）后面正好用复数 them（它们）。"],
+    C: ["pron.","help us 帮助我们；tell us 告诉我们","Mr. Carter always encourages us to think in a different way.","卡特先生总是鼓励{我们}换一种方式思考。","机器人要借助的是特殊标记，不是借助“我们”来移动。"],
+    D: ["pron.","thank you 谢谢你；ask you 问你（们）","I will send you the new robot design right after class.","一下课我就把新的机器人设计图发给{你}。","机器人要借助的是特殊标记，不是借助“你”或“你们”来移动。"] },
+  k: "代词辨析：看代替的是单数还是复数",
+  e: "容易粗心选成 A 项 it（它），一定要看清前面 special marks（特殊标记）后面有 s，是复数。" },
+"62": {
+  z: "改进",
+  m: [
+    ["They","指的是",21,"the team members","本句开头的 They（他们），指的是上一句的 the team members（队员们）。","他们","队员们"],
+    ["____","并列的动作",22,"tested","and 连接两个并列的动作：他们一遍又一遍地 tested（测试）并……机器人。测试出毛病以后，接着做的就是改进。","","测试"],
+    ["____","改进后的结果",23,"worked perfectly","下一句说比赛那天机器人 worked perfectly（运转得非常完美）。从原来的失灵变成完美，正是因为他们一遍遍测试和改进。","","运转得非常完美"] ],
+  l: "反复测试、不断改进机器人，它才会在比赛那天运转完美，所以选 improved。",
+  r: "improved 是谓语动词，和前面的 tested（测试）并列，主语是 They（队员们）。讲过去的事，用一般过去时；improve 以 e 结尾，直接加 d。",
+  w: {
+    A: ["v.","explain sth. to sb. 向某人解释某事","Emily explained the new plan to every student in the club.","艾米丽向社团里的每位同学{解释}了新计划。","explain 是“解释”，一般解释规则或计划，不能说“一遍遍解释机器人”。"],
+    B: ["v.","push the door 推门；push sb. to do sth. 督促某人做某事","Two boys pushed the heavy table into the corner very carefully.","两个男孩小心翼翼地把沉重的桌子{推}进了角落里。","机器人要自己移动找目标，不停地“推”机器人解决不了导航问题。"],
+    C: ["v.","carry a bag 提包；carry out 执行","Jake carried the heavy toolbox back to the science lab.","杰克把沉重的工具箱{搬}回了科学实验室。","一遍又一遍地“搬运”机器人，并不能让机器人变得更好用。"],
+    D: ["v.","improve skills 提高技能；improve a plan 改进计划","The team improved the robot's design after three days of practice.","经过三天练习，团队{改进}了机器人的设计。","反复测试再“改进”，机器人才能在比赛当天完美运转，意思最贴切。"] },
+  k: "动词辨析：测试并改进",
+  e: "" },
+"63": {
+  z: "完美",
+  m: [
+    ["their robot","下一句用它代替",24,"It","下一句开头的 It（它），指的是本句里的 their robot（他们的机器人）。","他们的机器人","它"],
+    ["____","下一句在说明",24,"quickly found targets and finished tasks successfully","下一句说机器人 quickly found targets（迅速找到目标），并 finished tasks successfully（成功完成了任务）。表现这么出色，说明运转非常“完美”。","","迅速找到目标并成功完成了各项任务"],
+    ["____","后面评价极高",25,"the most wonderful performance","第 5 段后面还夸这是 the most wonderful performance（最精彩的表现），这也说明机器人运转得非常完美。","","最精彩的表现"] ],
+  l: "机器人迅速找目标、成功完成任务，拿了最精彩的表现，说明运转得非常完美，所以选 perfectly。",
+  r: "perfectly 是副词，由形容词 perfect（完美的）加 ly 变来，修饰前面的动词 worked（运转），说明机器人运转得怎么样。",
+  w: {
+    A: ["adv.","speak clearly 说得清楚；see clearly 看得清楚","The teacher spoke clearly so every student could hear the rules.","老师说得很{清晰}，这样每个学生都能听见规则。","clearly 常用来修饰看、听、说，一般不说机器“清晰地运转”。"],
+    B: ["adv.","simply put 简单来说；not simply 不仅仅","He explained the robot's rules very simply for the younger students.","他为低年级学生非常{简单地}讲解了机器人的规则。","“机器人简单地运转”，夸不出后面迅速完成任务、拿第一名的精彩表现。"],
+    C: ["adv.","actually 实际上，常用来引出真实情况","The test looked hard, but our robot actually passed it easily.","测试看起来很难，但我们的机器人{实际上}轻松通过了。","actually 表示“实际上”，放在 worked（运转）后面，夸不出机器人运转得有多出色。"],
+    D: ["adv.","work perfectly 运转完美；fit perfectly 非常合适","Everything in our new robot worked perfectly during the final test.","最终测试期间，我们新机器人里的一切都运转得十分{完美}。","和下一句“迅速找到目标、成功完成任务”的好结果完全一致。"] },
+  k: "副词辨析：看下一句的好结果",
+  e: "后面两句极力夸赞机器人的表现，所以要选程度最高、最夸赞的 perfectly（完美地）。" },
+"64": {
+  z: "第一",
+  m: [
+    ["____","原因就在前面",25,"the most wonderful performance","前半句说，因为他们有 the most wonderful performance（最精彩的表现）。既然表现是最精彩的，赢得的当然是第一名。","","最精彩的表现"] ],
+  l: "凭借最精彩的表现，这支队伍赢得了第一名，所以选 first。",
+  r: "first 是序数词，放在 the 和 place（名次）中间，组成 the first place（第一名）。序数词前面一般要加 the。",
+  w: {
+    A: ["num.","win the first place 赢得第一名；at first 起初","She was the first student to finish building the model robot.","她是{第一}个完成机器人模型制作的学生。","前半句说表现是 the most wonderful（最精彩的），最棒的当然拿第一名。"],
+    B: ["num.","win the second place 获得第二名；the second day 第二天","We tested the second robot model after lunch in the lab.","午饭后，我们在实验室里测试了{第二}台机器人模型。","他们已经是最精彩的表现了，所以不是第二名，而是第一名。"],
+    C: ["adj.","the last place 最后一名；at last 终于","We checked every part on the last evening before the contest.","比赛前的{最后}一个晚上，我们检查了每一个零件。","他们迅速完成任务、表现最精彩，不可能得最后一名。"],
+    D: ["num.","the third place 第三名；one third 三分之一","The third test showed that our robot could find every target.","{第三}次测试表明，我们的机器人能找到每一个目标。","他们是最精彩的表现，应该是第一名，不是第三名。"] },
+  k: "序数词辨析：最精彩对应第一名",
+  e: "抓住前半句的 the most wonderful（最精彩的），就能马上定下是 first（第一）。" },
+"65": {
+  z: "关键",
+  m: [
+    ["____","固定搭配",26,"to solving difficult problems","空格后面是 to solving difficult problems（解决难题）。英语里“做某事的关键”固定说 the key to doing sth.，这里的 to 后面接动词 ing。","","解决难题"],
+    ["____","主语有两样",26,"working together and thinking creatively are","前面并列说了两件事：团结合作和创造性思考，动词也是复数 are。所以这一空要用复数名词，先排除单数 challenge（挑战）和 theme（主题）。","","团结合作和创造性思考是"] ],
+  l: "团结合作和创造性思考是解决难题的“关键”，动词是 are 要用复数，所以选 keys。",
+  r: "keys 是可数名词 key（关键）的复数，跟在 are 后面说明主语是什么。主语是“团结合作和创造性思考”两件事，动词是 are，所以 key 要加 s 变成复数。",
+  w: {
+    A: ["n.","useful tools 有用的工具；a tool for doing sth. 做某事的工具","Mr. Carter put all the repair tools neatly on the table.","卡特先生把所有修理{工具}整齐地放在了桌子上。","工具一般搭配 for，不说 the tools to doing sth.，而且团结合作也不叫工具。"],
+    B: ["n.","face a challenge 面对挑战；take on a challenge 接受挑战","Building a smart robot was a big challenge for our club.","制作一台智能机器人对我们社团来说是个大{挑战}。","challenge（挑战）是单数，配不上前面的 are，而且团结合作是办法，不是挑战。"],
+    C: ["n.","the key to… ……的关键；the key to the door 门的钥匙","Careful planning and patience are the keys to winning a match.","周密计划和耐心是赢得比赛的{关键}。","the keys to solving difficult problems 是“解决难题的关键”，搭配和复数都对。"],
+    D: ["n.","the theme of… ……的主题；a theme park 主题公园","The theme of this year's science fair is green city life.","今年科技节的{主题}是绿色城市生活。","theme（主题）是单数，配不上前面的 are，意思也和解决难题对不上。"] },
+  k: "名词辨析：the keys to 搭配",
+  e: "要注意两点：一是前面有 are 要用复数，二是“……的关键”固定搭配介词 to。" },
+"66": {
+  ask: "括号里给的是动词 make（制作）。要做的事：找句子里表示时间的词，决定用什么时态，再看主语是单数还是复数。",
+  z: "制作",
+  m: [
+    ["____","说明持续至今",4,"for over 30 years","句末的 for over 30 years 是“已经三十多年了”，表示从过去一直持续到现在。看到“for + 一段时间”，一般要用现在完成时：have / has + 过去分词。","","已经三十多年了"],
+    ["____","主语是单数",4,"The master, Mr. Li","主语是 The master, Mr. Li（手艺大师李先生），只有一个人，是单数。所以用 has，不用 have。","","手艺大师李先生"] ],
+  l: "动作持续了三十多年，主语又是单数，要用现在完成时，所以填 has made（已经制作）。",
+  r: "has made 是谓语动词，主语是 The master, Mr. Li（手艺大师李先生）。现在完成时用“have / has + 过去分词”，主语是单数用 has；make 的过去分词是 made。",
+  k: "现在完成时：for + 一段时间",
+  e: "容易受第 1 段开头 Last month（上个月）影响错填 made，但 for over 30 years 要用现在完成时。" },
+"67": {
+  ask: "括号里给的是名词 knife（刀）。要做的事：看前后并列的词，决定用单数还是复数，再注意复数的拼写变化。",
+  z: "刀",
+  m: [
+    ["____","并列的名词",5,"brushes","and 连接两个并列的词，后面的 brushes（刷子）是复数，前面的 knife 前面也没有 a，所以也要用复数。","","刷子"],
+    ["____","都属于这类",5,"tools","前面的 tools（工具）后面有 s，是复数，后面举例说小刀和刷子，也都要用复数。","","工具"] ],
+  l: "小刀和刷子并列，前面又没有 a，要用复数，把 fe 改成 ves，所以填 knives。",
+  r: "knives 是可数名词 knife（刀）的复数，和 brushes（刷子）并列。以 fe 结尾的名词变复数，要把 fe 改成 v 再加 es，所以 knife 变成 knives。",
+  k: "名词复数：fe 结尾改 v 加 es",
+  e: "容易直接加 s 写成 knifes，要记住 knife、life、wife 变复数都把 fe 改成 ves。" },
+"68": {
+  ask: "这一空没有给词，要自己想。看空格前面的动词 said（说）和后面的 a smile（微笑），想一想用哪个介词连接。",
+  z: "面带",
+  m: [
+    ["____","固定搭配",6,"a smile","英语里表示“面带微笑地”固定说 with a smile，这里的 with 表示“带着、伴随”。","","微笑"],
+    ["____","修饰这个动作",6,"said","with a smile 放在动词 said（说）后面，说明李先生说话时的神情是面带微笑的。","","说"] ],
+  l: "“面带微笑地说”固定用介词 with，所以填 with。",
+  r: "with 是介词，和后面的 a smile 组成 with a smile（面带微笑地），用来说明李先生说话时的样子。",
+  k: "介词搭配：with a smile",
+  e: "容易乱填 in 或 on，记住“带着微笑”固定用介词 with。" },
+"69": {
+  ask: "括号里给的是动词 shape（捏塑）。要做的事：看空格前面的 learn how（学习如何），决定 shape 要变成什么形式。",
+  z: "捏塑",
+  m: [
+    ["____","固定搭配",7,"learn how","空格前面是 learn how（学习如何）。英语里“学习如何做某事”固定说 learn how to do sth.，how 后面要加 to 和动词原形。","","学习如何"] ],
+  l: "“学习如何做某事”固定用 how to + 动词原形，所以填 to shape（捏塑）。",
+  r: "how to shape 是“疑问词 + to + 动词原形”的固定用法，放在动词 learn（学习）后面作宾语。to 后面用动词原形，所以 shape 不变形。",
+  k: "固定结构：how to + 动词原形",
+  e: "容易漏写 to 直接填 shape，或者填成 shaping，记住 how 后面接动词要写成 how to do。" },
+"70": {
+  ask: "这一空没有给词，要自己想。看逗号前后的两句话是什么关系，再选一个连词把它们连起来。",
+  z: "所以",
+  m: [
+    ["Shaping the clay was difficult for me","引出结果",9,"I wanted to give up at first","前半句说捏塑黏土对我来说很 difficult（难），这是原因。后半句说我起初想 give up（放弃），这是结果。前面原因、后面结果，中间用“所以”连接。","捏塑黏土对我来说很难","我起初想放弃"] ],
+  l: "前面说很难是原因，后面说想放弃是结果，用表示“所以”的连词连接，所以填 so。",
+  r: "so 是并列连词，连接前后两个完整的句子，前面是原因，后面是结果。注意：so 和 because 不能在同一句话里一起用。",
+  k: "连词 so：前面原因，后面结果",
+  e: "容易错填 because 或 but。because 后面要接原因，这里空格后面是结果，所以填 so。" },
+"71": {
+  ask: "这一空没有给词，要自己想。先看空格后面的名词是不是单数、是不是第一次提到，再看紧跟着的词的读音。",
+  z: "一只",
+  m: [
+    ["____","说的是一只兔子",12,"rabbit","后面的 rabbit（兔子）是单数可数名词，而且是这只捏好的兔子第一次出现，前面要加冠词 a 或 an 表示“一只”。","","兔子"],
+    ["____","看开头的发音",12,"cute","紧跟在空格后面的词是 cute（可爱的）。它开头的音是 /k/，是辅音，所以用 a，不用 an。","","可爱的"] ],
+  l: "第一次说到一只可爱的兔子，cute（可爱的）又以辅音开头，所以填 a（一只）。",
+  r: "a 是冠词，放在单数可数名词 rabbit（兔子）前面，表示“一只”。用 a 还是 an，要看紧跟着的词 cute（可爱的）开头的读音。",
+  k: "冠词 a：第一次提到的一只兔子",
+  e: "容易填 the，但这是这只捏出来的小兔子第一次出现，表示“一只”，要用 a。" },
+"72": {
+  ask: "括号里给的是代词 I（我）。要做的事：看这句话是拿什么和什么作比较，再把 I 变成合适的形式。",
+  z: "我的作品",
+  m: [
+    ["____","比较的另一方",13,"My sister's work","句首是 My sister's work（我妹妹的作品），拿来和它比的是 my work（我的作品），不是“我本人”。","","我妹妹的作品"],
+    ["____","表示一样",13,"as creative as","as creative as 是“和……一样富有创意”，前后比较的必须是同一样东西。空格后面没有名词 work，所以把 my work 合写成 mine。","","一样富有创意"] ],
+  l: "这里拿妹妹的作品和“我的作品”作比较，空格后面没有名词，所以把 I 变成 mine。",
+  r: "mine 是代词，意思相当于 my work（我的作品）。因为空格后面没有再写名词 work，所以不能用 my，也不能用指代人的 me。",
+  k: "代词 mine：代替“我的作品”",
+  e: "容易错填 me 或 my。me 是“我本人”，不能和作品比；my 后面必须接名词，不能单独放句末。" },
+"73": {
+  ask: "括号里给的是名词 tradition（传统）。要做的事：看空格后面跟着什么词，决定 tradition 要不要变词性。",
+  z: "传统",
+  m: [
+    ["____","修饰这个名词",14,"culture","空格后面是名词 culture（文化）。修饰名词要用形容词，组成 traditional culture（传统文化）。","","文化"],
+    ["they","指的是",14,"clay figurines","这一句里的 they（它们），指的是前半句的 clay figurines（面塑）。","它们","面塑"] ],
+  l: "空格用来修饰后面的名词 culture（文化），要把名词变成形容词，所以填 traditional（传统的）。",
+  r: "traditional 是形容词，修饰后面的名词 culture（文化）。名词 tradition 后面直接加 al，就变成形容词 traditional。",
+  k: "名词变形容词：修饰后面的名词",
+  e: "容易直接照抄名词 tradition，但修饰后面的名词 culture（文化）要用形容词 traditional。" },
+"74": {
+  ask: "括号里给的是动词 learn（了解、学习）。要做的事：看句首的 I hope（我希望），判断动作发生在什么时候。",
+  z: "会了解",
+  m: [
+    ["____","表达对未来的心愿",15,"I hope","句首是 I hope（我希望），表示作者现在对将来的期盼：希望以后会有更多人了解。讲将来会发生的事，用一般将来时。","","我希望"],
+    ["it's","it 指的是",15,"Jinan's intangible cultural heritage","后半句 it's（它是）里的 it（它），指的是前面说的济南的非物质文化遗产。","它是","济南的非物质文化遗产"] ],
+  l: "I hope（我希望）表达的是对将来的心愿，后面用一般将来时，所以填 will learn（会了解）。",
+  r: "will learn 是“我希望”后面这半句的谓语动词，主语是 more people（更多人）。一般将来时用“will + 动词原形”，所以 learn 保持原形。",
+  k: "一般将来时：hope 表达将来心愿",
+  e: "容易受前面参观经历的过去时影响错填 learned，但 I hope（我希望）盼的是以后，要用 will learn。" },
+"75": {
+  ask: "括号里给的是形容词 beautiful（美丽的）。要做的事：看空格前后的 the 和 of，决定 beautiful 要变成什么词性。",
+  z: "美",
+  m: [
+    ["____","中间要填名词",16,"of our culture","空格夹在 the 和 of our culture（我们文化的）中间。组成“the + 名词 + of”，意思是我们文化的“美”，所以这里填名词。","","我们文化的"],
+    ["them","指的是",16,"these traditions","前半句的 them（它们），指的是前面刚提到的 these traditions（这些传统）。","它们","这些传统"] ],
+  l: "the 和 of 中间要填名词，把形容词 beautiful 变成名词，所以填 beauty（美）。",
+  r: "beauty 是不可数名词，放在 the 和 of 中间，意思是“美”。把形容词 beautiful（美丽的）去掉 ful，再把 i 改回 y，就变成名词 beauty。",
+  k: "形容词变名词：the + 名词 + of",
+  e: "容易照抄形容词 beautiful，或者把 beauty 漏拼字母 u，要记住拼写是 b-e-a-u-t-y。" },
+zw: {
+  "sec-read-a|4|walled": "筑有高墙的",
+  "sec-read-a|16|go wrong": "出了问题",
+  "sec-read-a|21|fill ... with": "灌满了",
+  "sec-read-a|22|scary": "令人害怕的",
+  "sec-read-b|4|no matter what": "不管怎样",
+  "sec-read-b|7|treasure": "宝物",
+  "sec-read-b|8|object": "物件",
+  "sec-read-b|9|pick": "挑",
+  "sec-read-b|12|as soon as": "一",
+  "sec-read-b|14|out of": "中",
+  "sec-read-c|10|turn out": "事实证明",
+  "sec-read-c|11|whistle": "口哨声",
+  "sec-read-c|21|clearly": "清",
+  "sec-read-c|22|missing": "不知所踪",
+  "sec-read-d|14|session": "活动课",
+  "sec-read-d|18|provide": "给予",
+  "sec-read-d|21|close relation": "亲密的关系",
+  "sec-read-d|21|go forward": "前行",
+  "sec-75|3|spend ... doing": "花在",
+  "sec-75|8|provide": "带来",
+  "sec-75|9|be used to doing": "习惯了",
+  "sec-75|12|own": "拥有#2",
+  "sec-75|22|be likely to": "有可能",
+  "sec-dialogue|3|neither": "两个都不",
+  "sec-dialogue|5|give away": "捐",
+  "sec-dialogue|7|such as": "比如",
+  "sec-dialogue|9|since": "从",
+  "sec-dialogue|14|catch you": "见",
+  "sec-cloze|7|in time": "来不及",
+  "sec-grammar-fill|7|shape": "捏塑",
+  "sec-grammar-fill|13|creative": "富有创意",
+  "sec-grammar-fill|16|carry forward": "传承弘扬",
+  "sec-grammar-fill|16|beauty": "美",
+  "sec-writing|4|fall behind": "落在后面",
+  "sec-writing|4|so ... that ...": "得",
+  "sec-writing|6|advise sb. to do": "建议我",
+  "sec-writing|7|cheer sb. on": "为我加油打气",
+  "sec-writing|9|teach sb. to do": "教会了我",
+  "sec-writing|10|push sb. to do": "推动我们" }
+};
