@@ -4,7 +4,7 @@ window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-a-shizhong-fin-2026",
   "title": "2026年1月济南市市中区八年级上册期末英语真题",
-  "shortTitle": "2026市中区八年级英语",
+  "shortTitle": "26.1市中八上期末英语",
   "stage": "zhongkao",
   "grade": "八年级",
   "term": "上册期末",

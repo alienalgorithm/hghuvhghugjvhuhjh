@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-huaiyin-mock2-2026",
-  "title": "2026.05 济南市槐荫区九年级英语二模真题",
-  "shortTitle": "2026槐荫区九年级英语",
+  "title": "2026年5月济南市槐荫区九年级英语二模真题",
+  "shortTitle": "26.5槐荫九下二模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "二模",

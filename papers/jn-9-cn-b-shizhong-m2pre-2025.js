@@ -15,7 +15,7 @@ window.JINAN_PAPERS.push({
   "stageLabel": "济南中考 · 初中",
   "grade": "九年级",
   "semester": "九年级下册",
-  "term": "中考二模",
+  "term": "中考二模前测",
   "subject": "语文",
   "year": "2025",
   "date": "2025-04",

@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-7-eng-a-lixia-mid-2025",
-  "title": "2025.11 济南市历下区七年级上册期中英语真题",
-  "shortTitle": "2025历下区七年级英语",
+  "title": "2025年11月济南市历下区七年级上册期中英语真题",
+  "shortTitle": "25.11历下七上期中英语",
   "stage": "zhongkao",
   "grade": "七年级",
   "term": "上册期中",

@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-b-huaiyin-fin-2026",
-  "title": "2026.06 济南市槐荫区八年级下册期末英语真题",
-  "shortTitle": "2026槐荫区八年级英语",
+  "title": "2026年6月济南市槐荫区八年级下册期末英语真题",
+  "shortTitle": "26.6槐荫八下期末英语",
   "stage": "zhongkao",
   "grade": "八年级",
   "term": "下册期末",

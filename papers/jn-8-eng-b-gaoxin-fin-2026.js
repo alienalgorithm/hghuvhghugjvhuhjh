@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-b-gaoxin-fin-2026",
-  "title": "2026.06 济南市高新区·章丘区八年级下册期末英语真题（市参考样题同卷）",
-  "shortTitle": "2026高新区八年级英语",
+  "title": "2026年6月济南市高新区·章丘区八年级下册期末英语真题（市参考样题同卷）",
+  "shortTitle": "26.6高新八下期末英语",
   "stage": "zhongkao",
   "grade": "八年级",
   "term": "下册期末",

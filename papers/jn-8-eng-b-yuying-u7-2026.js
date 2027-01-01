@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-b-yuying-u7-2026",
-  "title": "2026.06 济南育英八年级下册 Unit 7 英语单元测试",
-  "shortTitle": "2026市中区八年级英语",
+  "title": "2026年6月济南育英八年级下册 Unit 7 英语单元测试",
+  "shortTitle": "26.6育英八下U7单元测试英语",
   "stage": "zhongkao",
   "grade": "八年级",
   "term": "单元测试",

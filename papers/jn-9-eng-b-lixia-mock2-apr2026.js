@@ -4,7 +4,7 @@ window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-lixia-mock2-apr2026",
   "title": "2026年4月济南市历下区九年级二模英语真题",
-  "shortTitle": "2026历下区九年级英语",
+  "shortTitle": "26.4历下九下二模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "二模",

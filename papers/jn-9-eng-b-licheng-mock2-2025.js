@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-licheng-mock2-2025",
-  "title": "2025.05 济南历城区九年级二模英语试题",
-  "shortTitle": "2025历城区九年级英语",
+  "title": "2025年5月济南历城区九年级二模英语试题",
+  "shortTitle": "25.5历城九下二模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "二模",

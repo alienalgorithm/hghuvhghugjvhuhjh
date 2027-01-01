@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-a-dongchengyijia-2026",
-  "title": "2026.09 济南高新区东城逸家九年级上册英语真题",
-  "shortTitle": "2026高新区九年级英语",
+  "title": "2026年9月济南市高新区东城逸家初级中学九年级上学期月考英语真题",
+  "shortTitle": "26.9东城逸家九上月考英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "月考",

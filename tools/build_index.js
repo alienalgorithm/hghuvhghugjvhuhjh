@@ -26,7 +26,7 @@ for (const f of fs.readdirSync(path.join(ROOT, "papers")).filter((x) => x.endsWi
 }
 ["illustrations-g7.js", "illustrations-g8.js", "illustrations-g9.js", "illustrations-phy9.js", "illustrations-zk-sit.js", "illustrations-hd-overrides.js"].forEach(run);
 run("paper-core.js");
-const C = ctx.QCCore, T = require("../topics.js");
+const C = ctx.QCCore, T = require("../topics.js"), F = require("../paper-find.js"), KIND = require("./paper_kind.json"), badKind = [];
 const { withSize } = require("./figsize.js");                     // 配图显示多宽：按图里字的大小算
 // 给每张配图补上真实宽高（打开页面时不再跳动，并据此决定放在题干右侧还是下方），去掉写死的行内样式
 const dimCache = {};
@@ -84,6 +84,10 @@ const index = all.map((p) => {
   const c = C.getPaperMetaCounts(p); visTotal += c.visualCount; qTotal += c.qCount + c.writingCount;
   const m = {};
   FIELDS.forEach((k) => { if (p[k] !== undefined && p[k] !== "" && p[k] !== null) m[k] = p[k]; });
+  // 是哪种考试：标题、学期、考试名里只像一种的直接用；看不出来或者像两种的，必须在 tools/paper_kind.json 里写明
+  { const l = F.kindsIn(p); m.k = KIND.k[p.id] || (l.length === 1 ? l[0] : ""); if (!F.KIND_NAME[m.k]) badKind.push(`${p.id}  ${l.join("+") || "看不出来"}  ${p.title}`); }
+  if (KIND.same[p.id]) m.same = KIND.same[p.id];
+  if (KIND.name[p.id]) m.nm = KIND.name[p.id];
   m.n = [c.qCount, c.writingCount, c.visualCount, (p.sections || []).length];
   const secs = p.sections || [];
   const anaF = `analysis/${p.id}.js`, ana = fs.existsSync(path.join(ROOT, anaF)) ? rd(anaF) : ""; // 精讲内容，打开试卷时一起加载
@@ -99,8 +103,10 @@ const index = all.map((p) => {
   T.tagPaper(p).forEach((r) => bank.push([p.id, ...r])); T.restPaper(p).forEach((r) => rest.push([p.id, ...r]));
   return m;
 });
-const out = { built: new Date().toISOString().slice(0, 10), questions: qTotal, visuals: visTotal, papers: index };
-fs.writeFileSync(path.join(ROOT, "data/index.js"), `/* 由 tools/build_index.js 生成，请勿手改 */\nwindow.QC_INDEX=${JSON.stringify(out)};\n`);
+{ // 年级、学科、地区也要是站里有的，不然首页筛不出来
+  const bad = index.filter((p) => !F.GRADES.includes(p.grade) || !F.SUBJECTS.includes(p.subject) || !F.districts(p).length || F.districts(p).some((d) => !F.DISTRICTS.includes(d)));
+  if (badKind.length || bad.length) { console.error("是哪种考试说不清的：\n  " + badKind.join("\n  ") + "\n年级、学科、地区不对的：\n  " + bad.map((p) => `${p.id} ${p.grade} ${p.subject} ${p.district}`).join("\n  ")); process.exit(1); }
+}
 fs.writeFileSync(path.join(ROOT, "data/bank.js"), `/* 由 tools/build_index.js 生成，请勿手改：[试卷, 大题, 题号(整篇为空), 知识点, 解答题, 分值]；w 是听力和作文：[试卷, 大题, 名字, 分值] */\nwindow.QC_BANK=${JSON.stringify(T.pack(bank, rest))};\n`);
 // 划词释义用的小词典：取自全站逐句翻译的生词和作文词汇，同一个词取出现次数最多的释义
 const dic = {}, nk = (w) => String(w || "").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").replace(/^[\s"'(]+|[\s"'.,!?;:)]+$/g, "").trim();
@@ -108,6 +114,9 @@ all.forEach((p) => (p.sections || []).forEach((s) => [...(s.translation || []).f
 const dictOut = {};
 Object.keys(dic).sort().forEach((k) => { const [z, v] = Object.entries(dic[k]).sort((a, b) => b[1].n - a[1].n)[0], [pos, zh] = z.split("\t"); dictOut[k] = [v.w === k ? "" : v.w, pos, zh]; });
 fs.writeFileSync(path.join(ROOT, "data/dict.js"), `/* 由 tools/build_index.js 生成，请勿手改 */\nwindow.QC_DICT=${JSON.stringify(dictOut)};\n`);
+// fv：其他数据文件按内容给版本号，内容变了网址就变，来过的人不会看到旧的。改了 data/ 里任何一个文件，都要重跑这个脚本
+const fv = {}; fs.readdirSync(path.join(ROOT, "data")).filter((f) => f.endsWith(".js") && f !== "index.js").sort().forEach((f) => { fv[f.slice(0, -3)] = hash(rd(`data/${f}`)); });
+fs.writeFileSync(path.join(ROOT, "data/index.js"), `/* 由 tools/build_index.js 生成，请勿手改 */\nwindow.QC_INDEX=${JSON.stringify({ built: new Date().toISOString().slice(0, 10), questions: qTotal, visuals: visTotal, fv, papers: index })};\n`);
 if (missing.length) console.log("缺少的图片文件：", missing.length, missing.slice(0, 5));
 const zlib = require("zlib"), gz = (f) => Math.round(zlib.gzipSync(fs.readFileSync(path.join(ROOT, f))).length / 1024) + " KB";
 console.log(`${index.length} papers, ${qTotal} questions, ${visTotal} visuals; index ${gz("data/index.js")} gz, bank ${gz("data/bank.js")} gz, dict ${gz("data/dict.js")} gz (${Object.keys(dictOut).length} words)`);

@@ -12,6 +12,7 @@ window.JINAN_PAPERS.push({
   "year": "2026",
   "schoolYear": "2025-2026学年",
   "district": "历城区",
+  "districts": ["历城区", "高新区"],
   "sourceOrg": "济南市东南片区（历城/高新/章丘等）联考统考",
   "examDate": "2026年1月",
   "examType": "八年级上册期末质量检测真题",

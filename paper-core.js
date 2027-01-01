@@ -24,7 +24,7 @@
     const year = String(paper.year || "2026");
     const sourceOrg = paper.sourceOrg || fb.sourceOrg || (district === "济南市统考" ? "济南市教育教学研究院" : `济南市${district}教研室`);
     const examDate = paper.examDate || fb.examDate || `${year}年 · ${paper.term || "学业检测"}`;
-    const examType = paper.examType || fb.examType || (/中考/.test(paper.title || "") ? "中考真题" : /期中/.test(paper.term || paper.title || "") ? "期中真题" : /期末/.test(paper.term || paper.title || "") ? "期末真题" : "同步真题");
+    const examType = paper.examType || fb.examType || (/[一二三]模|模拟/.test(paper.title || "") ? "中考模拟" : /中考/.test(paper.title || "") ? "中考真题" : /期中/.test(paper.term || paper.title || "") ? "期中真题" : /期末/.test(paper.term || paper.title || "") ? "期末真题" : "同步真题");
     return { district, sourceOrg, examDate, examType, year };
   }
 

@@ -3,11 +3,11 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-lixia-mock2-2026",
-  "title": "2026.05 济南市历下区九年级英语二模（三模）真题",
-  "shortTitle": "2026历下区九年级英语",
+  "title": "2026年5月济南市历下区九年级中考三模英语真题",
+  "shortTitle": "26.5历下九下英语三模",
   "stage": "zhongkao",
   "grade": "九年级",
-  "term": "二模",
+  "term": "中考三模",
   "subject": "英语",
   "year": "2026",
   "district": "历下区",
@@ -631,7 +631,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "handout": {
-        "title": "历下二模听力 · 听前预测与五大题型抓分技巧",
+        "title": "历下三模听力 · 听前预测与五大题型抓分技巧",
         "corePoints": [
           "第一节“选出所听句子”（1–5）：先横向比较三个选项的差异点（主语、疑问词、否定缩写、感叹句结构），听音时只盯差异点。",
           "第二节短对话（6–10）：交通方式、人物、时间、地点顺序、说话意图是五大高频考点；凡是出现 but / however / changed my mind 的地方，后面才是最终信息。",

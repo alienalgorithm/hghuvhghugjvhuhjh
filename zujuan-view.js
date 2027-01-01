@@ -18,8 +18,8 @@
   const HS_GRADES = ["高一", "高二", "高三"];
   const GRADES = [...JR_GRADES, ...HS_GRADES];
   const matchGrade = (g, f) => !f || (f === "初中" ? JR_GRADES.includes(g) : f === "高中" ? HS_GRADES.includes(g) : g === f);
-  const EXAM_TYPES = [["", "全部类型"], ["zk", "中考真题"], ["mock", "一模二模"], ["final", "期末"], ["mid", "期中"], ["other", "月考/单元"]];
-  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "济南市统考", "山东省实验中学"];
+  const EXAM_TYPES = [["", "全部类型"], ["zk", "中考真题"], ["ym1", "一模"], ["ym2", "二模"], ["ym3", "三模"], ["mid", "期中"], ["final", "期末"], ["mon", "月考"], ["unit", "单元"], ["other", "其他"]];
+  const Q = window.QCFind, DISTRICTS = Q.DISTRICTS;
   const QTYPE_ORDER = ["单选题", "多选题", "填空题", "填空与默写", "积累与简答", "实验与探究", "作图与实验", "解答与计算", "材料分析与简答", "阅读理解", "完形填空", "七选五", "语法/阅读填空", "补全对话", "情景运用（看图写话）", "词汇与句子", "古诗文与名著", "现代文阅读", "综合性学习", "作文与书面表达"];
   const CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二"];
   const PAGE_SIZE = 10;
@@ -149,25 +149,6 @@
     return `${gStr}${sub}${tStr}组卷`;
   }
 
-  function paperExamType(p) {
-    const s = `${p.title || ""} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
-    if (/中考真题|中考.{0,6}官方真题|年济南(?:市)?中考|年济南市.{0,8}中考(?:真题|试)/.test(s) && !/[一二三]模|模拟|适应/.test(s)) return "zk";
-    if (/[一二三]模|[一二三]诊|模拟|学业水平|适应性|中考|诊断/.test(s)) return "mock";
-    if (/期末/.test(s)) return "final";
-    if (/期中/.test(s)) return "mid";
-    return "other";
-  }
-  function paperDistricts(p) {
-    return (Array.isArray(p.districts) && p.districts.length ? p.districts : String(p.district || "").split(/[\/、&·，,]+/)).map((d) => {
-      const v = String(d).trim();
-      return v === "济南市" || v === "济南统考" ? "济南市统考" : v;
-    }).filter(Boolean);
-  }
-  function paperMonth(p) {
-    const m = `${p.examDate || ""} ${p.title || ""}`.match(/(20\d\d)\s*[年.\-/]\s*(\d{1,2})(?!\d)/);
-    if (m && +m[2] >= 1 && +m[2] <= 12) return +m[1] * 100 + +m[2];
-    return (+p.year || 2000) * 100 + 6;
-  }
   function baseNum(n) { return String(n || "").match(/^\d+/)?.[0] || String(n || ""); }
 
   async function ensureLoaded() {
@@ -187,15 +168,16 @@
       if (!p) continue;
       let pm = PAPER_META.get(paperId);
       if (!pm) {
-        const mo = paperMonth(p);
+        if (p.same) continue;
+        const mo = Q.month(p);
         pm = {
           paper: p,
           month: mo,
           year: Math.floor(mo / 100),
-          examType: paperExamType(p),
-          districts: paperDistricts(p),
-          shortTitle: E.cleanPaperTitle(p.shortTitle || p.title),
-          hay: `${p.title || ""} ${p.shortTitle || ""} ${p.district || ""} ${p.grade || ""} ${p.year || ""}`.toLowerCase()
+          examType: Q.kind(p),
+          districts: Q.districts(p),
+          shortTitle: Q.label(p),
+          hay: ""
         };
         PAPER_META.set(paperId, pm);
       }
@@ -265,8 +247,7 @@
     if (skip !== "onlyImg" && S.onlyImg && !x.hasImg) return false;
     if (skip !== "onlySol" && S.onlySol && !x.hasSol) return false;
     if (S.q.trim()) {
-      const tks = S.q.trim().toLowerCase().split(/[\s,，、+/]+/).filter(Boolean);
-      if (!tks.every((tk) => x.hay.includes(tk))) return false;
+      if (!Q.test(D.get(x.paperId), S.q, x.hay)) return false;
     }
     return true;
   }
@@ -510,7 +491,7 @@
       const c = Object.assign({}, q, {
         num: String(qNo),
         _zjTopic: topicTag || q._zjTopic || "",
-        from: { paperId: p.id, secId: s.id, num: q.num, title: p.shortTitle || p.title, secTitle: s.title }
+        from: { paperId: p.id, secId: s.id, num: q.num, title: Q.label(p), secTitle: s.title }
       });
       const v = C.getQuestionVisualId(p, s, q), a = C.getAnswerVisualId(p, s, q), o = C.getOptionVisualMap(p, s, q);
       if (v) c.imageId = v;
@@ -540,10 +521,10 @@
           const sv = C.getSectionVisualId(p, s) || ((s.questions && s.questions[0]) ? C.getQuestionVisualId(p, s, s.questions[0]) : "");
           secs.push(Object.assign({}, s, {
             id: `z${secs.length}`,
-            title: `${nextRoman()}、${qt}（${E.cleanPaperTitle(p.shortTitle || p.title)}）`,
+            title: `${nextRoman()}、${qt}（${Q.label(p)}）`,
             plainTitle: undefined,
             visualId: sv || undefined,
-            fromPaper: { paperId: p.id, secId: s.id, title: p.shortTitle || p.title, secTitle: s.title }
+            fromPaper: { paperId: p.id, secId: s.id, title: Q.label(p), secTitle: s.title }
           }));
           return;
         }
@@ -564,14 +545,14 @@
             : txt);
           secs.push(Object.assign({}, s, {
             id: `z${secs.length}`,
-            title: `${nextRoman()}、${qt}（${E.cleanPaperTitle(p.shortTitle || p.title)}）`,
+            title: `${nextRoman()}、${qt}（${Q.label(p)}）`,
             plainTitle: undefined,
             questions: qq,
             passage: re(s.passage),
             visualId: C.getSectionVisualId(p, s) || undefined,
             translation: (s.translation || []).map((x) => Object.assign({}, x, { en: String(x.en || "").replace(/\[\[(\d+)\|/g, (m, n) => (map[n] ? `[[${map[n]}|` : m)) })),
             handout: null,
-            fromPaper: { paperId: p.id, secId: s.id, title: p.shortTitle || p.title, secTitle: s.title }
+            fromPaper: { paperId: p.id, secId: s.id, title: Q.label(p), secTitle: s.title }
           }));
           return;
         }

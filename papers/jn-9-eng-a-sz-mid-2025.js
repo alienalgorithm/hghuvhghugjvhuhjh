@@ -4,7 +4,7 @@ window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-a-sz-mid-2025",
   "title": "2025年11月济南市市中区九年级上册期中英语真题",
-  "shortTitle": "2025市中区九年级英语",
+  "shortTitle": "25.11市中九上期中英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "上册期中",

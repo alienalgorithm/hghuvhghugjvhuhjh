@@ -11,7 +11,7 @@
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const ls = (k, f) => { try { const v = JSON.parse(localStorage.getItem(k)); return v === null ? f : v; } catch { return f; } };
   const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 存不下就算了 */ } };
-  const V = "3", DONE = "quancheng_kn_done_v1", PREF = "quancheng_kn_pref_v1";
+  const DONE = "quancheng_kn_done_v1", PREF = "quancheng_kn_pref_v1";
   const SUB = { 数学: ["math", T.MATH], 英语: null, 物理: ["physics", T.PHYS], 化学: ["chem", T.CHEM], 语文: ["cn", T.CN], 历史: ["his", T.HIS], 道法: ["df", T.DF], 地理: ["geo", T.GEO], 生物: ["bio", T.BIO] };
   const BOOK = { g7a: "七上", g7b: "七下", g8a: "八上", g8b: "八下", g9a: "九上", g9b: "九下", zk: "中考复习", p8a: "八上", p8b: "八下", p9a: "九上", p9b: "九下", pzk: "中考复习", c9a: "九上", c9b: "九下", czk: "中考复习", d7: "七年级", d8a: "八上", d8b: "八下", d9a: "九上", d9b: "九下", h7a: "七上", h7b: "七下", h8a: "八上", h8b: "八下", h9a: "九上", h9b: "九下", geo7a: "七上", geo7b: "七下", geo8a: "八上", geo8b: "八下", bio7a: "七上", bio7b: "七下", bio8a: "八上", bio8b: "八下" };
   const FULL = { 七上: "七年级上册", 七下: "七年级下册", 八上: "八年级上册", 八下: "八年级下册", 九上: "九年级上册", 九下: "九年级下册" };
@@ -28,14 +28,13 @@
 
   // ---------- 资料 ----------
   const script = (src) => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
-  const isZk = (p) => /中考真题|zhongkao|\bzk\b/i.test(`${p.term || ""} ${p.examType || ""} ${p.id}`) && !/模/.test(`${p.term || ""} ${p.title || ""}`);
-  const isMock = (p) => !isZk(p) && !/-a-/.test(p.id) && !/期中|期末|月考|学情自测|开学|摸底|周测|单元|贯通/.test(`${p.term || ""} ${p.examType || ""} ${p.id} ${p.title || ""}`) && /一模|二模|三模|mock|ym[123]|中考模拟|学考.*模拟|冲刺联考/i.test(`${p.term || ""} ${p.examType || ""} ${p.id} ${p.title || ""}`);
+  const { isZk, isMock } = window.QCFind;
   async function need(sub) {
     if (mem[sub]) return mem[sub];
     const c = SUB[sub];
-    const [bk] = await Promise.all([bank || D.bank(), c && !(window.QC_KNOW || {})[c[0]] ? script(`data/know-${c[0]}.js?v=${V}`) : 0]);
+    const [bk] = await Promise.all([bank || D.bank(), c && !(window.QC_KNOW || {})[c[0]] ? script(`data/know-${c[0]}.js?v=${window.QC_INDEX.fv[`know-${c[0]}`]}`) : 0]);
     bank = bk;
-    const ps = ((window.QC_INDEX && window.QC_INDEX.papers) || []).filter((p) => p.subject === sub), zk = new Set(ps.filter(isZk).map((p) => p.id)), mk = new Set(ps.filter(isMock).map((p) => p.id));
+    const ps = ((window.QC_INDEX && window.QC_INDEX.papers) || []).filter((p) => p.subject === sub && !p.same), zk = new Set(ps.filter(isZk).map((p) => p.id)), mk = new Set(ps.filter(isMock).map((p) => p.id));
     const rows = new Map(), add = (k, r) => { if (!rows.has(k)) rows.set(k, []); rows.get(k).push(r); };
     const mine = new Map(ps.map((p) => [p.id, p]));
     bank.r.forEach((r) => {
@@ -100,7 +99,7 @@
   function papersHTML(o) {
     const g = []; o.rows.forEach((r) => { let x = g.find((y) => y.id === r.paperId); if (!x) g.push((x = { id: r.paperId, p: r.p, l: [] })); x.l.push(r); });
     const n = S.more || 24;
-    return `<div class="wd-ps kp-ps">${g.slice(0, n).map((x) => `<a class="wd-src" href="#/p/${encodeURIComponent(x.id)}${x.l[0].secId ? `/${encodeURIComponent(x.l[0].secId)}${x.l[0].num ? "/" + encodeURIComponent(x.l[0].num) : ""}` : ""}">${esc(x.p.shortTitle || x.p.title)}${x.l[0].num ? `<small>第 ${esc(x.l.slice(0, 4).map((r) => r.num).join("、"))}${x.l.length > 4 ? " 等" : ""} 题</small>` : ""}</a>`).join("")}</div>${g.length > n ? `<p class="wd-moreb"><button type="button" class="btn" data-kp-more>再看 ${Math.min(60, g.length - n)} 套</button></p>` : ""}`;
+    return `<div class="wd-ps kp-ps">${g.slice(0, n).map((x) => `<a class="wd-src" href="#/p/${encodeURIComponent(x.id)}${x.l[0].secId ? `/${encodeURIComponent(x.l[0].secId)}${x.l[0].num ? "/" + encodeURIComponent(x.l[0].num) : ""}` : ""}">${esc(window.QCFind.label(x.p))}${x.l[0].num ? `<small>第 ${esc(x.l.slice(0, 4).map((r) => r.num).join("、"))}${x.l.length > 4 ? " 等" : ""} 题</small>` : ""}</a>`).join("")}</div>${g.length > n ? `<p class="wd-moreb"><button type="button" class="btn" data-kp-more>再看 ${Math.min(60, g.length - n)} 套</button></p>` : ""}`;
   }
   // 学会一个知识点的三步，做到哪一步、哪天该做下一步
   const DAY = (d) => { const n = M.gap(M.today(), d); return n <= 0 ? "今天" : n === 1 ? "明天" : n === 2 ? "后天" : `${+d.slice(5, 7)} 月 ${+d.slice(8)} 日`; };

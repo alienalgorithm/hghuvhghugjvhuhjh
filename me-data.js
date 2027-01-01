@@ -74,12 +74,11 @@
   const memo = new Map();
   let bank = null;
   const ready = async (sub) => { bank = bank || (await D.bank()); return window.QCKnowledge.need(sub); };
-  const isZk = (p) => /中考真题|zhongkao|\bzk\b/i.test(`${p.term || ""} ${p.examType || ""} ${p.id}`) && !/模/.test(`${p.term || ""} ${p.title || ""}`);
-  const S = (p) => `${p.title || ""} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
+  const { isZk } = window.QCFind;
   // 和要考的那场一样的卷子：同年级、同学期、同一种考试；太少就放宽
   function scope(sub, grade, key) {
-    const all = window.QC_INDEX.papers.filter((p) => p.subject === sub), g = all.filter((p) => p.grade === grade), big = (p) => isZk(p) || /[一二三]模|模拟/.test(S(p));
-    const up = (p) => /[七八九]上|上学期|上册|-a-/.test(`${S(p)} ${p.id}`), same = { zk: big, m1: big, m2: big, zp: big, bg: (p) => /模拟|会考|期末/.test(S(p)), mid1: (p) => /期中/.test(S(p)) && up(p), fin1: (p) => /期末/.test(S(p)) && up(p), mid2: (p) => /期中/.test(S(p)) && !up(p), fin2: (p) => /期末/.test(S(p)) && !up(p) }[key];
+    const F = window.QCFind, all = window.QC_INDEX.papers.filter((p) => p.subject === sub && !p.same), g = all.filter((p) => p.grade === grade), big = (p) => F.isZk(p) || F.isMock(p);
+    const up = (p) => !F.info(p).down, K = (k, u) => (p) => F.kind(p) === k && up(p) === u, same = { zk: big, m1: big, m2: big, zp: big, bg: (p) => F.isMock(p) || K("final", false)(p), mid1: K("mid", true), fin1: K("final", true), mid2: K("mid", false), fin2: K("final", false) }[key];
     const half = (p) => (/1$/.test(key) && key !== "m1" ? up(p) : !up(p));
     return [same ? g.filter(same) : [], g.filter(half), g, all].find((l) => l.length >= 3) || all;
   }
@@ -229,7 +228,7 @@
   // 给他挑卷子：和下一场考试一样的卷子，先挑自己区的、新的、没做过的
   function papersFor(sub, grade, key, n) {
     const u = profile(), seen = (id) => localStorage.getItem("quancheng_paper_prog_v1_" + id) !== null;
-    return scope(sub, grade, key).map((p) => [p, (seen(p.id) ? -100 : 0) + (u.district && S(p).includes(u.district.replace(/区$|县$/, "")) ? 20 : 0) + (Number(p.year) || 2020) - 2020]).sort((a, b) => b[1] - a[1]).slice(0, n || 3).map((x) => x[0]);
+    return scope(sub, grade, key).map((p) => [p, (seen(p.id) ? -100 : 0) + (u.district && window.QCFind.districts(p).includes(u.district) ? 20 : 0) + (Number(p.year) || 2020) - 2020]).sort((a, b) => b[1] - a[1]).slice(0, n || 3).map((x) => x[0]);
   }
   // 摸底：挑占分最多、还看不准的知识点，一个出一道
   function probe(a, n) {

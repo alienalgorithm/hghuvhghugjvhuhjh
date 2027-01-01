@@ -3,7 +3,7 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-8-eng-b-jiaxuan-mon-apr2026",
-  "title": "2026.04 济南稼轩八年级下学期月考英语试题",
+  "title": "2026年4月济南稼轩八年级下学期月考英语试题",
   "shortTitle": "2026.04稼轩八下英语月考",
   "stage": "zhongkao",
   "grade": "八年级",

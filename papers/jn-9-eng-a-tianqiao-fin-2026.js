@@ -3,8 +3,8 @@
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-a-tianqiao-fin-2026",
-  "title": "2026.01 济南市天桥区九年级上学期期末英语试题",
-  "shortTitle": "2026天桥区九年级英语",
+  "title": "2026年1月济南市天桥区九年级上学期期末英语试题",
+  "shortTitle": "26.1天桥九上期末英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "上册期末",

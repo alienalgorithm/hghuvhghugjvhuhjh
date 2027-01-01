@@ -54,7 +54,7 @@
     const ov = await M.overview(); if (!$("#meWk")) return;
     $("#meWk").innerHTML = ov.subs.some((s) => s.n) ? `<ol class="me-wl">${best(ov, 4).map(weakLine).join("")}</ol><div class="wd-act is-s"><a class="btn btn-primary" href="#/study">看今天要做的</a><a class="btn" href="#/study/weak">所有薄弱点</a></div>` : noData();
     const subs = ov.subs.slice().sort((a, b) => (a.avg ?? 0.7) - (b.avg ?? 0.7)).slice(0, 4), name = ov.key === "zk" ? "中考和模拟" : ov.exam.name.replace(/^.年级|考试$/g, "");
-    $("#mePp").innerHTML = `<p class="kp-p">${u.grade ? "" : "还没选年级，先按九年级挑。"}${esc(name)}卷，先挑${u.district ? `${esc(u.district)}的、` : ""}新的、你没做过的。做的时候按考试时间来，做完把成绩记下来。</p><dl class="me-pp">${subs.map((s) => `<div><dt>${s.sub}</dt><dd>${M.papersFor(s.sub, ov.grade, ov.key, 2).map((p) => `<a href="#/p/${encodeURIComponent(p.id)}">${esc(p.shortTitle || p.title)}</a>`).join("")}</dd></div>`).join("")}</dl>`;
+    $("#mePp").innerHTML = `<p class="kp-p">${u.grade ? "" : "还没选年级，先按九年级挑。"}${esc(name)}卷，先挑${u.district ? `${esc(u.district)}的、` : ""}新的、你没做过的。做的时候按考试时间来，做完把成绩记下来。</p><dl class="me-pp">${subs.map((s) => `<div><dt>${s.sub}</dt><dd>${M.papersFor(s.sub, ov.grade, ov.key, 2).map((p) => `<a href="#/p/${encodeURIComponent(p.id)}">${esc(window.QCFind.label(p))}</a>`).join("")}</dd></div>`).join("")}</dl>`;
   }
   const noData = () => `<p class="kp-p">还没有成绩，也没有做题记录，看不出哪里弱。做完下面任何一件事，就能看出来：</p><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记一次成绩</a><a class="btn" href="#/study/weak">做 10 道摸底题</a></div>`;
   function doneHTML() {
@@ -106,7 +106,7 @@
       ${sec("什么考试", `${chips("type", KINDS, A.type)}<div class="me-form is-2"><label><span>哪一天</span><input type="date" name="date" value="${A.date}" max="${M.today()}" required /></label><label><span>名字（可以不填）</span><input type="text" name="name" maxlength="20" value="${esc(A.name)}" placeholder="比如 第二次月考" autocomplete="off" /></label></div>`)}
       ${sec("得了多少分", `<div class="me-in">${subs.map((s) => `<div${A.only === s ? ' class="on"' : ""}><b>${s}</b><input type="number" inputmode="decimal" step="0.5" min="0" max="200" name="g_${s}" value="${r ? n1(r.got) : ""}" aria-label="${s}得分" placeholder="得分" /><i>满分</i><input type="number" inputmode="numeric" step="1" min="1" max="200" name="f_${s}" value="${r ? n1(r.full) : M.FULL[s]}" aria-label="${s}满分" /></div>`).join("")}</div>`)}
       <div class="wd-act"><button type="submit" class="btn btn-primary btn-lg">存好</button><a class="btn btn-lg" href="#/me/scores">不记了</a></div></form>
-      ${site.length ? `<div class="panel xf-sheet me-site">${sec("站内做完的", `<p class="kp-p">这几套在网站上做完了，还没记进成绩档案。</p><ul class="me-rl is-b">${site.map((x) => `<li><div><b>${esc(x.p.shortTitle || x.p.title)}</b><span>${day(x.date)}</span><strong>${n1(x.got)}<small> / ${n1(x.full)}</small></strong><button type="button" class="btn btn-sm" data-m="site" data-v="${esc(x.p.id)}">记进档案</button></div></li>`).join("")}</ul>`)}</div>` : ""}`;
+      ${site.length ? `<div class="panel xf-sheet me-site">${sec("站内做完的", `<p class="kp-p">这几套在网站上做完了，还没记进成绩档案。</p><ul class="me-rl is-b">${site.map((x) => `<li><div><b>${esc(window.QCFind.label(x.p))}</b><span>${day(x.date)}</span><strong>${n1(x.got)}<small> / ${n1(x.full)}</small></strong><button type="button" class="btn btn-sm" data-m="site" data-v="${esc(x.p.id)}">记进档案</button></div></li>`).join("")}</ul>`)}</div>` : ""}`;
     title(r ? "改成绩" : "记一次成绩");
     const f = A.only && !r && root.querySelector(`[name="g_${A.only}"]`); if (f) f.focus();
   }
@@ -132,14 +132,11 @@
   let P = null;
   // 按学科、年级、考试、日期、地区找最像的卷子
   function guess(r, kw) {
-    const g = r.g || M.gradeAt(r.date), d = (M.profile().district || "").replace(/区$/, ""), y = +r.date.slice(0, 4), m = +r.date.slice(5, 7), up = m >= 8 || m <= 2, tk = kw ? kw.trim().split(/\s+/) : [];
-    const re = { 期中: /期中/, 期末: /期末/, 月考: /月考|学情|阶段/, 单元测验: /单元|周测/, 一模: /一模/, 二模: /二模/, 三模: /三模/, 中考: /中考真题|zhongkao/ }[r.type];
-    return window.QC_INDEX.papers.filter((p) => p.subject === r.sub).map((p) => {
-      const t = `${p.title || ""} ${p.shortTitle || ""} ${p.term || ""} ${p.grade || ""} ${p.year || ""} ${p.id}`; let s = 0;
-      if (tk.length) { if (!tk.every((k) => window.QCApp.matches(t, k))) return null; } else { if (p.grade !== g) return null; if (!re || !re.test(t)) s -= 60; }
-      s += (p.grade === g ? 20 : 0) + (re && re.test(t) ? 40 : 0) + (d && t.includes(d) ? 18 : 0) + Math.max(0, 16 - Math.abs((+p.year || 2000) - y) * 8) + (up === /-a-|上学期|[七八九]上|九年级（上）/.test(t) ? 8 : 0);
-      return [p, s];
-    }).filter((x) => x && (tk.length || x[1] > 0)).sort((a, b) => b[1] - a[1]).slice(0, tk.length ? 12 : 4).map((x) => x[0]);
+    const F = window.QCFind, g = r.g || M.gradeAt(r.date), d = M.profile().district || "", y = +r.date.slice(0, 4), m = +r.date.slice(5, 7), down = m >= 2 && m <= 7;
+    const k = { 期中: "mid", 期末: "final", 月考: "mon", 单元测验: "unit", 一模: "ym1", 二模: "ym2", 三模: "ym3", 中考: "zk" }[r.type];
+    return window.QC_INDEX.papers.filter((p) => p.subject === r.sub && !p.same && (kw ? F.test(p, kw) : p.grade === g && F.kind(p) === k && F.info(p).down === down)).map((p) => {
+      const t = F.info(p); return [p, (p.grade === g ? 20 : 0) + (t.kind === k ? 40 : 0) + (d && t.ds.includes(d) ? 18 : 0) + Math.max(0, 16 - Math.abs(t.y * 12 + t.mo - y * 12 - m)) + (t.down === down ? 8 : 0)];
+    }).sort((a, b) => b[1] - a[1]).slice(0, kw ? 12 : 4).map((x) => x[0]);
   }
   async function drawScore(id) {
     const r = M.scores().find((x) => x.id === id); if (!r) { location.replace("#/me/scores"); return; }
@@ -158,7 +155,7 @@
     const r = P.r, p = r.pid && D.get(r.pid);
     if (p && !P.find) return `<p class="xf-big"><a href="#/p/${encodeURIComponent(p.id)}">${esc(p.title)}</a></p><p class="xf-links"><button type="button" class="btn-link" data-m="find">不是这套，换一套</button></p>`;
     const l = guess(r, P.kw);
-    return `<p class="kp-p">${P.kw ? `搜到 ${l.length} 套。` : l.length ? "看看是不是下面这几套。都不是，就搜一下地区、年份。" : "题库里暂时没有很像的，搜一下试试。"}</p><ul class="me-find">${l.map((x) => `<li><a href="#/p/${encodeURIComponent(x.id)}" target="_blank" rel="noopener">${esc(x.shortTitle || x.title)}</a><button type="button" class="btn btn-sm" data-m="pick" data-v="${esc(x.id)}">就是这套</button></li>`).join("")}</ul>
+    return `<p class="kp-p">${P.kw ? `搜到 ${l.length} 套。` : l.length ? "看看是不是下面这几套。都不是，就搜一下地区、年份。" : "题库里暂时没有很像的，搜一下试试。"}</p><ul class="me-find">${l.map((x) => `<li><a href="#/p/${encodeURIComponent(x.id)}" target="_blank" rel="noopener">${esc(window.QCFind.label(x))}</a><button type="button" class="btn btn-sm" data-m="pick" data-v="${esc(x.id)}">就是这套</button></li>`).join("")}</ul>
       <form class="me-s" data-find><input type="search" name="kw" value="${esc(P.kw)}" placeholder="比如 历下 2026 期末" aria-label="搜试卷" /><button type="submit" class="btn">搜试卷</button></form><p class="xf-note">都没有也没关系：在下面写上丢分的题，再把卷子拍下来。</p>`;
   }
   const fullOf = (s, q) => window.QCTopics.ptsOf(s, q);

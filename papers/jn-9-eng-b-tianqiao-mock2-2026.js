@@ -4,7 +4,7 @@ window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-b-tianqiao-mock2-2026",
   "title": "2026年5月济南市天桥区九年级二模英语真题",
-  "shortTitle": "2026天桥区九年级英语",
+  "shortTitle": "26.5天桥九下二模英语",
   "stage": "zhongkao",
   "grade": "九年级",
   "term": "二模",
