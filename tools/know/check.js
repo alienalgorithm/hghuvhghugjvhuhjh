@@ -1,13 +1,15 @@
 #!/usr/bin/env node
-// 检查写好的讲解：node tools/know/check.js 材料目录 成品目录 [编号…]
-const fs = require("fs"), path = require("path"), [, , IN, OUT, ...only] = process.argv;
+// 检查写好的讲解。平时用：node tools/know/check.js（查 src 里全部，题目编号和 data/bank.js 对）
+// 刚按材料写完时用：node tools/know/check.js 材料目录 成品目录 [编号…]（题目编号只能用材料里给的）
+const fs = require("fs"), path = require("path"), [, , IN, OUT = path.join(__dirname, "src"), ...only] = process.argv;
+const ALL = IN ? null : (() => { const window = {}; eval(fs.readFileSync(path.join(__dirname, "../../data/bank.js"), "utf8")); const b = window.QC_BANK; return new Set(b.r.map((r) => `${b.p[r[0]]}|${r[1]}|${r[2]}`)); })();
 let katex = null; try { katex = require(path.join(__dirname, "../../vendor/katex/katex.min.js")); } catch { /* 没装就只查括号 */ }
 const len = (s) => String(s).replace(/\$[^$]*\$/g, "口口口").length, BAN = /必杀|秒杀|王牌|铁律|雷区|避坑|母题|吃透|闭环|赋能|底层逻辑|核心考点|高频|满分|硬核|终极|万能|口诀|必考|同学们|孩子|！|「|」|【|】|[\u{1F300}-\u{1FAFF}]/u;
 let bad = 0, n = 0;
 (only.length ? only : fs.readdirSync(OUT).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5))).forEach((id) => {
   const E = [], e = (m) => E.push(m); let d, m;
-  try { d = JSON.parse(fs.readFileSync(path.join(OUT, id + ".json"), "utf8")); m = JSON.parse(fs.readFileSync(path.join(IN, id + ".json"), "utf8")); } catch (x) { console.log(id, "读不了：" + x.message); bad++; return; }
-  n++; const ks = new Set([...m.选择题, ...m.填空和大题].map((x) => x.k)), lim = (s, k, w) => { if (typeof s !== "string" || !s.trim()) e(w + " 是空的"); else if (len(s) > k) e(`${w} 有 ${len(s)} 字，超过 ${k}：${s.slice(0, 24)}…`); };
+  try { d = JSON.parse(fs.readFileSync(path.join(OUT, id + ".json"), "utf8")); m = IN && JSON.parse(fs.readFileSync(path.join(IN, id + ".json"), "utf8")); } catch (x) { console.log(id, "读不了：" + x.message); bad++; return; }
+  n++; const ks = ALL || new Set([...m.选择题, ...m.填空和大题].map((x) => x.k)), lim = (s, k, w) => { if (typeof s !== "string" || !s.trim()) e(w + " 是空的"); else if (len(s) > k) e(`${w} 有 ${len(s)} 字，超过 ${k}：${s.slice(0, 24)}…`); };
   const walk = (o) => { if (typeof o === "string") { if (BAN.test(o)) e(`不该用的词“${o.match(BAN)[0]}”：${o.slice(0, 30)}`); if ((o.match(/\$/g) || []).length % 2) e("$ 没有成对：" + o.slice(0, 30)); (o.match(/\$[^$]+\$/g) || []).forEach((t) => { const c = t.slice(1, -1); if (/[\u4e00-\u9fff]/.test(c)) e("公式里有中文：" + t); if (katex) try { katex.renderToString(c, { throwOnError: true }); } catch (x) { e("公式写错：" + t); } }); } else if (o && typeof o === "object") Object.entries(o).forEach(([k, v]) => { if (!(k === "q" && Array.isArray(v)) && k !== "note") walk(v); }); };
   walk(d); if (d.id !== id) e("id 不对"); lim(d.say, 50, "say");
   if (!Array.isArray(d.parts) || d.parts.length < 4 || d.parts.length > 7) e("小点要 4～7 个"); const seen = new Set();

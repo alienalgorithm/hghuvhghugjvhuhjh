@@ -35,7 +35,7 @@
     return `${mat}<div class="x-stem">${E.renderRichText(q.stem || "", sub)}</div>${pic(v) || (sv && !v ? pic(sv) : "")}`;
   }
   const right = (x) => { const a = String(x.q.answer || "").toUpperCase().replace(/[^A-H]/g, ""); return new Set(a); };
-  const srcHTML = (x, nw) => `<a class="kl-src"${nw ? ' target="_blank" rel="noopener"' : ""} href="#/p/${encodeURIComponent(x.p.id)}/${encodeURIComponent(x.s.id)}/${encodeURIComponent(x.q.num)}">${esc(x.p.shortTitle || x.p.title)} 第 ${esc(x.q.num)} 题</a>`;
+  const srcHTML = (x, nw) => `<a class="kl-src"${nw ? ' target="_blank" rel="noopener"' : ""} href="#/p/${encodeURIComponent(x.p.id)}/${encodeURIComponent(x.s.id)}/${encodeURIComponent(x.q.num)}">${esc(window.QCFind.label(x.p))} 第 ${esc(x.q.num)} 题</a>`;
   // 放进页面当例题：先看题，点一下再看做法
   async function example(box, key) {
     let x = null; try { x = await find(key); } catch { /* 下面提示 */ } if (!box.isConnected) return;

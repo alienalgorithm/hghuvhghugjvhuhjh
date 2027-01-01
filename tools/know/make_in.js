@@ -12,16 +12,16 @@ const run = (f) => vm.runInContext(rd(f), ctx, { filename: f });
 fs.readdirSync(path.join(ROOT, "papers")).filter((x) => x.endsWith(".js")).sort().forEach((f) => run("papers/" + f));
 run("paper-core.js"); run("data/index.js"); run("data/bank.js");
 const SUB = { MATH: ["数学", "math"], PHYSICS: ["物理", "physics"], CHEM: ["化学", "chem"], CN: ["语文", "cn"], HIS: ["历史", "his"], DF: ["道法", "df"], GEO: ["地理", "geo"], BIO: ["生物", "bio"] };
-Object.values(SUB).forEach((s) => run(`data/${s[1]}-ladder.js`));
+Object.values(SUB).forEach((s) => run(`tools/know/old/${s[1]}-ladder.js`));
 const C = ctx.QCCore, B = ctx.QC_BANK, IDX = new Map(ctx.QC_INDEX.papers.map((p) => [p.id, p]));
 const P = new Map([...(ctx.JINAN_PAPERS || []), ...(ctx.JINAN_EXAMS || [])].filter((p) => p && p.id).map((p) => [p.id, p]));
 const txt = (s, n) => { const t = String(s || "").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n) + "…" : t; };
-const isEx = (p) => /中考|[一二三]模/.test(`${p.title} ${p.examType || ""}`) ? 1 : 0;
+const Q = require("../../paper-find.js"), isEx = (p) => (Q.isZk(p) || Q.isMock(p) ? 1 : 0);
 const rows = {};
 B.r.forEach((r) => {
   const ip = IDX.get(B.p[r[0]]), p = P.get(B.p[r[0]]); if (!ip || !p) return;
   const sec = (p.sections || []).find((s) => s.id === r[1]), q = sec && (sec.questions || []).find((x) => String(x.num) === String(r[2])); if (!q) return;
-  const x = { k: `${ip.id}|${r[1]}|${r[2]}`, g: ip.shortTitle || ip.title, gr: ip.grade, ex: isEx(ip), big: r[4] ? 1 : 0, pas: sec.passage ? 1 : 0, sec, q, t: B.t[r[3]] };
+  const x = { k: `${ip.id}|${r[1]}|${r[2]}`, g: Q.label(ip), gr: ip.grade, ex: isEx(ip), big: r[4] ? 1 : 0, pas: sec.passage ? 1 : 0, sec, q, t: B.t[r[3]] };
   const add = (k) => (rows[`${ip.subject}/${k}`] = rows[`${ip.subject}/${k}`] || []).push(x);
   add(x.t);
   if (ip.subject === "物理") { if (/exp|实验|探究/i.test(x.sec.id) || x.t === "实验与综合") add("__sec_exp"); if (/calc|draw|comp|计算|作图/i.test(x.sec.id) || x.big) add("__sec_calc"); }
