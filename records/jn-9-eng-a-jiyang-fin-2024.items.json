@@ -2790,6 +2790,105 @@
    "file": "audio/w/please.opus"
   },
   {
+   "kind": "w",
+   "w": "whose",
+   "pos": "pron.",
+   "key": "whose",
+   "text": "whose.",
+   "ps": "hˈuz .",
+   "file": "audio/w/whose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volleyball",
+   "pos": "n.",
+   "key": "volleyball",
+   "text": "volleyball.",
+   "ps": "vˈɑlibˌɔl .",
+   "file": "audio/w/volleyball.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kind",
+   "pos": "n.",
+   "key": "kind",
+   "text": "kind.",
+   "ps": "kˈInd .",
+   "file": "audio/w/kind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "music",
+   "pos": "n.",
+   "key": "music",
+   "text": "music.",
+   "ps": "mjˈuzɪk .",
+   "file": "audio/w/music.opus"
+  },
+  {
+   "kind": "w",
+   "w": "remember doing",
+   "pos": "phr.",
+   "key": "remember-doing",
+   "text": "remember doing.",
+   "ps": "ɹəmˈɛmbəɹ dˈuɪŋ .",
+   "file": "audio/w/remember-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volunteer",
+   "pos": "n.",
+   "key": "volunteer",
+   "text": "volunteer.",
+   "ps": "vˌɑləntˈɪɹ .",
+   "file": "audio/w/volunteer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "used to",
+   "pos": "phr.",
+   "key": "used-to",
+   "text": "used to.",
+   "ps": "jˈust tu .",
+   "file": "audio/w/used-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean",
+   "pos": "adj.",
+   "key": "clean",
+   "text": "clean.",
+   "ps": "klˈin .",
+   "file": "audio/w/clean.opus"
+  },
+  {
+   "kind": "w",
+   "w": "river",
+   "pos": "n.",
+   "key": "river",
+   "text": "river.",
+   "ps": "ɹˈɪvəɹ .",
+   "file": "audio/w/river.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shake hands",
+   "pos": "phr.",
+   "key": "shake-hands",
+   "text": "shake hands.",
+   "ps": "ʃˈAk hˈændz .",
+   "file": "audio/w/shake-hands.opus"
+  },
+  {
+   "kind": "w",
+   "w": "usually",
+   "pos": "adv.",
+   "key": "usually",
+   "text": "usually.",
+   "ps": "jˈuʒəwəli .",
+   "file": "audio/w/usually.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-cloze",
    "en": "An old man was telling his own story to a group of boys, who were going to throw stones at a noisy bird.",
@@ -4831,6 +4930,141 @@
    "text": "Our polite words will easily please the kind old couple.",
    "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/8e65e340.opus",
    "ps": "ˌWəɹ pəlˈIt wˈɜɹdz wɪl ˈizᵊli plˈiz ðə kˈInd ˈOld kˈʌpᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Whose volleyball is this?",
+   "key": "fd837f96",
+   "text": "Whose volleyball is this?",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/fd837f96.opus",
+   "ps": "hˌuz vˈɑlibˌɔl ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Whose is this volleyball?",
+   "key": "1d17e23e",
+   "text": "Whose is this volleyball?",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/1d17e23e.opus",
+   "ps": "hˌuz ɪz ðɪs vˈɑlibˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Whose volleyball is that?",
+   "key": "64091d5d",
+   "text": "Whose volleyball is that?",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/64091d5d.opus",
+   "ps": "hˌuz vˈɑlibˌɔl ɪz ðˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What kind of music do you like?",
+   "key": "4d653c43",
+   "text": "What kind of music do you like?",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/4d653c43.opus",
+   "ps": "wˌʌt kˈInd ʌv mjˈuzɪk dˈu ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What music do you like?",
+   "key": "af013eaa",
+   "text": "What music do you like?",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/af013eaa.opus",
+   "ps": "wˌʌt mjˈuzɪk dˈu ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I remember being a volunteer.",
+   "key": "4ad2facd",
+   "text": "I remember being a volunteer.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/4ad2facd.opus",
+   "ps": "ˌI ɹəmˈɛmbəɹ bˈiɪŋ ɐ vˌɑləntˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I remember working as a volunteer.",
+   "key": "00ee641d",
+   "text": "I remember working as a volunteer.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/00ee641d.opus",
+   "ps": "ˌI ɹəmˈɛmbəɹ wˈɜɹkɪŋ æz ɐ vˌɑləntˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I remember volunteering.",
+   "key": "a08d535f",
+   "text": "I remember volunteering.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/a08d535f.opus",
+   "ps": "ˌI ɹəmˈɛmbəɹ vˌɑləntˈɪɹɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It used to be clean.",
+   "key": "75bb5054",
+   "text": "It used to be clean.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/75bb5054.opus",
+   "ps": "ˌɪt jˈust tə bi klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The river used to be clean.",
+   "key": "68c95d62",
+   "text": "The river used to be clean.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/68c95d62.opus",
+   "ps": "ðə ɹˈɪvəɹ jˈust tə bi klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It used to be clean and beautiful.",
+   "key": "35939866",
+   "text": "It used to be clean and beautiful.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/35939866.opus",
+   "ps": "ˌɪt jˈust tə bi klˈin ænd bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It used to be clear.",
+   "key": "55ecbac0",
+   "text": "It used to be clear.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/55ecbac0.opus",
+   "ps": "ˌɪt jˈust tə bi klˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They usually shake hands.",
+   "key": "b9104c30",
+   "text": "They usually shake hands.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/b9104c30.opus",
+   "ps": "ðˌA jˈuʒəwəli ʃˈAk hˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They are supposed to shake hands.",
+   "key": "ed6c57e9",
+   "text": "They are supposed to shake hands.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/ed6c57e9.opus",
+   "ps": "ðˌA ɑɹ səpˈOzd tə ʃˈAk hˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "People in China usually shake hands.",
+   "key": "b43e733b",
+   "text": "People in China usually shake hands.",
+   "file": "audio/s/jn-9-eng-a-jiyang-fin-2024/b43e733b.opus",
+   "ps": "pˈipᵊl ɪn ʧˈInə jˈuʒəwəli ʃˈAk hˈændz ."
   }
  ]
 }
