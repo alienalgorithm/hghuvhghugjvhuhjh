@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-b-gaoxin-mock2-2023","title":"jn-9-eng-b-gaoxin-mock2-2023","sections":[{"id":"x","translation":[{"en":"Jason: Shared bike? It sounds great. But...hmm...I think it seems a little far."}]}]}];

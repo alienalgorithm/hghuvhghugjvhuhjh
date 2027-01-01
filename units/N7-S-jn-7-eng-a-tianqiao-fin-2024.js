@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-a-tianqiao-fin-2024","title":"jn-7-eng-a-tianqiao-fin-2024","sections":[{"id":"x","translation":[{"en":"Seeing this, Mr. White speaks to the shopkeeper quietly (轻轻地), \"Next time, when my mother shows interest in some pairs, just tell her the price is only 15 dollars.\""}]}]}];

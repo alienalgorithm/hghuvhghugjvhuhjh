@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-a-shandong-fin-2026","title":"jn-9-eng-a-shandong-fin-2026","sections":[{"id":"x","translation":[{"en":"This means we will be able to treat them more successfully."}]}]}];

@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-jinan-modi-2026","title":"jn-9-eng-a-jinan-modi-2026","sections":[{"id":"x","translation":[{"en":"Fred: With pleasure. Let me think...hmm...I know! The Four Great Inventions!"},{"en":"Zhang Wei"}]}]}];

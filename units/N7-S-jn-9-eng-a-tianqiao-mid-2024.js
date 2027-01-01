@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-tianqiao-mid-2024","title":"jn-9-eng-a-tianqiao-mid-2024","sections":[{"id":"x","translation":[{"en":"Though a bit shy, he told Linda about how the penny changed his life of bad luck."}]}]}];

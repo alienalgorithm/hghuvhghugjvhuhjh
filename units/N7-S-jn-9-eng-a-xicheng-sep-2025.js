@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-xicheng-sep-2025","title":"jn-9-eng-a-xicheng-sep-2025","sections":[{"id":"x","translation":[{"en":"Communication is very important, either when you disagree with each other or when you get along well with each other."}]}]}];

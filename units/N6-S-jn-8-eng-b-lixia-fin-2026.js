@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-lixia-fin-2026","title":"jn-8-eng-b-lixia-fin-2026","sections":[{"id":"x","translation":[{"en":"Overdue Fine(逾期罚金) | $ 0.30 per book per day | $ 0.50 per book per day"}]}]}];

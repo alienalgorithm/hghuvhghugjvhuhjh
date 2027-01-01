@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-tianqiao-fin-2024","title":"jn-9-eng-a-tianqiao-fin-2024","sections":[{"id":"x","translation":[{"en":"These are the questions asked in this show."},{"en":"Scientists with Me is going to be with you."}]}]}];

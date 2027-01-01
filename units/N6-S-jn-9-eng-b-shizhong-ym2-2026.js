@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-b-shizhong-ym2-2026","title":"jn-9-eng-b-shizhong-ym2-2026","sections":[{"id":"x","translation":[{"en":"But there is a problem that some students may leave all the work to others when they are doing group work. Not everyone can play a part."}]}]}];

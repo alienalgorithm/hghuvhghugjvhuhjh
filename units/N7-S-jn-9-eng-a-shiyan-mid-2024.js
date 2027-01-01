@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-shiyan-mid-2024","title":"jn-9-eng-a-shiyan-mid-2024","sections":[{"id":"x","translation":[{"en":"The coffee shop's business did well, and by 1981 there were three more Starbucks stores in Seattle and they joined into a small company."},{"en":"Fred: With pleasure. Let me think...hmm...I know! The Four Great Inventions!"}]}]}];

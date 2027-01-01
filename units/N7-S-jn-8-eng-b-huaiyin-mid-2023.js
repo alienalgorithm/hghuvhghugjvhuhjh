@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-b-huaiyin-mid-2023","title":"jn-8-eng-b-huaiyin-mid-2023","sections":[{"id":"x","translation":[{"en":"It must be the mascot (吉祥物) Bing Dwen Dwen, a panda in an ice shell."}]}]}];

@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-gaoxin-fin-2024","title":"jn-9-eng-a-gaoxin-fin-2024","sections":[{"id":"x","translation":[{"en":"In Dayao, a town in Liuyang, every firework factory has intelligent cameras."}]}]}];

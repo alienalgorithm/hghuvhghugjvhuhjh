@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-shandafuzhong-mid-2026","title":"jn-9-eng-a-shandafuzhong-mid-2026","sections":[{"id":"x","translation":[{"en":"Using the liquid, the scientists were able to see inside a mouse's brain."}]}]}];
