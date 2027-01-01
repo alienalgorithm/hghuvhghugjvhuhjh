@@ -146,7 +146,7 @@
         <p class="xf-note">${s.src === "zk" ? `先背中考和模拟卷里最常见的，再背少见的；一样常见的，先背容易的。前面年级已经背会的词不会再出现。` : `按学校的顺序往后背：这一册背完，自动接着背下一册，一直到九年级下册。同一册里，中考常考的排在前面。`}</p>
       </div></section>
       <section class="xf-sec"><h2>每天背几个新词</h2><div>
-        <div class="xf-ds wd-per">${[5, 10, 15, 20, 30].map((n) => `<button type="button" class="${s.per === n ? "on" : ""}" data-wd-per="${n}">${n} 个</button>`).join("")}${[5, 10, 15, 20, 30].includes(s.per) ? "" : `<button type="button" class="on" data-wd-per="${s.per}">${s.per} 个</button>`}</div>
+        <div class="xf-ds is-pick" role="group" aria-label="每天背几个新词">${[5, 10, 15, 20, 30].map((n) => `<button type="button" class="${s.per === n ? "on" : ""}" data-wd-per="${n}">${n} 个</button>`).join("")}${[5, 10, 15, 20, 30].includes(s.per) ? "" : `<button type="button" class="on" data-wd-per="${s.per}">${s.per} 个</button>`}</div>
         <p class="xf-big wd-sum">${left ? `${name}还有 <b>${left}</b> 个没背，每天 ${s.per} 个，<b>${days}</b> 天背完，到 ${dateOf(today() + days - 1)}。` : `${name}已经全部背过了。`}</p>
         <p class="xf-note">加上复习，每天大约 ${mins(s.per, s.per * 5)} 分钟。</p>
         <p class="xf-note wd-by"><label>想赶在某一天之前背完：<input type="date" data-wd-by min="${new Date((today() + 1) * 864e5).toISOString().slice(0, 10)}" /></label></p>
@@ -196,7 +196,7 @@
   // ---------- 年级词表 ----------
   function termsHTML() {
     return `<div class="xf-h"><h1>年级词表</h1><p>${D.n} 个词按年级学期分成六册，来自 ${D.papers.length} 套济南初中英语试卷。一个词在哪个学期的试卷里先常见起来，就放在哪一册，后面不再重复。</p></div>
-      <div class="panel xf-list">${D.T.map((l, i) => { const [a, b] = cnt(l); return `<div class="xf-row"><div class="xf-row-m"><h3><a href="#/vocab/${TK[i]}">${TN[i]}</a><small>${l.length} 个词</small></h3><p class="xf-sum wd-pre">${l.slice(0, 9).map((o) => esc(o.w)).join("，")}……</p></div><div class="wd-row-p">${bar(l)}<span>${b || a ? `会了 ${b}，在学 ${a}` : "还没开始"}</span></div></div>`; }).join("")}</div>`;
+      <div class="panel xf-list">${D.T.map((l, i) => { const [a, b] = cnt(l); return `<div class="xf-row"><div class="xf-row-m"><h3><a href="#/vocab/${TK[i]}">${TN[i]}</a><small>${l.length} 个词</small></h3><p class="xf-sum wd-pre">${l.slice(0, 9).map((o) => esc(o.w)).join(", ")} …</p></div><div class="wd-row-p">${b || a ? bar(l) : ""}<span>${b || a ? `会了 ${b}，在学 ${a}` : "还没开始"}</span></div></div>`; }).join("")}</div>`;
   }
   const filt = (l) => { const q = norm(ui.q); return l.filter((o) => (!ui.s || String(state(o.w)) === ui.s) && (!ui.d || String(o.d) === ui.d) && (!q || o.w.toLowerCase().includes(q) || (o.alt || "").includes(q) || o.s.some((x) => x.zh.includes(ui.q.trim())))); };
   function toolHTML(l, ph) {

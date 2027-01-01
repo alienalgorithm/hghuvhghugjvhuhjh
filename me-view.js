@@ -22,7 +22,7 @@
   const meNav = (on) => nav([["#/me", "档案"], ["#/me/scores", "成绩档案"], ["#/me/set", "设置和备份"]], on, "我的");
   const studyNav = (on) => nav([["#/study", "今天要做的"], ["#/study/weak", "薄弱点"], ["#/study/memorize", "要背的"], ["#/study/hot", "压轴题"]], on, "飞速进步");
   const sec = (t, h, id) => `<section class="xf-sec"${id ? ` id="${id}"` : ""}><h2>${t}</h2><div>${h}</div></section>`;
-  const chips = (k, arr, v) => `<div class="xf-ds">${arr.map((x) => { const [a, t] = Array.isArray(x) ? x : [x, x]; return `<button type="button" class="${String(a) === String(v) ? "on" : ""}" data-m="${k}" data-v="${esc(a)}">${esc(t)}</button>`; }).join("")}</div>`;
+  const chips = (k, arr, v) => `<div class="xf-ds is-pick">${arr.map((x) => { const [a, t] = Array.isArray(x) ? x : [x, x]; return `<button type="button" class="${String(a) === String(v) ? "on" : ""}" data-m="${k}" data-v="${esc(a)}">${esc(t)}</button>`; }).join("")}</div>`;
   const wait = '<div class="x-load"><i></i></div>';
   const recName = (r) => r.name || (r.type === "自己测验" ? "自己测验" : r.type === "中考" ? "中考" : `${r.type}${/考$|模$|测验$/.test(r.type) ? "" : "考试"}`);
   let root = null, at = "", bound = false;
@@ -84,7 +84,7 @@
   const recLine = (r, withSub) => `<li><a href="#/me/score/${r.id}"><b>${withSub ? r.sub : esc(recName(r))}</b><span>${withSub ? "" : day(r.date)}</span><strong>${n1(r.got)}<small> / ${n1(r.full)}</small></strong><em>${r.q || (r.t || []).length ? "看丢分的地方" : r.src === "site" ? "站内做的" : "填每题得分"}</em></a></li>`;
   function drawScores(qs) {
     const all = M.scores(), s = new URLSearchParams(qs || "").get("s") || "", l = s ? all.filter((r) => r.sub === s) : all, subs = M.SUBJECTS.filter((x) => all.some((r) => r.sub === x));
-    const head = `${meNav("#/me/scores")}<div class="xf-h wd-h"><div><h1>成绩档案</h1><p>每次考试、每次自己测验都记在这里。</p></div><div class="wd-act"><a class="btn btn-primary" href="#/me/add${s ? `?s=${encodeURIComponent(s)}` : ""}">记一次成绩</a></div></div>`;
+    const head = `${meNav("#/me/scores")}<div class="xf-h wd-h"><div><h1>成绩档案</h1><p>每次考试、每次自己测验都记在这里。</p></div>${M.scores().length ? `<div class="wd-act"><a class="btn btn-primary" href="#/me/add${s ? `?s=${encodeURIComponent(s)}` : ""}">记一次成绩</a></div>` : ""}</div>`;
     title("成绩档案");
     if (!all.length) { root.innerHTML = `${head}<div class="panel xf-sheet">${sec("怎么记", `<ol class="me-how"><li><b>填分数</b><span>选什么考试、哪一天，各科得了多少分。只填总分也行。</span></li><li><b>找卷子</b><span>网站按你的年级、地区和日期找出那套卷子。题库里没有的，可以拍照存下来。</span></li><li><b>填每题得分</b><span>点一下丢分的题就行。填完就能看到分丢在哪几个知识点，学习安排也跟着变。</span></li></ol><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记第一次成绩</a></div>`)}</div>`; return; }
     const g = []; l.forEach((r) => { const k = `${r.date}|${recName(r)}`; let x = g.find((y) => y.k === k); if (!x) g.push((x = { k, r, l: [] })); x.l.push(r); });
@@ -244,7 +244,7 @@
       ${blank ? `<div class="panel xf-sheet me-b">${sec("先做这个", noData())}</div>` : ""}
       <div class="panel xf-sheet">
       ${sec("今天", list.length ? `<ol class="me-day">${list.map((x, i) => { const y = pt(x); return `<li class="${x.ok ? "ok" : ""}"><div><b>${esc(x.name)}</b><span>${x.sub}，${M.STEP[x.step].t}，${x.min} 分钟</span>${y && !x.ok ? `<em>${y.self ? "你自己排的" : lostT(y)}</em>` : ""}</div>${go(x, i)}</li>`; }).join("")}</ol><p class="xf-note">${left.length ? `还剩 ${left.length} 件，大约 ${min} 分钟。做完会自己记上。` : "明天再来，会有新的。"}${left.length ? '<button type="button" class="btn-link" data-m="swap">换一批</button>' : ""}</p>` : `<p class="xf-big">${ov.days === 0 ? "今天考试，不安排了。" : "今天没有要做的。"}</p>`)}
-      ${sec("每天多长时间", `${chips("min", [[20, "20 分钟"], [30, "30 分钟"], [45, "45 分钟"], [60, "1 小时"], [90, "1 个半小时"], [120, "2 小时"]], p.min)}<h3>排哪几科</h3><div class="xf-ds">${ov.subs.map((a) => `<button type="button" class="${a.off ? "" : "on"}" data-m="off" data-v="${a.sub}" aria-pressed="${!a.off}">${a.sub}</button>`).join("")}</div>`)}
+      ${sec("每天多长时间", `${chips("min", [[20, "20 分钟"], [30, "30 分钟"], [45, "45 分钟"], [60, "1 小时"], [90, "1 个半小时"], [120, "2 小时"]], p.min)}<h3>排哪几科</h3><div class="xf-ds is-pick">${ov.subs.map((a) => `<button type="button" class="${a.off ? "" : "on"}" data-m="off" data-v="${a.sub}" aria-pressed="${!a.off}">${a.sub}</button>`).join("")}</div>`)}
       ${doing.length || ok ? sec("正在学的", `${doing.length ? `<ul class="me-wk is-3">${doing.map(([k, s]) => { const [sub, id] = k.split("|"); return `<li><div>${sub === "英语" && !/^e\d/.test(id) ? `<b>${esc(s.name)}</b>` : `<a href="${know(sub, id)}">${esc(s.name)}</a>`}<span>${sub}，${s.k === 1 ? "讲解看过了" : "练过一次了"}</span></div><em>${s.due <= M.today() ? "今天" : day(s.due, false)}${s.k === 1 ? "再练 5 题" : "考自己 5 题"}</em></li>`; }).join("")}</ul>` : ""}${ok ? `<p class="xf-note">已经学会 ${ok} 个。</p>` : ""}`) : ""}
       ${sec("怎么排的", `<ul class="me-why"><li>先排每小时能多拿分最多的：考得多、又不太会的排在前面。</li><li>一个知识点分三次：先看讲解，过两三天再练 5 题，再过几天考自己 5 题。对了八成才往下走，没到八成第二天再练。</li><li>离考试越近，越只做快要会的，不碰完全不会的。</li></ul>`)}</div>`;
   }
