@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-b-lixia-ym1-2025","title":"jn-9-eng-b-lixia-ym1-2025","sections":[{"id":"x","translation":[{"en":"When she was young, Lisa wished to travel around Europe."}]}]}];

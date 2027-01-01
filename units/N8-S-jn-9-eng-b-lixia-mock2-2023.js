@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-b-lixia-mock2-2023","title":"jn-9-eng-b-lixia-mock2-2023","sections":[{"id":"x","translation":[{"en":"You can borrow any book from this shelf after class."}]}]}];
