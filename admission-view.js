@@ -46,7 +46,7 @@
   function zoneHTML(p) {
     const m = p.m, wide = m && m.w / m.h >= 1.2;
     const txt = `<div class="xf-zt">
-      ${p.z ? `${p.l ? "<h4>四周到哪里</h4>" : ""}${paras(p.z)}` : ""}${p.l ? `<h4>${p.z ? "里面的小区和街巷" : "学区范围"}</h4>${rowsHTML(p.l)}` : ""}
+      ${p.z ? `${p.l ? "<h4>四周到哪里</h4>" : ""}${paras(p.z)}` : ""}${p.l ? `<h4>${p.z ? esc(p.lh || "里面的小区和街巷") : "学区范围"}</h4>${rowsHTML(p.l)}` : ""}
       ${p.x ? `<h4>图上标出的小区和街巷</h4><p>${esc(p.x)}</p>` : ""}
       ${p.no ? `<p class="xf-zno"><b>不算在内：</b>学区里的${esc(p.no)}，不在招生范围里。</p>` : ""}
       ${p.note ? `<p>${esc(p.note)}</p>` : ""}
@@ -95,7 +95,7 @@
     const D = A.districts[G.d];
     if (!D) return "";
     const keys = Object.keys(ASK).filter((k) => rule(G.d, k));
-    return `${D.how ? `<p class="xf-big">${esc(D.how.a)}</p>` : ""}
+    return `${D.how ? D.how.a.split("\n").map((x, i) => `<p class="${i ? "xf-p" : "xf-big"}">${esc(x)}</p>`).join("") : ""}
       <div class="xf-qas">${keys.map((k) => qa(G.d, k)).join("")}</div>
       ${D.timeline && D.timeline.length ? `<h3>${A.year} 年的时间安排</h3><ol class="xf-when is-s">${D.timeline.map((t) => `<li><span>${esc(t.t)}</span><div><p>${esc(t.what)}</p></div></li>`).join("")}</ol>` : ""}
       <p class="xf-note">${D.phone && D.phone.a ? `${esc(G.d)}招生咨询电话 <b>${esc(D.phone.a)}</b>。` : ""}<a href="#/schools?d=${encodeURIComponent(G.d)}">看${esc(G.d)}的全部初中 →</a></p>`;
@@ -103,7 +103,10 @@
 
   const mark = (t, ws) => ws.reduce((s, w) => (w ? s.split(esc(w)).join(`<mark>${esc(w)}</mark>`) : s), esc(t));
   const schLink = (id) => { const s = window.QCSchools._h.byId(id); return s ? `<a href="#/schools/${esc(id)}">${esc(s.name)}</a>` : ""; };
-  const upHTML = (p) => ((p.to || []).length ? p.to.map(schLink).concat(p.toName ? esc(p.toName) : []).join("、") : (p.toName ? `<span>${esc(p.toName)}</span>` : "<span>暂无相关信息</span>"));
+  // 有的区初中看住在哪里，不看在哪所小学毕业：by = [[地段, 初中 id 或者空, 说明]]
+  const byTo = (r) => (r[1] ? schLink(r[1]) : esc(r[2] || "暂无相关信息"));
+  const byHTML = (p) => `<p class="xf-pairh is-by"><span>升哪所初中</span><span>住在哪里</span></p><ul class="xf-pairs is-by">${p.by.map((r) => `<li><b>${byTo(r)}</b><p>${esc(r[0])}${r[1] && r[2] ? `<em>${esc(r[2])}</em>` : ""}</p></li>`).join("")}</ul>`;
+  const upHTML = (p) => (p.by && !(p.to || []).length ? `<span>看住在哪里：</span>${[...new Set(p.by.map(byTo))].join("、")}` : (p.to || []).length ? p.to.map(schLink).concat(p.toName ? esc(p.toName) : []).join("、") : (p.toName ? `<span>${esc(p.toName)}</span>` : "<span>暂无相关信息</span>"));
   function findHTML() {
     const ws = G.q.trim().split(/\s+/).filter(Boolean);
     if (!ws.length) return "";
@@ -126,13 +129,16 @@
     const a = (n) => { const p = primOf(n, d); return p ? `<a href="${esc(primURL(p))}">${esc(p.n)}</a>` : esc(n); };
     H.juniorList().filter((s) => s.district === d && A.schools[s.id]).forEach((s) => {
       const fr = [...new Set(A.schools[s.id].ways.filter((w) => w.t === "feeder" || w.t === "direct").flatMap((w) => w.from || []))];
-      if (fr.length) rows.push([`<a href="#/schools/${esc(s.id)}">${esc(s.name)}</a>`, fr.map(a)]);
+      const zs = A.schools[s.id].ways.filter((w) => w.t === "zone").map((w) => `<span>${esc(w.zone)}</span>`);
+      if (fr.length || zs.length) rows.push([`<a href="#/schools/${esc(s.id)}">${esc(s.name)}</a>`, zs.concat(fr.map(a))]);
     });
     [...new Set(pl.map((p) => p.toName).filter(Boolean))].forEach((t) => rows.push([esc(t), pl.filter((p) => p.toName === t).map((p) => a(p.n))]));
-    const no = pl.filter((p) => !(p.to || []).length && !p.toName);
+    const by = pl.filter((p) => p.by && !(p.to || []).length && !p.toName);
+    if (by.length) rows.push(["要看住在哪里的小学", by.map((p) => a(p.n))]);
+    const no = pl.filter((p) => !(p.to || []).length && !p.toName && !p.by);
     if (no.length) rows.push(["升哪所初中，暂无相关信息", no.map((p) => a(p.n))]);
     const ul = (l) => `<ul class="xf-pairs">${l.map(([x, y]) => `<li><b>${x}</b><p>${y.join("")}</p></li>`).join("")}</ul>`;
-    return `<p class="xf-pairh"><span>初中</span><span>从这些小学毕业，直接升进去。点小学的名字，看它的学区</span></p>${ul(rows.slice(0, 12))}${rows.length > 12 ? `<details class="xf-fold"><summary>看另外 ${rows.length - 12} 行</summary>${ul(rows.slice(12))}</details>` : ""}`;
+    return `<p class="xf-pairh"><span>初中</span><span>${rows.some(([, y]) => y.some((t) => t.startsWith("<span>"))) ? "住在这些地方，或者从这些小学毕业，直接升进去。点小学的名字，看它的学区" : "从这些小学毕业，直接升进去。点小学的名字，看它的学区"}</span></p>${ul(rows.slice(0, 12))}${rows.length > 12 ? `<details class="xf-fold"><summary>看另外 ${rows.length - 12} 行</summary>${ul(rows.slice(12))}</details>` : ""}`;
   }
 
   // ---------- 一所小学一页 ----------
@@ -144,7 +150,7 @@
       <p class="xf-crumb"><a href="#/schools/ruxue?d=${encodeURIComponent(d)}">← 怎么进初中</a></p>
       <header class="xf-h"><h1>${esc(p.n)}</h1><p>${esc(d)}　小学</p></header>
       <article class="panel xf-sheet">
-        <section class="xf-sec"><h2>升哪所初中</h2><div><p class="xf-big">${big}</p>${up.length && p.toNote ? `<p class="xf-p">${esc(p.toNote)}</p>` : ""}
+        <section class="xf-sec"><h2>升哪所初中</h2><div><p class="xf-big">${big}</p>${up.length && p.toNote ? `<p class="xf-p">${esc(p.toNote)}</p>` : ""}${p.by ? byHTML(p) : ""}
           ${same.length ? `<p class="xf-p">升同一所初中的，还有${same.map((x) => `<a href="${esc(primURL(x))}">${esc(x.n)}</a>`).join("、")}。</p>` : ""}</div></section>
         <section class="xf-sec"><h2>哪些地方归这所小学</h2><div>${zoneHTML(p)}</div></section>
         <section class="xf-sec"><h2>怎么上这所小学</h2><div>
@@ -183,7 +189,7 @@
             <li><b>对口小学</b><span>地址在哪所小学的学区里，就上哪所小学。</span></li>
             <li><b>对口初中</b><span>小学毕业，直接升进对口的初中，不考试。</span></li>
           </ol>
-          <p class="xf-p">所以买学区房，要看的是<b>小学的学区</b>，不是初中的地址。</p></div></section>
+          <p class="xf-p">所以买学区房，要看的是<b>小学的学区</b>，不是初中的地址。章丘区的城区是例外，初中也看住在哪里。</p></div></section>
         <section class="xf-sec"><h2>查一查对口</h2><div>
           <div class="search sc-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
             <input type="search" id="rxQ" value="${esc(G.q)}" placeholder="输入小学、小区或路名" autocomplete="off" aria-label="输入小学、小区或路名" />
