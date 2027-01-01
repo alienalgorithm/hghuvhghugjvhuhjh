@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-a-gaoxin-mid-2023","title":"jn-9-eng-a-gaoxin-mid-2023","sections":[{"id":"x","translation":[{"en":"During that time, an old imperial craftsman (皇家手艺人) Wang Dayan spread the skill to the local people in Shandong Province."}]}]}];

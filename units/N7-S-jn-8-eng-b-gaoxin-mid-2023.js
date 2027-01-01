@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-gaoxin-mid-2023","title":"jn-8-eng-b-gaoxin-mid-2023","sections":[{"id":"x","translation":[{"en":"However, it's still possible that Mulan's story is true, because women soldiers did play a role in the Chinese history, for example, Princess (公主) Pingyang."}]}]}];

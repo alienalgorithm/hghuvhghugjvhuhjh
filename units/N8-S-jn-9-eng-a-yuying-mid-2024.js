@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-yuying-mid-2024","title":"jn-9-eng-a-yuying-mid-2024","sections":[{"id":"x","translation":[{"en":"My uncle keeps many sheep and cows on his small farm."}]}]}];

@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-b-tianqiao-mock2-2023","title":"jn-9-eng-b-tianqiao-mock2-2023","sections":[{"id":"x","translation":[{"en":"This was during the first deep-sleep period, the researchers said."}]}]}];

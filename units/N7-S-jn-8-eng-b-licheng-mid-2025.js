@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-licheng-mid-2025","title":"jn-8-eng-b-licheng-mid-2025","sections":[{"id":"x","translation":[{"en":"I promise to ask you first before borrowing your books again."}]}]}];
