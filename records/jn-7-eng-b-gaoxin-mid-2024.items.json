@@ -1951,6 +1951,78 @@
    "file": "audio/w/good-to.opus"
   },
   {
+   "kind": "w",
+   "w": "play the drums",
+   "pos": "phr.",
+   "key": "play-the-drums",
+   "text": "play the drums.",
+   "ps": "plˈA ðə dɹˈʌmz .",
+   "file": "audio/w/play-the-drums.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drum",
+   "pos": "n.",
+   "key": "drum",
+   "text": "drum.",
+   "ps": "dɹˈʌm .",
+   "file": "audio/w/drum.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to school",
+   "pos": "phr.",
+   "key": "get-to-school",
+   "text": "get to school.",
+   "ps": "ɡɛt tə skˈul .",
+   "file": "audio/w/get-to-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "watch TV",
+   "pos": "phr.",
+   "key": "watch-tv~65fe1876",
+   "text": "watch TV.",
+   "ps": "wˈɑʧ tˌivˈi .",
+   "file": "audio/w/watch-tv~65fe1876.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be late for",
+   "pos": "phr.",
+   "key": "be-late-for",
+   "text": "be late for.",
+   "ps": "bi lˈAt fɔɹ .",
+   "file": "audio/w/be-late-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rule",
+   "pos": "n.",
+   "key": "rule",
+   "text": "rule.",
+   "ps": "ɹˈul .",
+   "file": "audio/w/rule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lion",
+   "pos": "n.",
+   "key": "lion",
+   "text": "lion.",
+   "ps": "lˈIən .",
+   "file": "audio/w/lion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scary",
+   "pos": "adj.",
+   "key": "scary",
+   "text": "scary.",
+   "ps": "skˈɛɹi .",
+   "file": "audio/w/scary.opus"
+  },
+  {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "Every student wants to have a good school day.",
@@ -3848,6 +3920,132 @@
    "text": "My new classmates at school are always very good to me.",
    "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/741dccd5.opus",
    "ps": "mˌI nˈu klˈæsmˌAts æt skˈul ɑɹ ˈɔlwˌAz vˈɛɹi ɡˈʊd tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can Amy play the drums?",
+   "key": "88de99b9",
+   "text": "Can Amy play the drums?",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/88de99b9.opus",
+   "ps": "kˌæn ˈAmi plˈA ðə dɹˈʌmz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can Amy play the drum?",
+   "key": "bd57d8c8",
+   "text": "Can Amy play the drum?",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/bd57d8c8.opus",
+   "ps": "kˌæn ˈAmi plˈA ðə dɹˈʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Bob gets to school by bike.",
+   "key": "ac768afe",
+   "text": "Bob gets to school by bike.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/ac768afe.opus",
+   "ps": "bˈɑb ɡɛts tə skˈul bI bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He goes to school by bike.",
+   "key": "37f48211",
+   "text": "He goes to school by bike.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/37f48211.opus",
+   "ps": "hˌi ɡˈOz tə skˈul bI bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Bob rides a bike to school.",
+   "key": "0bab5dd8",
+   "text": "Bob rides a bike to school.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/0bab5dd8.opus",
+   "ps": "bˈɑb ɹˈIdz ɐ bˈIk tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They are watching TV.",
+   "key": "a9646e32",
+   "text": "They are watching TV.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/a9646e32.opus",
+   "ps": "ðˌA ɑɹ wˈɑʧɪŋ tˌivˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They're watching TV.",
+   "key": "8ae8f0ae",
+   "text": "They're watching TV.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/8ae8f0ae.opus",
+   "ps": "ðˌɛɹ wˈɑʧɪŋ tˌivˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They are watching television.",
+   "key": "b46019d0",
+   "text": "They are watching television.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/b46019d0.opus",
+   "ps": "ðˌA ɑɹ wˈɑʧɪŋ tˈɛləvˌɪʒən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Don't be late for school.",
+   "key": "b736797b",
+   "text": "Don't be late for school.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/b736797b.opus",
+   "ps": "dˈOnt bi lˈAt fɔɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "We can't be late for school.",
+   "key": "b60d0d1a",
+   "text": "We can't be late for school.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/b60d0d1a.opus",
+   "ps": "wˌi kˈænt bi lˈAt fɔɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Don't arrive late for class.",
+   "key": "a6e31ab3",
+   "text": "Don't arrive late for class.",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/a6e31ab3.opus",
+   "ps": "dˈOnt əɹˈIv lˈAt fɔɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why don't you like lions?",
+   "key": "d9c6e285",
+   "text": "Why don't you like lions?",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/d9c6e285.opus",
+   "ps": "wˌI dˈOnt ju lˈIk lˈIənz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why do you dislike lions?",
+   "key": "3b81341a",
+   "text": "Why do you dislike lions?",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/3b81341a.opus",
+   "ps": "wˌI dˈu ju dɪslˈIk lˈIənz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why don't you like the lions?",
+   "key": "5212758c",
+   "text": "Why don't you like the lions?",
+   "file": "audio/s/jn-7-eng-b-gaoxin-mid-2024/5212758c.opus",
+   "ps": "wˌI dˈOnt ju lˈIk ðə lˈIənz ?"
   }
  ]
 }
