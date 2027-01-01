@@ -116,6 +116,7 @@ Object.keys(dic).sort().forEach((k) => { const [z, v] = Object.entries(dic[k]).s
 fs.writeFileSync(path.join(ROOT, "data/dict.js"), `/* 由 tools/build_index.js 生成，请勿手改 */\nwindow.QC_DICT=${JSON.stringify(dictOut)};\n`);
 // fv：其他数据文件按内容给版本号，内容变了网址就变，来过的人不会看到旧的。改了 data/ 里任何一个文件，都要重跑这个脚本
 const fv = {}; fs.readdirSync(path.join(ROOT, "data")).filter((f) => f.endsWith(".js") && f !== "index.js").sort().forEach((f) => { fv[f.slice(0, -3)] = hash(rd(`data/${f}`)); });
+const GR = path.join(ROOT, "data/gram"); if (fs.existsSync(GR)) fs.readdirSync(GR).sort().forEach((f) => { fv[`gram/${f.slice(0, -3)}`] = hash(rd(`data/gram/${f}`)); });
 fs.writeFileSync(path.join(ROOT, "data/index.js"), `/* 由 tools/build_index.js 生成，请勿手改 */\nwindow.QC_INDEX=${JSON.stringify({ built: new Date().toISOString().slice(0, 10), questions: qTotal, visuals: visTotal, fv, papers: index })};\n`);
 if (missing.length) console.log("缺少的图片文件：", missing.length, missing.slice(0, 5));
 const zlib = require("zlib"), gz = (f) => Math.round(zlib.gzipSync(fs.readFileSync(path.join(ROOT, f))).length / 1024) + " KB";

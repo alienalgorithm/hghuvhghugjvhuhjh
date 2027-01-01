@@ -73,7 +73,8 @@
   // ---------- 知识点资料 ----------
   const memo = new Map();
   let bank = null;
-  const ready = async (sub) => { bank = bank || (await D.bank()); return window.QCKnowledge.need(sub); };
+  let gram = [];                                                                                   // 英语里能归到某个语法点的填空题
+  const ready = async (sub) => { bank = bank || (await D.bank()); const d = await window.QCKnowledge.need(sub); if (sub === "英语" && !gram.length) { gram = d.list.filter((o) => o.gram).flatMap((o) => o.rows.map((r) => [r.paperId, r.secId, o.key, r.pts || 0])); [...memo.keys()].filter((k) => k.startsWith("w|英语")).forEach((k) => memo.delete(k)); } return d; };
   const { isZk } = window.QCFind;
   // 和要考的那场一样的卷子：同年级、同学期、同一种考试；太少就放宽
   function scope(sub, grade, key) {
@@ -88,6 +89,7 @@
     const ps = new Map(scope(sub, grade, key).map((p) => [p.id, { full: +p.totalScore || FULL[sub], sum: 0, by: {} }]));
     const put1 = (pid, t, n) => { const x = ps.get(pid); if (x) { x.sum += n; x.by[t] = (x.by[t] || 0) + n; } };
     bank.r.forEach((r) => put1(bank.p[r[0]], bank.t[r[3]], r[5] || 0)); (bank.w || []).forEach((r) => put1(bank.p[r[0]], r[2], r[3] || 0));
+    if (sub === "英语") { const of = new Map(bank.r.map((r) => [`${bank.p[r[0]]}|${r[1]}`, bank.t[r[3]]])); gram.forEach(([pid, sec, key, n]) => { const x = ps.get(pid), t = of.get(`${pid}|${sec}`); if (!x || !n || !t || (x.by[t] || 0) < n) return; x.by[t] -= n; x.by[key] = (x.by[key] || 0) + n; }); }   // 填空题的分，归到它考的语法点
     const ok = [...ps.values()].filter((x) => x.sum > x.full * 0.7 && x.sum < x.full * 1.06), by = {};
     ok.forEach((x) => Object.entries(x.by).forEach(([t, n]) => { by[t] = (by[t] || 0) + (n / x.sum) * FULL[sub]; }));
     Object.keys(by).forEach((t) => { by[t] /= ok.length; });
@@ -104,7 +106,7 @@
   async function analyse(sub, grade, key) {
     const mk = `a|${sub}|${grade}|${key}|${today()}`; if (memo.has(mk)) return memo.get(mk);
     const d = await ready(sub), at = new Map(), en = sub === "英语", list = d.list.filter((o) => !String(o.key).startsWith("__"));
-    list.forEach((o) => o.rows.forEach((r) => at.set(`${r.paperId}|${r.secId}|${en ? "" : r.num}`, [o.key, r.pts || 0])));
+    list.forEach((o) => o.rows.forEach((r) => at.set(`${r.paperId}|${r.secId}|${r.num}`, [o.key, r.pts || 0])));
     (bank.w || []).forEach((r) => at.set(`${bank.p[r[0]]}|${r[1]}|`, [r[2], 0]));
     const ev = {}, add = (t, v, full, day, src, ref) => (ev[t] = ev[t] || []).push({ v, full, day, src, ref, w: (Math.min(12, Math.max(2, full || 3)) / 4) * decay(day) * (src === "exam" ? 1.4 : 1) });
     const find = (pid, sec, num) => at.get(`${pid}|${sec}|${num}`) || at.get(`${pid}|${sec}|`);
@@ -189,7 +191,7 @@
       while (used < p.min && sh.length) { const sum = Object.values(did).reduce((a, n) => a + n, 0) + 20, x = sh.slice().sort((c, e) => e.w - (did[e.sub] || 0) / sum - (c.w - (did[c.sub] || 0) / sum))[0], q = x.a.pts.find((y) => y.o && y.s >= b[0] && (y.s <= b[1] || y.self) && y.per >= 1 && !skip.includes(`${y.sub}|${y.id}`) && !had(`${y.sub}|${y.id}`) && !(p.st[`${y.sub}|${y.id}`] || {}).k); if (q) { add(q.sub, q.id, q.nm, 0); did[q.sub] = (did[q.sub] || 0) + 20; } else sh.splice(sh.indexOf(x), 1); }
     }
     // 考前最后一天只看记过的：挑分多、又不是完全不会的
-    if (!b && ov.days > 0) ov.subs.filter((a) => !a.off).flatMap((a) => a.pts.filter((x) => x.o && x.s > 0.4 && x.s < 0.97 && !["英语"].includes(x.sub)).slice(0, 4).map((x) => [x, x.lost * a.f])).sort((x, y) => y[1] - x[1]).forEach(([x]) => { if (used < p.min && !had(`${x.sub}|${x.id}`)) add(x.sub, x.id, x.nm, 3); });
+    if (!b && ov.days > 0) ov.subs.filter((a) => !a.off).flatMap((a) => a.pts.filter((x) => x.o && x.s > 0.4 && x.s < 0.97 && (x.sub !== "英语" || x.o.gram)).slice(0, 4).map((x) => [x, x.lost * a.f])).sort((x, y) => y[1] - x[1]).forEach(([x]) => { if (used < p.min && !had(`${x.sub}|${x.id}`)) add(x.sub, x.id, x.nm, 3); });
     p.day = { d: t, sig, l, skip }; savePlan({ day: p.day });
     return { ov, p, list: l };
   }
@@ -232,7 +234,7 @@
   }
   // 摸底：挑占分最多、还看不准的知识点，一个出一道
   function probe(a, n) {
-    const l = a.pts.filter((x) => x.o && x.st === "few" && x.per >= 1).sort((x, y) => y.per - x.per).slice(0, n || 10);
+    const l = a.pts.filter((x) => x.o && !x.o.gram && x.st === "few" && x.per >= 1).sort((x, y) => y.per - x.per).slice(0, n || 10);
     return l.map((x) => { const r = x.o.rows.filter((y) => !y.big && y.p.grade === a.grade), z = r.length ? r : x.o.rows.filter((y) => !y.big); return z[Math.floor(Math.random() * Math.min(z.length, 12))]; }).filter(Boolean);
   }
   // 考前看过一遍“要记住的”，今天这一项就算做完
@@ -241,8 +243,8 @@
   function stepSeen(sub, id) { const p = plan(), x = p.day && p.day.l.find((y) => y.sub === sub && y.id === id && y.step === 3 && !y.ok); if (x) { x.ok = 1; put(K.plan, p); } }
   // 这次考试的分丢在哪几个知识点
   async function lostOf(r) {
-    const d = await ready(r.sub), at = new Map(), en = r.sub === "英语", by = new Map();
-    d.list.filter((o) => !String(o.key).startsWith("__")).forEach((o) => o.rows.forEach((x) => { if (x.paperId === r.pid) at.set(`${x.secId}|${en ? "" : x.num}`, o.key); }));
+    const d = await ready(r.sub), at = new Map(), by = new Map();
+    d.list.filter((o) => !String(o.key).startsWith("__")).forEach((o) => o.rows.forEach((x) => { if (x.paperId === r.pid) at.set(`${x.secId}|${x.num}`, o.key); }));
     (bank.w || []).forEach((x) => { if (bank.p[x[0]] === r.pid) at.set(`${x[1]}|`, x[2]); });
     const add = (t, lost, full, num) => { const o = d.list.find((x) => x.key === t), x = by.get(t) || { t, id: o ? o.id : "", lost: 0, full: 0, nums: [] }; x.lost += lost; x.full += full; if (num[1]) x.nums.push(num); by.set(t, x); };
     Object.entries(r.q || {}).forEach(([k, [got, full]]) => { if (got >= full) return; const [s, n] = k.split("|"); add(at.get(`${s}|${n}`) || at.get(`${s}|`) || (n ? "还没归类的题" : "作文"), full - got, full, [s, n]); });

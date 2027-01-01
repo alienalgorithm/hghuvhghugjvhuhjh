@@ -245,13 +245,14 @@
       <div class="panel xf-sheet">
       ${sec("今天", list.length ? `<ol class="me-day">${list.map((x, i) => { const y = pt(x); return `<li class="${x.ok ? "ok" : ""}"><div><b>${esc(x.name)}</b><span>${x.sub}，${M.STEP[x.step].t}，${x.min} 分钟</span>${y && !x.ok ? `<em>${y.self ? "你自己排的" : lostT(y)}</em>` : ""}</div>${go(x, i)}</li>`; }).join("")}</ol><p class="xf-note">${left.length ? `还剩 ${left.length} 件，大约 ${min} 分钟。做完会自己记上。` : "明天再来，会有新的。"}${left.length ? '<button type="button" class="btn-link" data-m="swap">换一批</button>' : ""}</p>` : `<p class="xf-big">${ov.days === 0 ? "今天考试，不安排了。" : "今天没有要做的。"}</p>`)}
       ${sec("每天多长时间", `${chips("min", [[20, "20 分钟"], [30, "30 分钟"], [45, "45 分钟"], [60, "1 小时"], [90, "1 个半小时"], [120, "2 小时"]], p.min)}<h3>排哪几科</h3><div class="xf-ds">${ov.subs.map((a) => `<button type="button" class="${a.off ? "" : "on"}" data-m="off" data-v="${a.sub}" aria-pressed="${!a.off}">${a.sub}</button>`).join("")}</div>`)}
-      ${doing.length || ok ? sec("正在学的", `${doing.length ? `<ul class="me-wk is-3">${doing.map(([k, s]) => { const [sub, id] = k.split("|"); return `<li><div>${sub === "英语" ? `<b>${esc(s.name)}</b>` : `<a href="${know(sub, id)}">${esc(s.name)}</a>`}<span>${sub}，${s.k === 1 ? "讲解看过了" : "练过一次了"}</span></div><em>${s.due <= M.today() ? "今天" : day(s.due, false)}${s.k === 1 ? "再练 5 题" : "考自己 5 题"}</em></li>`; }).join("")}</ul>` : ""}${ok ? `<p class="xf-note">已经学会 ${ok} 个。</p>` : ""}`) : ""}
+      ${doing.length || ok ? sec("正在学的", `${doing.length ? `<ul class="me-wk is-3">${doing.map(([k, s]) => { const [sub, id] = k.split("|"); return `<li><div>${sub === "英语" && !/^e\d/.test(id) ? `<b>${esc(s.name)}</b>` : `<a href="${know(sub, id)}">${esc(s.name)}</a>`}<span>${sub}，${s.k === 1 ? "讲解看过了" : "练过一次了"}</span></div><em>${s.due <= M.today() ? "今天" : day(s.due, false)}${s.k === 1 ? "再练 5 题" : "考自己 5 题"}</em></li>`; }).join("")}</ul>` : ""}${ok ? `<p class="xf-note">已经学会 ${ok} 个。</p>` : ""}`) : ""}
       ${sec("怎么排的", `<ul class="me-why"><li>先排每小时能多拿分最多的：考得多、又不太会的排在前面。</li><li>一个知识点分三次：先看讲解，过两三天再练 5 题，再过几天考自己 5 题。对了八成才往下走，没到八成第二天再练。</li><li>离考试越近，越只做快要会的，不碰完全不会的。</li></ul>`)}</div>`;
   }
   async function start(x) {
-    if (x.step === 0 && x.sub !== "英语") { location.hash = know(x.sub, x.id, "/learn"); return; }
+    if (x.step === 0 && (x.sub !== "英语" || /^e\d/.test(x.id))) { location.hash = know(x.sub, x.id, "/learn"); return; }
     if (x.step === 3) { M.stepSeen(x.sub, x.id); location.hash = know(x.sub, x.id, "/rem"); return; }
     const d = await M.ready(x.sub), o = d.list.find((y) => y.id === x.id); if (!o) return;
+    if (o.gram) { window.QCGram.run(o, 5, x.step); return; }
     M.startDoing({ sub: x.sub, id: x.id, name: x.name, step: x.step });
     window.QCPractice.startCustom(x.name, M.rowsFor(o, x.step), x.sub === "英语" ? 1 : 5);
   }

@@ -3,7 +3,8 @@
  * #/knowledge/数学            目录：左边大类，右边一行一个知识点
  * #/knowledge/数学/m09        一个知识点：讲解 → 例题 → 练试卷里考它的题
  * 讲解在 data/know-*.js（由 tools/know/build.js 合成），题目在 data/bank.js，两边用同一个名字（bankTopic）对上。
- * 一步一步学的全屏页面在 learn-view.js，学到哪一步、哪天再练记在 me-data.js。英语语法在 grammar-view.js。
+ * 一步一步学的全屏页面在 learn-view.js，学到哪一步、哪天再练记在 me-data.js。
+ * 英语先是语法（data/know-en.js，由 tools/gram/build.js 合成；图、造句、单句练习在 gram-view.js），后面是按题型练。
  */
 (function () {
   "use strict";
@@ -12,7 +13,7 @@
   const ls = (k, f) => { try { const v = JSON.parse(localStorage.getItem(k)); return v === null ? f : v; } catch { return f; } };
   const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 存不下就算了 */ } };
   const DONE = "quancheng_kn_done_v1", PREF = "quancheng_kn_pref_v1";
-  const SUB = { 数学: ["math", T.MATH], 英语: null, 物理: ["physics", T.PHYS], 化学: ["chem", T.CHEM], 语文: ["cn", T.CN], 历史: ["his", T.HIS], 道法: ["df", T.DF], 地理: ["geo", T.GEO], 生物: ["bio", T.BIO] };
+  const SUB = { 数学: ["math", T.MATH], 英语: ["en", []], 物理: ["physics", T.PHYS], 化学: ["chem", T.CHEM], 语文: ["cn", T.CN], 历史: ["his", T.HIS], 道法: ["df", T.DF], 地理: ["geo", T.GEO], 生物: ["bio", T.BIO] };
   const BOOK = { g7a: "七上", g7b: "七下", g8a: "八上", g8b: "八下", g9a: "九上", g9b: "九下", zk: "中考复习", p8a: "八上", p8b: "八下", p9a: "九上", p9b: "九下", pzk: "中考复习", c9a: "九上", c9b: "九下", czk: "中考复习", d7: "七年级", d8a: "八上", d8b: "八下", d9a: "九上", d9b: "九下", h7a: "七上", h7b: "七下", h8a: "八上", h8b: "八下", h9a: "九上", h9b: "九下", geo7a: "七上", geo7b: "七下", geo8a: "八上", geo8b: "八下", bio7a: "七上", bio7b: "七下", bio8a: "八上", bio8b: "八下" };
   const FULL = { 七上: "七年级上册", 七下: "七年级下册", 八上: "八年级上册", 八下: "八年级下册", 九上: "九年级上册", 九下: "九年级下册" };
   const FREQ = [[80, "几乎每套都考"], [50, "经常考"], [20, "有时考"], [-1, "较少单独考"]];
@@ -34,7 +35,7 @@
     const c = SUB[sub];
     const [bk] = await Promise.all([bank || D.bank(), c && !(window.QC_KNOW || {})[c[0]] ? script(`data/know-${c[0]}.js?v=${window.QC_INDEX.fv[`know-${c[0]}`]}`) : 0]);
     bank = bk;
-    const ps = ((window.QC_INDEX && window.QC_INDEX.papers) || []).filter((p) => p.subject === sub && !p.same), zk = new Set(ps.filter(isZk).map((p) => p.id)), mk = new Set(ps.filter(isMock).map((p) => p.id));
+    const en = sub === "英语", ps = ((window.QC_INDEX && window.QC_INDEX.papers) || []).filter((p) => p.subject === sub && !p.same), zk = new Set(ps.filter(isZk).map((p) => p.id)), mk = new Set(ps.filter(isMock).map((p) => p.id));
     const rows = new Map(), add = (k, r) => { if (!rows.has(k)) rows.set(k, []); rows.get(k).push(r); };
     const mine = new Map(ps.map((p) => [p.id, p]));
     bank.r.forEach((r) => {
@@ -45,27 +46,27 @@
       if (x.big && ["历史", "道法", "地理", "生物"].includes(sub)) add("__" + { 历史: "his", 道法: "df", 地理: "geo", 生物: "bio" }[sub] + "_essay", x);
     });
     if (sub === "语文") ps.forEach((p) => { if (p.n && p.n[1]) add("__cn_writing", { paperId: p.id, secId: "", num: "", wr: true, ex: zk.has(p.id) ? 2 : mk.has(p.id) ? 1 : 0, p }); });
-    const exN = zk.size + mk.size, all = exN < 5, cat = new Map(c ? c[1] : []);
-    const list = c ? window.QC_KNOW[c[0]].map((s) => ({ id: s.id, name: s.bankTopic, key: s.bankMode ? `__${s.bankMode}` : s.bankTopic, kind: cat.get(s.bankTopic) || { __cn_writing: "写作", __sec_exp: "实验和综合", __sec_calc: "实验和综合", __his_essay: "材料大题", __df_essay: "材料大题", __geo_essay: "读图大题", __bio_essay: "读图和实验大题" }[`__${s.bankMode}`] || "综合", book: BOOK[s.stage] || "", s }))
-      : Object.keys(EN_TYPES).filter((t) => rows.has(t)).map((t, i) => ({ id: `t${i + 1}`, name: t, key: t, kind: "按题型练", book: "", line: EN_TYPES[t], s: null }));
+    const exN = zk.size + mk.size, all = exN < 5, cat = new Map(c[1]), types = (l) => l.filter((t) => rows.has(t)).map((t, i) => ({ id: `t${i + 1}`, name: t, key: t, kind: "按题型练", book: "", line: EN_TYPES[t], s: null }));
+    if (en) { const { p: pid, r: of } = window.QC_KNOW.enRows; Object.entries(of).forEach(([id, l]) => l.forEach(([i, sec, num, pts]) => { const p = mine.get(pid[i]); if (p) add(id, { paperId: p.id, secId: sec, num, big: false, pts, ex: zk.has(p.id) ? 2 : mk.has(p.id) ? 1 : 0, p }); })); }
+    const list = en ? [...window.QC_KNOW.en.map((s) => ({ id: s.id, name: s.name, key: s.name, kind: s.kind, book: "", line: s.say, gram: true, s })), ...types(Object.keys(EN_TYPES))] : window.QC_KNOW[c[0]].map((s) => ({ id: s.id, name: s.bankTopic, key: s.bankMode ? `__${s.bankMode}` : s.bankTopic, kind: cat.get(s.bankTopic) || { __cn_writing: "写作", __sec_exp: "实验和综合", __sec_calc: "实验和综合", __his_essay: "材料大题", __df_essay: "材料大题", __geo_essay: "读图大题", __bio_essay: "读图和实验大题" }[`__${s.bankMode}`] || "综合", book: BOOK[s.stage] || "", s }));
     list.forEach((o) => {
-      o.rows = (rows.get(o.key) || []).sort((a, b) => b.ex - a.ex || Number(b.p.year || 0) - Number(a.p.year || 0) || a.paperId.localeCompare(b.paperId) || parseInt(a.num, 10) - parseInt(b.num, 10));
+      o.rows = (rows.get(o.gram ? o.id : o.key) || []).sort((a, b) => b.ex - a.ex || Number(b.p.year || 0) - Number(a.p.year || 0) || a.paperId.localeCompare(b.paperId) || parseInt(a.num, 10) - parseInt(b.num, 10));
       const hit = new Set(o.rows.filter((r) => all || r.ex).map((r) => r.paperId));
-      o.zk = new Set(o.rows.filter((r) => r.ex === 2).map((r) => r.paperId)).size; o.mk = new Set(o.rows.filter((r) => r.ex === 1).map((r) => r.paperId)).size; o.hit = hit.size;
-      o.pct = Math.round((hit.size / ((all ? ps.length : exN) || 1)) * 100); o.fr = FREQ.findIndex((f) => o.pct >= f[0]);
+      o.zk = new Set(o.rows.filter((r) => r.ex === 2).map((r) => r.paperId)).size; o.mk = new Set(o.rows.filter((r) => r.ex === 1).map((r) => r.paperId)).size; o.hit = o.gram ? o.s.hit : hit.size;
+      o.pct = Math.round((o.hit / ((all ? ps.length : exN) || 1)) * 100); o.fr = FREQ.findIndex((f) => o.pct >= f[0]);
       o.avg = o.rows.filter((r) => all || r.ex).length / (hit.size || 1);
     });
-    return (mem[sub] = { list, zkN: zk.size, mkN: mk.size, all, n: ps.length, en: !c });
+    return (mem[sub] = { list, zkN: zk.size, mkN: mk.size, all, n: ps.length, en });
   }
 
   // ---------- 文字 ----------
   const tx = L.tx;
   const href = (sub, id) => `#/knowledge/${encodeURIComponent(sub)}${id ? "/" + id : ""}`;
-  const unit = (o) => (at.sub === "英语" ? "篇" : o.key === "__cn_writing" ? "套" : "题");
+  const unit = (o) => (at.sub === "英语" && !o.gram ? "篇" : o.key === "__cn_writing" ? "套" : "题");
 
   // ---------- 目录 ----------
   const subs = () => `<nav class="xf-nav kp-nav" aria-label="学科">${Object.keys(SUB).map((s) => `<a href="${href(s)}"${s === at.sub ? ' class="on" aria-current="page"' : ""}>${s}</a>`).join("")}</nav>`;
-  const row = (o) => `<a class="kp-r${o.line ? " is-ln" : ""}" href="${href(at.sub, o.id)}"><b>${esc(o.name)}${isOk(o) ? "<em>学会了</em>" : ""}</b>${o.line ? `<span class="kp-ln">${esc(o.line)}</span>` : `<span class="kp-bk">${esc(pref.by === "book" ? o.kind : o.book)}</span><span class="kp-fq${o.fr < 2 ? " is-hi" : ""}">${FREQ[o.fr][1]}</span>`}<span class="kp-n">${o.rows.length} ${unit(o)}</span></a>`;
+  const row = (o) => `<a class="kp-r${o.line ? " is-ln" : ""}${at.sub === "英语" ? " is-en" : ""}" href="${href(at.sub, o.id)}"><b>${esc(o.name)}${isOk(o) ? "<em>学会了</em>" : ""}</b>${o.line ? `<span class="kp-ln">${esc(o.line)}</span>` : `<span class="kp-bk">${esc(pref.by === "book" ? o.kind : o.book)}</span><span class="kp-fq${o.fr < 2 ? " is-hi" : ""}">${FREQ[o.fr][1]}</span>`}<span class="kp-n">${o.gram ? o.s.qn : o.rows.length} ${unit(o)}</span></a>`;
   function listHTML(d) {
     const q = S.q.trim().toLowerCase(), l = q ? d.list.filter((o) => (o.name + o.kind + (o.s ? o.s.say + o.s.parts.map((c) => c.t).join("") : "")).toLowerCase().includes(q)) : d.list;
     if (!l.length) return '<div class="empty"><h3>没有这个知识点</h3><p>换个说法试试，或者换一个学科。</p></div>';
@@ -76,15 +77,16 @@
     return `<div class="panel xf-sheet kp-sheet">${g.map((x) => `<section class="xf-sec"><h2>${esc(x.k)}</h2><div class="kp-list">${x.l.map(row).join("")}</div></section>`).join("")}</div>`;
   }
   function home(d) {
-    const book = d.list.some((o) => o.book), ok = d.list.filter((o) => isOk(o)).length, gr = window.QCGrammar && d.en ? window.QCGrammar.listHTML() : "";
-    return `${subs()}<div class="xf-h wd-h"><div><h1>${at.sub}知识点</h1><p>${d.en ? (gr ? "先把语法学明白，再按题型练。题目都来自济南的试卷。" : "挑一种题型，只练这一种。题目都来自济南的试卷，先出没做过的。") : `一共 ${d.list.length} 个。点开一个，先看讲解和例题，再练济南试卷里考它的题。${ok ? `已经学会 ${ok} 个。` : ""}`}</p></div></div>
-      ${gr}${d.en ? "" : `<div class="wd-tools kp-tools"><div class="xf-ds" role="group" aria-label="怎样排">${[["kind", "按内容分"], book && ["book", "按年级分"], ["freq", "按考得多少分"]].filter(Boolean).map(([k, t]) => `<button type="button" class="${pref.by === k || (k === "kind" && pref.by === "book" && !book) ? "on" : ""}" data-kp-by="${k}">${t}</button>`).join("")}</div><label class="wd-q"><input type="search" value="${esc(S.q)}" placeholder="找知识点" aria-label="找知识点" data-kp-q /></label></div>`}
+    const book = d.list.some((o) => o.book), ok = d.list.filter((o) => isOk(o)).length;
+    return `${subs()}<div class="xf-h wd-h"><div><h1>${at.sub}知识点</h1><p>${d.en ? `先学语法，一共 ${d.list.filter((o) => o.gram).length} 个，从上往下学最顺。例句和题都来自济南的试卷。最下面可以按题型练。${ok ? `已经学会 ${ok} 个。` : ""}` : `一共 ${d.list.length} 个。点开一个，先看讲解和例题，再练济南试卷里考它的题。${ok ? `已经学会 ${ok} 个。` : ""}`}</p></div></div>
+      <div class="wd-tools kp-tools">${d.en ? "" : `<div class="xf-ds" role="group" aria-label="怎样排">${[["kind", "按内容分"], book && ["book", "按年级分"], ["freq", "按考得多少分"]].filter(Boolean).map(([k, t]) => `<button type="button" class="${pref.by === k || (k === "kind" && pref.by === "book" && !book) ? "on" : ""}" data-kp-by="${k}">${t}</button>`).join("")}</div>`}<label class="wd-q"><input type="search" value="${esc(S.q)}" placeholder="找知识点" aria-label="找知识点" data-kp-q /></label></div>
       <div id="kpList">${listHTML(d)}</div>${d.en ? "" : `<p class="xf-note kp-note">“考得多少”是数出来的：${d.all ? `${d.n} 套济南试卷里，有几套考了它。` : `${d.zkN ? `${d.zkN} 套济南中考真题和` : ""} ${d.mkN} 套一模、二模、三模里，有几套考了它。八成以上写“几乎每套都考”，五成以上写“经常考”，两成以上写“有时考”。`}</p>`}`;
   }
 
   // ---------- 一个知识点 ----------
   const picked = (o) => o.rows.filter((r) => (!S.f.g || r.p.grade === S.f.g) && (!S.f.x || r.ex) && (!S.f.t || (S.f.t === "big") === Boolean(r.big)));
   function drill(o) {
+    if (o.gram) return `<div class="xf-ds is-in">${[5, 10, 20].map((n) => `<button type="button" class="${pref.size === n ? "on" : ""}" data-kp-f="n" data-v="${n}">${n} 题</button>`).join("")}</div><div class="wd-act is-s"><button type="button" class="btn btn-primary btn-lg" data-kp-go>开始练</button><p class="kp-cnt">一共 ${o.s.qn + (o.s.dr || []).length} 题，先出没做过的</p></div>`;
     const fresh = window.QCPractice.fresh, l = picked(o), nw = l.filter((r) => fresh(r)).length, en = at.sub === "英语";
     const seg = (k, arr) => `<div class="xf-ds is-in">${arr.map(([v, t]) => `<button type="button" class="${String(k === "n" ? pref.size : S.f[k] || "") === String(v) ? "on" : ""}" data-kp-f="${k}" data-v="${v}">${t}</button>`).join("")}</div>`;
     const gs = ["七年级", "八年级", "九年级", "高一", "高二", "高三"].filter((g) => o.rows.some((r) => r.p.grade === g)), ex = o.rows.filter((r) => r.ex).length, big = o.rows.filter((r) => r.big).length;
@@ -107,18 +109,19 @@
     const s = st(o), k = isOk(o) ? 3 : s.k || 0, wr = o.key === "__cn_writing", l = [["一步一步学", `一屏只讲一件事，看完马上考一下。大约 ${Math.max(5, Math.round(o.s.parts.length * 2.5))} 分钟`, "learn"], wr ? ["写一篇", "挑一道济南的作文题，写完对照范文看", "papers"] : ["再练 5 道", "都是济南试卷里的题，隔几天再做，看看还会不会", "do1"], wr ? null : ["考自己 5 道", "再隔几天，对 4 道以上才算真的会了", "do2"]].filter(Boolean);
     return `<ol class="kp-step">${l.map(([t, w, a], i) => { const ok = k > i, now = k === i || (wr && i === 1 && k >= 1), lg = now && i < 3; return `<li class="${ok ? "ok" : now ? "on" : ""}"><i>${ok ? E.ICO.check || "✓" : i + 1}</i><div><b>${t}</b><span>${ok && i === 0 && k < 3 && s.due && !wr ? "看懂了" : w}${now && i && s.due ? `。${M.gap(M.today(), s.due) <= 0 ? "今天就可以做" : `${DAY(s.due)}做最合适`}` : ""}</span></div>${ok || lg ? `<button type="button" class="btn${now && !(ok && wr) ? " btn-primary" : ""}" data-kp-do="${a}">${ok ? "再来一遍" : "开始"}</button>` : ""}</li>`; }).join("")}</ol>${k < 3 ? '<p class="xf-note">已经会了？<button type="button" class="btn-link" data-kp-ok>直接标成学会了</button></p>' : '<p class="kp-okd">这个知识点学会了。<button type="button" class="btn-link" data-kp-ok>还想再学一遍</button></p>'}`;
   }
-  const oftenT = (d, o) => (d.all ? `${d.n} 套济南试卷里，${o.hit} 套考了它。` : [d.zkN && o.zk ? `${d.zkN} 套济南中考真题里 ${o.zk} 套考了它` : "", `${d.mkN} 套一模、二模、三模里 ${o.mk} 套考了它`].filter(Boolean).join("，") + "。");
+  const oftenT = (d, o) => (o.gram ? `济南的试卷里，有 ${o.rows.length} 道题直接考它。` : d.all ? `${d.n} 套济南试卷里，${o.hit} 套考了它。` : [d.zkN && o.zk ? `${d.zkN} 套济南中考真题里 ${o.zk} 套考了它` : "", `${d.mkN} 套一模、二模、三模里 ${o.mk} 套考了它`].filter(Boolean).join("，") + "。");
   function one(d, o) {
     const s = o.s, sub = at.sub, i = d.list.indexOf(o), a = d.list[i - 1], b = d.list[i + 1], wr = o.key === "__cn_writing", t = (x) => tx(x, sub);
     return `<p class="xf-crumb"><a href="${href(sub)}">${sub}知识点</a><span>${esc(o.kind)}</span></p>
-      <div class="xf-h wd-h"><div><h1>${esc(o.name)}</h1><p>${s ? t(s.say) : esc(o.line)}</p>${s ? `<p class="kp-of">${FREQ[o.fr][1]}。${oftenT(d, o)}</p>` : ""}</div></div>
+      <div class="xf-h wd-h"><div><h1>${esc(o.name)}</h1><p>${s ? t(s.say) : esc(o.line)}</p>${s && (!o.gram || o.rows.length) ? `<p class="kp-of">${o.gram ? "" : `${FREQ[o.fr][1]}。`}${oftenT(d, o)}</p>` : ""}</div></div>
       <div class="panel xf-sheet kp-one">
       ${s ? `<section class="xf-sec"><h2>${wr ? "两步" : "三步"}学会它</h2><div id="kpStep">${steps(o)}</div></section>
       <section class="xf-sec"><h2>讲解</h2><div><p class="kp-hd"><span>一共 ${s.parts.length} 个小点，点开看</span><button type="button" class="btn-link" data-kp-all>全部展开</button></p><div class="kp-ls">${s.parts.map((p, n) => `<details class="kp-pt"><summary><i>${n + 1}</i><b>${t(p.t)}</b><span>${t(p.say)}</span>${E.ICO.chev || ""}</summary><div class="kl-in">${L.partHTML(p, sub)}</div></details>`).join("")}</div></div></section>
       ${(s.rem || []).length ? `<section class="xf-sec" id="kpRem"><h2>要记住的</h2><div><p class="kp-hd"><span>先自己想，想好了点开对一对</span><button type="button" class="btn-link" data-kp-rem>全部打开</button></p><ul class="kl-rem">${s.rem.map(([x, y]) => `<li><button type="button" data-kp-one><b>${t(x)}</b><span>${t(y)}</span></button></li>`).join("")}</ul><div class="wd-act is-s" id="kpSeen"></div></div></section>` : ""}
       ${(s.err || []).length ? `<section class="xf-sec"><h2>容易错的</h2><ul class="kp-err">${s.err.map(([x, y]) => `<li><p class="no"><i>${E.ICO.cross || "×"}</i><span>${t(x)}</span></p><p class="ok"><i>${E.ICO.check || "✓"}</i><span>${t(y)}</span></p></li>`).join("")}</ul></section>` : ""}
       ${(s.ask || []).length ? `<section class="xf-sec"><h2>试卷上怎么考</h2><div class="kp-ls">${s.ask.map((x) => `<details class="kp-pt is-ask"${x.q && x.q[0] ? ` data-eg="${esc(x.q[0])}"` : ""}><summary><b>${t(x.t)}</b><span>${t(x.how)}</span>${x.q && x.q[0] ? `<u>看例题</u>` : ""}</summary><div class="kl-in"><div class="x-load"><i></i></div></div></details>`).join("")}</div></section>` : ""}` : ""}
-      <section class="xf-sec" id="kpDrill"><h2>${wr ? "试卷里的作文题" : s ? "想多练一些" : "练这一类题"}</h2><div>${wr ? papersHTML(o) : `<div id="kpPick">${drill(o)}</div><details class="xf-fold kp-where"><summary>这些题在哪些试卷里</summary><div id="kpPs">${papersHTML(o)}</div></details>`}</div></section></div>
+      ${o.gram && s.sn ? `<section class="xf-sec"><h2>试卷里的句子</h2><div id="kpSents"><div class="x-load"><i></i></div></div></section>` : ""}
+      <section class="xf-sec" id="kpDrill"><h2>${wr ? "试卷里的作文题" : s ? "想多练一些" : "练这一类题"}</h2><div>${wr ? papersHTML(o) : `<div id="kpPick">${drill(o)}</div>${o.gram && !o.rows.length ? "" : `<details class="xf-fold kp-where"><summary>这些题在哪些试卷里</summary><div id="kpPs">${papersHTML(o)}</div></details>`}`}</div></section></div>
       <nav class="kp-pn">${a ? `<a href="${href(sub, a.id)}"><small>上一个</small>${esc(a.name)}</a>` : "<span></span>"}${b ? `<a href="${href(sub, b.id)}"><small>下一个</small>${esc(b.name)}</a>` : ""}</nav>`;
   }
 
@@ -133,16 +136,17 @@
       if ("kpF" in d) { if (d.kpF === "n") { pref.size = +d.v; put(PREF, pref); } else S.f[d.kpF] = d.v; $("#kpPick").innerHTML = drill(o); return; }
       if (d.kpDo === "learn") { location.hash = `${href(at.sub, o.id)}/learn`; return; }
       if (d.kpDo === "papers") { $("#kpDrill").scrollIntoView({ behavior: "smooth", block: "start" }); return; }
-      if (d.kpDo) { const n = d.kpDo === "do2" ? 2 : 1; M.startDoing({ sub: at.sub, id: o.id, name: o.name, step: n }); window.QCPractice.startCustom(o.name, M.rowsFor(o, n), 5); return; }
+      if (d.kpDo) { const n = d.kpDo === "do2" ? 2 : 1; if (o.gram) { window.QCGram.run(o, 5, n); return; } M.startDoing({ sub: at.sub, id: o.id, name: o.name, step: n }); window.QCPractice.startCustom(o.name, M.rowsFor(o, n), 5); return; }
       if ("kpAll" in d) { const l = [...root.querySelectorAll(".kp-pt:not(.is-ask)")], on = l.some((x) => !x.open); l.forEach((x) => { x.open = on; }); b.textContent = on ? "全部收起" : "全部展开"; return; }
       if ("kpOne" in d) { b.classList.toggle("on"); return; }
       if ("kpRem" in d) { const l = [...root.querySelectorAll("[data-kp-one]")], on = l.some((x) => !x.classList.contains("on")); l.forEach((x) => x.classList.toggle("on", on)); b.textContent = on ? "全部盖住" : "全部打开"; return; }
       if ("kpSeen" in d) { M.stepSeen(at.sub, o.id); location.hash = "#/study"; return; }
       if ("kpMore" in d) { S.more = (S.more || 24) + 60; const box = $("#kpPs"); if (box) box.innerHTML = papersHTML(o); else draw(); return; }
       if ("kpOk" in d) { const ok = isOk(o), p = M.plan(); if (ok) { delete p.st[`${at.sub}|${o.id}`]; M.savePlan(p); old.delete(o.id); put(DONE, [...old]); M.clear(); } else M.stepDone(at.sub, o.id, o.name, 0, 1, 1, true); $("#kpStep").innerHTML = steps(o); return; }
-      if ("kpGo" in d) window.QCPractice.startCustom(o.name, picked(o), at.sub === "英语" ? (o.name === "阅读理解" ? 2 : 1) : pref.size);
+      if ("kpGo" in d && o.gram) window.QCGram.run(o, pref.size, 0);
+      else if ("kpGo" in d) window.QCPractice.startCustom(o.name, picked(o), at.sub === "英语" ? (o.name === "阅读理解" ? 2 : 1) : pref.size);
     });
-    root.addEventListener("toggle", (e) => { const b = e.target; if (live() && b.matches && b.matches(".is-ask[data-eg]") && b.open && !b.dataset.ok) { b.dataset.ok = 1; L.example(b.querySelector(".kl-in"), b.dataset.eg); } }, true);
+    root.addEventListener("toggle", (e) => { const b = e.target; if (live() && b.matches && b.matches(".is-ask[data-eg]") && b.open && !b.dataset.ok) { b.dataset.ok = 1; const g = b.querySelector(".kl-in"); if (at.sub === "英语") window.QCGram.example(g, at.id, b.dataset.eg); else L.example(g, b.dataset.eg); } }, true);
     root.addEventListener("input", (e) => { if (live() && e.target.matches("[data-kp-q]")) { S.q = e.target.value; $("#kpList").innerHTML = listHTML(mem[at.sub]); } });
   }
   const $ = (s) => root.querySelector(s);
@@ -150,10 +154,11 @@
     const d = mem[at.sub], o = at.id && d.list.find((x) => x.id === at.id);
     root.innerHTML = o ? one(d, o) : home(d);
     document.title = o ? `${o.name} - ${at.sub}知识点 - 济南本地题库` : `${at.sub}知识点 - 济南本地题库`;
+    if (o && o.gram && $("#kpSents")) window.QCGram.sents($("#kpSents"), o.id, 5);
     if (o && E.typesetMath) requestAnimationFrame(() => E.typesetMath(root));
   }
   // 以前的网址也要能用：#/knowledge/math、#/knowledge?s=物理&step=p05、#/knowledge/m09
-  const OLD = { math: "数学", physics: "物理", phy: "物理", chemistry: "化学", chem: "化学", chinese: "语文", cn: "语文", history: "历史", his: "历史", daofa: "道法", politics: "道法", df: "道法", geography: "地理", geo: "地理", biology: "生物", bio: "生物", english: "英语", en: "英语" }, IDS = { m: "数学", p: "物理", c: "化学", cn: "语文", h: "历史", d: "道法", g: "地理", b: "生物" };
+  const OLD = { math: "数学", physics: "物理", phy: "物理", chemistry: "化学", chem: "化学", chinese: "语文", cn: "语文", history: "历史", his: "历史", daofa: "道法", politics: "道法", df: "道法", geography: "地理", geo: "地理", biology: "生物", bio: "生物", english: "英语", en: "英语" }, IDS = { m: "数学", p: "物理", c: "化学", cn: "语文", h: "历史", d: "道法", g: "地理", b: "生物", e: "英语" };
   async function render(el, path, qs) {
     root = el; bind();
     const seg = String(path || "").split("/").filter(Boolean), p = new URLSearchParams(qs || ""), all = [...seg, p.get("s") || p.get("sub") || "", p.get("step") || ""];
@@ -163,7 +168,6 @@
     pref.sub = sub; put(PREF, pref);
     if (!at || at.id !== id || at.sub !== sub) { S.more = 0; const g = p.get("g") || me().grade || ""; S.f = { g: "", x: "", t: "" }; S.g0 = g; }
     const act = seg[seg.length - 1]; at = { sub, id };
-    if (sub === "英语" && window.QCGrammar && id && window.QCGrammar.has(id)) { window.QCGrammar.render(el, id); return; }
     if (!mem[sub]) {
       el.innerHTML = `${subs()}<div class="x-load"><i></i></div>`;
       try { await need(sub); } catch { if (root === el) el.innerHTML = `${subs()}<div class="empty"><h3>没有加载出来</h3><p>看看网络，再试一次。</p><a class="btn btn-primary" href="" onclick="location.reload();return false">重新加载</a></div>`; return; }
