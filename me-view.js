@@ -200,7 +200,7 @@
   }
   async function addPhotos(fs) {
     const id = P.r.id, l = await M.photos.get(id); let bad = "", n = 0;
-    for (const f of [...fs].slice(0, 12)) { try { const r = await shrink(f); if (r.bad && !(await UI.confirm({ title: `这张照片${r.bad}`, body: "建议放平、靠近一点、开亮灯，重新拍一张。", ok: "还是用这张", cancel: "重新拍" }))) continue; l.push(r.z); n++; } catch { bad = "1"; } }
+    for (const f of fs.slice(0, 12)) { try { const r = await shrink(f); if (r.bad && !(await UI.confirm({ title: `这张照片${r.bad}`, body: "建议放平、靠近一点、开亮灯，重新拍一张。", ok: "还是用这张", cancel: "重新拍" }))) continue; l.push(r.z); n++; } catch { bad = "1"; } }
     if (bad) UI.toast("有一张打不开，换成 JPG 或者 PNG 的照片试试");
     if (n) try { await M.photos.put(id, l); } catch { UI.toast("浏览器的存储空间不够，照片没有存上"); }
     photosHTML();
@@ -299,7 +299,7 @@
       if (k === "theme") { E.setPref("theme", v); drawSet(); }
     });
     root.addEventListener("change", (e) => {
-      const t = e.target; if (t.matches("[data-ph]") && here("#/me")) { addPhotos(t.files); t.value = ""; return; }
+      const t = e.target; if (t.matches("[data-ph]") && here("#/me")) { addPhotos([...t.files]); t.value = ""; return; } // 先抄一份：清空选择框的时候，原来那份也会变空
       if (t.matches("[data-pt]") && P) { const x = P.secs.flatMap((y) => y.l).find((y) => y[0] === P.on), v = parseFloat(t.value); if (x && v >= 0 && v <= x[2]) { if (v === x[2]) delete P.q[P.on]; else P.q[P.on] = [v, x[2]]; P.on = ""; gridHTML(); } return; }
       const k = t.dataset && t.dataset.pf; if (!k || !here("#/me")) return;
       if (k === "by" || k === "bm") { const y = $('[data-pf="by"]').value, m = $('[data-pf="bm"]').value; M.saveProfile({ birth: y && m ? `${y}-${m}` : "" }); if (y && m) drawProfile(); return; }
