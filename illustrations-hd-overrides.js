@@ -16234,4 +16234,41 @@ Object.assign(window.JINAN_ILLUSTRATIONS, {
   "his8b_hy_fin22_q28": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 154\" role=\"img\" aria-label=\"新中国成立后中美关系发展年代尺：依次标有1950年抗美援朝、1972年A、1979年中美正式建交、2015年习近平访美\" style=\"width:100%;max-width:640px;height:auto;display:block;margin:4px auto;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"154\" rx=\"10\" fill=\"#ffffff\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-size=\"15.5\" font-weight=\"700\" fill=\"#1e3a8a\">新中国成立后中美关系发展年代尺</text><line x1=\"36\" y1=\"96\" x2=\"616\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M 608 89 L 624 96 L 608 103\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g fill=\"#0f172a\"><polygon points=\"104,88 112,96 104,104 96,96\"/><polygon points=\"256,88 264,96 256,104 248,96\"/><polygon points=\"408,88 416,96 408,104 400,96\"/><polygon points=\"556,88 564,96 556,104 548,96\"/></g><g text-anchor=\"middle\" font-size=\"15.5\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"104\" y=\"72\">抗美援朝</text><text x=\"256\" y=\"72\" font-size=\"17.5\" fill=\"#1d4ed8\">A</text><text x=\"408\" y=\"72\">中美正式建交</text><text x=\"556\" y=\"72\">习近平访美</text></g><g text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"104\" y=\"128\">1950</text><text x=\"256\" y=\"128\">1972</text><text x=\"408\" y=\"128\">1979</text><text x=\"556\" y=\"128\">2015</text></g></svg>"
 });
 /* BATCH6A_2022_PAPERS_VISUALS_END */
+
+/* YG100_DEC2026_VISUALS_START */
+Object.assign(window.JINAN_ILLUSTRATIONS, {
+  "v-yg100-chem26-q7": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q7.webp\" alt=\"第7题图：甲、乙、丙三个粒子结构示意图及丁铱元素在元素周期表中的信息\">",
+  "v-yg100-chem26-q8": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q8.webp\" alt=\"第8题图：元素周期表中部分元素信息（O、X、Ne、S、Cl、Ar）\">",
+  "v-yg100-chem26-q13": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q13.webp\" alt=\"第13题图：利用氮气与水通过锂循环合成氨气的流程图\">",
+  "v-yg100-chem26-q14": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q14.webp\" alt=\"第14题图：某化学反应微观模拟示意图（甲、乙、丙、丁与原子图例）\">",
+  "v-yg100-chem26-q19-a": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q19_a.webp\" alt=\"第19题选项A图像：固体中钙元素质量随时间变化曲线\">",
+  "v-yg100-chem26-q19-b": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q19_b.webp\" alt=\"第19题选项B图像：溶液pH随加入水的质量变化曲线\">",
+  "v-yg100-chem26-q19-c": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q19_c.webp\" alt=\"第19题选项C图像：气体质量随时间变化曲线\">",
+  "v-yg100-chem26-q19-d": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q19_d.webp\" alt=\"第19题选项D图像：温度随时间变化曲线\">",
+  "v-yg100-chem26-q21": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q21.webp\" alt=\"第21题图：盐田法从海水提取食盐的生产流程图\">",
+  "v-yg100-chem26-q22": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q22.webp\" alt=\"第22题图：实验室常见气体制备、净化、干燥、收集和实验探究部分仪器A至G\">",
+  "v-yg100-chem26-q23": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q23.webp\" alt=\"第23题图2：变质氢氧化钠样品溶解、滴加氯化钙溶液并过滤的实验过程图\">",
+  "v-yg100-chem26-q24": "<img src=\"assets/exams/chem9a-yg100-dec-2026/q24.webp\" alt=\"第24题图：固体A和固体B的实验推理流程图\">",
+  "v-yg100-math26-q2": "<img src=\"assets/exams/math9a-yg100-dec-2026/q2.webp\" alt=\"第2题图：直角三角形ABC，角C为90度\">",
+  "v-yg100-math26-q6": "<img src=\"assets/exams/math9a-yg100-dec-2026/q6.webp\" alt=\"第6题图：圆O的内接四边形ABCD\">",
+  "v-yg100-math26-q8-a": "<img src=\"assets/exams/math9a-yg100-dec-2026/q8_a.webp\" alt=\"第8题选项A函数图像\">",
+  "v-yg100-math26-q8-b": "<img src=\"assets/exams/math9a-yg100-dec-2026/q8_b.webp\" alt=\"第8题选项B函数图像\">",
+  "v-yg100-math26-q8-c": "<img src=\"assets/exams/math9a-yg100-dec-2026/q8_c.webp\" alt=\"第8题选项C函数图像\">",
+  "v-yg100-math26-q8-d": "<img src=\"assets/exams/math9a-yg100-dec-2026/q8_d.webp\" alt=\"第8题选项D函数图像\">",
+  "v-yg100-math26-q9": "<img src=\"assets/exams/math9a-yg100-dec-2026/q9.webp\" alt=\"第9题图：相似三角形OAB与OCD\">",
+  "v-yg100-math26-q11": "<img src=\"assets/exams/math9a-yg100-dec-2026/q11.webp\" alt=\"第11题图：反比例函数第二象限图像与三角形ABC\">",
+  "v-yg100-math26-q12": "<img src=\"assets/exams/math9a-yg100-dec-2026/q12.webp\" alt=\"第12题图：正比例函数直线上的动点P与x轴上两点A、B\">",
+  "v-yg100-math26-q13": "<img src=\"assets/exams/math9a-yg100-dec-2026/q13.webp\" alt=\"第13题图：二次函数抛物线图像及对称轴x=1\">",
+  "v-yg100-math26-q16": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 218\" role=\"img\" aria-label=\"第16题图：菱形ABCD，以AB为直径作圆O交BC于点E，阴影为弦BE与劣弧BE围成的弓形\"><rect width=\"430\" height=\"218\" fill=\"#ffffff\"/><path d=\"M 60.0 148.0 A 90 90 0 0 0 215.9 148.0 Z\" fill=\"#9ca3af\" fill-opacity=\"0.45\"/><circle cx=\"137.9\" cy=\"103.0\" r=\"90\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polygon points=\"215.9,58.0 60.0,148.0 240.0,148.0 395.9,58.0\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.7\"/><circle cx=\"137.9\" cy=\"103.0\" r=\"2.6\" fill=\"#1f2937\"/><text x=\"209.9\" y=\"48.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"17\" fill=\"#1f2937\">A</text><text x=\"42.0\" y=\"156.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"17\" fill=\"#1f2937\">B</text><text x=\"246.0\" y=\"164.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"17\" fill=\"#1f2937\">C</text><text x=\"401.9\" y=\"63.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"17\" fill=\"#1f2937\">D</text><text x=\"211.9\" y=\"168.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"17\" fill=\"#1f2937\">E</text><text x=\"121.9\" y=\"97.0\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"17\" fill=\"#1f2937\">O</text></svg>",
+  "v-yg100-math26-q17": "<img src=\"assets/exams/math9a-yg100-dec-2026/q17.webp\" alt=\"第17题图：抛物线部分图像过点(-3,0)\">",
+  "v-yg100-math26-q18": "<img src=\"assets/exams/math9a-yg100-dec-2026/q18.webp\" alt=\"第18题图：平行四边形纸片ABCD折叠示意图\">",
+  "v-yg100-math26-q21": "<img src=\"assets/exams/math9a-yg100-dec-2026/q21.webp\" alt=\"第21题图：菱形ABCD中BE垂直AD，BF垂直CD\">",
+  "v-yg100-math26-q22": "<img src=\"assets/exams/math9a-yg100-dec-2026/q22.webp\" alt=\"第22题图：正方形ABCD中EF垂直AM交AD延长线于E\">",
+  "v-yg100-math26-q23": "<img src=\"assets/exams/math9a-yg100-dec-2026/q23.webp\" alt=\"第23题图：直线与双曲线在第二象限相交于A、B两点\">",
+  "v-yg100-math26-q24": "<img src=\"assets/exams/math9a-yg100-dec-2026/q24.webp\" alt=\"第24题图：甲、乙两位同学坐位体前屈动作图片与几何示意图（图1、图2）\">",
+  "v-yg100-math26-q25": "<img src=\"assets/exams/math9a-yg100-dec-2026/q25.webp\" alt=\"第25题图：农产品销售单价抛物线ABC与生产成本折线DEF图像\">",
+  "v-yg100-math26-q26": "<img src=\"assets/exams/math9a-yg100-dec-2026/q26.webp\" alt=\"第26题图：圆O直径AB、切线l切于D、BE垂直l\">",
+  "v-yg100-math26-q27": "<img src=\"assets/exams/math9a-yg100-dec-2026/q27.webp\" alt=\"第27题图：二次函数抛物线、直线BC、垂线l及备用图\">"
+});
+/* YG100_DEC2026_VISUALS_END */
 })();
