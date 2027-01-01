@@ -47,7 +47,7 @@
   }
   let store = loadStore();
   function save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) { toast("浏览器存储空间不足，单词本未能保存"); }
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) { toast("浏览器存不下了，单词没有存上"); }
     updateBadges();
   }
   window.addEventListener("storage", (e) => {
@@ -355,7 +355,7 @@
       if (e.target.closest("[data-vb-create]")) {
         const inp = pop.querySelector("[data-vb-newname]");
         const b = createBook(inp && inp.value);
-        if (!b) { toast("请先输入单词本名称"); inp && inp.focus(); return; }
+        if (!b) { toast("先起个名字"); inp && inp.focus(); return; }
         addEntry(payload, b.id); toast(`已新建《${b.name}》并加入`); closePop(); onDone && onDone();
       }
     });
@@ -529,7 +529,7 @@
   // ==================== 发音 ====================
   function speak(text, rate) {
     try {
-      if (!window.speechSynthesis) { toast("当前浏览器不支持朗读"); return; }
+      if (!window.speechSynthesis) { toast("这个浏览器不能朗读"); return; }
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(String(text || "").replace(/\bsth\.?/g, "something").replace(/\bsb\.?/g, "somebody"));
       u.lang = "en-US";
@@ -566,7 +566,7 @@
           const x = e.examples[0] || {};
           return `<tr><td><p data-jc="left">${i + 1}. <b>${esc(e.w)}</b> <span class="dim">${esc(e.pos || "")}</span></p></td><td><p data-jc="left">${esc(e.zh || "")}</p>${e.note ? `<p data-jc="left"><span class="dim">助记：${esc(e.note)}</span></p>` : ""}</td><td>${x.en ? `<p data-jc="left">${highlight(noLead(x.en), e.w).replace(/<(\/?)mark>/g, "<$1u>")}</p>` : ""}${x.zh ? `<p data-jc="left"><span class="dim">${highlightZh(noLead(x.zh), x.wzh || e.zh).replace(/<(\/?)mark>/g, "<$1u>")}</span></p>` : ""}${x.paperTitle ? `<p data-jc="left"><span class="dim">${esc(x.paperTitle)}</span></p>` : ""}</td></tr>`;
         }).join("")}</table>`;
-    window.QuanchengExamEngine.loadDocx().then(() => window.QCDocx.save(html, name)).catch(() => toast("Word 没有生成出来，请检查网络后再试"));
+    window.QuanchengExamEngine.loadDocx().then(() => window.QCDocx.save(html, name)).catch(() => toast("没有下载成功，看看网络再试一次"));
   }
 
   function openExportPicker(bookId) {

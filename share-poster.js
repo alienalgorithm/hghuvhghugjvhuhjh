@@ -235,9 +235,9 @@
         ta.value = txt; ta.style.cssText = "position:fixed;opacity:0";
         document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
       }
-      UI.toast(okMsg || "已复制到剪贴板");
+      UI.toast(okMsg || "复制好了");
     } catch {
-      UI.toast("复制未成功，请长按框内文字手动复制");
+      UI.toast("没有复制上，长按文字自己复制");
     }
   }
 
@@ -894,7 +894,7 @@
     const needQs = Math.max(0, 50 - (Number(info.totalQs) || 0));
     const renderImg = () => buildProgressPosterURL(info, style);
     let url = "";
-    try { url = renderImg(); } catch { UI.toast("朋友圈海报生成失败，请重试"); return; }
+    try { url = renderImg(); } catch { UI.toast("图片没有做出来，再试一次"); return; }
 
     const pkUrl = buildPkUrl(info);
     const buildCaption = () => style === "pk"
@@ -963,7 +963,7 @@
     const old = document.getElementById("qcPosterModal");
     if (old) old.remove();
     let url = "";
-    try { url = buildPosterDataURL(info); } catch { UI.toast("战报图片生成失败，请重试"); return; }
+    try { url = buildPosterDataURL(info); } catch { UI.toast("图片没有做出来，再试一次"); return; }
     const box = document.createElement("div");
     box.id = "qcPosterModal";
     box.className = "modal-backdrop";

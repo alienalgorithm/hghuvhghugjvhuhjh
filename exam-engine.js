@@ -708,13 +708,13 @@
     if (idx >= 0) {
       list.splice(idx, 1);
       saveFavQuestions(list);
-      UI.toast("已取消收藏本题");
+      UI.toast("取消收藏了");
       return false;
     }
     const snap = buildQuestionSnapshot(paper, sec, q);
     list.unshift(Object.assign(snap, { note: "", addedAt: Date.now() }));
     saveFavQuestions(list);
-    UI.toast("已收藏本题，可在顶部「收藏」查看");
+    UI.toast("收藏好了");
     return true;
   }
 
@@ -817,7 +817,7 @@
       }
     }
     if (srsDone || srsUp) {
-      setTimeout(() => UI.toast(srsDone ? "抗遗忘通关毕业！" : "抗遗忘通关，已排入下一巩固周期"), 420);
+      setTimeout(() => UI.toast(srsDone ? "三次都做对了，这道题掌握了" : "做对了，过几天再复习一次"), 420);
     }
     if (mode === "right") {
       window.dispatchEvent(new CustomEvent("qc-graded", {
@@ -886,7 +886,7 @@
     });
     if (touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
     if (srsDone || srsUp) {
-      setTimeout(() => UI.toast(srsDone ? `抗遗忘毕业 ${srsDone} 题${srsUp ? `，另有 ${srsUp} 题进入下一巩固周期` : ""}！` : `抗遗忘通关 ${srsUp} 题，已自动排入下一次复习周期`), 550);
+      setTimeout(() => UI.toast(srsDone ? `${srsDone} 道题三次都做对，掌握了${srsUp ? `；另外 ${srsUp} 道过几天再复习` : ""}` : `做对 ${srsUp} 道，过几天再复习一次`), 550);
     }
     if (graded.length || isFullSubmit || (selfPaperStats && selfPaperStats.gradable > 0)) {
       window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "", selfPaperStats: selfPaperStats || null } }));
@@ -1238,7 +1238,7 @@
   }
 
   function nudgeListening(deltaSec) {
-    if (!LA.audio) { UI.toast("请先点击播放听力录音"); return; }
+    if (!LA.audio) { UI.toast("先点播放"); return; }
     const dur = LA.dur || (Number.isFinite(LA.audio.duration) ? LA.audio.duration : 0);
     const next = Math.max(0, dur ? Math.min(dur, (LA.audio.currentTime || 0) + deltaSec) : (LA.audio.currentTime || 0) + deltaSec);
     try { LA.audio.currentTime = next; LA.cur = next; } catch { /* ignore */ }
@@ -1250,7 +1250,7 @@
     LA.rate = LA_RATES[(idx + 1) % LA_RATES.length];
     if (LA.audio) LA.audio.playbackRate = LA.rate;
     syncListenBarUI();
-    UI.toast(`听力倍速已切换为 ${LA.rate}×`);
+    UI.toast(`${LA.rate} 倍速`);
   }
 
   function formatTranscriptHTML(raw) {
@@ -1315,7 +1315,7 @@
 
   function toggleSpeakText(key, rawText, btnEl) {
     if (!("speechSynthesis" in window)) {
-      UI.toast("当前浏览器暂不支持语音朗读，建议使用 Chrome / Edge / Safari");
+      UI.toast("这个浏览器不能朗读，换一个浏览器试试");
       return;
     }
     if (engineState.speakingKey === key) {
@@ -2767,7 +2767,7 @@
           if (!done) { UI.toast("这一大题还没有作答，先做几道再核对"); return; }
           set.checkedSections.add(v);
           recordWrongQuestions(set.paper, v);
-          UI.toast("已核对本大题（需要收录错题的请点红圈 ✕）");
+          UI.toast("核对好了。做错的题点 ✕，放进错题本");
         }
         savePaperProgress();
         patchSection(v);
@@ -2782,11 +2782,11 @@
         const wasOk = set.selfMarks[v] === "right";
         if (wasOk) {
           delete set.selfMarks[v];
-          UI.toast("已取消做对标记");
+          UI.toast("取消了");
         } else {
           set.selfMarks[v] = "right";
           resolveManualWrong(set.paper, hit.sec, hit.q, "right");
-          UI.toast("已标记为做对");
+          UI.toast("记下了，做对了");
         }
         savePaperProgress();
         patchQuestion(v);
@@ -2800,11 +2800,11 @@
         if (wasBad) {
           delete set.selfMarks[v];
           resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
-          UI.toast("已取消错题标记并移出错题本");
+          UI.toast("取消了，也从错题本拿掉了");
         } else {
           set.selfMarks[v] = "wrong";
           addManualWrong(set.paper, hit.sec, hit.q);
-          UI.toast("已标错并收入错题本");
+          UI.toast("放进错题本了");
         }
         savePaperProgress();
         patchQuestion(v);
@@ -3037,7 +3037,7 @@
   }
 
   function exportCurrentReportPoster() {
-    if (!window.QCShare || !engineState.paper) { UI.toast("战报模块未加载"); return; }
+    if (!window.QCShare || !engineState.paper) { UI.toast("没有打开，刷新页面再试"); return; }
     const paper = engineState.paper;
     const stats = computePaperStats(paper, engineState.answers);
     const T = window.QCTopics;
@@ -3434,21 +3434,21 @@
   async function downloadPaperWord(paperOrId, mode) {
     const isObj = paperOrId && typeof paperOrId === "object" && Array.isArray(paperOrId.sections);
     const pid = typeof paperOrId === "string" ? paperOrId : paperOrId && paperOrId.id;
-    UI.toast("正在生成 Word，请稍等");
+    UI.toast("正在准备下载");
     let paper = isObj ? paperOrId : (engineState.paper && engineState.paper.id === pid ? engineState.paper : null);
     try { if (!paper) paper = await window.QCData.load(pid); await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
     const cur = !isObj && engineState.paper && engineState.paper.id === paper.id, saved = (cur || isObj) ? null : loadPaperProgress(paper.id);
     const html = asPaper(paper, () => docPaper(paper, mode, cur ? engineState.answers : (saved && saved.answers) || {}, cur ? engineState.selfMarks : (saved && saved.selfMarks) || {}));
     const kind = docKind(paper, mode);
-    try { await window.QCDocx.save(html, cleanPaperTitle(paper.title), kind); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
+    try { await window.QCDocx.save(html, cleanPaperTitle(paper.title), kind); } catch { UI.toast("没有下载成功，再试一次"); return; }
     closeExportModal();
-    UI.toast(`已下载：${paper.shortTitle || paper.title}（${kind}）`);
+    UI.toast("下载好了");
   }
 
   async function downloadWrongBookWord(items) {
     const src = Array.isArray(items) && items.length ? items : getWrongBook(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s)); // 同一学科排在一起
     if (!list.length) { UI.toast("错题本还是空的"); return; }
-    UI.toast("正在生成 Word，请稍等");
+    UI.toast("正在准备下载");
     const papers = {};
     await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));   // 配图和最新解析都在各自的试卷里
     try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
@@ -3458,14 +3458,14 @@
       const S = sec || { type: it.secType }, Q = q || { num: it.qNum, stem: it.stem, options: it.options, answer: it.answer, analysis: it.analysis, keyPoint: it.keyPoint };
       return head + asPaper(p || engineState.paper || { subject: "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, docMine("上次作答", it.userWrongAnswer, `错过 ${it.wrongCount || 1} 次`))}`);
     }).join("")}<p class="footer-note">济南本地题库　alienalgorithm.github.io/hghuvhghugjvhuhjh</p>`;
-    try { await window.QCDocx.save(html, `错题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
-    UI.toast(`已下载错题本，共 ${list.length} 题`);
+    try { await window.QCDocx.save(html, `错题本（${list.length} 题）`); } catch { UI.toast("没有下载成功，再试一次"); return; }
+    UI.toast(`下载好了，${list.length} 道题`);
   }
 
   async function downloadFavQuestionsWord(items) {
     const src = Array.isArray(items) && items.length ? items : getFavQuestions(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s));
-    if (!list.length) { UI.toast("收藏题库还是空的"); return; }
-    UI.toast("正在生成 Word，请稍等");
+    if (!list.length) { UI.toast("还没有收藏题目"); return; }
+    UI.toast("正在准备下载");
     const papers = {};
     await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));
     try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
@@ -3476,8 +3476,8 @@
       const noteRow = it.note ? `<div class="x-step"><b class="x-lab">我的笔记</b><div><p>${escapeHTML(it.note)}</p></div></div>` : "";
       return head + asPaper(p || engineState.paper || { subject: it.subject || "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, noteRow)}`);
     }).join("")}<p class="footer-note">济南本地题库　alienalgorithm.github.io/hghuvhghugjvhuhjh</p>`;
-    try { await window.QCDocx.save(html, `收藏好题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
-    UI.toast(`已下载收藏好题本，共 ${list.length} 题`);
+    try { await window.QCDocx.save(html, `收藏好题本（${list.length} 题）`); } catch { UI.toast("没有下载成功，再试一次"); return; }
+    UI.toast(`下载好了，${list.length} 道题`);
   }
 
   // ==================== 下载弹窗 ====================
