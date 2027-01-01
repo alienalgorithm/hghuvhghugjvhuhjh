@@ -1,0 +1,42 @@
+{
+"id": "jn-9-eng-b-tianqiao-mock2-2023",
+"clips": [
+{
+"kind": "s",
+"key": "d723cece",
+"text": "This was during the first deep-sleep period, the researchers said.",
+"ps": "ðˌɪs wʌz dˈʊɹɪŋ ðə fˈɜɹst dˌipslˈip pˈɪɹiəd , ðə ɹəsˈɜɹʧəɹz sˈɛd .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"This was during the first deep sleep period, the researchers said."
+],
+"said": "ð ɪ s w ʌ z d ɜː ɹ ɪ ŋ ð ə f ɜː s t d iː p s l iː p p ɪ ɹ ə d ð ə ɹ ᵻ s ɜː tʃ ɚ s ɛ d",
+"diff": [
+[
+"ɹəsˈɜɹʧəɹz",
+6,
+"z",
+"-",
+-4.8
+]
+],
+"weak": 4.8,
+"bad": [],
+"dur": 3.69,
+"peak": -6.7,
+"level": -22.0,
+"head": -61.0,
+"tail": -84.1,
+"floor": -89.5,
+"pause": 0.32,
+"click": 20.8,
+"blip": 0
+}
+],
+"alt": {
+"s:d723cece": 11
+}
+}
