@@ -120,11 +120,11 @@
     if (!ds.includes(G.d)) G.d = ds[0];
     const many = ds.length > 1;
     el.innerHTML = `${window.QCHighSchools ? window.QCHighSchools.topTabsHTML("ruxue") : ""}
-      <header class="xf-h"><h1>怎么进初中</h1><p>济南大多数公办初中不看家离初中多近，只看孩子在哪所小学毕业。</p></header>
+      <header class="xf-h"><h1>怎么进初中</h1><p>济南大多数公办初中不看家离初中多近，只看在哪所小学毕业。</p></header>
       <article class="panel xf-sheet">
         <section class="xf-sec"><h2>先弄懂三步</h2><div>
           <ol class="xf-steps">
-            <li><b>房子和户口</b><span>孩子的户口、自家的住宅、住的地方，三样在同一个地址。</span></li>
+            <li><b>房子和户口</b><span>学生的户口、自家的住宅、住的地方，三样在同一个地址。</span></li>
             <li><b>对口小学</b><span>地址在哪所小学的学区里，就上哪所小学。</span></li>
             <li><b>对口初中</b><span>小学毕业，直接升进对口的初中，不考试。</span></li>
           </ol>

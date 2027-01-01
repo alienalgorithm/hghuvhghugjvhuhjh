@@ -8,7 +8,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
 const H = path.join(__dirname, '..') + '/', BASE = process.argv[2] || 'http://127.0.0.1:8123';
 global.window = {}; eval(fs.readFileSync(H + 'data/schools.js', 'utf8')); eval(fs.readFileSync(H + 'data/highschools.js', 'utf8'));
 const R = [...window.QC_SCHOOLS.schools.map((s) => ['/schools/' + s.id, s.name]), ...window.QC_HIGHSCHOOLS.schools.map((s) => ['/schools/hs/' + s.id, s.name])];
-const BAD = /undefined|NaN|\[object|null|官方|没查到|未查到|未公布|赋能|TODO|精准|把握度|关注度|梯队|组卷网|来源/;
+const BAD = /孩子|undefined|NaN|\[object|null|官方|没查到|未查到|未公布|赋能|TODO|精准|把握度|关注度|梯队|组卷网|来源/;
 (async () => { const b = await chromium.launch(); let n = 0, bad = 0;
   await Promise.all([0, 1, 2, 3].map(async (k) => { const p = await b.newPage({ viewport: { width: k % 2 ? 390 : 1280, height: 900 } }); let err = []; p.on('pageerror', (e) => err.push(e.message));
     await p.goto(BASE + '/index.html#/schools'); await p.waitForSelector('.xf-nav', { timeout: 20000 });

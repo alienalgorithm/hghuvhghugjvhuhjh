@@ -12,8 +12,8 @@ const by = new Map(window.QC_SCHOOLS.schools.map((s) => [s.id, s])), bad = [];
 const out = { year: 0, hint: "", districts: {}, schools: {}, primaries: [], privates: read("民办.json") };
 const ORDER = ["lixia", "shizhong", "huaiyin", "tianqiao", "licheng", "gaoxin", "zhangqiu", "changqing"];
 const files = fs.readdirSync(dir).filter((f) => /^[a-z]+\.json$/.test(f)).sort((a, b) => ORDER.indexOf(a.slice(0, -5)) - ORDER.indexOf(b.slice(0, -5)));
-// 网站上不写“没查到”，没有就说“暂无相关信息”；也不写资料是从哪里来的
-const WORDS = /没查到|未查到|查不到|查无|据悉|官网|网传|来源[:：]|核实|公示显示|https?:|undefined|null/;
+// 网站上不写“孩子”（学生自己也在看，写“学生”）；不写“没查到”，没有就说“暂无相关信息”；也不写资料是从哪里来的
+const WORDS = /孩子|没查到|未查到|查不到|查无|据悉|官网|网传|来源[:：]|核实|公示显示|https?:|undefined|null/;
 const look = (v, at) => { if (typeof v === "string") { if (WORDS.test(v)) bad.push(`${at}：用词不对 → ${v.slice(0, 40)}`); } else if (v && typeof v === "object") Object.keys(v).forEach((k) => look(v[k], `${at}.${k}`)); };
 for (const f of files) {
   const j = read(f), names = new Set(j.primaries.map((p) => p.n));

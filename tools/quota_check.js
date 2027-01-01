@@ -6,7 +6,7 @@
  */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path");
 const BASE = process.argv[2] || "http://127.0.0.1:8123", raw = JSON.parse(fs.readFileSync(path.join(__dirname, "../docs/handoff/学府资料/指标生名额2026.json"), "utf8"));
-const bad = [], BAN = /没查到|未查到|查不到|杜撰|实证|红利|裸分|上岸|王牌|逆袭|大白话|100%|来源|!|！/;
+const bad = [], BAN = /孩子|没查到|未查到|查不到|杜撰|实证|红利|裸分|上岸|王牌|逆袭|大白话|100%|来源|!|！/;
 (async () => {
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1440, height: 900 } }), p = await c.newPage();
   p.on("pageerror", (e) => bad.push("脚本报错 " + e.message));
