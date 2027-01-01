@@ -153,6 +153,11 @@
   }
 
   // 展示用标题：去掉宣传性括注与冗余“济南市”前缀（完整标题保留在 title 提示中）
+  // 卷子的名字和日期：和首页、搜索用同一个，不再一处一个叫法
+  const inList = (p) => { const x = p && !p.virtual && window.QCFind && window.QCData && window.QCData.get(p.id); return x && x.k ? x : null; };
+  const nameOf = (p) => { const x = inList(p); return x ? window.QCFind.name(x) : cleanPaperTitle(p.title); };
+  const labelOf = (p) => { const x = inList(p); return x ? window.QCFind.label(x) : p.shortTitle || cleanPaperTitle(p.title); };
+  const dateOf = (p) => { const x = inList(p), m = x && window.QCFind.info(x); return m ? `${m.y} 年 ${m.mo} 月` : ""; };
   function cleanPaperTitle(raw) {
     let t = String(raw || "");
     t = t.replace(/[（(][^（）()]*(?:含|配图|插图|答案|超清|全彩|精析|讲义|高清)[^（）()]*[）)]/g, "");
@@ -673,7 +678,7 @@
     return {
       id,
       paperId: f.paperId,
-      paperTitle: src.shortTitle || src.title,
+      paperTitle: labelOf(src),
       grade: src.grade || paper.grade || "",
       subject: src.subject || paper.subject || "",
       district: src.district || "",
@@ -708,13 +713,13 @@
     if (idx >= 0) {
       list.splice(idx, 1);
       saveFavQuestions(list);
-      UI.toast("已取消收藏本题");
+      UI.toast("取消收藏了");
       return false;
     }
     const snap = buildQuestionSnapshot(paper, sec, q);
     list.unshift(Object.assign(snap, { note: "", addedAt: Date.now() }));
     saveFavQuestions(list);
-    UI.toast("已收藏本题，可在顶部「收藏」查看");
+    UI.toast("收藏好了");
     return true;
   }
 
@@ -817,7 +822,7 @@
       }
     }
     if (srsDone || srsUp) {
-      setTimeout(() => UI.toast(srsDone ? "抗遗忘通关毕业！" : "抗遗忘通关，已排入下一巩固周期"), 420);
+      setTimeout(() => UI.toast(srsDone ? "三次都做对了，这道题掌握了" : "做对了，过几天再复习一次"), 420);
     }
     if (mode === "right") {
       window.dispatchEvent(new CustomEvent("qc-graded", {
@@ -886,7 +891,7 @@
     });
     if (touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
     if (srsDone || srsUp) {
-      setTimeout(() => UI.toast(srsDone ? `抗遗忘毕业 ${srsDone} 题${srsUp ? `，另有 ${srsUp} 题进入下一巩固周期` : ""}！` : `抗遗忘通关 ${srsUp} 题，已自动排入下一次复习周期`), 550);
+      setTimeout(() => UI.toast(srsDone ? `${srsDone} 道题三次都做对，掌握了${srsUp ? `；另外 ${srsUp} 道过几天再复习` : ""}` : `做对 ${srsUp} 道，过几天再复习一次`), 550);
     }
     if (graded.length || isFullSubmit || (selfPaperStats && selfPaperStats.gradable > 0)) {
       window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "", selfPaperStats: selfPaperStats || null } }));
@@ -1238,7 +1243,7 @@
   }
 
   function nudgeListening(deltaSec) {
-    if (!LA.audio) { UI.toast("请先点击播放听力录音"); return; }
+    if (!LA.audio) { UI.toast("先点播放"); return; }
     const dur = LA.dur || (Number.isFinite(LA.audio.duration) ? LA.audio.duration : 0);
     const next = Math.max(0, dur ? Math.min(dur, (LA.audio.currentTime || 0) + deltaSec) : (LA.audio.currentTime || 0) + deltaSec);
     try { LA.audio.currentTime = next; LA.cur = next; } catch { /* ignore */ }
@@ -1250,7 +1255,7 @@
     LA.rate = LA_RATES[(idx + 1) % LA_RATES.length];
     if (LA.audio) LA.audio.playbackRate = LA.rate;
     syncListenBarUI();
-    UI.toast(`听力倍速已切换为 ${LA.rate}×`);
+    UI.toast(`${LA.rate} 倍速`);
   }
 
   function formatTranscriptHTML(raw) {
@@ -1315,7 +1320,7 @@
 
   function toggleSpeakText(key, rawText, btnEl) {
     if (!("speechSynthesis" in window)) {
-      UI.toast("当前浏览器暂不支持语音朗读，建议使用 Chrome / Edge / Safari");
+      UI.toast("这个浏览器不能朗读，换一个浏览器试试");
       return;
     }
     if (engineState.speakingKey === key) {
@@ -2374,6 +2379,8 @@
   }
 
   // ==================== 交卷后的报告 ====================
+  // 每种题得了多少分，差的在前；一道没做的排最后，不算成最该补的
+  const byWeak = (rows) => { const l = [...rows.values()].sort((a, b) => (b.did > 0) - (a.did > 0) || (a.did ? a.ok / a.did - b.ok / b.did : 0) || b.n - a.n); return [l, l.filter((x) => x.ok < x.did).slice(0, 3)]; };
   function renderReport(paper, stats) {
     const T = window.QCTopics;
     const rows = new Map();
@@ -2386,30 +2393,29 @@
         if (r.pending) return;
         if (!r.answered) blank++;
         const t = T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title);
-        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0, first: null }).get(t);
-        x.n++; if (r.correct) x.ok++; else if (!x.first) x.first = `${sec.id}::${qKey(sec.id, q.num)}`;
+        const x = rows.get(t) || rows.set(t, { t, n: 0, did: 0, ok: 0, first: null }).get(t);
+        x.n++; if (r.answered) x.did++; if (r.correct) x.ok++; else if (r.answered && !x.first) x.first = `${sec.id}::${qKey(sec.id, q.num)}`;
       });
     });
-    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
-    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const [list, weak] = byWeak(rows);
     const wrong = stats.gradable - stats.correct;
     const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
     const canDrill = (t) => !["听力", "作文"].includes(t);
-    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题写在纸上，请对照解析，点每题下方的绿圈 ✓ 或红圈 ✕ 自己判（点红圈 ✕ 才会收入错题本）。` : "这套试卷的参考答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
+    if (!stats.gradable) return `<section class="x-report"><h2>交卷了</h2><p class="x-rep-s">${self ? `${self} 道题写在纸上，对照解析自己判：做对点 ✓，做错点 ✕，点了 ✕ 的题会放进错题本。` : "这套卷子暂时没有答案，不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">重做一遍</button></div></section>`;
     return `
       <section class="x-report">
         <div class="x-rep-top">
           <div class="x-ring" style="--p:${stats.accuracy}"><b>${stats.accuracy}<small>%</small></b><span>正确率</span></div>
           <div class="x-rep-t">
             <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
-            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有在线作答` : ""}${self ? `，还有 ${self} 道写在纸上的题，请对照解析自己判` : ""}。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕，好题可点小星星收藏。</p>
-            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">生成成绩战报图</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
+            <p class="x-rep-s">用了 ${used} 分钟${dur ? `，考试时间是 ${dur} 分钟` : ""}。${blank > 0 ? `${blank} 道题没有做。` : ""}${self ? `${self} 道题写在纸上，对照解析自己判。` : ""}做错的题点 ✕，就放进错题本。</p>
+            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">做一张成绩图</button><button type="button" class="btn" data-exam-retry="1">重做一遍</button></div>
           </div>
         </div>
         ${list.length > 1 ? `<div class="x-rep-g">
-          <div><h3>${paper.subject === "英语" || paper.subject === "语文" ? "各题型得分" : "各知识点得分"}</h3><ul class="x-bars">${list.map((x) => `<li><span>${escapeHTML(x.t)}</span><i class="${x.ok === x.n ? "ok" : x.ok / x.n < 0.6 ? "low" : ""}"><u style="width:${Math.max(3, Math.round((x.ok / x.n) * 100))}%"></u></i><b>${x.ok}/${x.n}</b></li>`).join("")}</ul></div>
-          ${weak.length ? `<div><h3>最该补的${weak.length > 1 ? ` ${weak.length} 项` : "一项"}</h3><ol class="x-weak">${weak.map((x) => `<li><div><b>${escapeHTML(x.t)}</b><span>${x.n} 题对了 ${x.ok} 题</span></div><div class="x-weak-a">${x.first ? `<button type="button" class="x-link" data-sheet-jump="${escapeHTML(x.first)}">看错题</button>` : ""}${canDrill(x.t) ? `<button type="button" class="btn btn-sm" data-drill="${escapeHTML(x.t)}">练同类题</button>` : ""}</div></li>`).join("")}</ol></div>` : ""}
+          <div><h3>${paper.subject === "英语" || paper.subject === "语文" ? "各题型得分" : "各知识点得分"}</h3><ul class="x-bars">${list.map((x) => `<li class="${x.did ? "" : "is-no"}"><span>${escapeHTML(x.t)}</span><i class="${x.ok === x.n ? "ok" : x.did && x.ok / x.did < 0.6 ? "low" : ""}"><u style="width:${x.did ? Math.max(3, Math.round((x.ok / x.n) * 100)) : 0}%"></u></i><b>${x.did ? `${x.ok}/${x.n}` : "没做"}</b></li>`).join("")}</ul></div>
+          ${weak.length ? `<div><h3>最该补的${weak.length > 1 ? ` ${weak.length} 项` : "一项"}</h3><ol class="x-weak">${weak.map((x) => `<li><div><b>${escapeHTML(x.t)}</b><span>${x.did < x.n ? `一共 ${x.n} 题，做了 ${x.did} 题，对了 ${x.ok} 题` : `${x.n} 题对了 ${x.ok} 题`}</span></div><div class="x-weak-a">${x.first ? `<button type="button" class="x-link" data-sheet-jump="${escapeHTML(x.first)}">看错题</button>` : ""}${canDrill(x.t) ? `<button type="button" class="btn btn-sm" data-drill="${escapeHTML(x.t)}">练同类题</button>` : ""}</div></li>`).join("")}</ol></div>` : ""}
         </div>` : ""}
       </section>`;
   }
@@ -2454,34 +2460,34 @@
     const disp = renderDisplayPanel(paper);
     const tabs = `<button type="button" class="${S.activeSectionId === "all" ? "on" : ""}" data-sec-tab="all">全卷</button>${paper.sections.map((sec) => `<button type="button" class="${S.activeSectionId === sec.id ? "on" : ""}" data-sec-tab="${escapeHTML(sec.id)}">${escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title))}<i data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</i></button>`).join("")}`;
     const time = `<button type="button" class="x-time" data-timer-toggle title="${S.mock && !S.submitted ? "模拟考试剩余时间" : "点击暂停或继续计时"}"${S.mock || S.submitted ? " disabled" : ""}>${ICO.clock}<span data-timer-text>${timerText()}</span></button>`;
-    const metaBits = [paper.virtual ? "" : prov.examDate || `${prov.year} 年`, mins ? `${mins} 分钟` : "", paper.totalScore && !paper.virtual ? `满分 ${paper.totalScore} 分` : "", `${counts.qCount} 题${counts.writingCount ? ` + ${counts.writingCount} 篇作文` : ""}`].filter(Boolean);
+    const metaBits = [paper.virtual ? "" : dateOf(paper) || prov.examDate || `${prov.year} 年`, mins ? `${mins} 分钟` : "", paper.totalScore && !paper.virtual ? `满分 ${paper.totalScore} 分` : "", `${counts.qCount} 题${counts.writingCount ? `，${counts.writingCount} 篇作文` : ""}`].filter(Boolean);
 
     root.innerHTML = `
       <div class="x-bar"><div class="x-wrap">
         ${S.vocabReturn
-          ? `<button type="button" class="vb-bar-ret" data-vb-return="1" title="${S.vocabReturn.fromReview ? "回去接着背" : "回单词本"}">${ICO.back}<span>${S.vocabReturn.fromReview ? "返回背词" : "返回单词本"}「${escapeHTML(S.vocabReturn.word)}」</span></button>`
+          ? `<button type="button" class="vb-bar-ret" data-vb-return="1" title="${S.vocabReturn.fromReview ? "回去接着背" : "回单词本"}">${ICO.back}<span>${S.vocabReturn.fromReview ? "接着背" : "回单词本"}，${escapeHTML(S.vocabReturn.word)}</span></button>`
           : `<button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>`}
-        <div class="x-bar-t"><b>${escapeHTML(paper.shortTitle || paper.title)}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
+        <div class="x-bar-t"><b>${escapeHTML(nameOf(paper).replace(/([七八九])年级([上下])学期/, "$1$2"))}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
         ${time}
         <div class="x-bar-r">
-          <button type="button" class="btn" data-toggle-scratch="1" title="打开悬浮演算草稿板（支持在题图上直接画辅助线）"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>草稿纸</button>
+          <button type="button" class="btn" data-toggle-scratch="1" title="打草稿，也可以直接画在题目的图上"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>草稿纸</button>
           ${S.mock && !S.submitted ? "" : `<button type="button" class="btn ${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${S.showAllHandouts ? "收起全部解析" : "展开全部解析"}</button>`}
           <div class="x-pop-w"><button type="button" class="btn" data-pop="disp" aria-expanded="false">${ICO.text}显示</button><div class="x-pop" data-pop-box="disp" hidden>${disp}</div></div>
           ${paper.virtual ? "" : `<button type="button" class="btn" data-open-export="1">${ICO.down}下载</button><button type="button" class="x-ic ${isFav ? "fav" : ""}" data-fav-paper="1" aria-label="${isFav ? "取消收藏" : "收藏试卷"}" title="${isFav ? "取消收藏" : "收藏试卷"}">${ICO.star}</button>`}
-          ${S.submitted ? '<button type="button" class="btn" data-exam-retry="1">重做</button>' : '<button type="button" class="btn btn-primary" data-exam-submit="1">交卷批改</button>'}
+          ${S.submitted ? '<button type="button" class="btn" data-exam-retry="1">重做</button>' : '<button type="button" class="btn btn-primary" data-exam-submit="1">交卷</button>'}
         </div>
       </div></div>
       <div class="x-wrap x-grid">
         <main class="x-main">
           <header class="x-head">
-            <h1>${escapeHTML(typo(cleanPaperTitle(paper.title)))}</h1>
+            <h1>${escapeHTML(typo(nameOf(paper)))}</h1>
             <p>${metaBits.map((b) => `<span>${escapeHTML(b)}</span>`).join("")}</p>
-            ${!S.submitted && !paper.virtual && mins && !S.mock && !stats.answered ? `<div class="x-mode"><button type="button" class="btn" data-start-mock="1">${ICO.clock}按考试时间模拟（${mins} 分钟）</button><span>倒计时，交卷前不显示解析。直接往下做就是普通练习，随时能看解析。</span></div>` : ""}
+            ${!S.submitted && !paper.virtual && mins && !S.mock && !stats.answered ? `<div class="x-mode"><button type="button" class="btn" data-start-mock="1">${ICO.clock}按考试时间模拟（${mins} 分钟）</button><span>倒计时，交卷以前看不到解析。不点它也能直接做，随时看解析。</span></div>` : ""}
           </header>
           ${S.submitted ? renderReport(paper, stats) : ""}
           <nav class="x-tabs" aria-label="题型">${tabs}</nav>
           <div class="exam-sections-wrap">${secHTML || '<div class="empty"><h3>这里没有错题</h3><button type="button" class="btn btn-primary" data-wrong-only="1">查看全卷</button></div>'}</div>
-          <footer class="x-end">${S.submitted ? '<button type="button" class="btn" data-scroll-top="1">回到成绩报告</button>' : `<button type="button" class="btn btn-primary btn-lg" data-exam-submit="1">交卷批改</button>`}</footer>
+          <footer class="x-end">${S.submitted ? '<button type="button" class="btn" data-scroll-top="1">回到成绩报告</button>' : `<button type="button" class="btn btn-primary btn-lg" data-exam-submit="1">交卷</button>`}</footer>
         </main>
         <aside class="x-side-sheet" aria-label="答题卡"><div class="x-sheet-h"><h3>答题卡</h3><button type="button" class="x-ic" data-toggle-sheet-rail="1" aria-label="收起答题卡">${ICO.x}</button></div><div data-sheet>${sheet}</div></aside>
         <button type="button" class="x-sheet-open btn" data-toggle-sheet-rail="1">${ICO.sheet}答题卡</button>
@@ -2635,7 +2641,7 @@
     let left = 0;                                             // 写在纸上的题不算“没有作答”
     paper.sections.forEach((sec) => { if (sec.type !== "writing") (sec.questions || []).forEach((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); if (!r.answered && !r.self) left++; }); });
     if (!auto && left > 0) {
-      const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即核对答案并显示解析。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕。", ok: "交卷批改", cancel: "继续作答" });
+      const ok = await UI.confirm({ title: `还有 ${left} 题没做`, body: "交卷以后就能对答案、看解析。", ok: "交卷", cancel: "接着做" });
       if (!ok) return;
     }
     engineState.submitted = true;
@@ -2687,7 +2693,7 @@
 
   async function retryFullPaper() {
     const has = Object.values(engineState.answers).some((v) => String(v || "").trim());
-    if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "之前的作答记录会自动归档保存到「做题历史」，作文草稿和错题本也会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
+    if (has && !(await UI.confirm({ title: "从头再做一遍？", body: "这次的记录会留在做题历史里，作文草稿和错题本不变。", ok: "重做", cancel: "取消", danger: true }))) return;
     if (engineState.paper && !engineState.paper.virtual) {
       const st = computePaperStats(engineState.paper, engineState.answers);
       if (st.answered > 0 || engineState.submitted) {
@@ -2767,7 +2773,7 @@
           if (!done) { UI.toast("这一大题还没有作答，先做几道再核对"); return; }
           set.checkedSections.add(v);
           recordWrongQuestions(set.paper, v);
-          UI.toast("已核对本大题（需要收录错题的请点红圈 ✕）");
+          UI.toast("核对好了。做错的题点 ✕，放进错题本");
         }
         savePaperProgress();
         patchSection(v);
@@ -2782,11 +2788,11 @@
         const wasOk = set.selfMarks[v] === "right";
         if (wasOk) {
           delete set.selfMarks[v];
-          UI.toast("已取消做对标记");
+          UI.toast("取消了");
         } else {
           set.selfMarks[v] = "right";
           resolveManualWrong(set.paper, hit.sec, hit.q, "right");
-          UI.toast("已标记为做对");
+          UI.toast("记下了，做对了");
         }
         savePaperProgress();
         patchQuestion(v);
@@ -2800,11 +2806,11 @@
         if (wasBad) {
           delete set.selfMarks[v];
           resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
-          UI.toast("已取消错题标记并移出错题本");
+          UI.toast("取消了，也从错题本拿掉了");
         } else {
           set.selfMarks[v] = "wrong";
           addManualWrong(set.paper, hit.sec, hit.q);
-          UI.toast("已标错并收入错题本");
+          UI.toast("放进错题本了");
         }
         savePaperProgress();
         patchQuestion(v);
@@ -3037,7 +3043,7 @@
   }
 
   function exportCurrentReportPoster() {
-    if (!window.QCShare || !engineState.paper) { UI.toast("战报模块未加载"); return; }
+    if (!window.QCShare || !engineState.paper) { UI.toast("没有打开，刷新页面再试"); return; }
     const paper = engineState.paper;
     const stats = computePaperStats(paper, engineState.answers);
     const T = window.QCTopics;
@@ -3048,24 +3054,21 @@
         const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
         if (r.pending) return;
         const t = q._zjTopic || (T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title));
-        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0 }).get(t);
-        x.n++; if (r.correct) x.ok++;
+        const x = rows.get(t) || rows.set(t, { t, n: 0, did: 0, ok: 0 }).get(t);
+        x.n++; if (r.answered) x.did++; if (r.correct) x.ok++;
       });
     });
-    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
-    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const [list, weak] = byWeak(rows);
     const usedMin = Math.max(1, Math.round(engineState.elapsedSec / 60));
-    const streak = window.QCStudy ? window.QCStudy.computeCheckinStats().streak : 0;
     window.QCShare.openPosterModal({
-      title: cleanPaperTitle(paper.title),
+      title: nameOf(paper),
       subject: paper.subject,
       grade: paper.grade,
       accuracy: stats.accuracy,
       correct: stats.correct,
       gradable: stats.gradable,
       usedMin,
-      streak,
-      bars: list,
+      bars: list.filter((x) => x.did), // 没做的不画
       weak
     });
   }
@@ -3104,7 +3107,7 @@
       if (engineState.paper) closePaper(true);
       document.body.classList.add("exam-mode-active");
       root.classList.remove("hidden");
-      root.innerHTML = `<div class="x-load"><i></i><p>正在打开「${escapeHTML(stub.shortTitle || stub.title)}」</p></div>`;
+      root.innerHTML = `<div class="x-load"><i></i><p>正在打开 ${escapeHTML(nameOf(stub))}</p></div>`;
       window.scrollTo({ top: 0, behavior: "instant" });
     }
     const ticket = ++openTicket; // 放在 closePaper 之后：关闭旧试卷会让更早的打开请求作废
@@ -3314,7 +3317,7 @@
     const modal = document.getElementById("exportModal");
     const sub = document.getElementById("exportModalSubtitle");
     const wrongBtn = document.getElementById("exportWrongBtn");
-    if (sub) sub.textContent = cleanPaperTitle(paper.title);
+    if (sub) sub.textContent = nameOf(paper);
     if (wrongBtn) {
       const prog = isObj ? null : loadPaperProgress(paper.id);
       wrongBtn.classList.toggle("hidden", !(prog && prog.submitted && prog.correctCount < (prog.gradableCount === undefined ? prog.totalCount : prog.gradableCount)));
@@ -3425,7 +3428,7 @@
     const blank = mode === "blank", secs = paper.sections || [], roman = secs.map((s, i) => (String(s.title || "").match(/^([一二三四五六七八九十]+)[、.]/) || [0, String(i + 1)])[1]);
     const uniq = roman.filter((x, i) => roman.indexOf(x) === i), info = [paper.duration ? `考试时间 ${paper.duration} 分钟` : "", paper.totalScore ? `满分 ${paper.totalScore} 分` : ""].filter(Boolean).join("　");
     const pv = getPaperProvenance(paper), line = [...new Set([pv.district, paper.year ? `${paper.year} 年` : "", paper.grade, paper.subject, pv.examType].filter(Boolean))].join("　·　");
-    return `<h1>${escapeHTML(cleanPaperTitle(paper.title))}</h1><p class="sub-meta">${escapeHTML(line)}</p>${info ? `<p class="sub-meta">${info}</p>` : ""}${blank ? "" : `<p class="doc-tag">${docKind(paper, mode)}</p>`}${blank ? `<p class="student-line">学校 ______________　班级 __________　姓名 ______________　考号 ______________</p>${uniq.length > 1 && uniq.length <= 9 ? `<table class="score-tbl"><tr><th>题号</th>${uniq.map((r) => `<th>${escapeHTML(r)}</th>`).join("")}<th>总分</th></tr><tr><td>得分</td>${uniq.map(() => "<td></td>").join("")}<td></td></tr></table>` : ""}` : ""}${secs.map((s) => docSection(paper, s, mode, answersMap, { paper, marks: marks || {} })).join("")}<p class="footer-note">济南本地题库　alienalgorithm.github.io/hghuvhghugjvhuhjh</p>`;
+    return `<h1>${escapeHTML(nameOf(paper))}</h1><p class="sub-meta">${escapeHTML(line)}</p>${info ? `<p class="sub-meta">${info}</p>` : ""}${blank ? "" : `<p class="doc-tag">${docKind(paper, mode)}</p>`}${blank ? `<p class="student-line">学校 ______________　班级 __________　姓名 ______________　考号 ______________</p>${uniq.length > 1 && uniq.length <= 9 ? `<table class="score-tbl"><tr><th>题号</th>${uniq.map((r) => `<th>${escapeHTML(r)}</th>`).join("")}<th>总分</th></tr><tr><td>得分</td>${uniq.map(() => "<td></td>").join("")}<td></td></tr></table>` : ""}` : ""}${secs.map((s) => docSection(paper, s, mode, answersMap, { paper, marks: marks || {} })).join("")}<p class="footer-note">济南本地题库　alienalgorithm.github.io/hghuvhghugjvhuhjh</p>`;
   }
 
   // 用到的公式、斜体写法都跟着这套试卷的学科走
@@ -3434,21 +3437,21 @@
   async function downloadPaperWord(paperOrId, mode) {
     const isObj = paperOrId && typeof paperOrId === "object" && Array.isArray(paperOrId.sections);
     const pid = typeof paperOrId === "string" ? paperOrId : paperOrId && paperOrId.id;
-    UI.toast("正在生成 Word，请稍等");
+    UI.toast("正在准备下载");
     let paper = isObj ? paperOrId : (engineState.paper && engineState.paper.id === pid ? engineState.paper : null);
     try { if (!paper) paper = await window.QCData.load(pid); await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
     const cur = !isObj && engineState.paper && engineState.paper.id === paper.id, saved = (cur || isObj) ? null : loadPaperProgress(paper.id);
     const html = asPaper(paper, () => docPaper(paper, mode, cur ? engineState.answers : (saved && saved.answers) || {}, cur ? engineState.selfMarks : (saved && saved.selfMarks) || {}));
     const kind = docKind(paper, mode);
-    try { await window.QCDocx.save(html, cleanPaperTitle(paper.title), kind); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
+    try { await window.QCDocx.save(html, nameOf(paper), kind); } catch { UI.toast("没有下载成功，再试一次"); return; }
     closeExportModal();
-    UI.toast(`已下载：${paper.shortTitle || paper.title}（${kind}）`);
+    UI.toast("下载好了");
   }
 
   async function downloadWrongBookWord(items) {
     const src = Array.isArray(items) && items.length ? items : getWrongBook(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s)); // 同一学科排在一起
     if (!list.length) { UI.toast("错题本还是空的"); return; }
-    UI.toast("正在生成 Word，请稍等");
+    UI.toast("正在准备下载");
     const papers = {};
     await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));   // 配图和最新解析都在各自的试卷里
     try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
@@ -3458,14 +3461,14 @@
       const S = sec || { type: it.secType }, Q = q || { num: it.qNum, stem: it.stem, options: it.options, answer: it.answer, analysis: it.analysis, keyPoint: it.keyPoint };
       return head + asPaper(p || engineState.paper || { subject: "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, docMine("上次作答", it.userWrongAnswer, `错过 ${it.wrongCount || 1} 次`))}`);
     }).join("")}<p class="footer-note">济南本地题库　alienalgorithm.github.io/hghuvhghugjvhuhjh</p>`;
-    try { await window.QCDocx.save(html, `错题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
-    UI.toast(`已下载错题本，共 ${list.length} 题`);
+    try { await window.QCDocx.save(html, `错题本（${list.length} 题）`); } catch { UI.toast("没有下载成功，再试一次"); return; }
+    UI.toast(`下载好了，${list.length} 道题`);
   }
 
   async function downloadFavQuestionsWord(items) {
     const src = Array.isArray(items) && items.length ? items : getFavQuestions(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s));
-    if (!list.length) { UI.toast("收藏题库还是空的"); return; }
-    UI.toast("正在生成 Word，请稍等");
+    if (!list.length) { UI.toast("还没有收藏题目"); return; }
+    UI.toast("正在准备下载");
     const papers = {};
     await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));
     try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
@@ -3476,8 +3479,8 @@
       const noteRow = it.note ? `<div class="x-step"><b class="x-lab">我的笔记</b><div><p>${escapeHTML(it.note)}</p></div></div>` : "";
       return head + asPaper(p || engineState.paper || { subject: it.subject || "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, noteRow)}`);
     }).join("")}<p class="footer-note">济南本地题库　alienalgorithm.github.io/hghuvhghugjvhuhjh</p>`;
-    try { await window.QCDocx.save(html, `收藏好题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
-    UI.toast(`已下载收藏好题本，共 ${list.length} 题`);
+    try { await window.QCDocx.save(html, `收藏好题本（${list.length} 题）`); } catch { UI.toast("没有下载成功，再试一次"); return; }
+    UI.toast(`下载好了，${list.length} 道题`);
   }
 
   // ==================== 下载弹窗 ====================

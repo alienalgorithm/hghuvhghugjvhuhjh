@@ -1,15 +1,13 @@
 /**
- * 济南本地题库 · 智能组卷中心（#/zujuan）
- * 1) 覆盖 715+ 套济南真题、15,106 道/篇全 9 科真题（含作文），按学科 / 年级 / 知识点树 / 精确题型 / 区县 / 年份 / 考试类型精准组卷
- * 2) 双模式：自由选题组卷（实时预览题干、KaTeX 公式、原卷配图、答案精讲 + 加入试题篮） & 一键智能组卷（按知识点多选与题型配额自动均衡抽题）
- * 3) 右侧试题篮支持自定义试卷标题、排序调整、同考点同题型一键“换一题”、本地保存管理，直连「在线作答」与「下载 Word（原卷 / 原题＋精讲）」
+ * 智能组卷（#/zujuan）：自己挑题（中间看题、右边是选好的题），或者按题型自动出一套；出好的卷子可以在线做、下载、分享、存起来。
+ * 题目目录是 data/zujuan.js；题目内容打开时才加载原卷；选好的题按学科分开存在浏览器里。
  */
 (function () {
   const D = window.QCData, E = window.QuanchengExamEngine, UI = window.QCUI, T = window.QCTopics, C = window.QCCore;
   const PAPERS = window.JINAN_PAPERS || [];
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   const loadLS = (k, f) => { try { const v = JSON.parse(localStorage.getItem(k)); return v === null ? f : v; } catch { return f; } };
-  const saveLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { UI.toast("浏览器存储空间不足，未能保存"); } };
+  const saveLS = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { UI.toast("浏览器存不下了，没有存上"); } };
 
   const KEY_BASKETS = "quancheng_zujuan_baskets_v1";
   const KEY_SAVED = "quancheng_zujuan_saved_v1";
@@ -18,7 +16,7 @@
   const HS_GRADES = ["高一", "高二", "高三"];
   const GRADES = [...JR_GRADES, ...HS_GRADES];
   const matchGrade = (g, f) => !f || (f === "初中" ? JR_GRADES.includes(g) : f === "高中" ? HS_GRADES.includes(g) : g === f);
-  const EXAM_TYPES = [["", "全部类型"], ["zk", "中考真题"], ["ym1", "一模"], ["ym2", "二模"], ["ym3", "三模"], ["mid", "期中"], ["final", "期末"], ["mon", "月考"], ["unit", "单元"], ["other", "其他"]];
+  const EXAM_TYPES = [["", "全部"], ["zk", "中考真题"], ["ym1", "一模"], ["ym2", "二模"], ["ym3", "三模"], ["mid", "期中"], ["final", "期末"], ["mon", "月考"], ["unit", "单元"], ["other", "其他"]];
   const Q = window.QCFind, DISTRICTS = Q.DISTRICTS;
   const QTYPE_ORDER = ["单选题", "多选题", "填空题", "填空与默写", "积累与简答", "实验与探究", "作图与实验", "解答与计算", "材料分析与简答", "阅读理解", "完形填空", "七选五", "语法/阅读填空", "补全对话", "情景运用（看图写话）", "词汇与句子", "古诗文与名著", "现代文阅读", "综合性学习", "作文与书面表达"];
   const CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二"];
@@ -50,47 +48,47 @@
     ["成长、创新与世界", ["生命、道德与成长", "科技、生态与创新", "国际视野与人类命运"]]
   ];
 
-  // 各学科一键智能组卷预设模板
+  // 自动出卷：每科几种现成的样子
   const PRESETS = {
     "数学": [
-      { name: "随堂小测（10 题）", desc: "6 单选 + 2 填空 + 2 解答，约 30 分钟", counts: { "单选题": 6, "填空题": 2, "解答与计算": 2 } },
-      { name: "期中/期末精编卷（16 题）", desc: "8 单选 + 4 填空 + 4 解答，约 60 分钟", counts: { "单选题": 8, "填空题": 4, "解答与计算": 4 } },
-      { name: "济南中考全真结构（22 题）", desc: "10 单选 + 5 填空 + 7 解答，约 120 分钟", counts: { "单选题": 10, "填空题": 5, "解答与计算": 7 } },
-      { name: "压轴大题冲刺（6 题）", desc: "2 单选 + 1 填空 + 3 解答，聚焦拉分题", counts: { "单选题": 2, "填空题": 1, "解答与计算": 3 } }
+      { name: "随堂小测（10 题）", counts: { "单选题": 6, "填空题": 2, "解答与计算": 2 } },
+      { name: "期中期末练习（16 题）", counts: { "单选题": 8, "填空题": 4, "解答与计算": 4 } },
+      { name: "和济南中考一样（22 题）", counts: { "单选题": 10, "填空题": 5, "解答与计算": 7 } },
+      { name: "难一点的（6 题）", counts: { "单选题": 2, "填空题": 1, "解答与计算": 3 } }
     ],
     "物理": [
-      { name: "随堂精练（12 题）", desc: "6 单选 + 2 多选 + 2 填空 + 2 实验，约 35 分钟", counts: { "单选题": 6, "多选题": 2, "填空题": 2, "实验与探究": 2 } },
-      { name: "济南中考标准卷（19 题）", desc: "10 单选 + 4 多选 + 2 填空 + 2 实验 + 1 计算", counts: { "单选题": 10, "多选题": 4, "填空题": 2, "实验与探究": 2, "解答与计算": 1 } },
-      { name: "实验与作图突破（8 题）", desc: "1 作图与实验 + 4 实验探究 + 3 解答计算，冲刺高分", counts: { "作图与实验": 1, "实验与探究": 4, "解答与计算": 3 } }
+      { name: "随堂小测（12 题）", counts: { "单选题": 6, "多选题": 2, "填空题": 2, "实验与探究": 2 } },
+      { name: "和济南中考一样（19 题）", counts: { "单选题": 10, "多选题": 4, "填空题": 2, "实验与探究": 2, "解答与计算": 1 } },
+      { name: "实验和作图（8 题）", counts: { "作图与实验": 1, "实验与探究": 4, "解答与计算": 3 } }
     ],
     "化学": [
-      { name: "随堂小测（13 题）", desc: "8 单选 + 3 多选 + 2 实验/综合，约 30 分钟", counts: { "单选题": 8, "多选题": 3, "实验与探究": 1, "解答与计算": 1 } },
-      { name: "济南中考全真结构（20 题）", desc: "10 单选 + 5 多选 + 3 实验探究 + 2 综合计算", counts: { "单选题": 10, "多选题": 5, "实验与探究": 3, "解答与计算": 2 } },
-      { name: "实验推断与计算专练（8 题）", desc: "2 多选 + 3 实验探究 + 3 解答计算", counts: { "多选题": 2, "实验与探究": 3, "解答与计算": 3 } }
+      { name: "随堂小测（13 题）", counts: { "单选题": 8, "多选题": 3, "实验与探究": 1, "解答与计算": 1 } },
+      { name: "和济南中考一样（20 题）", counts: { "单选题": 10, "多选题": 5, "实验与探究": 3, "解答与计算": 2 } },
+      { name: "实验、推断和计算（8 题）", counts: { "多选题": 2, "实验与探究": 3, "解答与计算": 3 } }
     ],
     "英语": [
-      { name: "阅读完形精练（4 篇）", desc: "2 篇阅读理解 + 1 篇完形填空 + 1 篇七选五", counts: { "阅读理解": 2, "完形填空": 1, "七选五": 1 } },
-      { name: "考前读写全套卷（8 篇）", desc: "3 阅读 + 1 完形 + 1 七选五 + 1 阅读填空 + 1 情景运用（看图写话） + 1 作文", counts: { "阅读理解": 3, "完形填空": 1, "七选五": 1, "语法/阅读填空": 1, "情景运用（看图写话）": 1, "作文与书面表达": 1 } },
-      { name: "情景运用（看图写话）专练（3 套）", desc: "3 套共 15 幅看图写句真题，专攻济南必考拉分题", counts: { "情景运用（看图写话）": 3 } },
-      { name: "语篇与交际冲刺（4 篇）", desc: "2 篇语法/阅读填空 + 1 补全对话 + 1 情景运用（看图写话）", counts: { "语法/阅读填空": 2, "补全对话": 1, "情景运用（看图写话）": 1 } }
+      { name: "阅读和完形（4 篇）", counts: { "阅读理解": 2, "完形填空": 1, "七选五": 1 } },
+      { name: "除了听力的一整套（8 篇）", counts: { "阅读理解": 3, "完形填空": 1, "七选五": 1, "语法/阅读填空": 1, "情景运用（看图写话）": 1, "作文与书面表达": 1 } },
+      { name: "看图写话（3 套）", counts: { "情景运用（看图写话）": 3 } },
+      { name: "填空和对话（4 篇）", counts: { "语法/阅读填空": 2, "补全对话": 1, "情景运用（看图写话）": 1 } }
     ],
     "语文": [
-      { name: "基础与古诗文小测", desc: "4 单选 + 2 默写 + 2 古诗文与名著", counts: { "单选题": 4, "填空与默写": 2, "古诗文与名著": 2 } },
-      { name: "阅读与写作全套卷", desc: "3 单选 + 2 默写 + 2 古诗文 + 2 现代文 + 1 作文", counts: { "单选题": 3, "填空与默写": 2, "古诗文与名著": 2, "现代文阅读": 2, "作文与书面表达": 1 } }
+      { name: "基础和古诗文", counts: { "单选题": 4, "填空与默写": 2, "古诗文与名著": 2 } },
+      { name: "一整套，有作文", counts: { "单选题": 3, "填空与默写": 2, "古诗文与名著": 2, "现代文阅读": 2, "作文与书面表达": 1 } }
     ],
     "历史": [
-      { name: "标准单元测试（14 题）", desc: "12 单选 + 2 材料分析，约 40 分钟", counts: { "单选题": 12, "材料分析与简答": 2 } },
-      { name: "材料大题突破（6 题）", desc: "2 单选 + 4 材料分析与简答", counts: { "单选题": 2, "材料分析与简答": 4 } }
+      { name: "单元测试（14 题）", counts: { "单选题": 12, "材料分析与简答": 2 } },
+      { name: "材料大题（6 题）", counts: { "单选题": 2, "材料分析与简答": 4 } }
     ],
     "道法": [
-      { name: "标准单元测试（14 题）", desc: "12 单选 + 2 材料分析，约 40 分钟", counts: { "单选题": 12, "材料分析与简答": 2 } },
-      { name: "时政材料冲刺（6 题）", desc: "2 单选 + 4 材料分析与简答", counts: { "单选题": 2, "材料分析与简答": 4 } }
+      { name: "单元测试（14 题）", counts: { "单选题": 12, "材料分析与简答": 2 } },
+      { name: "材料大题（6 题）", counts: { "单选题": 2, "材料分析与简答": 4 } }
     ],
     "地理": [
-      { name: "标准小测（10 题）", desc: "8 单选 + 2 材料分析", counts: { "单选题": 8, "材料分析与简答": 2 } }
+      { name: "小测（10 题）", counts: { "单选题": 8, "材料分析与简答": 2 } }
     ],
     "生物": [
-      { name: "标准小测（10 题）", desc: "8 单选 + 2 材料分析", counts: { "单选题": 8, "材料分析与简答": 2 } }
+      { name: "小测（10 题）", counts: { "单选题": 8, "材料分析与简答": 2 } }
     ]
   };
 
@@ -145,8 +143,8 @@
     const grades = [...new Set(list.map((x) => x.grade).filter(Boolean))];
     const tps = [...new Set(list.map((x) => x.topic).filter(Boolean))];
     const gStr = grades.length === 1 ? grades[0] : (S.grade || (grades.length && grades.every((g) => HS_GRADES.includes(g)) ? "高中" : "初中"));
-    const tStr = tps.length === 1 ? `·${tps[0]}` : (tps.length === 2 ? `·${tps[0]}与${tps[1]}` : "专题精选");
-    return `${gStr}${sub}${tStr}组卷`;
+    const tStr = tps.length === 1 ? `·${tps[0]}` : (tps.length === 2 ? `·${tps[0]}与${tps[1]}` : "");
+    return `${gStr}${sub}${tStr}练习`;
   }
 
   function baseNum(n) { return String(n || "").match(/^\d+/)?.[0] || String(n || ""); }
@@ -336,7 +334,7 @@
       return false;
     }
     if (b.items.length >= 60) {
-      UI.toast("单份试卷最多加入 60 道/篇题，建议先生成试卷或分卷保存");
+      UI.toast("一份卷子最多 60 道题");
       return false;
     }
     b.items.push(key);
@@ -359,11 +357,11 @@
       // 放宽到同题型 + 同年级
       cands = ITEMS.filter((x) => !inBasket.has(x.key) && x.subject === it.subject && x.qType === it.qType && (!S.grade || x.grade === S.grade));
     }
-    if (!cands.length) { UI.toast("题库中暂无其他同类型可替换真题"); return; }
+    if (!cands.length) { UI.toast("没有别的同类题可以换了"); return; }
     const pick = cands[Math.floor(Math.random() * cands.length)];
     b.items[idx] = pick.key;
     persistBaskets();
-    UI.toast(`已替换为：${pick.paperTitle}${pick.qNum ? ` 第 ${pick.qNum} 题` : ""}`);
+    UI.toast(`换成了：${pick.paperTitle}${pick.qNum ? ` 第 ${pick.qNum} 题` : ""}`);
     refreshBasketAndButtons();
   }
 
@@ -381,7 +379,7 @@
   function runAutoGenerate() {
     const wantMap = S.autoCounts || {};
     const qTypes = Object.keys(wantMap).filter((k) => Number(wantMap[k]) > 0);
-    if (!qTypes.length) { UI.toast("请先设置至少 1 道题的数量"); return; }
+    if (!qTypes.length) { UI.toast("先定好每种题几道"); return; }
 
     const b = getBasket();
     const pickedKeys = [];
@@ -454,13 +452,13 @@
     });
 
     if (!pickedKeys.length) {
-      UI.toast("当前筛选条件下没有匹配到真题，请放宽年级/地区或知识点条件再试");
+      UI.toast("这样选没有题，换个年级、地区或知识点试试");
       return;
     }
     b.items = pickedKeys;
     b.title = defaultPaperTitle(S.subject, pickedKeys);
     persistBaskets();
-    UI.toast(shortage.length ? `已智能组卷 ${pickedKeys.length} 题（${shortage.join("、")}）` : `已智能生成 ${pickedKeys.length} 题并装入右侧试题篮！`);
+    UI.toast(shortage.length ? `出了 ${pickedKeys.length} 道题（${shortage.join("、")}）` : `出好了，${pickedKeys.length} 道题`);
     renderAll();
   }
 
@@ -600,47 +598,25 @@
 
   // ==================== 顶部统计 & 筛选栏 ====================
   function filtersHTML() {
-    const subCnt = (s) => ITEMS.reduce((n, x) => n + (x.subject === s ? 1 : 0), 0);
-    const gradeCnt = (g) => ITEMS.reduce((n, x) => n + (matchesFilters(x, "grade") && matchGrade(x.grade, g) ? 1 : 0), 0);
+    const has = (s) => ITEMS.some((x) => x.subject === s);
     const qtCounts = {};
     ITEMS.forEach((x) => { if (matchesFilters(x, "qType")) qtCounts[x.qType] = (qtCounts[x.qType] || 0) + 1; });
     const qtList = qTypesFor(S.subject, qtCounts);
-    const totalAllQt = Object.values(qtCounts).reduce((a, b) => a + b, 0);
     const activeJr = JR_GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
     const activeHs = HS_GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
     const years = [...new Set(subjectPool().map((x) => x.year))].filter((y) => y >= 2000).sort((a, b) => b - a);
     const activeDists = DISTRICTS.filter((d) => subjectPool().some((x) => x.districts.includes(d)));
 
+    const row = (t, h) => `<div class="frow"><span>${t}</span><div class="fopts" role="group" aria-label="${t}">${h}</div></div>`, one = (on, k, v, t) => `<button type="button" class="${on ? "on" : ""}" data-zj-${k}="${esc(v)}">${esc(t)}</button>`, sep = '<span class="f-sep" aria-hidden="true"></span>';
+    const two = activeJr.length && activeHs.length, gr = (l, all) => (two ? one(S.grade === all, "grade", all, all) : "") + l.map((g) => one(S.grade === g, "grade", g, g)).join("");
     return `<div class="filters zj-filters" id="zjFilters">
-      <div class="frow"><span>学科</span><div class="fopts" role="group" aria-label="选择学科">
-        ${SUBJECTS.filter((s) => subCnt(s) > 0).map((s) => `<button type="button" class="${S.subject === s ? "on" : ""}" data-zj-sub="${esc(s)}">${esc(s)} <i>${subCnt(s)}</i></button>`).join("")}
-      </div></div>
-      <div class="frow"><span>年级</span><div class="fopts" role="group" aria-label="选择年级">
-        <button type="button" class="${!S.grade ? "on" : ""}" data-zj-grade="">全部年级</button>
-        ${activeJr.length && activeHs.length ? `<button type="button" class="f-stage${S.grade === "初中" ? " on" : ""}" data-zj-grade="初中">初中 <i>${gradeCnt("初中")}</i></button>` : ""}
-        ${activeJr.map((g) => `<button type="button" class="${S.grade === g ? "on" : ""}" data-zj-grade="${esc(g)}">${esc(g)} <i>${gradeCnt(g)}</i></button>`).join("")}
-        ${activeHs.length ? `<span class="f-sep" aria-hidden="true"></span><button type="button" class="f-stage is-hs${S.grade === "高中" ? " on" : ""}" data-zj-grade="高中">高中 <i>${gradeCnt("高中")}</i></button>${activeHs.map((g) => `<button type="button" class="${S.grade === g ? "on" : ""}" data-zj-grade="${esc(g)}">${esc(g)} <i>${gradeCnt(g)}</i></button>`).join("")}` : ""}
-      </div></div>
-      ${S.tab === "pick" ? `<div class="frow"><span>题型</span><div class="fopts" role="group" aria-label="按题型筛选">
-        <button type="button" class="${!S.qType ? "on" : ""}" data-zj-qt="">全部题型 <i>${totalAllQt}</i></button>
-        ${qtList.map((qt) => `<button type="button" class="${S.qType === qt ? "on" : ""}" data-zj-qt="${esc(qt)}">${esc(qt)} <i>${qtCounts[qt]}</i></button>`).join("")}
-      </div></div>` : ""}
-      <div class="frow zj-frow-src"><span>来源</span><div class="zj-src-row">
-        <div class="fopts">
-          ${EXAM_TYPES.map(([v, t]) => `<button type="button" class="${S.examType === v ? "on" : ""}" data-zj-et="${esc(v)}">${esc(t)}</button>`).join("")}
-        </div>
-        <div class="zj-src-extras">
-          <select class="sel" data-zj-dist aria-label="按地区筛选">
-            <option value="">全部地区</option>
-            ${activeDists.map((d) => `<option value="${esc(d)}"${S.district === d ? " selected" : ""}>${esc(d)}</option>`).join("")}
-          </select>
-          <select class="sel" data-zj-yr aria-label="按年份筛选">
-            <option value="">全部年份</option>
-            ${years.map((y) => `<option value="${y}"${String(S.year) === String(y) ? " selected" : ""}>${y} 年</option>`).join("")}
-          </select>
-          <button type="button" class="zj-chip-tog${S.onlyImg ? " on" : ""}" data-zj-img>仅看有配图</button>
-          <button type="button" class="zj-chip-tog${S.onlySol ? " on" : ""}" data-zj-sol>仅看含精讲</button>
-        </div>
+      ${row("学科", SUBJECTS.filter(has).map((s) => one(S.subject === s, "sub", s, s)).join(""))}
+      ${row("年级", one(!S.grade, "grade", "", "全部") + gr(activeJr, "初中") + (two ? sep : "") + gr(activeHs, "高中"))}
+      ${S.tab === "pick" ? row("题型", one(!S.qType, "qt", "", "全部") + qtList.map((qt) => one(S.qType === qt, "qt", qt, qt)).join("")) : ""}
+      ${row("考试", EXAM_TYPES.map(([v, t]) => one(S.examType === v, "et", v, t)).join(""))}
+      <div class="frow"><span>地区</span><div class="zj-src-extras">
+        <select class="sel" data-zj-dist aria-label="地区"><option value="">全部地区</option>${activeDists.map((d) => `<option value="${esc(d)}"${S.district === d ? " selected" : ""}>${esc(d)}</option>`).join("")}</select>
+        <select class="sel" data-zj-yr aria-label="年份"><option value="">全部年份</option>${years.map((y) => `<option value="${y}"${String(S.year) === String(y) ? " selected" : ""}>${y} 年</option>`).join("")}</select>
       </div></div>
     </div>`;
   }
@@ -654,13 +630,14 @@
     return `<aside class="panel zj-tree${S.treeOpenMobile ? " is-open" : ""}" id="zjTree" aria-label="知识点目录">
       <div class="zj-tree-h">
         <div>
-          <h3>知识点目录</h3>
-          <span>${S.topics.size ? `已勾选 ${S.topics.size} 个考点` : "支持多选考点精准筛题"}</span>
+          <h3>知识点</h3>
+          <span>${S.topics.size ? `选了 ${S.topics.size} 个` : "可以选好几个"}</span>
         </div>
         ${S.topics.size ? '<button type="button" class="btn-link" data-zj-clear-tp>清空</button>' : ""}
+        <button type="button" class="x-ic zj-t-close" data-zj-tog-tree aria-label="关上">${E.ICO.x}</button>
       </div>
       <button type="button" class="zj-tp-all${!S.topics.size ? " on" : ""}" data-zj-clear-tp>
-        <span>全部${esc(S.subject)}知识点</span><i>${total}</i>
+        <span>全部</span><i>${total}</i>
       </button>
       <div class="zj-tree-body">
         ${groups.map((g) => `<div class="zj-tgrp">
@@ -694,21 +671,21 @@
     });
     const titleVal = b.title || (list.length ? defaultPaperTitle(S.subject, b.items) : "");
 
-    return `<aside class="panel zj-basket${S.basketOpenMobile ? " is-open" : ""}" id="zjBasket" aria-label="试题篮">
+    return `<aside class="panel zj-basket${S.basketOpenMobile ? " is-open" : ""}" id="zjBasket" aria-label="选好的题">
       <div class="zj-b-head">
         <div>
-          <h3>${esc(S.subject)}试题篮</h3>
-          <span>已选 <b>${list.length}</b> 题/篇${list.length ? ` · 约 ${Math.max(10, estMin)} 分钟` : ""}</span>
+          <h3>选好的题</h3>
+          <span>${esc(S.subject)}，${list.length} 题${list.length ? `，大约 ${Math.max(10, estMin)} 分钟` : ""}</span>
         </div>
         <div style="display:flex;gap:6px;align-items:center">
           ${list.length ? '<button type="button" class="btn-link" data-zj-clear-basket>清空</button>' : ""}
-          <button type="button" class="x-ic zj-b-close" data-zj-close-basket aria-label="关闭试题篮">${E.ICO.x}</button>
+          <button type="button" class="x-ic zj-b-close" data-zj-close-basket aria-label="关上">${E.ICO.x}</button>
         </div>
       </div>
 
       ${list.length ? `<div class="zj-b-title">
-          <label for="zjTitleInp">试卷标题（在线作答与 Word 导出共用）</label>
-          <input type="text" id="zjTitleInp" class="hs-inp" value="${esc(titleVal)}" placeholder="输入自定义试卷标题" maxlength="60" />
+          <label for="zjTitleInp">卷子的名字</label>
+          <input type="text" id="zjTitleInp" class="hs-inp" value="${esc(titleVal)}" placeholder="起个名字" maxlength="60" />
         </div>
         <div class="zj-b-list">
           ${orderedTypes.map((qt, gIdx) => {
@@ -720,13 +697,13 @@
                 return `<li>
                   <div class="zj-bi-main">
                     <b>${esc(it.topic)}</b>
-                    <small>${esc(it.paperTitle)}${it.qNum ? ` · 第 ${esc(it.qNum)} 题` : ""}</small>
+                    <small>${esc(it.paperTitle)}${it.qNum ? ` 第 ${esc(it.qNum)} 题` : ""}</small>
                   </div>
                   <div class="zj-bi-acts">
-                    <button type="button" title="同考点同题型换一题" data-zj-swap="${esc(it.key)}">换题</button>
-                    <button type="button" title="上移" data-zj-up="${esc(it.key)}"${idx === 0 ? " disabled" : ""}>↑</button>
-                    <button type="button" title="下移" data-zj-dn="${esc(it.key)}"${idx === b.items.length - 1 ? " disabled" : ""}>↓</button>
-                    <button type="button" class="is-del" title="移出试题篮" data-zj-rm="${esc(it.key)}">×</button>
+                    <button type="button" title="换一道同样知识点的题" data-zj-swap="${esc(it.key)}">换一道</button>
+                    <button type="button" data-zj-up="${esc(it.key)}"${idx === 0 ? " disabled" : ""}>上移</button>
+                    <button type="button" data-zj-dn="${esc(it.key)}"${idx === b.items.length - 1 ? " disabled" : ""}>下移</button>
+                    <button type="button" class="is-del" data-zj-rm="${esc(it.key)}">删掉</button>
                   </div>
                 </li>`;
               }).join("")}</ul>
@@ -734,18 +711,9 @@
           }).join("")}
         </div>
         <div class="zj-b-foot">
-          <button type="button" class="btn btn-primary" data-zj-launch>立即在线作答 →</button>
-          <div class="zj-b-subacts">
-            <button type="button" class="btn" data-zj-word>${E.ICO.down}下载 Word</button>
-            <button type="button" class="btn" data-zj-share>分享给学生</button>
-          </div>
-          <button type="button" class="btn btn-sm" data-zj-save>保存到「我的组卷」</button>
-          <p class="zj-b-hint">支持生成直达分享链接发微信群，以及导出「原卷 / 原题＋精讲」Word。</p>
-        </div>` : `<div class="zj-b-empty">
-          <p><b>试题篮还是空的</b></p>
-          <p>在左侧勾选知识点、在中间点「＋ 加入试题篮」，或切换到「一键智能组卷」按题型配额秒出一套试卷。</p>
-          <button type="button" class="btn btn-primary btn-sm" data-zj-tab="auto">去一键智能组卷 →</button>
-        </div>`}
+          <button type="button" class="btn btn-primary btn-lg" data-zj-launch>在线做</button>
+          <div class="zj-b-subacts"><button type="button" class="btn" data-zj-word>下载</button><button type="button" class="btn" data-zj-share>分享</button><button type="button" class="btn" data-zj-save>存起来</button></div>
+        </div>` : `<div class="zj-b-empty"><p>还没选题。看到合适的题，点“加入”。</p><p>不想自己挑，<button type="button" class="btn-link" data-zj-tab="auto">让它出一套</button></p></div>`}
     </aside>`;
   }
 
@@ -784,7 +752,7 @@
     if (!p || !s) {
       return `<article class="panel zj-qcard">
         <div class="zj-qh"><span class="qc-inline-tag">${esc(it.qType)}</span><b>${esc(it.topic)}</b><em>${esc(it.paperTitle)}</em></div>
-        <p class="sc-p">题目加载中，或网络波动未能读取原卷。</p>
+        <p class="sc-p">这道题没有加载出来，看看网络再试一次。</p>
       </article>`;
     }
 
@@ -805,8 +773,8 @@
         ${pics}
         ${stemTxt ? `<div class="zj-passage${p.subject === "英语" ? " is-en" : ""}">${rt(stemTxt)}</div>` : ""}`;
       if (open) {
-        const essayTxt = s.essay ? `${s.essay.title || ""}\n${(s.essay.paras || []).map((x) => x[0]).join("\n")}` : (s.modelEssay || q0.sampleAnswer || q0.answer || "详见原卷写作指导与参考范文");
-        ansHTML = `<div class="x-ana"><div class="x-ans"><span>范文参考</span></div><div class="x-para"><p>${rt(essayTxt)}</p></div></div>`;
+        const essayTxt = s.essay ? `${s.essay.title || ""}\n${(s.essay.paras || []).map((x) => x[0]).join("\n")}` : (s.modelEssay || q0.sampleAnswer || q0.answer || "范文在原卷里，点右上角的试卷名去看。");
+        ansHTML = `<div class="x-ana"><div class="x-ans"><span>范文</span></div><div class="x-para"><p>${rt(essayTxt)}</p></div></div>`;
       }
     } else if (it.isWhole || s.passage || s.optionBank) {
       // 绝不过滤 mode:"draw"，确保所有主观大题、情景运用（看图写话）与图文阅读全部完整显示
@@ -851,10 +819,10 @@
       }
 
       const expandBtn = (needPassageExpand || needMoreQs)
-        ? `<button type="button" class="btn-link zj-exp-btn" data-zj-full="${esc(it.key)}">${needPassageExpand && needMoreQs ? `展开全文与全部 ${qs.length} 小题` : needMoreQs ? `展开其余 ${qs.length - showLimit} 道小题（共 ${qs.length} 题）` : "展开完整阅读全文"}${E.ICO.chev}</button>`
-        : (full && (plainP.length > 720 || qs.length > 6) ? `<button type="button" class="btn-link zj-exp-btn on" data-zj-full="${esc(it.key)}">收起部分内容${E.ICO.chev}</button>` : "");
+        ? `<button type="button" class="btn-link zj-exp-btn" data-zj-full="${esc(it.key)}">${needPassageExpand && needMoreQs ? `看全文和全部 ${qs.length} 道小题` : needMoreQs ? `再看 ${qs.length - showLimit} 道小题` : "看全文"}${E.ICO.chev}</button>`
+        : (full && (plainP.length > 720 || qs.length > 6) ? `<button type="button" class="btn-link zj-exp-btn on" data-zj-full="${esc(it.key)}">收起${E.ICO.chev}</button>` : "");
 
-      bodyHTML = `<div class="zj-whole-meta">${isSit ? `看图写话 / 情景运用整套（共 <b>${qs.length}</b> 幅图 · <b>${qs.length}</b> 小题），点击任意图片可放大细看` : `整篇套题（含 <b>${qs.length}</b> 小题${s.title ? ` · ${esc(E.cleanPaperTitle(s.title))}` : ""}），加入试题篮后自动整篇打包并重编号`}</div>
+      bodyHTML = `<p class="zj-whole-meta">${isSit ? `一共 ${qs.length} 幅图、${qs.length} 道小题，点图片可以放大` : `整篇一起选，${qs.length} 道小题`}</p>
         ${s.instruction ? `<p class="zj-inst">${rt(s.instruction)}</p>` : ""}
         ${secFig}
         ${plainP ? `<div class="zj-passage${p.subject === "英语" ? " is-en" : ""}">${rt(needPassageExpand ? plainP.slice(0, 720) + "……" : plainP)}</div>` : ""}
@@ -903,21 +871,12 @@
     }
 
     return `<article class="panel zj-qcard${inBasket ? " is-picked" : ""}" data-zj-card="${esc(it.key)}">
-      <div class="zj-qh">
-        <div class="zj-qh-l">
-          <span class="qc-inline-tag">${esc(it.qType)}</span>
-          <span class="sc-pill">${esc(it.topic)}</span>
-          <span class="sc-pill">${esc(it.grade)}</span>
-          ${it.hasSol ? '<span class="sc-acc is-exact">含精讲</span>' : ""}
-          ${it.hasImg ? '<span class="sc-acc is-area">含配图</span>' : ""}
-        </div>
-        <a class="zj-src-link" href="#/p/${esc(it.paperId)}/${esc(it.secId)}${it.origNum ? `/${encodeURIComponent(it.origNum)}` : ""}">${esc(it.paperTitle)}${it.qNum ? ` · 第 ${esc(it.qNum)} 题` : ""} ↗</a>
-      </div>
+      <div class="zj-qh"><span><b>${esc(it.qType)}</b>${esc(it.topic === it.qType ? it.grade : it.topic)}</span><a class="zj-src-link" href="#/p/${esc(it.paperId)}/${esc(it.secId)}${it.origNum ? `/${encodeURIComponent(it.origNum)}` : ""}">${esc(it.paperTitle)}${it.qNum ? ` 第 ${esc(it.qNum)} 题` : ""}</a></div>
       <div class="zj-qbody" data-subject="${esc(it.subject)}">${bodyHTML}</div>
       ${ansHTML}
       <div class="zj-qf">
-        <button type="button" class="x-link${open ? " on" : ""}" data-zj-ans="${esc(it.key)}">${open ? "收起答案解析" : "查看答案与解析"}${E.ICO.chev}</button>
-        <button type="button" class="btn btn-sm ${inBasket ? "on" : "btn-primary"}" data-zj-pick="${esc(it.key)}">${inBasket ? "✓ 已在试题篮（移出）" : "＋ 加入试题篮"}</button>
+        <button type="button" class="x-link${open ? " on" : ""}" data-zj-ans="${esc(it.key)}">${open ? "收起答案" : "看答案"}${E.ICO.chev}</button>
+        <button type="button" class="btn${inBasket ? " on" : ""}" data-zj-pick="${esc(it.key)}">${inBasket ? "已加入" : "加入"}</button>
       </div>
     </article>`;
   }
@@ -931,28 +890,27 @@
     const slice = list.slice((S.page - 1) * PAGE_SIZE, S.page * PAGE_SIZE);
     const headHTML = `<div class="zj-feed-bar">
       <div class="zj-feed-cnt">
-        <button type="button" class="btn btn-sm zj-tree-tog" data-zj-tog-tree>知识点目录${S.topics.size ? ` (${S.topics.size})` : ""}</button>
-        <span>共匹配 <b>${list.length.toLocaleString("en-US")}</b> 道/篇真题</span>
+        <button type="button" class="btn btn-sm zj-tree-tog" data-zj-tog-tree>选知识点${S.topics.size ? `（${S.topics.size}）` : ""}</button>
+        <span><b>${list.length}</b> 道题</span>
         ${(S.topics.size || S.qType || S.examType || S.district || S.year || S.onlyImg || S.onlySol || S.q.trim()) ? '<button type="button" class="btn-link" data-zj-reset>清空筛选</button>' : ""}
       </div>
       <div class="zj-feed-acts">
-        ${slice.length ? '<button type="button" class="btn btn-sm" data-zj-pick-page>本页加入试题篮</button>' : ""}
+        ${slice.length ? '<button type="button" class="btn btn-sm" data-zj-pick-page>这一页全加入</button>' : ""}
         <button type="button" class="btn btn-sm" data-zj-shuffle>换一批</button>
         <select class="sel" data-zj-sort aria-label="排序方式">
-          <option value="new"${S.sort === "new" ? " selected" : ""}>最新真题优先</option>
-          <option value="sol"${S.sort === "sol" ? " selected" : ""}>含逐题精讲优先</option>
-          <option value="rand"${S.sort === "rand" ? " selected" : ""}>随机打乱顺序</option>
+          <option value="new"${S.sort === "new" ? " selected" : ""}>最新的在前</option>
+          <option value="rand"${S.sort === "rand" ? " selected" : ""}>打乱顺序</option>
         </select>
       </div>
     </div>`;
 
     if (!slice.length) {
-      feedEl.innerHTML = `${headHTML}<div class="empty"><h3>当前条件下没有找到真题</h3><p>可以减少已选知识点、放宽年级/地区或清空搜索词再试试。</p><button type="button" class="btn btn-primary" data-zj-reset>清空筛选条件</button></div>`;
+      feedEl.innerHTML = `${headHTML}<div class="empty"><h3>这样选没有题</h3><p>少选几个知识点，或者换个年级、地区试试。</p><button type="button" class="btn btn-primary" data-zj-reset>清空筛选</button></div>`;
       return;
     }
 
     const ticket = ++pageTicket;
-    feedEl.innerHTML = `${headHTML}<div class="zj-loading"><div class="x-load" style="padding:10vh 20px"><i></i><p>正在加载本页 ${slice.length} 道真题与配图…</p></div></div>`;
+    feedEl.innerHTML = `${headHTML}<div class="zj-loading"><div class="x-load" style="padding:10vh 20px"><i></i></div></div>`;
 
     const pIds = [...new Set(slice.map((x) => x.paperId))];
     const jobs = pIds.map((id) => D.load(id).catch(() => null));
@@ -962,9 +920,9 @@
 
     const inSet = new Set(getBasket().items);
     const pagerHTML = totalPages > 1 ? `<div class="zj-pager">
-      <button type="button" class="btn btn-sm" data-zj-pg="${S.page - 1}"${S.page <= 1 ? " disabled" : ""}>← 上一页</button>
+      <button type="button" class="btn btn-sm" data-zj-pg="${S.page - 1}"${S.page <= 1 ? " disabled" : ""}>上一页</button>
       <span>第 <b>${S.page}</b> / ${totalPages} 页</span>
-      <button type="button" class="btn btn-sm" data-zj-pg="${S.page + 1}"${S.page >= totalPages ? " disabled" : ""}>下一页 →</button>
+      <button type="button" class="btn btn-sm" data-zj-pg="${S.page + 1}"${S.page >= totalPages ? " disabled" : ""}>下一页</button>
     </div>` : "";
 
     rootEl.querySelector("#zjFeed").innerHTML = `${headHTML}
@@ -977,119 +935,32 @@
     const qtCounts = {};
     ITEMS.forEach((x) => { if (matchesFilters(x, "qType")) qtCounts[x.qType] = (qtCounts[x.qType] || 0) + 1; });
     const qtList = qTypesFor(S.subject, qtCounts);
-    const presets = PRESETS[S.subject] || [];
+    const presets = PRESETS[S.subject] || [], say = (c) => Object.entries(c).map(([k, v]) => `${v} 道${k}`).join("，"), same = (c) => Object.entries(c).every(([k, v]) => Number(S.autoCounts[k]) === v) && Object.entries(S.autoCounts).every(([k, v]) => !Number(v) || c[k]);
     const totalWant = qtList.reduce((n, qt) => n + (Number(S.autoCounts[qt]) || 0), 0);
-
-    return `<section class="panel zj-auto-panel">
-      <div class="pol-sec-h">
-        <div>
-          <h2>一键智能组卷 · ${esc(S.subject)}${S.grade ? `（${esc(S.grade)}）` : ""}</h2>
-          <p>在左侧勾选想考查的知识点（不勾选默认覆盖全部知识点），选择快捷模板或自定义各题型数量，系统自动从全站济南真题中按知识点均衡抽题并装入右侧试题篮。</p>
-        </div>
-        <span class="sc-acc is-exact">自动均衡抽题 · 去重防重复</span>
-      </div>
-
-      <div class="zj-auto-sec">
-        <h3>① 选一套快捷组卷模板（可再手动微调）</h3>
-        <div class="zj-preset-grid">
-          ${presets.map((pr, idx) => `<button type="button" class="zj-preset-card" data-zj-preset="${idx}">
-            <b>${esc(pr.name)}</b>
-            <span>${esc(pr.desc)}</span>
-          </button>`).join("")}
-        </div>
-      </div>
-
-      <div class="zj-auto-sec">
-        <h3>② 自定义各题型题量（当前条件各题型可用库存在右侧显示）</h3>
-        <div class="zj-stepper-grid">
-          ${qtList.map((qt) => {
-            const avail = qtCounts[qt] || 0;
-            const val = Math.min(avail, Number(S.autoCounts[qt]) || 0);
-            return `<div class="zj-stepper">
-              <div><b>${esc(qt)}</b><span>可用 ${avail} 题</span></div>
-              <div class="zj-step-ctrl">
-                <button type="button" data-zj-step="${esc(qt)}" data-zj-d="-1" aria-label="减少${esc(qt)}">−</button>
-                <input type="number" min="0" max="${Math.min(30, avail)}" value="${val}" data-zj-step-inp="${esc(qt)}" aria-label="${esc(qt)}数量" />
-                <button type="button" data-zj-step="${esc(qt)}" data-zj-d="1" aria-label="增加${esc(qt)}">＋</button>
-              </div>
-            </div>`;
-          }).join("")}
-        </div>
-      </div>
-
-      <div class="zj-auto-sec">
-        <h3>③ 抽题策略与当前考点范围</h3>
-        <div class="zj-strat-row">
-          <button type="button" class="zj-chip-tog${S.autoPreferNew ? " on" : ""}" data-zj-strat="autoPreferNew">优先 2025–2026 最新真题</button>
-          <button type="button" class="zj-chip-tog${S.autoPreferSol ? " on" : ""}" data-zj-strat="autoPreferSol">优先含逐题分步精讲</button>
-          <button type="button" class="zj-chip-tog${S.autoSkipDone ? " on" : ""}" data-zj-strat="autoSkipDone">尽量避开已做完试卷</button>
-        </div>
-        <p class="sc-p" style="margin-top:10px">当前考查知识点范围：${S.topics.size ? `<b>${[...S.topics].map(esc).join("、")}</b>（共 ${S.topics.size} 个考点，按考点轮询均衡抽题）` : `<b>全部${esc(S.subject)}知识点</b>（可在左侧目录树多选聚焦特定章节）`}。</p>
-      </div>
-
-      <div class="zj-auto-go">
-        <button type="button" class="btn btn-primary btn-lg" data-zj-gen${totalWant <= 0 ? " disabled" : ""}>一键智能生成试卷（共 ${totalWant} 题） →</button>
-        <button type="button" class="btn" data-zj-tab="pick">切回自由逐题挑选</button>
-      </div>
+    return `<section class="panel xf-sheet zj-auto-panel">
+      <section class="xf-sec"><h2>选一种</h2><div class="zj-preset-grid">${presets.map((pr, i) => `<button type="button" class="zj-preset-card${same(pr.counts) ? " on" : ""}" data-zj-preset="${i}"><b>${esc(pr.name)}</b><span>${esc(say(pr.counts))}</span></button>`).join("")}</div></section>
+      <section class="xf-sec"><h2>每种题几道</h2><ul class="zj-stepper-grid">${qtList.map((qt) => { const n = qtCounts[qt] || 0, v = Math.min(n, Number(S.autoCounts[qt]) || 0); return `<li class="zj-stepper"><b>${esc(qt)}</b><span>有 ${n} 道</span><div class="zj-step-ctrl"><button type="button" data-zj-step="${esc(qt)}" data-zj-d="-1" aria-label="减一道${esc(qt)}">−</button><input type="number" inputmode="numeric" min="0" max="${Math.min(30, n)}" value="${v}" data-zj-step-inp="${esc(qt)}" aria-label="${esc(qt)}几道" /><button type="button" data-zj-step="${esc(qt)}" data-zj-d="1" aria-label="加一道${esc(qt)}">＋</button></div></li>`; }).join("")}</ul></section>
+      <section class="xf-sec"><h2>考什么</h2><div><p class="zj-scope">${S.topics.size ? `${[...S.topics].map(esc).join("、")}。题目会平均分到这几个知识点上。` : `全部${esc(S.subject)}知识点。只想考几个的话，在知识点那一栏里选。`}</p><div class="xf-ds is-in">${[["autoPreferNew", "先出近两年的题"], ["autoSkipDone", "不出做过的卷子里的题"]].map(([k, t]) => `<button type="button" class="${S[k] ? "on" : ""}" data-zj-strat="${k}" aria-pressed="${Boolean(S[k])}">${t}</button>`).join("")}</div></div></section>
+      <div class="wd-act"><button type="button" class="btn btn-primary btn-lg" data-zj-gen${totalWant <= 0 ? " disabled" : ""}>出一套，${totalWant} 道题</button></div>
     </section>`;
   }
 
   // ==================== 已保存的组卷 ====================
   function renderSavedPanelHTML() {
-    if (!savedPapers.length) {
-      return `<div class="empty"><h3>还没有保存过的自定义试卷</h3><p>在「自由选题组卷」或「一键智能组卷」挑好题后，点击右侧试题篮的「保存组卷」，就能随时回来重做或再次下载 Word。</p><button type="button" class="btn btn-primary" data-zj-tab="auto">去一键智能组卷 →</button></div>`;
-    }
-    return `<div class="zj-saved-grid">
-      ${savedPapers.map((sp) => `<article class="panel zj-saved-card">
-        <div class="zj-sv-top">
-          <span class="qc-inline-tag">${esc(sp.subject)}</span>
-          <span class="sc-pill">${esc(sp.grade || "初中")}</span>
-          <span class="sc-pill">${sp.items.length} 题/篇</span>
-          <em>${esc(String(sp.createdAt || "").slice(0, 10))}</em>
-        </div>
-        <h3>${esc(sp.title)}</h3>
-        <div class="zj-sv-acts">
-          <button type="button" class="btn btn-primary btn-sm" data-zj-sv-do="${esc(sp.id)}">在线作答 →</button>
-          <button type="button" class="btn btn-sm" data-zj-sv-word="${esc(sp.id)}">${E.ICO.down}下载 Word</button>
-          <button type="button" class="btn btn-sm" data-zj-sv-share="${esc(sp.id)}">分享链接</button>
-          <button type="button" class="btn btn-sm" data-zj-sv-load="${esc(sp.id)}">载入编辑</button>
-          <button type="button" class="btn-link" data-zj-sv-del="${esc(sp.id)}" style="color:var(--bad);margin-left:auto">删除</button>
-        </div>
-      </article>`).join("")}
-    </div>`;
+    if (!savedPapers.length) return '<div class="panel empty"><h3>还没有存过卷子</h3><p>挑好题以后点“存起来”，以后随时可以再做。</p><button type="button" class="btn btn-primary" data-zj-tab="auto">让它出一套</button></div>';
+    return `<div class="panel xf-sheet zj-saved">${savedPapers.map((sp) => `<article><div><h3>${esc(sp.title)}</h3><p>${esc(sp.subject)}，${esc(sp.grade || "初中")}，${sp.items.length} 题，${esc(String(sp.createdAt || "").slice(0, 10))} 存的</p></div><div class="zj-sv-acts"><button type="button" class="btn btn-primary" data-zj-sv-do="${esc(sp.id)}">在线做</button><button type="button" class="btn" data-zj-sv-word="${esc(sp.id)}">下载</button><button type="button" class="btn" data-zj-sv-share="${esc(sp.id)}">分享</button><button type="button" class="btn" data-zj-sv-load="${esc(sp.id)}">改题目</button><button type="button" class="btn-link" data-zj-sv-del="${esc(sp.id)}">删除</button></div></article>`).join("")}</div>`;
   }
 
   function renderAll() {
     if (!rootEl) return;
-    const subItems = subjectPool();
-    const topicCnt = new Set(subItems.map((x) => x.topic)).size;
-    const bCount = getBasket().items.length;
-
-    rootEl.innerHTML = `<div class="page-t sc-page-t">
-        <div>
-          <div class="sc-title-row"><h1>智能组卷中心</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>全 9 科济南真题库</b><i>${ITEMS.length.toLocaleString("en-US")} 题/篇</i></span></div>
-          <p>自由按学科、年级、多选知识点、精确题型与历年区考来源挑题或一键智能组卷；组好后支持直接在线作答自动批改，或一键导出印刷级 Word（原卷 / 原题＋精讲）。</p>
-        </div>
-        <div class="sc-mode-tabs zj-mode-tabs" role="tablist" aria-label="组卷模式切换">
-          <button type="button" class="sc-mode-tab${S.tab === "pick" ? " on" : ""}" data-zj-tab="pick">自由选题组卷</button>
-          <button type="button" class="sc-mode-tab is-accent${S.tab === "auto" ? " on" : ""}" data-zj-tab="auto">一键智能组卷</button>
-          <button type="button" class="sc-mode-tab${S.tab === "saved" ? " on" : ""}" data-zj-tab="saved">我的组卷 <i>${savedPapers.length}</i></button>
-          <a class="sc-mode-tab" href="#/study/weak?s=${encodeURIComponent(S.subject)}">按薄弱点出卷 ↗</a>
-        </div>
-      </div>
-
-      <div class="stats sc-stats">
-        <div><b>${subItems.length.toLocaleString("en-US")}</b><span>${esc(S.subject)}可用真题/篇目</span></div>
-        <div><b>${topicCnt} 个</b><span>${esc(S.subject)}核心知识点</span></div>
-        <div><b id="zjStatBasket">${bCount} 题</b><span>当前${esc(S.subject)}试题篮</span></div>
-        <div><b>在线 + Word</b><span>支持原卷与原题＋精讲导出</span></div>
-      </div>
-
+    const bCount = getBasket().items.length, tab = (k, t) => `<a href="#/zujuan?mode=${k}" data-zj-tab="${k}"${S.tab === k ? ' class="on" aria-current="page"' : ""}>${t}</a>`;
+    rootEl.innerHTML = `<nav class="xf-nav zj-nav" aria-label="组卷">${tab("pick", "自己挑题")}${tab("auto", "自动出一套")}${tab("saved", `存下来的${savedPapers.length ? ` ${savedPapers.length}` : ""}`)}</nav>
+      <div class="xf-h"><h1>${S.tab === "pick" ? "自己挑题" : S.tab === "auto" ? "自动出一套" : "存下来的卷子"}</h1><p>${S.tab === "pick" ? "看到合适的题就加入，选好以后可以在线做，也可以下载。题目都来自济南的试卷。" : S.tab === "auto" ? "选一种样子，题目会平均分到每个知识点上。出好以后还能换题。" : "只存在这台设备的浏览器里。"}</p></div>
       ${S.tab !== "saved" ? `${filtersHTML()}
       ${S.tab === "pick" ? `<div class="search zj-search">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input type="search" id="zjQ" value="${esc(S.q)}" placeholder="搜知识点、真题区县或年份，如：二次函数 历下 2026 / 欧姆定律 一模 / 阅读理解" autocomplete="off" aria-label="搜索组卷题目" />
-        <button type="button" class="x-ic${S.q ? "" : " hidden"}" data-zj-clearq aria-label="清空搜索">${E.ICO.x}</button>
+        <input type="search" id="zjQ" value="${esc(S.q)}" placeholder="找题，比如：二次函数 历下 2026" autocomplete="off" aria-label="找题" />
+        <button type="button" class="x-ic${S.q ? "" : " hidden"}" data-zj-clearq aria-label="清空">${E.ICO.x}</button>
       </div>` : ""}
       <div class="zj-layout">
         ${treeHTML()}
@@ -1099,8 +970,8 @@
         ${basketHTML()}
       </div>
       <div class="zj-m-bar" id="zjMBar">
-        <button type="button" class="btn btn-sm" data-zj-tog-tree>考点 (${S.topics.size || "全部"})</button>
-        <button type="button" class="btn btn-primary btn-sm" data-zj-open-basket>${esc(S.subject)}试题篮（<b>${bCount}</b> 题）· 生成/导出</button>
+        <button type="button" class="btn btn-sm" data-zj-tog-tree>选知识点${S.topics.size ? `（${S.topics.size}）` : ""}</button>
+        <button type="button" class="btn btn-primary btn-sm" data-zj-open-basket>选好的题 <b>${bCount}</b></button>
       </div>` : renderSavedPanelHTML()}`;
 
     if (S.tab === "pick") renderFeedAsync();
@@ -1111,8 +982,6 @@
     const old = rootEl.querySelector("#zjBasket");
     if (old) old.outerHTML = basketHTML();
     const bCount = getBasket().items.length;
-    const st = rootEl.querySelector("#zjStatBasket");
-    if (st) st.textContent = `${bCount} 题`;
     const mb = rootEl.querySelector("#zjMBar b");
     if (mb) mb.textContent = String(bCount);
   }
@@ -1127,8 +996,8 @@
       card.classList.toggle("is-picked", on);
       const btn = card.querySelector("[data-zj-pick]");
       if (btn) {
-        btn.className = `btn btn-sm ${on ? "on" : "btn-primary"}`;
-        btn.textContent = on ? "✓ 已在试题篮（移出）" : "＋ 加入试题篮";
+        btn.className = `btn${on ? " on" : ""}`;
+        btn.textContent = on ? "已加入" : "加入";
       }
     });
   }
@@ -1151,10 +1020,10 @@
     const b = getBasket(sub);
     const keys = customKeys || b.items;
     const title = customTitle || b.title || defaultPaperTitle(sub, keys);
-    if (!keys || !keys.length) { UI.toast("请先往试题篮加入题目"); return; }
-    UI.toast(mode === "word" ? "正在打包试卷并准备 Word 导出…" : "正在组装试卷，马上进入在线作答…");
+    if (!keys || !keys.length) { UI.toast("先选几道题"); return; }
+    UI.toast(mode === "word" ? "正在准备下载" : "正在准备卷子");
     const paper = await buildAssembledPaper(title, keys, sub);
-    if (!paper) { UI.toast("试卷组装失败，请检查网络后重试"); return; }
+    if (!paper) { UI.toast("卷子没有准备好，看看网络再试一次"); return; }
     if (mode === "word") E.openExportModal(paper);
     else if (window.QCApp && window.QCApp.openCustomPaper) window.QCApp.openCustomPaper(paper);
     else E.openVirtual(paper);
@@ -1182,7 +1051,7 @@
         S.autoCounts[k] = v;
         const btn = rootEl.querySelector("[data-zj-gen]");
         const tot = Object.values(S.autoCounts).reduce((a, b2) => a + (Number(b2) || 0), 0);
-        if (btn) { btn.disabled = tot <= 0; btn.textContent = `一键智能生成试卷（共 ${tot} 题） →`; }
+        if (btn) { btn.disabled = tot <= 0; btn.textContent = `出一套，${tot} 道题`; }
       }
     });
 
@@ -1202,9 +1071,10 @@
         return;
       }
 
-      const b = e.target.closest("button");
+      const b = e.target.closest("button, a[data-zj-tab]");
       if (!b) return;
       const d = b.dataset;
+      if (b.tagName === "A") e.preventDefault();
 
       if ("zjFull" in d) {
         const k = d.zjFull;
@@ -1230,8 +1100,6 @@
       if ("zjGrade" in d) { S.grade = S.grade === d.zjGrade ? "" : d.zjGrade; S.page = 1; refreshWorkspace(); return; }
       if ("zjQt" in d) { S.qType = S.qType === d.zjQt ? "" : d.zjQt; S.page = 1; refreshWorkspace(); return; }
       if ("zjEt" in d) { S.examType = S.examType === d.zjEt ? "" : d.zjEt; S.page = 1; refreshWorkspace(); return; }
-      if ("zjImg" in d) { S.onlyImg = !S.onlyImg; S.page = 1; refreshWorkspace(); return; }
-      if ("zjSol" in d) { S.onlySol = !S.onlySol; S.page = 1; refreshWorkspace(); return; }
       if ("zjClearq" in d) { S.q = ""; S.page = 1; const inp = rootEl.querySelector("#zjQ"); if (inp) inp.value = ""; b.classList.add("hidden"); refreshWorkspace(); return; }
       if ("zjReset" in d) {
         S.topics.clear(); S.qType = ""; S.examType = ""; S.district = ""; S.year = ""; S.onlyImg = false; S.onlySol = false; S.q = ""; S.page = 1;
@@ -1277,7 +1145,7 @@
       }
       if ("zjPick" in d) {
         const added = toggleBasketItem(d.zjPick);
-        UI.toast(added ? "已加入试题篮" : "已从试题篮移出");
+        UI.toast(added ? "已加入" : "已去掉");
         refreshBasketAndButtons();
         return;
       }
@@ -1289,7 +1157,7 @@
           if (!bk.items.includes(it.key) && bk.items.length < 60) { bk.items.push(it.key); added++; }
         });
         persistBaskets();
-        UI.toast(added ? `已将本页 ${added} 题加入试题篮` : "本页题目都已在试题篮中");
+        UI.toast(added ? `加入了 ${added} 道题` : "这一页的题都加过了");
         refreshBasketAndButtons();
         return;
       }
@@ -1310,7 +1178,7 @@
         bk.items = []; bk.title = "";
         persistBaskets();
         refreshBasketAndButtons();
-        UI.toast("已清空当前学科试题篮");
+        UI.toast("清空了");
         return;
       }
       if ("zjPreset" in d) {
@@ -1332,7 +1200,7 @@
       }
       if ("zjStrat" in d) {
         S[d.zjStrat] = !S[d.zjStrat];
-        b.classList.toggle("on", Boolean(S[d.zjStrat]));
+        b.classList.toggle("on", Boolean(S[d.zjStrat])); b.setAttribute("aria-pressed", String(Boolean(S[d.zjStrat])));
         return;
       }
       if ("zjGen" in d) { runAutoGenerate(); return; }
@@ -1351,9 +1219,8 @@
         savedPapers.unshift(rec);
         savedPapers = savedPapers.slice(0, 40);
         saveLS(KEY_SAVED, savedPapers);
-        UI.toast(`已保存组卷「${title}」，可在“我的组卷”随时重做或导出`);
-        const tabBadge = rootEl.querySelector('[data-zj-tab="saved"] i');
-        if (tabBadge) tabBadge.textContent = String(savedPapers.length);
+        UI.toast("存好了，在“存下来的”里");
+        const nav = rootEl.querySelector('.zj-nav [data-zj-tab="saved"]'); if (nav) nav.textContent = `存下来的 ${savedPapers.length}`;
         return;
       }
       if ("zjSvDo" in d) {
@@ -1379,7 +1246,7 @@
           persistBaskets();
           S.tab = "pick";
           renderAll();
-          UI.toast(`已载入「${sp.title}」到试题篮`);
+          UI.toast("题目都放到“选好的题”里了");
         }
         return;
       }
@@ -1387,7 +1254,7 @@
         savedPapers = savedPapers.filter((x) => x.id !== d.zjSvDel);
         saveLS(KEY_SAVED, savedPapers);
         renderAll();
-        UI.toast("已删除该份保存的组卷");
+        UI.toast("删掉了");
         return;
       }
     });
@@ -1408,9 +1275,9 @@
       S.page = 1;
     }
     if (!DATA) {
-      el.innerHTML = `<div class="page-t"><div><h1>智能组卷中心</h1><p>正在加载全站 9 学科、14,600+ 济南真题组卷索引…</p></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = '<div class="x-load"><i></i></div>';
       try { await ensureLoaded(); } catch {
-        el.innerHTML = `<div class="page-t"><h1>智能组卷中心</h1></div><div class="empty"><h3>组卷题库目录没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>`;
+        el.innerHTML = '<div class="empty"><h3>没有加载出来</h3><p>看看网络，再试一次。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>';
         return;
       }
     }
@@ -1448,9 +1315,9 @@
   }
 
   function shareCustomPaper(title, keys, subject) {
-    if (!window.QCShare) { UI.toast("分享模块未就绪"); return; }
+    if (!window.QCShare) { UI.toast("分享没有打开，刷新页面再试"); return; }
     const valid = (keys || []).filter((k) => BY_KEY.has(k));
-    if (!valid.length) { UI.toast("请先往试题篮加入题目"); return; }
+    if (!valid.length) { UI.toast("先选几道题"); return; }
     const idxMap = new Map();
     ITEMS.forEach((it, i) => idxMap.set(it.key, i));
     const indices = valid.map((k) => idxMap.get(k)).filter((i) => i !== undefined);
@@ -1465,18 +1332,18 @@
   }
 
   async function openSharedCode(code) {
-    if (!window.QCShare) { UI.toast("分享解码模块未加载"); location.hash = "#/zujuan"; return; }
+    if (!window.QCShare) { UI.toast("分享没有打开，刷新页面再试"); location.hash = "#/zujuan"; return; }
     const payload = window.QCShare.decodeSharePayload(code);
     if (!payload || !Array.isArray(payload.r) || !payload.r.length) {
-      UI.toast("分享链接无效或已损坏");
+      UI.toast("这个分享链接打不开");
       location.hash = "#/zujuan";
       return;
     }
-    try { await ensureLoaded(); } catch { UI.toast("题库目录加载失败，请刷新重试"); return; }
+    try { await ensureLoaded(); } catch { UI.toast("没有加载出来，刷新页面再试"); return; }
     const keys = payload.r.map((i) => ITEMS[i] && ITEMS[i].key).filter(Boolean);
-    if (!keys.length) { UI.toast("分享链接中的题目已更新，请重新生成分享"); location.hash = "#/zujuan"; return; }
+    if (!keys.length) { UI.toast("这个链接太旧了，请重新分享一次"); location.hash = "#/zujuan"; return; }
     const paper = await buildAssembledPaper(payload.t || "济南本地题库分享试卷", keys, payload.s || ITEMS[payload.r[0]].subject);
-    if (!paper) { UI.toast("试卷加载失败，请检查网络重试"); location.hash = "#/zujuan"; return; }
+    if (!paper) { UI.toast("卷子没有加载出来，看看网络再试一次"); location.hash = "#/zujuan"; return; }
     if (window.QCApp && window.QCApp.openCustomPaper) window.QCApp.openCustomPaper(paper);
     else E.openVirtual(paper);
   }

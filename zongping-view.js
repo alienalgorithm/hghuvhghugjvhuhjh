@@ -48,7 +48,7 @@
   function pickHTML() {
     const g = (k, t, l) => `<div class="xf-fr"><span>${t}</span><div role="group" aria-label="${t}">${l.map(([v, n]) => `<button type="button" class="${S[k] === v ? "on" : ""}" aria-pressed="${S[k] === v}" data-zp-k="${k}" data-zp-v="${v}">${n}</button>`).join("")}</div></div>`;
     const lv = [["A", "A"], ["B", "B"], ["C", "C"], ["D", "D 或更低"]];
-    return `<div class="xf-zp" id="zpPick">${g("bio", "生物等级", lv)}${g("geo", "地理等级", lv)}${g("zs", "综合素质评价", [["A", "总评是 A"], ["X", "不是 A"]])}</div>`;
+    return `<div class="zp-pick" id="zpPick">${g("bio", "生物等级", lv)}${g("geo", "地理等级", lv)}${g("zs", "综合素质评价", [["A", "总评是 A"], ["X", "不是 A"]])}</div>`;
   }
 
   function page(el) {

@@ -6,6 +6,7 @@
   "use strict";
 
   const STORE_KEY = "quancheng_vocab_v1";
+  const titleOf = (p) => { const x = !p.virtual && window.QCFind && window.QCData && window.QCData.get(p.id); return x && x.k ? window.QCFind.label(x) : p.shortTitle || p.title; };
   const DEFAULT_BOOK = { id: "default", name: "我的单词本" };
   // ==================== 存储与记忆模型迁移 ====================
   function todayStr() {
@@ -47,7 +48,7 @@
   }
   let store = loadStore();
   function save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) { toast("浏览器存储空间不足，单词本未能保存"); }
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) { toast("浏览器存不下了，单词没有存上"); }
     updateBadges();
   }
   window.addEventListener("storage", (e) => {
@@ -146,7 +147,7 @@
   function resolveRealPaperSource(paper, sec, qNum) {
     if (!paper) return null;
     if (!paper.virtual && paperById(paper.id)) {
-      return { paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
+      return { paperId: paper.id, paperTitle: titleOf(paper), secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
     }
     if (sec && sec.fromPaper && paperById(sec.fromPaper.paperId)) {
       const fp = sec.fromPaper;
@@ -157,7 +158,7 @@
     if (qHit && qHit.from) {
       return { paperId: qHit.from.paperId, paperTitle: qHit.from.title, secId: qHit.from.secId, secTitle: shortSecTitle(qHit.from.secTitle), q: String(qHit.from.num || "") };
     }
-    return { paperId: "", paperTitle: paper.shortTitle || paper.title, secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
+    return { paperId: "", paperTitle: titleOf(paper), secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
   }
   function buildDictIndex() {
     if (dict) return;
@@ -355,7 +356,7 @@
       if (e.target.closest("[data-vb-create]")) {
         const inp = pop.querySelector("[data-vb-newname]");
         const b = createBook(inp && inp.value);
-        if (!b) { toast("请先输入单词本名称"); inp && inp.focus(); return; }
+        if (!b) { toast("先起个名字"); inp && inp.focus(); return; }
         addEntry(payload, b.id); toast(`已新建《${b.name}》并加入`); closePop(); onDone && onDone();
       }
     });
@@ -460,7 +461,7 @@
       if (wd) { zh = wd.zh; pos = wd.pos || ""; }
     }
     if (!zh) { const d = lookup(text); if (d) { zh = d.zh; pos = pos || d.pos; } }
-    return { w: text, pos, zh, ex: { en, zh: enzh, wzh: zh, q: (realSrc && realSrc.q) || "", paperId: (realSrc && realSrc.paperId) || "", paperTitle: (realSrc && realSrc.paperTitle) || paper.shortTitle || paper.title, secId: (realSrc && realSrc.secId) || secId, secTitle: (realSrc && realSrc.secTitle) || shortSecTitle(sec && sec.title), at: Date.now() }, paper };
+    return { w: text, pos, zh, ex: { en, zh: enzh, wzh: zh, q: (realSrc && realSrc.q) || "", paperId: (realSrc && realSrc.paperId) || "", paperTitle: (realSrc && realSrc.paperTitle) || titleOf(paper), secId: (realSrc && realSrc.secId) || secId, secTitle: (realSrc && realSrc.secTitle) || shortSecTitle(sec && sec.title), at: Date.now() }, paper };
   }
   function onSelectionEnd() {
     setTimeout(() => {
@@ -529,7 +530,7 @@
   // ==================== 发音 ====================
   function speak(text, rate) {
     try {
-      if (!window.speechSynthesis) { toast("当前浏览器不支持朗读"); return; }
+      if (!window.speechSynthesis) { toast("这个浏览器不能朗读"); return; }
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(String(text || "").replace(/\bsth\.?/g, "something").replace(/\bsb\.?/g, "somebody"));
       u.lang = "en-US";
@@ -566,7 +567,7 @@
           const x = e.examples[0] || {};
           return `<tr><td><p data-jc="left">${i + 1}. <b>${esc(e.w)}</b> <span class="dim">${esc(e.pos || "")}</span></p></td><td><p data-jc="left">${esc(e.zh || "")}</p>${e.note ? `<p data-jc="left"><span class="dim">助记：${esc(e.note)}</span></p>` : ""}</td><td>${x.en ? `<p data-jc="left">${highlight(noLead(x.en), e.w).replace(/<(\/?)mark>/g, "<$1u>")}</p>` : ""}${x.zh ? `<p data-jc="left"><span class="dim">${highlightZh(noLead(x.zh), x.wzh || e.zh).replace(/<(\/?)mark>/g, "<$1u>")}</span></p>` : ""}${x.paperTitle ? `<p data-jc="left"><span class="dim">${esc(x.paperTitle)}</span></p>` : ""}</td></tr>`;
         }).join("")}</table>`;
-    window.QuanchengExamEngine.loadDocx().then(() => window.QCDocx.save(html, name)).catch(() => toast("Word 没有生成出来，请检查网络后再试"));
+    window.QuanchengExamEngine.loadDocx().then(() => window.QCDocx.save(html, name)).catch(() => toast("没有下载成功，看看网络再试一次"));
   }
 
   function openExportPicker(bookId) {
