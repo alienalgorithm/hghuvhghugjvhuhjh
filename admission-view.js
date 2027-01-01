@@ -13,9 +13,9 @@
   const chip = (v) => { const x = V[v] || V.none; return `<span class="rx-v ${x[1]}">${x[0]}</span>`; };
 
   const ASK = {
-    own: "本区户口，有自己的房，怎么排？", house: "什么样的房子才算数？", lease: "租房能不能上？", grand: "老人的房子行不行？", slot: "一套房几年只能用一次？",
+    order: "报名的人多，先收谁？", own: "本区户口，有自己的房，怎么排？", house: "什么样的房子才算数？", lease: "租房能不能上？", grand: "老人的房子行不行？", slot: "一套房几年只能用一次？",
     when: "买房、落户有没有截止日期？", newhome: "新房还没交房，行不行？", migrantHouse: "外地户口，在本区买了房，行不行？", migrant: "外地户口，租房住，行不行？",
-    outsider: "济南别的区的户口，行不行？", transfer: "小学不在对口学校读，怎么转进来？", favor: "军人子女、拆迁的家庭，怎么安排？", docs: "要带什么材料？"
+    outsider: "济南别的区的户口，行不行？", sib: "家里有两个学生，能上同一所吗？", transfer: "小学不在对口学校读，怎么转进来？", favor: "军人子女、拆迁的家庭，怎么安排？", docs: "要带什么材料？"
   };
 
   const ready = () => A;
@@ -35,7 +35,9 @@
     if (!r || !r.a) return "";
     return `<details class="xf-qa"${open ? " open" : ""}><summary><b>${esc(ASK[k])}</b>${r.v ? chip(r.v) : ""}${r.s ? `<span>${esc(r.s)}</span>` : ""}</summary><div>${paras(r.a)}${yearTag(r.y)}</div></details>`;
   }
-  const paras = (t) => String(t).split("\n").map((x) => `<p>${esc(x)}</p>`).join("");
+  // 一段话开头的小标题（“第一批：”“槐荫区户口、有房：”）加粗，一眼能找到自己是哪一种
+  const HEAD = /^((?:第.[批片类]|[^，。：；（]{2,18}(?:的|户口|子女|有房|没有房|租房|学生|空位)))：(?=.)/;
+  const paras = (t) => String(t).split("\n").map((x) => `<p>${esc(x).replace(HEAD, "<b>$1</b>：")}</p>`).join("");
 
   // ---------- 对口小学和学区范围 ----------
   const primURL = (p) => `#/schools/ruxue?d=${encodeURIComponent(p.d)}&p=${encodeURIComponent(p.n)}`;
@@ -48,7 +50,7 @@
       ${p.x ? `<h4>图上标出的小区和街巷</h4><p>${esc(p.x)}</p>` : ""}
       ${p.no ? `<p class="xf-zno"><b>不算在内：</b>学区里的${esc(p.no)}，不在招生范围里。</p>` : ""}
       ${p.note ? `<p>${esc(p.note)}</p>` : ""}
-      ${p.addr || p.tel ? `<dl class="xf-za">${p.addr ? `<div><dt>地址</dt><dd>${esc(p.addr)}</dd></div>` : ""}${p.tel ? `<div><dt>电话</dt><dd>${esc(p.tel)}</dd></div>` : ""}</dl>` : ""}</div>`;
+      ${p.addr || p.tel || p.num ? `<dl class="xf-za">${p.num ? `<div><dt>招生</dt><dd>${A.year} 年一年级${esc(p.num)}</dd></div>` : ""}${p.addr ? `<div><dt>地址</dt><dd>${esc(p.addr)}</dd></div>` : ""}${p.tel ? `<div><dt>电话</dt><dd>${esc(p.tel)}</dd></div>` : ""}</dl>` : ""}</div>`;
     if (!m) return `<div class="xf-zm">${txt}</div>`;
     return `<div class="xf-zm ${wide ? "is-wide" : "is-side"}">${txt}
       <figure class="xf-zp"><button type="button" data-xf-map="${esc(m.f)}" data-w="${m.w}" data-h="${m.h}" data-t="${esc(p.n)}的学区" aria-label="放大看${esc(p.n)}的学区图"><img src="${esc(m.f)}.webp" width="${m.w}" height="${m.h}" loading="lazy" decoding="async" alt="${esc(p.n)}的学区图" /></button>
@@ -70,9 +72,10 @@
     const other = a.ways.filter((w) => !["feeder", "direct", "zone"].includes(w.t));
     const pub = sc.nature !== "民办", D = A.districts[d] || {}, prims = [];
     feeder.forEach((w) => (w.from || []).forEach((n) => { if (!prims.some((x) => x.n === n)) prims.push({ n, note: (w.notes || {})[n] || "" }); }));
-    const keys = ["own", "lease", "grand", "house", "slot", "when", "newhome", "migrantHouse", "migrant", "outsider", "transfer", "favor"].filter((k) => rule(d, k));
+    const keys = Object.keys(ASK).filter((k) => rule(d, k));
     return `<section class="xf-sec" id="rx"><h2>怎么进这所学校</h2><div>
       <p class="xf-big">${esc(a.line)}</p>
+      ${a.num ? `<p class="xf-p">${A.year} 年初一${esc(a.num)}。</p>` : ""}
       ${a.more ? paras(a.more).replace(/<p>/g, '<p class="xf-p">') : ""}
       ${a.tight ? `<p class="xf-warn">${esc(a.tight)}</p>` : ""}
       ${zone.length ? `<h3>初中的招生范围</h3><ul class="xf-prims">${zone.map((w) => `<li class="xf-prim"><p>${esc(w.zone)}</p>${w.note ? `<em>${esc(w.note)}</em>` : ""}${yearTag(w.y)}</li>`).join("")}</ul>` : ""}
@@ -82,8 +85,8 @@
       <p class="xf-note">${a.phone ? `学校电话 <b>${esc(a.phone)}</b>。` : ""}${D.phone && D.phone.a ? `${esc(d)}招生咨询电话 <b>${esc(D.phone.a)}</b>。` : ""}规定每年都可能变，买房、报名以前先打电话问清楚。</p>
     </div></section>`;
   }
-  // 学校页只露最常问的五条，其余收起来；总页全部露出
-  const TOP = ["own", "lease", "grand", "slot", "transfer"];
+  // 学校页只露最常问的几条，其余收起来；总页全部露出
+  const TOP = ["order", "own", "lease", "grand", "slot", "transfer"];
   const foldQA = (d, l) => (l.length ? `<details class="xf-fold"><summary>看另外 ${l.length} 个问题</summary><div class="xf-qas">${l.map((k) => qa(d, k)).join("")}</div></details>` : "");
   const WAY = { lottery: "电脑派位", test: "测评录取", staff: "职工子女、合作单位", migrant: "随迁子女", other: "其他" };
 
@@ -100,7 +103,7 @@
 
   const mark = (t, ws) => ws.reduce((s, w) => (w ? s.split(esc(w)).join(`<mark>${esc(w)}</mark>`) : s), esc(t));
   const schLink = (id) => { const s = window.QCSchools._h.byId(id); return s ? `<a href="#/schools/${esc(id)}">${esc(s.name)}</a>` : ""; };
-  const upHTML = (p) => ((p.to || []).length ? p.to.map(schLink).join("、") : (p.toName ? `<span>${esc(p.toName)}</span>` : "<span>暂无相关信息</span>"));
+  const upHTML = (p) => ((p.to || []).length ? p.to.map(schLink).concat(p.toName ? esc(p.toName) : []).join("、") : (p.toName ? `<span>${esc(p.toName)}</span>` : "<span>暂无相关信息</span>"));
   function findHTML() {
     const ws = G.q.trim().split(/\s+/).filter(Boolean);
     if (!ws.length) return "";
@@ -136,7 +139,7 @@
   function primPage(el) {
     const p = primOf(G.p, G.d), d = p.d, D = A.districts[d] || {}, up = (p.to || []).map((id) => window.QCSchools._h.byId(id)).filter(Boolean);
     const same = A.primaries.filter((x) => x !== p && x.d === d && ((x.to || []).some((id) => (p.to || []).includes(id)) || (p.toName && x.toName === p.toName)));
-    const big = up.length ? `毕业直接升${up.map((s) => `<a href="#/schools/${esc(s.id)}">${esc(s.name)}</a>`).join("或者")}，不考试。` : esc(p.toNote || "毕业升哪所初中，暂无相关信息。");
+    const big = up.length ? `毕业直接升${up.map((s) => `<a href="#/schools/${esc(s.id)}">${esc(s.name)}</a>`).concat(p.toName ? esc(p.toName) : []).join("或者")}，不考试。` : esc(p.toNote || "毕业升哪所初中，暂无相关信息。");
     el.innerHTML = `${window.QCHighSchools ? window.QCHighSchools.topTabsHTML("ruxue") : ""}
       <p class="xf-crumb"><a href="#/schools/ruxue?d=${encodeURIComponent(d)}">← 怎么进初中</a></p>
       <header class="xf-h"><h1>${esc(p.n)}</h1><p>${esc(d)}　小学</p></header>
