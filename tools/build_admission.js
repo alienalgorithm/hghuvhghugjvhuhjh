@@ -15,11 +15,12 @@ const files = fs.readdirSync(dir).filter((f) => /^[a-z]+\.json$/.test(f)).sort((
 // 网站上不写“孩子”（学生自己也在看，写“学生”）；不写“没查到”，没有就说“暂无相关信息”；也不写资料是从哪里来的
 const WORDS = /孩子|没查到|未查到|查不到|查无|据悉|官网|网传|来源[:：]|核实|公示显示|https?:|undefined|null/;
 const look = (v, at) => { if (typeof v === "string") { if (WORDS.test(v)) bad.push(`${at}：用词不对 → ${v.slice(0, 40)}`); } else if (v && typeof v === "object") Object.keys(v).forEach((k) => look(v[k], `${at}.${k}`)); };
+const hints = [];
 for (const f of files) {
   const j = read(f), names = new Set(j.primaries.map((p) => p.n));
   look(j, j.d);
   if (names.size !== j.primaries.length) bad.push(`${j.d}：小学重名`);
-  out.year = Math.max(out.year, j.year); out.hint = out.hint || j.hint;
+  out.year = Math.max(out.year, j.year); hints.push(...j.hint.split("、").slice(0, files.length > 1 ? 2 : 3));
   out.districts[j.d] = j.rules;
   ["how", "own", "lease", "house", "transfer", "phone"].forEach((k) => { if (!j.rules[k] || !j.rules[k].a) bad.push(`${j.d}：少了 ${k}`); });
   for (const s of by.values()) if (s.district === j.d && !j.schools[s.id]) bad.push(`${j.d}：${s.name} 没有写怎么进`);
@@ -35,10 +36,13 @@ for (const f of files) {
   j.primaries.forEach((p) => {
     (p.to || []).forEach((id) => { if (!j.schools[id] || !j.schools[id].ways.some((w) => (w.from || []).includes(p.n))) bad.push(`${p.n} → ${id} 两边对不上`); });
     if (!(p.to || []).length && !p.toNote) bad.push(`${p.n}：没有写升哪所初中`);
+    // 学区图：看图用小的（名字.webp），放大看用大的（名字-b.webp），两张都要在，宽高要写对版面才不会跳
+    if (p.m) { ["", "-b"].forEach((x) => { if (!fs.existsSync(path.join(root, `${p.m.f}${x}.webp`))) bad.push(`${p.n}：少了学区图 ${p.m.f}${x}.webp`); }); if (!p.m.w || !p.m.h || !p.m.cap) bad.push(`${p.n}：学区图没有写宽高或者说明`); }
     if (!p.l && !p.z) bad.push(`${p.n}：没有写学区`);
     out.primaries.push(p);
   });
 }
+out.hint = hints.join("、");
 out.privates.forEach((p) => { look(p, p.n); if (p.id && !by.has(p.id)) bad.push(`民办：没有这所学校 ${p.id}`); });
 if (bad.length) { console.error(bad.join("\n")); process.exit(1); }
 fs.writeFileSync(path.join(root, "data/admission.js"), `window.QC_ADMISSION=${JSON.stringify(out)};\n`);
