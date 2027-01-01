@@ -42,6 +42,7 @@
   k: "代词指代：They 指前面植物",
   e: "容易受后面的 watermelon（西瓜）干扰错选 B，其实代词 They 应先到前面紧挨着的句子找复数名词。" },
 "24": {
+  z: "艺术队",
   ask: "问的是：#3 社团的名字填哪一个最合适。要把 #3 这一栏里的所有活动全部看完，选一个能全包住的名字。",
   m: [
     ["题目|#3 ________","先看活动内容",15,"taking photos and learning how to paint pictures","#3 这一栏一开头就问大家对 taking photos（拍照）和 learning how to paint pictures（学习画画）感不感兴趣，说明这里不止一项活动。","#3 ________","拍照和学习画画"],

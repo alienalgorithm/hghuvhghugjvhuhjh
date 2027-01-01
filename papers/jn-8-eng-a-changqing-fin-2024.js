@@ -1074,7 +1074,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "* 1 banana * 1/2 apple * 3 strawberries * 3/4 cup of milk * 4 ice cubes (冰块)",
+          "en": "• 1 banana • 1/2 apple • 3 strawberries • 3/4 cup of milk • 4 ice cubes (冰块)",
           "zh": "• 1 根香蕉　• 1/2 个苹果　• 3 颗草莓　• 3/4 杯牛奶　• 4 块冰块",
           "words": [
             {

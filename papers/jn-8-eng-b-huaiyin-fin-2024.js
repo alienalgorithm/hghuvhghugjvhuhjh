@@ -2011,8 +2011,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "▲ Delphine, an experienced host from Paris, has an answer.",
-          "zh": "▲ 来自巴黎、经验丰富的主人德尔菲娜有一个答案。",
+          "en": "[[39|Why do people agree to let a stranger sleep on their couch?]] Delphine, an experienced host from Paris, has an answer.",
+          "zh": "为什么人们愿意让陌生人睡在自己家的沙发上？来自巴黎、经验丰富的主人德尔菲娜有一个答案。",
           "words": [
             {
               "w": "experienced",

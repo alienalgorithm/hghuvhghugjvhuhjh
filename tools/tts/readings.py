@@ -52,11 +52,19 @@ SAY = {
     "johannes": "jOhˈɑnəs", "karin": "kˈæɹɪn", "kiki": "kˈiki", "kitt": "kˈɪt", "lech": "lˈɛk", "louisa": "luˈizə", "luisa": "luˈisə", "magdalene": "mˈæɡdəlˌin", "martine": "mɑɹtˈin", "macdonald": "məkdˈɑnᵊld", "nicolas": "nˈɪkələs", "palacio": "pəlˈɑsiO", "reif": "ɹˈIf", "schulz": "ʃˈʊlts",
     "schrager": "ʃɹˈAɡəɹ", "staten": "stˈætᵊn", "takeuchi": "tˌɑkAˈuʧi", "tobin": "tˈObɪn", "triomphe": "tɹiˈɔmf", "suntory": "sˈʌntɔɹi", "wong": "wˈɔŋ", "zara": "zˈɑɹə", "subic": "sˈubɪk", "fallon": "fˈælən", "vinke": "vˈɪŋkə", "muntang": "mˈuntɑŋ", "goenarto": "ɡunˈɑɹtO", "danning": "dˌɑnnˈiŋ",
     "strangeworlds": "stɹˈAnʤwˌɜɹldz", "busabout": "bˈʌsəbˌWt", "honesly": "ˈɑnəsli", "sabalenka": "sˌæbəlˈɛŋkə", "balestier": "bˌælɪstˈɪɹ", "malee": "mɑlˈi", "xizang": "ʃˌidzˈɑŋ", "st.": "sˌAnt",
+    # third group of papers (2027-01-01)
+    "mandela": "mændˈɛlə", "nina": "nˈinə", "misha": "mˈiʃə", "mishak": "mˈiʃæk", "lana": "lˈɑnə", "adena": "ədˈinə", "duan": "dwˈɑn", "rosie": "ɹˈOzi", "wiseman": "wˈIzmən", "ramesh": "ɹəmˈɛʃ",
+    "grisham": "ɡɹˈɪʃəm", "lebeau": "ləbˈO", "ridgway": "ɹˈɪʤwˌA", "schott": "ʃˈɑt", "schultz": "ʃˈʊlts", "tolstoy": "tˈOlstˌY", "miro": "mˈɪɹO", "nepal": "nəpˈɔl", "impresses": "ɪmpɹˈɛsᵻz", "illegal": "ɪlˈiɡᵊl",
+    "baikal-amur": "bIkˈɑlɑmˈʊɹ", "bulabog": "bˈuləbˌɔɡ", "dandenong": "dˈændənˌɔŋ", "buen": "bwˈɛn", "gombe": "ɡˈɑmbA", "hendarti": "hɛndˈɑɹTi", "kalf": "kˈɑlf", "kataria": "kətˈɑɹiə", "joao": "ʒwˈW", "pedru": "pˈAdɹu",
+    "magalhes": "mˌɑɡɑljˈAs", "magalhäes": "mˌɑɡɑljˈAs", "magalhäes'": "mˌɑɡɑljˈAsᵻz", "matvei": "mɑtvˈA", "mudrov": "mˈudɹɔf", "qunar": "ʧjˌunˈɑɹ", "roosegarde": "ɹˈOsəɡˌɑɹd", "self-assured": "sˌɛlfəʃˈʊɹd",
+    "shang": "ʃˈɑŋ", "shangxin": "ʃˌɑŋʃˈin", "wanning": "wˌɑnnˈiŋ", "anning": "ˌɑnnˈiŋ", "zdanovich": "zdˈænəvˌɪʧ", "aperire": "ˌɑpəɹˈiɹA", "aprilis": "əpɹˈɪlɪs", "spiteri": "spɪtˈɛɹi", "t'ai": "tˈI", "long-lived": "lˌɔŋlˈɪvd",
+    "hmmm": "hmm", "enchroma": "ɛnkɹˈOmə",
+    "bingtanghulu": "bˌiŋtˌɑŋhˌulˈu", "houlianpi": "hˌOljˌɛnpˈi", "pofuchenzhou": "pˌɔfˌuʧˌənʤˈO", "xiushoupangguan": "ʃjˌOʃˌOpˌɑŋɡwˈɑn", "siheyuan": "sˌəhˌʌjwˈɛn", "zhuyu": "ʤˌujˈu", "shuo": "ʃwˈɔ", "xue": "ʃwˈɛ", "jiu": "ʤjˈO",
 }
 # a single word read on its own: a clear t instead of the quick American one (liter / leader sound the same otherwise)
 ALONE = {"alternate": "ˈɔltəɹnˌAt", "export": "ɪkspˈɔɹt", "coating": "kˈOtɪŋ", "liter": "lˈitəɹ", "putting": "pˈʊttɪŋ", "petal": "pˈɛtᵊl", "seating": "sˈitɪŋ", "thinks": "θˈiŋks",
          "neither": "nˈiːðəɹ", "environmental": "ɪnvˌIɹᵊnmˈɛntᵊl", "four-thousandths": "fˌɔɹθˈWzəndθs", "tang-style": "tˈæŋ stˈIl", "perfume": "pˈɜɹfjˌum"}
-NAMES = set("yi xu yue tan gui han jin peng tang yang yin fang luo".split())
+NAMES = set("yi xu yue tan gui han jin peng tang yang yin fang luo xi".split())
 DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall record refresh refuse reject reuse".split()}
 DEFAULT["excuse"] = "n"
 
@@ -90,6 +98,12 @@ CONTEXT = [
     ("Qu *Yuan*", "jwˈɛn"), ("*Yuan* said", "jwˈɛn"), ("lost in China, *Yuan* has", "jwˈɛn"), ("A volunteer named *Sun* has", "swˈən"),
     ("in the paintings, *Shen* decided", "ʃˈən"), ("*Jing* Jing eleven", "ʤˈiŋ"), ("Jing *Jing* eleven", "ʤˈiŋ"),
     ("*dan* bing", "dˈɑn"), ("*da* wan cha", "dˈɑ"), ("*Invite* friends", "ɪnvˈIt"), ("happiness that *objects* provide", "ˈɑbʤəkts"),
+    # third group of papers (2027-01-01)
+    ("At the same time, I *read* another book", "ɹˈɛd"), ("We *read* the latest news about wild horses", "ɹˈɛd"), ("We *read* an interesting story about a famous gardener", "ɹˈɛd"),
+    ("I *read* an interesting article about sea travel this morning", "ɹˈɛd"), ("the funny story we *read*?", "ɹˈɛd"), ("helped a shy child *read* aloud", "ɹˈid"),
+    ("made our daily *lives* much", "lˈIvz"), ("Eat Well, *Live* Well", "lˈɪv"), ("Tip 2 *Use* easy words", "jˈuz"), ("Tip two *Use* easy words", "jˈuz"), ("It can \"see\" *objects* about", "ˈɑbʤəkts"),
+    ("Egginton *Close*", "klˈOs"), ("our country,\" *Pan* told", "pˈɑn"), ("Mozi and Lu *Ban*", "bˈɑn"), ("B: *Mm*, he", "mˈʌm"), ("El Buen *Fin*", "fˈin"), ("St. *Louis*", "lˈuɪs"), ("*Louis* Leakey", "lˈuɪs"),
+    ("shuo, xue, *dou*, chang", "dˈO"), ("shuo, xue, dou, *chang*", "ʧˈɑŋ"),
 ]
 
 BE = set("am is are was were be been being 'm 're 's get gets got getting gotten".split())

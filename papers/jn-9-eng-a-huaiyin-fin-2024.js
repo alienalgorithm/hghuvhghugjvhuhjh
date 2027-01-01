@@ -2593,14 +2593,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| Group 1 | Group 2 | Group 3 | Group 4 |",
-          "zh": "| 第 1 组 | 第 2 组 | 第 3 组 | 第 4 组 |",
+          "en": "Group 1 | Group 2 | Group 3 | Group 4",
+          "zh": "第 1 组 | 第 2 组 | 第 3 组 | 第 4 组",
           "words": []
         },
         {
           "para": 3,
-          "en": "| School postcards (Leader: Natalie) | Chinese paintings (Leader: Tina) | Reusable bags made by students (Leader: Leo) | Homemade snacks by parents (Leader: Nick) |",
-          "zh": "| 校园明信片（组长：娜塔莉） | 中国画（组长：蒂娜） | 学生制作的可重复使用的袋子（组长：利奥） | 家长自制的零食（组长：尼克） |",
+          "en": "School postcards (Leader: Natalie) | Chinese paintings (Leader: Tina) | Reusable bags made by students (Leader: Leo) | Homemade snacks by parents (Leader: Nick)",
+          "zh": "校园明信片（组长：娜塔莉） | 中国画（组长：蒂娜） | 学生制作的可重复使用的袋子（组长：利奥） | 家长自制的零食（组长：尼克）",
           "words": [
             {
               "w": "postcard",

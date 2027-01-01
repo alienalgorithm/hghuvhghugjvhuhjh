@@ -347,7 +347,11 @@ window.QC_AUDIO = {"x":"opus","w":"单词键1 单词键2 …","s":{"试卷id":"�
 - 完形填空留下的 `a(n)` 按后一个词的首字母读成 an 或 a。
 - 括号里中英文混排的只留英文：`(BCI脑机接口)` → (BCI)。去掉注释时，后面紧跟字母的留一个空格。
 - 填空后括号里的提示词不读：`He wants to be a writer (write)` → a writer（`drop_hint`）。
-- 原文故意留空的地方（`____`、`▲`）读 blank。
+- **题目里的空格不读 blank，把答案填进去读整句。** 办法是在试卷译文的英文里就写成 `[[题号|答案]]`（中文也写上），网页上显示的和读出来的就是同一句话；
+  译文在做完、批改以后才自动打开，不会提前露答案。2027-01-01 起全部英语卷的译文里已经没有没填的空格，以后也不许留。
+  万一漏了，程序会读成 blank，在第 11 节的“改写”清单里一眼就能看见，要回去改试卷。表格最后让人自己填的横线（`D. Others: ________`）不读。
+- 时刻范围跨到下午的：`9:00-17:00` → nine a.m. to five p.m.。路名前面的门牌号四位以上逐位读：`No.11899, Jingshi Road` → number one one eight nine nine。
+- 单词后面斜杠里的音标不读：`ninth /naɪnθ/` → ninth。`student(s)` → students。`60+` → sixty plus。
 - 日期、年份：`2012-9-10` → September 10th, 2012；生卒年 `(960-1279)` → nine sixty to twelve seventy-nine；
   `206 BC-AD 220` 中间读 to；`20-20-20` 逐个读。没写 a.m./p.m. 的 13～23 点读成 “two p.m.” 这种说法。
 - `10:00 AM`、`9 A.M.`、`8 am` 统一成 a.m./p.m.；`9:00 a.m.–12:00 p.m.` 中间读 to；`17th - 20th` 读 to。
@@ -366,6 +370,7 @@ window.QC_AUDIO = {"x":"opus","w":"单词键1 单词键2 …","s":{"试卷id":"�
 - 结尾的 `+ n.` / `+ doing` 之类的说明去掉。
 - 省略号占位读作 something：`between ... and ...` → between something and something。冠词后面的、
   整个词条里唯一一个而且在结尾的，去掉。
+  明显指人的位置读 somebody（`gen_audio.py` 的 `PEOPLE`）：`tell ... about ...` → tell somebody about something，`ask ... for help` → ask somebody for help。
 - 疑问句型：`How much ...?` → How much?；`How about ...?` → How about something?；`Why don't we ...?` → Why don't we?
 - `A / B` 两种说法都读：`hamburger / burger` → hamburger or burger；`sb/sth` → somebody or something。
 - 括号：可省略的词直接连着读（`help (to) do` → help to do）；`(= …)` 和全称前面加停顿（`DIY (do it yourself)`）。

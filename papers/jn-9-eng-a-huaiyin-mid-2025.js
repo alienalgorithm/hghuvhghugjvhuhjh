@@ -693,8 +693,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Invention | Introduction |",
-          "zh": "| 发明 | 介绍 |",
+          "en": "Invention | Introduction",
+          "zh": "发明 | 介绍",
           "words": [
             {
               "w": "introduction",
@@ -705,8 +705,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **(1) Reading Pen** | The reading pen helps kids learn in a fun way.",
-          "zh": "| （1）点读笔 | 点读笔帮助孩子们用一种有趣的方式学习。",
+          "en": "**(1) Reading Pen** | The reading pen helps kids learn in a fun way.",
+          "zh": "（1）点读笔 | 点读笔帮助孩子们用一种有趣的方式学习。",
           "words": [
             {
               "w": "reading pen",
@@ -744,8 +744,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's also a great after-school helper for primary students. |",
-          "zh": "对小学生来说，它也是一个很棒的课后帮手。 |",
+          "en": "It's also a great after-school helper for primary students.",
+          "zh": "对小学生来说，它也是一个很棒的课后帮手。",
           "words": [
             {
               "w": "after-school",
@@ -766,8 +766,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **(2) Mopping Robot** | Mopping robots are a favorite for busy people, especially office workers.",
-          "zh": "| （2）拖地机器人 | 拖地机器人是忙碌人群的最爱，尤其是上班族。",
+          "en": "**(2) Mopping Robot** | Mopping robots are a favorite for busy people, especially office workers.",
+          "zh": "（2）拖地机器人 | 拖地机器人是忙碌人群的最爱，尤其是上班族。",
           "words": [
             {
               "w": "mopping robot",
@@ -800,8 +800,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They free people from spending much time on housework. |",
-          "zh": "它们使人们免于在家务上花费大量时间。 |",
+          "en": "They free people from spending much time on housework.",
+          "zh": "它们使人们免于在家务上花费大量时间。",
           "words": [
             {
               "w": "free ... from",
@@ -817,8 +817,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **(3) Electric Foot Basin** | As for old people, the electric foot basin (电动洗脚盆) is one of the best inventions.",
-          "zh": "| （3）电动洗脚盆 | 至于老年人，电动洗脚盆是最好的发明之一。",
+          "en": "**(3) Electric Foot Basin** | As for old people, the electric foot basin (电动洗脚盆) is one of the best inventions.",
+          "zh": "（3）电动洗脚盆 | 至于老年人，电动洗脚盆是最好的发明之一。",
           "words": [
             {
               "w": "as for",
@@ -834,8 +834,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It keeps the water at a warm temperature and helps keep the old people's blood pressure normal, making them feel relaxed and healthy. |",
-          "zh": "它把水保持在温暖的温度，并帮助保持老年人的血压正常，让他们感到放松和健康。 |",
+          "en": "It keeps the water at a warm temperature and helps keep the old people's blood pressure normal, making them feel relaxed and healthy.",
+          "zh": "它把水保持在温暖的温度，并帮助保持老年人的血压正常，让他们感到放松和健康。",
           "words": [
             {
               "w": "temperature",
@@ -1395,8 +1395,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"English is like a bridge,\" said Zhang, \"____▲____\"",
-          "zh": "“英语就像一座桥，”张建娜说，“____▲____”",
+          "en": "\"English is like a bridge,\" said Zhang, \"[[30|It helps me show Beijing to the world.]]\"",
+          "zh": "“英语就像一座桥，”张建娜说，“它帮助我向世界展示北京。”",
           "words": []
         }
       ]
@@ -3812,7 +3812,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "<right>Uncle Paul</right>",
+          "en": "Uncle Paul",
           "zh": "保罗叔叔",
           "words": []
         },

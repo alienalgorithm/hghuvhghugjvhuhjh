@@ -802,7 +802,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Go to *www.citysightbus.org* for more information.",
+          "en": "Go to www.citysightbus.org for more information.",
           "zh": "访问 www.citysightbus.org 获取更多信息。",
           "words": [
             {
@@ -2263,8 +2263,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "___▲___ Evidence suggests that micro plastics can be found in our blood and our bodies, and can be potentially harmful to our physical health.",
-          "zh": "___▲___ 证据表明，微塑料可以在我们的血液和身体中被找到，并且可能对我们的身体健康具有潜在危害。",
+          "en": "[[38|With so many micro plastics in our food, should we be worried?]] Evidence suggests that micro plastics can be found in our blood and our bodies, and can be potentially harmful to our physical health.",
+          "zh": "我们的食物中有这么多微塑料，我们应该担心吗？证据表明，微塑料可以在我们的血液和身体中被找到，并且可能对我们的身体健康具有潜在危害。",
           "words": [
             {
               "w": "evidence",

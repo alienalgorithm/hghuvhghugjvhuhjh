@@ -1828,8 +1828,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Time | Timetable |",
-          "zh": "| 时间 | 行程表 |",
+          "en": "Time | Timetable",
+          "zh": "时间 | 行程表",
           "words": [
             {
               "w": "timetable",
@@ -1840,8 +1840,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **09:00** | Pickup at your hotel |",
-          "zh": "| **09:00** | 在你的酒店接人 |",
+          "en": "**09:00** | Pickup at your hotel",
+          "zh": "**09:00** | 在你的酒店接人",
           "words": [
             {
               "w": "pickup",
@@ -1852,20 +1852,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **09:30** | Start of tour at Balinghai Beach and Coral Garden (if November–April: Crocodile and Bulabog Beach) |",
-          "zh": "| **09:30** | 在 Balinghai 海滩和珊瑚花园开始行程（若为 11 月至 4 月：Crocodile 和 Bulabog 海滩） |",
+          "en": "**09:30** | Start of tour at Balinghai Beach and Coral Garden (if November–April: Crocodile and Bulabog Beach)",
+          "zh": "**09:30** | 在 Balinghai 海滩和珊瑚花园开始行程（若为 11 月至 4 月：Crocodile 和 Bulabog 海滩）",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **12:00** | Lunch at Puka Beach; visit to Ilig-Iligan |",
-          "zh": "| **12:00** | 在 Puka 海滩吃午饭；游览 Ilig-Iligan |",
+          "en": "**12:00** | Lunch at Puka Beach; visit to Ilig-Iligan",
+          "zh": "**12:00** | 在 Puka 海滩吃午饭；游览 Ilig-Iligan",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **15:00** | End of tour / return to your hotel |",
-          "zh": "| **15:00** | 结束行程 / 返回你的酒店 |",
+          "en": "**15:00** | End of tour / return to your hotel",
+          "zh": "**15:00** | 结束行程 / 返回你的酒店",
           "words": [
             {
               "w": "return",
@@ -2148,8 +2148,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| App | Student & Sharing |",
-          "zh": "| 应用 | 学生与分享 |",
+          "en": "App | Student & Sharing",
+          "zh": "应用 | 学生与分享",
           "words": [
             {
               "w": "app",
@@ -2160,8 +2160,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| **Duolingo** | **Zhang Enqi, a 14-year-old boy from Tianjin:** I love using Duolingo.",
-          "zh": "| **Duolingo** | **Zhang Enqi，来自天津的 14 岁男孩：**我喜欢使用 Duolingo。",
+          "en": "**Duolingo** | **Zhang Enqi, a 14-year-old boy from Tianjin:** I love using Duolingo.",
+          "zh": "**Duolingo** | **Zhang Enqi，来自天津的 14 岁男孩：**我喜欢使用 Duolingo。",
           "words": []
         },
         {
@@ -2227,8 +2227,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Now I'm using it to learn Spanish. |",
-          "zh": "现在我正在用它来学习西班牙语。 |",
+          "en": "Now I'm using it to learn Spanish.",
+          "zh": "现在我正在用它来学习西班牙语。",
           "words": [
             {
               "w": "Spanish",
@@ -2239,8 +2239,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| **wikiHow** | **Li Shuhe, a 14-year-old girl from Shanxi:** I often use wikiHow.",
-          "zh": "| **wikiHow** | **Li Shuhe，来自山西的 14 岁女孩：**我经常使用 wikiHow。",
+          "en": "**wikiHow** | **Li Shuhe, a 14-year-old girl from Shanxi:** I often use wikiHow.",
+          "zh": "**wikiHow** | **Li Shuhe，来自山西的 14 岁女孩：**我经常使用 wikiHow。",
           "words": []
         },
         {
@@ -2272,8 +2272,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It even teaches you how to have fun by yourself, which I find quite creative. |",
-          "zh": "它甚至教你如何独自找乐子，我觉得这相当有创意。 |",
+          "en": "It even teaches you how to have fun by yourself, which I find quite creative.",
+          "zh": "它甚至教你如何独自找乐子，我觉得这相当有创意。",
           "words": [
             {
               "w": "by oneself",
@@ -2289,8 +2289,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| **Douyin** | **Zhou Caiyan, a 15-year-old girl from Zhejiang:** Though Douyin is often seen as a time waster, the short video App helps me a lot.",
-          "zh": "| **抖音** | **Zhou Caiyan，来自浙江的 15 岁女孩：**虽然抖音常被看作浪费时间的东西，但这款短视频应用对我帮助很大。",
+          "en": "**Douyin** | **Zhou Caiyan, a 15-year-old girl from Zhejiang:** Though Douyin is often seen as a time waster, the short video App helps me a lot.",
+          "zh": "**抖音** | **Zhou Caiyan，来自浙江的 15 岁女孩：**虽然抖音常被看作浪费时间的东西，但这款短视频应用对我帮助很大。",
           "words": [
             {
               "w": "time waster",
@@ -2355,8 +2355,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I got the best grade in my class in the recent biology exam! |",
-          "zh": "我在最近的生物考试中取得了我们班最好的成绩！ |",
+          "en": "I got the best grade in my class in the recent biology exam!",
+          "zh": "我在最近的生物考试中取得了我们班最好的成绩！",
           "words": [
             {
               "w": "grade",

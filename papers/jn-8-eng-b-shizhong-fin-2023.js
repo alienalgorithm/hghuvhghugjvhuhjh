@@ -846,7 +846,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "B: *Little Women*. I have already finished reading it.",
+          "en": "B: Little Women. I have already finished reading it.",
           "zh": "B：《小妇人》。我已经读完它了。",
           "words": [
             {
@@ -980,7 +980,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "In a park in Tianjin, there were two middle school students performing the traditional Chinese folk art—*kuaiban*.",
+          "en": "In a park in Tianjin, there were two middle school students performing the traditional Chinese folk art—kuaiban.",
           "zh": "在天津的一个公园里，有两名中学生正在表演中国传统民间艺术——快板。",
           "words": [
             {
@@ -1046,7 +1046,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Jin Shimin set up his *kuaiban* project.",
+          "en": "Jin Shimin set up his kuaiban project.",
           "zh": "Jin Shimin 创办了他的快板项目。",
           "words": [
             {
@@ -1058,7 +1058,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"*Kuaiban* is a Chinese cultural heritage (遗产), and I hope more people could fall in love with it,\" Jin said.",
+          "en": "\"Kuaiban is a Chinese cultural heritage (遗产), and I hope more people could fall in love with it,\" Jin said.",
           "zh": "“快板是一项中国文化遗产，并且我希望更多人能爱上它，”Jin 说。",
           "words": [
             {
@@ -1097,7 +1097,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"We invited Duan Xiaofeng and Zhu Wangchang, two young <u>inheritors</u> of *Wangpai kuaiban*, to perform inside and outside the school,\" said Jin.",
+          "en": "\"We invited Duan Xiaofeng and Zhu Wangchang, two young <u>inheritors</u> of Wangpai kuaiban, to perform inside and outside the school,\" said Jin.",
           "zh": "“我们邀请了两位年轻的王派快板传承者 Duan Xiaofeng 和 Zhu Wangchang 在校内外表演，”Jin 说。",
           "words": [
             {
@@ -1137,7 +1137,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The team have also shared *kuaiban* videos online.",
+          "en": "The team have also shared kuaiban videos online.",
           "zh": "这个团队也已经在网上分享了快板视频。",
           "words": [
             {
@@ -1402,7 +1402,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "With the topic of \"Hard work makes dreams come true\", *The First Lesson* in 2022 was divided into three parts: \"Hard work, continuous (不断的) work and united work\".",
+          "en": "With the topic of \"Hard work makes dreams come true\", The First Lesson in 2022 was divided into three parts: \"Hard work, continuous (不断的) work and united work\".",
           "zh": "以“努力奋斗让梦想成真”为主题，2022 年的《开学第一课》被分成了三个部分：“努力奋斗、不断奋斗和团结奋斗”。",
           "words": [
             {
@@ -1456,7 +1456,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Through the study of *The First Lesson of the New Term*, the children have further improved their sense of nation and their personal confidence, and known their responsibilities (责任) as children in the new era.",
+          "en": "Through the study of The First Lesson of the New Term, the children have further improved their sense of nation and their personal confidence, and known their responsibilities (责任) as children in the new era.",
           "zh": "通过对《开学第一课》的学习，孩子们进一步提高了他们的国家意识和个人自信，并且知道了他们作为新时代儿童的责任。",
           "words": [
             {
@@ -1500,7 +1500,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "*The First Lesson* further inspired (鼓舞) the children to love the country.",
+          "en": "The First Lesson further inspired (鼓舞) the children to love the country.",
           "zh": "《开学第一课》进一步鼓舞了孩子们热爱祖国。",
           "words": [
             {
@@ -2670,7 +2670,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They also told me some interesting [[68|stories]] such as the story of *Mulan* and *Sun Wukong*.",
+          "en": "They also told me some interesting [[68|stories]] such as the story of Mulan and Sun Wukong.",
           "zh": "他们还给我讲了一些有趣的故事，比如木兰和孙悟空的故事。",
           "words": [
             {

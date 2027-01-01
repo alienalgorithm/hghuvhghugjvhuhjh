@@ -1533,8 +1533,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "______ Playing an instrument or learning a kind of dance can also be good ideas.",
-          "zh": "______ 演奏乐器或学习一种舞蹈也可以是不错的主意。",
+          "en": "[[37|Instrument or dance.]] Playing an instrument or learning a kind of dance can also be good ideas.",
+          "zh": "乐器或舞蹈。演奏乐器或学习一种舞蹈也可以是不错的主意。",
           "words": [
             {
               "w": "and so on",

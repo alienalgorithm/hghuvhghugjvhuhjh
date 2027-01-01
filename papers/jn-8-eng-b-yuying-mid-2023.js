@@ -1848,8 +1848,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "⑤____▲____ This comes from the worries that the tool will make it much easier for students to cheat on their schoolwork.",
-          "zh": "⑤____▲____ 这源于人们的担忧，即这款工具会让学生在他们的学业上作弊容易得多。",
+          "en": "⑤ [[53|Why do the government and teachers have such moves?]] This comes from the worries that the tool will make it much easier for students to cheat on their schoolwork.",
+          "zh": "⑤ 为什么政府和老师们会采取这样的举措？这源于人们的担忧，即这款工具会让学生在他们的学业上作弊容易得多。",
           "words": [
             {
               "w": "worry",

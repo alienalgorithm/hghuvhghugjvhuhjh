@@ -1664,7 +1664,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "*Baduanjin Exercise for Children* (《少儿八段锦》) is a new book for children to do exercise.",
+          "en": "Baduanjin Exercise for Children (《少儿八段锦》) is a new book for children to do exercise.",
           "zh": "《少儿八段锦》是一本供儿童锻炼的新书。",
           "words": []
         },

@@ -674,8 +674,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| School Notice Board | Details |",
-          "zh": "| 学校布告栏 | 详情 |",
+          "en": "School Notice Board | Details",
+          "zh": "学校布告栏 | 详情",
           "words": [
             {
               "w": "detail",
@@ -686,8 +686,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Dancers Wanted for Our School's 50th Anniversary** | To celebrate our school's 50th anniversary (周年纪念日), we are going to choose a number of dancers.",
-          "zh": "| 为我们学校 50 周年纪念日招募舞者 | 为了庆祝我们学校的 50 周年纪念日，我们打算挑选一些舞者。",
+          "en": "**Dancers Wanted for Our School's 50th Anniversary** | To celebrate our school's 50th anniversary (周年纪念日), we are going to choose a number of dancers.",
+          "zh": "为我们学校 50 周年纪念日招募舞者 | 为了庆祝我们学校的 50 周年纪念日，我们打算挑选一些舞者。",
           "words": [
             {
               "w": "celebrate",
@@ -708,8 +708,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Come and show yourself at 9:30 a.m. this Friday in the concert hall. |",
-          "zh": "本周五上午 9:30 来演奏厅展示你自己吧。 |",
+          "en": "Come and show yourself at 9:30 a.m. this Friday in the concert hall.",
+          "zh": "本周五上午 9:30 来演奏厅展示你自己吧。",
           "words": [
             {
               "w": "concert hall",
@@ -720,8 +720,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Join Us!**",
-          "zh": "| 加入我们吧！",
+          "en": "**Join Us!**",
+          "zh": "加入我们吧！",
           "words": []
         },
         {
@@ -835,14 +835,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "PLACE: Room A201 |",
-          "zh": "地点：A201 室 |",
+          "en": "PLACE: Room A201",
+          "zh": "地点：A201 室",
           "words": []
         },
         {
           "para": 1,
-          "en": "| **Famous Environmentalist to Give a Talk** | Air pollution is causing more and more problems.",
-          "zh": "| 著名环保主义者将作讲座 | 空气污染正在导致越来越多的问题。",
+          "en": "**Famous Environmentalist to Give a Talk** | Air pollution is causing more and more problems.",
+          "zh": "著名环保主义者将作讲座 | 空气污染正在导致越来越多的问题。",
           "words": [
             {
               "w": "environmentalist",
@@ -904,8 +904,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "PLACE: Hall 2 |",
-          "zh": "地点：2 号大厅 |",
+          "en": "PLACE: Hall 2",
+          "zh": "地点：2 号大厅",
           "words": []
         }
       ]

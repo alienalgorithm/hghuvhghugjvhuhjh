@@ -727,8 +727,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Join Us!** | **Shining Club** |",
-          "zh": "| 加入我们！ | 闪耀俱乐部 |",
+          "en": "**Join Us!** | **Shining Club**",
+          "zh": "加入我们！ | 闪耀俱乐部",
           "words": [
             {
               "w": "shining",
@@ -739,8 +739,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| We are Heart Beat.",
-          "zh": "| 我们是 Heart Beat。",
+          "en": "We are Heart Beat.",
+          "zh": "我们是 Heart Beat。",
           "words": []
         },
         {
@@ -841,8 +841,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "PLACE: Room A201 |",
-          "zh": "地点：A201 室 |",
+          "en": "PLACE: Room A201",
+          "zh": "地点：A201 室",
           "words": []
         },
         {

@@ -1480,8 +1480,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "*One class lasts one hour.",
-          "zh": "* 每节课时长一小时。",
+          "en": "• One class lasts one hour.",
+          "zh": "• 每节课时长一小时。",
           "words": [
             {
               "w": "class",
@@ -1497,8 +1497,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "*Sign up before 28 June.",
-          "zh": "* 请在 6 月 28 日之前报名。",
+          "en": "• Sign up before 28 June.",
+          "zh": "• 请在 6 月 28 日之前报名。",
           "words": [
             {
               "w": "before",
@@ -1514,8 +1514,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "*Members can get a sports water bottle.",
-          "zh": "* 会员可获得一个运动水壶。",
+          "en": "• Members can get a sports water bottle.",
+          "zh": "• 会员可获得一个运动水壶。",
           "words": [
             {
               "w": "member",

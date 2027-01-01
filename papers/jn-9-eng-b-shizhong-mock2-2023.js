@@ -2077,7 +2077,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*(A few minutes later)* Is the size OK?",
+          "en": "(A few minutes later) Is the size OK?",
           "zh": "（几分钟后）尺码合适吗？",
           "words": [
             {
@@ -2676,8 +2676,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.",
-          "zh": "“开罗大学学习汉语的学生人数每年都在 ___▲___。”她补充道。",
+          "en": "\"The number of students in learning the Chinese language at Cairo University is on the [[48|rise]] every year,\" she added.",
+          "zh": "“开罗大学学习汉语的学生人数每年都在上升。”她补充道。",
           "words": [
             {
               "w": "on the rise",

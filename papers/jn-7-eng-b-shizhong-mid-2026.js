@@ -1538,7 +1538,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But there is another sport with a much longer history — Wushu, or Chinese martial arts.",
-          "zh": "但还有另一项历史悠久得多的运动——武术（<i>Wushu</i>），即中国功夫。",
+          "zh": "但还有另一项历史悠久得多的运动——武术（Wushu），即中国功夫。",
           "words": [
             {
               "w": "martial arts",

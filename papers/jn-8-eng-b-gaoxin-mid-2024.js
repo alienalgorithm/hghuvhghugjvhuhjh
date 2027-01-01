@@ -1209,8 +1209,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "What about its eating habits? ______",
-          "zh": "它的饮食习惯怎么样？______",
+          "en": "What about its eating habits? [[32|How much water does it need a day?]]",
+          "zh": "它的饮食习惯怎么样？它一天需要喝多少水？",
           "words": []
         },
         {

@@ -1153,7 +1153,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "*Hope you enjoy your time here with this guide!*",
+          "en": "Hope you enjoy your time here with this guide!",
           "zh": "希望你借助这份指南在这里度过愉快的时光！",
           "words": [
             {
@@ -2424,7 +2424,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "According to data from the online travel agency Qunar, *Beijing Daily*, during the May Day last year, the number of rooms booked at hotels in less traveled cities was up 30%.",
+          "en": "According to data from the online travel agency Qunar, Beijing Daily, during the May Day last year, the number of rooms booked at hotels in less traveled cities was up 30%.",
           "zh": "根据《北京日报》报道的来自在线旅游机构去哪儿网的数据，去年五一期间，游客较少城市的酒店预订房间数上涨了 30%。",
           "words": [
             {
@@ -2491,7 +2491,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\" [[43|Vacationers avoided somewhere well-known to enjoy some peace and quiet.]] \" said Dai Bin, the president of the China Tourism Academy, from *Beijing Daily*.",
+          "en": "\" [[43|Vacationers avoided somewhere well-known to enjoy some peace and quiet.]] \" said Dai Bin, the president of the China Tourism Academy, from Beijing Daily.",
           "zh": "“度假者避开了知名的地方，以享受一些宁静。”据《北京日报》报道，中国旅游研究院院长戴斌说。",
           "words": [
             {
@@ -2608,7 +2608,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"The rise of reverse tourism（逆向旅游）is not a bad thing, and most can benefit a lot from it,\" said an opinion piece in *Zhengzhou Daily*.",
+          "en": "\"The rise of reverse tourism（逆向旅游）is not a bad thing, and most can benefit a lot from it,\" said an opinion piece in Zhengzhou Daily.",
           "zh": "“逆向旅游的兴起不是一件坏事，而且大多数人都能从中受益很多，”《郑州日报》的一篇评论文章说。",
           "words": [
             {

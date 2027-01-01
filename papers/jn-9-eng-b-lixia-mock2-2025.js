@@ -3824,7 +3824,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Dave: It was a song. When the Olympic winners sang *A Hero Inside* together, their voices were so powerful. [[49|What do you think of this song?]]",
+          "en": "Dave: It was a song. When the Olympic winners sang A Hero Inside together, their voices were so powerful. [[49|What do you think of this song?]]",
           "zh": "戴夫：是一首歌。当那些奥运冠军一起唱《A Hero Inside》时，他们的歌声非常有力量。你觉得这首歌怎么样？",
           "words": [
             {

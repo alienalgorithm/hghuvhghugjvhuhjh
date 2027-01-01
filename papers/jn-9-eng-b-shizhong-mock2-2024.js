@@ -1258,8 +1258,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "There are seven cameras in the park. ___▲___",
-          "zh": "公园里安装了七台摄像头。___▲___",
+          "en": "There are seven cameras in the park. [[33|They are used to show live videos of the sights and wildlife.]]",
+          "zh": "公园里安装了七台摄像头。它们被用来展示风景和野生动物的直播视频。",
           "words": []
         },
         {

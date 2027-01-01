@@ -833,7 +833,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Over 50,000 young readers have enjoyed *The Adventures of Detective Charlie*.",
+          "en": "Over 50,000 young readers have enjoyed The Adventures of Detective Charlie.",
           "zh": "已有超过 50,000 名年轻读者喜爱《侦探查理历险记》。",
           "words": []
         },
@@ -868,7 +868,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "1. *The Secret of the Lonely Island*",
+          "en": "1. The Secret of the Lonely Island",
           "zh": "1. 《孤岛的秘密》",
           "words": [
             {
@@ -880,7 +880,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "2. *The Truth of Prince Richard's Kidnap*",
+          "en": "2. The Truth of Prince Richard's Kidnap",
           "zh": "2. 《理查德王子绑架案的真相》",
           "words": [
             {
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "3. *The Mystery at the Mill in North Village*",
+          "en": "3. The Mystery at the Mill in North Village",
           "zh": "3. 《北村磨坊的谜团》",
           "words": [
             {
@@ -4386,7 +4386,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"The Chinese teacher played a Chinese song *Tian Mimi* for us instead of asking us [[71|to learn]] new words or sentences,\" Luke said.",
+          "en": "\"The Chinese teacher played a Chinese song Tian Mimi for us instead of asking us [[71|to learn]] new words or sentences,\" Luke said.",
           "zh": "“中文老师为我们播放了一首中文歌曲《甜蜜蜜》，而不是让我们学习新单词或句子，”Luke 说。",
           "words": [
             {

@@ -2348,8 +2348,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Traditional Game | Introduction |",
-          "zh": "| 传统游戏 | 简介 |",
+          "en": "Traditional Game | Introduction",
+          "zh": "传统游戏 | 简介",
           "words": [
             {
               "w": "traditional",
@@ -2360,8 +2360,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Kicking shuttlecocks** | Shuttlecock kicking appeared in the Han Dynasty.",
-          "zh": "| 踢毽子 | 踢毽子出现在汉朝。",
+          "en": "**Kicking shuttlecocks** | Shuttlecock kicking appeared in the Han Dynasty.",
+          "zh": "踢毽子 | 踢毽子出现在汉朝。",
           "words": [
             {
               "w": "shuttlecock",
@@ -2409,14 +2409,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It was kicked in groups of three or four during walking or running. |",
-          "zh": "在走路或跑步时，人们三四人一组踢它。|",
+          "en": "It was kicked in groups of three or four during walking or running.",
+          "zh": "在走路或跑步时，人们三四人一组踢它。",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **Watching shadow plays** | The closest thing to watching a film during the Tang and Song dynasties was going to watch a shadow play.",
-          "zh": "| 看皮影戏 | 在唐朝和宋朝，最接近看电影的事情就是去看皮影戏。",
+          "en": "**Watching shadow plays** | The closest thing to watching a film during the Tang and Song dynasties was going to watch a shadow play.",
+          "zh": "看皮影戏 | 在唐朝和宋朝，最接近看电影的事情就是去看皮影戏。",
           "words": [
             {
               "w": "shadow play",
@@ -2454,8 +2454,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There was light behind a large white screen on the table, the player controlled puppets and told stories. |",
-          "zh": "桌子上的一块白色大幕布后面有光，表演者操控木偶并讲故事。|",
+          "en": "There was light behind a large white screen on the table, the player controlled puppets and told stories.",
+          "zh": "桌子上的一块白色大幕布后面有光，表演者操控木偶并讲故事。",
           "words": [
             {
               "w": "screen",
@@ -2471,8 +2471,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Playing diabolo** | Diabolo was passed down to ordinary people during the Ming Dynasty.",
-          "zh": "| 抖空竹 | 空竹在明朝传到了普通百姓手中。",
+          "en": "**Playing diabolo** | Diabolo was passed down to ordinary people during the Ming Dynasty.",
+          "zh": "抖空竹 | 空竹在明朝传到了普通百姓手中。",
           "words": [
             {
               "w": "diabolo",
@@ -2515,8 +2515,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "By throwing and catching diabolo on ropes, the high-speed rotating (旋转) diabolo would make a sound. |",
-          "zh": "通过在绳子上抛接空竹，高速旋转的空竹就会发出声音。|",
+          "en": "By throwing and catching diabolo on ropes, the high-speed rotating (旋转) diabolo would make a sound.",
+          "zh": "通过在绳子上抛接空竹，高速旋转的空竹就会发出声音。",
           "words": [
             {
               "w": "rope",
@@ -2537,8 +2537,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Playing stone balls** | During the Qing Dynasty, kicking a stone ball around was a popular sport in the northern part of China, and it was often played in winter to keep warm.",
-          "zh": "| 踢石球 | 在清朝，踢石球是中国北方一项受欢迎的运动，而且人们经常在冬天玩它来保暖。",
+          "en": "**Playing stone balls** | During the Qing Dynasty, kicking a stone ball around was a popular sport in the northern part of China, and it was often played in winter to keep warm.",
+          "zh": "踢石球 | 在清朝，踢石球是中国北方一项受欢迎的运动，而且人们经常在冬天玩它来保暖。",
           "words": [
             {
               "w": "northern",
@@ -2554,8 +2554,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Stones were carved (刻) into small balls and kicked along with feet. |",
-          "zh": "石头被刻成小球，并用脚往前踢。|",
+          "en": "Stones were carved (刻) into small balls and kicked along with feet.",
+          "zh": "石头被刻成小球，并用脚往前踢。",
           "words": [
             {
               "w": "carve",

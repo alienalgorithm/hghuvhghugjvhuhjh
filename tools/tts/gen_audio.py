@@ -176,7 +176,8 @@ GLUED = {"apsummercamp": "A P summer camp", "beijingzoo": "Beijing zoo", "bestst
          "lonelyisland": "lonely island", "lovebutterflies": "love butterflies", "mentalhealth": "mental health", "musicfest": "music fest", "railwaytrack": "railway track",
          "readingzone": "reading zone", "sccafe": "S C cafe", "storycompetition": "story competition", "streetfun": "street fun", "summercamp": "summer camp", "sunnyhospital": "sunny hospital",
          "sunshineclub": "sunshine club", "teenwritingcompetition": "teen writing competition", "volneeded": "vol needed", "wya": "W Y A", "wyaap": "W Y A A P", "xxx": "X X X",
-         "yjsunshine": "Y J sunshine", "youthtravel": "youth travel", "yy": "Y Y"}        # names in addresses that are several words written as one
+         "crazybubblerun": "crazy bubble run", "citysightbus": "city sight bus", "communitytoday": "community today", "franksmith": "frank smith", "lostand": "lost and", "stclares": "Saint Clare's",
+         "traceyf": "tracey F", "youthmusic": "youth music", "yjsunshine": "Y J sunshine", "youthtravel": "youth travel", "yy": "Y Y"}        # names in addresses that are several words written as one
 def say_address(m):
     """e-mail / web address, the way people say it: amy20@gmail.com.cn -> amy 20 at gmail dot com dot C N."""
     out, parts = [], re.split(r"([@.\-_])", m.group(0))
@@ -205,6 +206,8 @@ PER = r"(person|people|day|night|hour|month|year|week|kg|ticket|time|piece|bottl
 HEADINGS = ["Welcome to China's Art Museum", "Flying kites", "Enjoying flowers", "Healthy school lunch", "A big farm", "No littering", "Say no to drawing",
             "Just look with your eyes", "No fire in forests", "Be a nice person"]     # headings that stand in one line with the first sentence of the paragraph
 SPECIAL_S = {   # whole sentences no general rule can read well
+    "• 1 banana • 1/2 apple • 3 strawberries • 3/4 cup of milk • 4 ice cubes":
+        "one banana, half an apple, three strawberries, three quarters of a cup of milk, and four ice cubes",
     "Work out your Body Mass Index: BMI = Weight (kg) / Height (m)²":
         "Work out your Body Mass Index: BMI equals weight in kilograms divided by height in meters squared",
 }
@@ -238,6 +241,26 @@ def spell_out(s):
     s = re.sub(r"(?<![@\w.-])(?!JD\.com)((?:[A-Za-z][\w-]*\.)+(?:com|org|net|cn))((?:/[\w-]+)*)/?(?![\w@])",
                lambda m: re.sub(r"(?s).+", say_address, m.group(1)) + "".join(
                    " slash " + (say_digits(x) if x.isdigit() else GLUED.get(x.lower(), x)) for x in m.group(2).split("/")[1:]), s)   # wya.net/apsummercamp, maps.com
+    s = re.sub(r"^Hiking (?=Spring is)", "Hiking. ", s)                            # the heading, then the sentence
+    s = re.sub(r"\s*\([-·\s]{5,}[▶►]\s*\)", "", s)                                # Line A (······▶): the picture of the line is not read
+    s = re.sub(r"([$£])\s+(?=\d)", r"\1", s)                                      # $ 20
+    s = re.sub(r"(£\d+)-(?=£\d)", r"\1 to ", s)                                  # £50-£150
+    s = re.sub(r"(?<=\d)\+(?=[\s)])", " plus", s)                                # ages 60+, 30+ minutes
+    s = re.sub(r"</?(?:em|i|right)>", "", s)
+    s = re.sub(r"(?<=\w) /[^\s/]+/(?=[\s.,!?])", "", s)                              # ninth /naɪnθ/ birthday: the phonetic spelling is not read
+    s = re.sub(r"(?<=[a-z])\(s\)", "s", s)                                        # the student(s)
+    s = re.sub(r"(?<=[a-z])\((?=\d)", " (", s)                                    # children(6 to 12)
+    s = re.sub(r"\b(\d{1,2}):00 (?=o'clock|o’clock)", r"\1 ", s)                 # 7:00 o'clock
+    s = re.sub(r"\b(Call|Phone|office:|Tel:?) (\d{4}) (\d{4})\b", lambda m: m.group(1) + " " + say_digits(m.group(2)) + ", " + say_digits(m.group(3)), s)   # Call 3403 8470
+    s = re.sub(r"\bNo\. ?(\d{4,5})(?=, [A-Z][a-z]+ (?:Road|Street|Avenue))", lambda m: "number " + say_digits(m.group(1)), s)   # No.11777, Jingshi Road
+    s = re.sub(r"\bRd\b(?!\.)", "Road", s)
+    s = re.sub(r"\bStreet Judes\b", "Saint Judes", s)
+    s = re.sub(r"\bSt (?=Louis\b|Clare's|Judes\b)", "St. ", s)
+    s = re.sub(r"\b(%s)\s*[–—-]\s*(?=(?:%s)\b)" % (("|".join(MONTH_NAMES),) * 2), r"\1 to ", s)   # November–April
+    s = re.sub(r"\b(Shenzhou) ([IVX]+)((?:, [IVX]+)*),? and ([IVX]+)\b", lambda m: m.group(1) + " " + ", ".join(n2w(ROMAN[x]) for x in re.findall(r"[IVX]+", m.group(2) + m.group(3))) + " and " + n2w(ROMAN[m.group(4)]), s)
+    s = re.sub(r"\b(0?\d|1[01]):00\s*[-–—]\s*(1[3-9]|2[0-3]):(\d\d)\b(?!\s*[ap]\.?m)", lambda m: f"{n2w(int(m.group(1)))} a.m. to {int(m.group(2)) - 12}:{m.group(3)} p.m.", s)   # 9:00-17:00
+    s = re.sub(r"\bwent (\d{1,2})-(\d{1,2})\b", r"went \1 and \2", s)             # ten wins, one loss
+    s = re.sub(r":\s*_{2,}\s*$", ".", s)                                         # D. Others: ________
     s = re.sub(r"(?<=\s)@(\w+)\.com\b", r"at \1 dot com", s)                       # Email Health Talk @gmail.com
     s = re.sub(r"(WeChat[:：]\s*)([A-Za-z]+)(\d{4,})\b", lambda m: m.group(1) + (" ".join(m.group(2)) if m.group(2).isupper() else m.group(2)) + ", " + say_digits(m.group(3)), s)
     s = re.sub(r"\b(\d{3})-(\d{3})[×xX*]{3}(\d{2})\b", lambda m: ", ".join([say_digits(m.group(1)), say_digits(m.group(2)), "X X X", say_digits(m.group(3))]), s)   # 010-683×××74
@@ -368,6 +391,10 @@ QUESTION = re.compile(r"^((?:How (?:much|many|old|high|long|far|often|tall|big|h
 PAIRS = [("for one thing", "for another"), ("for one thing", "for another thing"), ("on one hand", "on the other hand"), ("on the one hand", "on the other hand"), ("at some times", "at other times"), ("some", "others"),
          ("one", "the other"), ("the more", "the more")]                      # one ... the other ...: only the fixed words are read
 FULL_FORMS = {"do it yourself", "telephone", "maximum", "have been to"}        # DIY (do it yourself): the bracket is a second way to say it
+PEOPLE = [(r"^(tell|ask|thank|remind|praise|help|invite|blame|cheer|turn to) something(?= (?:about|for|of|with|to|round|up|on|out)\b)", r"\1 somebody"), (r"^(pay|allow|expect) something(?= to do\b)", r"\1 somebody"),
+          (r"^(share something with|introduce something to) something$", r"\1 somebody"), (r"^(look|join) something(?= in (?:the eye|something))", r"\1 somebody"), (r"^keep something doing$", "keep somebody doing"),
+          (r"^send something(?= to the hospital)", "send somebody"), (r"^call something(?= for help)", "call somebody"), (r"^let something down", "let somebody down"), (r"^(order|show) something around", r"\1 somebody around"),
+          (r"^give something a lesson", "give somebody a lesson"), (r"^lead something to something", "lead somebody to something"), (r"^what something look like", "what something looks like")]   # "tell ... about ...": the first slot is a person
 def speech_text_word(w):
     s = QUESTION.sub(r"\1?", w.strip())                                        # How much ...? -> How much?
     if re.match(r"Did (?:\.{2,}|…) use to", s):
@@ -429,6 +456,9 @@ def speech_text_word(w):
     s = " ".join(out)
     if "something" in s and re.search(r"\.{2,}|…", w) and re.search(r"\b(about|of|as|into|from|to|for|with|at|in|out of)$|^(?:spend|focus) .* on$", s):   # but: leave ... on, from ... on
         s += " something"
+    if "something" in s and re.search(r"\.{2,}|…", w):
+        for a, b in PEOPLE:
+            s = re.sub(a, b, s)
     s = re.sub(r"\s*[(（](=\s*)?([^()（）]*)[)）]", lambda m: (", " if m.group(1) or m.group(2) in FULL_FORMS else " ") + m.group(2), s).strip()
     s = numbers_units(s)
     s = re.sub(r"[" + CJK + r"]+", " ", s)
@@ -550,7 +580,7 @@ def main():
                 mark.add(id(t))
             # Wang Fang / Ma Long / Ming Xuan: surname + capitalised pinyin given name, side by side
             if (nxt is not None and adjacent(t, nxt) and cap(nxt) and pin.get(id(nxt)) and t.text.lower() in SURNAMES
-                    and (t.text.lower(), nxt.text.lower()) not in NOT_NAMES):
+                    and (t.text.lower(), base(nxt)) not in NOT_NAMES):
                 mark.add(id(t)); mark.add(id(nxt))
             if base(t) in readings.NAMES:                # Xu's        # Peng believes ..., Han and Tang clothes
                 mark.add(id(t))

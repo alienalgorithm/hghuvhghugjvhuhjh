@@ -719,8 +719,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Time | Activity | What to Bring |",
-          "zh": "| 时间 | 活动 | 需要携带的物品 |",
+          "en": "Time | Activity | What to Bring",
+          "zh": "时间 | 活动 | 需要携带的物品",
           "words": [
             {
               "w": "activity",
@@ -731,8 +731,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| 9:00-10:00 a.m. | Opening Talk: Wildlife Around Our School | Notebook and pencil |",
-          "zh": "| 上午 9:00—10:00 | 开场讲座：我们学校周围的野生动物 | 笔记本和铅笔 |",
+          "en": "9:00-10:00 a.m. | Opening Talk: Wildlife Around Our School | Notebook and pencil",
+          "zh": "上午 9:00—10:00 | 开场讲座：我们学校周围的野生动物 | 笔记本和铅笔",
           "words": [
             {
               "w": "opening",
@@ -743,8 +743,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| 10:15-11:45 a.m. | Outdoor Walk: Look for birds, spiders and insects | Camera (If you have one; No flash, please!), hat and water bottle |",
-          "zh": "| 上午 10:15—11:45 | 户外漫步：寻找鸟类、蜘蛛和昆虫 | 相机（如果你有的话；请勿使用闪光灯！）、帽子和水瓶 |",
+          "en": "10:15-11:45 a.m. | Outdoor Walk: Look for birds, spiders and insects | Camera (If you have one; No flash, please!), hat and water bottle",
+          "zh": "上午 10:15—11:45 | 户外漫步：寻找鸟类、蜘蛛和昆虫 | 相机（如果你有的话；请勿使用闪光灯！）、帽子和水瓶",
           "words": [
             {
               "w": "outdoor",
@@ -770,8 +770,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| 12:00-1:00 p.m. | Lunch Break | Packed lunch (No plastic bags, please!) |",
-          "zh": "| 中午 12:00—下午 1:00 | 午休 | 打包午餐（请勿使用塑料袋！） |",
+          "en": "12:00-1:00 p.m. | Lunch Break | Packed lunch (No plastic bags, please!)",
+          "zh": "中午 12:00—下午 1:00 | 午休 | 打包午餐（请勿使用塑料袋！）",
           "words": [
             {
               "w": "plastic",
@@ -782,8 +782,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| 1:15-2:30 p.m. | Workshop: Make a Bird Feeder | Scissors (Safe ones!), empty milk boxes |",
-          "zh": "| 下午 1:15—2:30 | 手工坊：制作喂鸟器 | 剪刀（安全的！）、空的牛奶盒 |",
+          "en": "1:15-2:30 p.m. | Workshop: Make a Bird Feeder | Scissors (Safe ones!), empty milk boxes",
+          "zh": "下午 1:15—2:30 | 手工坊：制作喂鸟器 | 剪刀（安全的！）、空的牛奶盒",
           "words": [
             {
               "w": "workshop",

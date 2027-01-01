@@ -2995,7 +2995,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "He took up the qin and played the music of *The High Mountains and Flowing Water*.",
+          "en": "He took up the qin and played the music of The High Mountains and Flowing Water.",
           "zh": "他拿起古琴，并弹奏了《高山流水》这首乐曲。",
           "words": [
             {

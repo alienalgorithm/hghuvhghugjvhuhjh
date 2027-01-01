@@ -1725,7 +1725,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "*Lost & Found* is always looking for volunteers to help around the office.",
+          "en": "Lost & Found is always looking for volunteers to help around the office.",
           "zh": "失物招领处一直在寻找志愿者在办公室里帮忙。",
           "words": [
             {

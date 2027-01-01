@@ -1101,7 +1101,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Tears can ruin (毁坏) make-up, bring a conversation to a stop, and give you a runny nose. They can leave you ashamed and without energy. However, crying is a fact of life, and tears are very useful. Even when you're not crying, your eyes produce tears. These create a film over the eye's surface. This film has something that protects your eyes.",
         "Tears comfort stress, but we get used to fighting them for all sorts of reasons. \"People worry about showing their emotions. They're afraid that once they lose control, they'll never get it back,\" explains Doctor Dorothy Rowe. \"As children we were sometimes punished for shedding (流下) tears or expressing anger. As adults we still fear the results of showing emotions.\"",
-        "Almost any emotion-good or bad, happy or sad can cause tears. Crying is a way that we ease (舒缓) built-up emotions. Tears can help you when you feel you are ready to blow up because of very strong feelings. It may explain why people who are afraid to cry often suffer more heart attacks than people who cry more freely.",
+        "Almost any emotion—good or bad, happy or sad—can cause tears. Crying is a way that we ease (舒缓) built-up emotions. Tears can help you when you feel you are ready to blow up because of very strong feelings. It may explain why people who are afraid to cry often suffer more heart attacks than people who cry more freely.",
         "When some people become very stressed, however, they can't cry. They may be feeling anger, fear or sadness, but they <u>**repress**</u> the emotion. \"Everyone has the need to cry,\" says Doctor Vera Diamond. Sometimes in therapy sessions (心理辅导), patients join in crying exercises. They practice crying so that they can get used to expressing emotion. Diamond says it's best to cry in safe and private places because many people get uncomfortable when others cry in front of them. In fact, they may be repressing their own need to cry as well.",
         "In certain situations, such as at work, tears are not proper. It's good to control tears during a tense (紧张的) business discussion. \"But once you are safely behind closed doors, don't just cry,\" Diamond says. She suggests that you act out the whole situation again and be as noisy and angry as you like. It will help you feel comfortable. She adds, \"once your tears have eased the stress, you can begin to think of reasonable ways to deal with the problem.\"",
         "Tears are a sign of our ability to feel. You should never be afraid to cry."
@@ -1516,7 +1516,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Almost any emotion-good or bad, happy or sad can cause tears.",
+          "en": "Almost any emotion—good or bad, happy or sad—can cause tears.",
           "zh": "几乎任何情绪——好的或坏的、高兴的或悲伤的——都能引起眼泪。",
           "words": [
             {

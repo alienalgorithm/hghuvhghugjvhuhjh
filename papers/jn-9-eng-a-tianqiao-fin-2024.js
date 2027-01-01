@@ -2265,8 +2265,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| Activity | Time | Cost | Bookings | Address | Note |",
-          "zh": "| 活动 | 时间 | 费用 | 预订 | 地址 | 备注 |",
+          "en": "Activity | Time | Cost | Bookings | Address | Note",
+          "zh": "活动 | 时间 | 费用 | 预订 | 地址 | 备注",
           "words": [
             {
               "w": "cost",
@@ -2292,8 +2292,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Secret of the Dragon** | Monday, 10:30 am | Adult: $7.40; Children (under 15 years): half | Phone the booking office: 3403 2578 | Brisbane Botanic Gardens | *Secret of the Dragon* is a magical story about two children who are taken on a dragon ride to explore the universe. |",
-          "zh": "| 《龙的秘密》 | 星期一，上午 10:30 | 成人：7.40 美元；儿童（15 岁以下）：半价 | 打电话给预订处：3403 2578 | 布里斯班植物园 | 《龙的秘密》是一个关于两个孩子被带去骑龙探索宇宙的神奇故事。 |",
+          "en": "**Secret of the Dragon** | Monday, 10:30 am | Adult: $7.40; Children (under 15 years): half | Phone the booking office: 3403 2578 | Brisbane Botanic Gardens | Secret of the Dragon is a magical story about two children who are taken on a dragon ride to explore the universe.",
+          "zh": "《龙的秘密》 | 星期一，上午 10:30 | 成人：7.40 美元；儿童（15 岁以下）：半价 | 打电话给预订处：3403 2578 | 布里斯班植物园 | 《龙的秘密》是一个关于两个孩子被带去骑龙探索宇宙的神奇故事。",
           "words": [
             {
               "w": "adult",
@@ -2319,8 +2319,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **The Search for Life: Are We Alone?** | Thursday, 2:00 pm | Adult: $14.50; Children (under 15 years): $8.70 | Phone the booking office: 3403 7689 | Brisbane Botanic Gardens | Are we truly alone in space?",
-          "zh": "| 《寻找生命：我们是孤独的吗？》 | 星期四，下午 2:00 | 成人：14.50 美元；儿童（15 岁以下）：8.70 美元 | 打电话给预订处：3403 7689 | 布里斯班植物园 | 我们在太空中真的是孤独的吗？",
+          "en": "**The Search for Life: Are We Alone?** | Thursday, 2:00 pm | Adult: $14.50; Children (under 15 years): $8.70 | Phone the booking office: 3403 7689 | Brisbane Botanic Gardens | Are we truly alone in space?",
+          "zh": "《寻找生命：我们是孤独的吗？》 | 星期四，下午 2:00 | 成人：14.50 美元；儿童（15 岁以下）：8.70 美元 | 打电话给预订处：3403 7689 | 布里斯班植物园 | 我们在太空中真的是孤独的吗？",
           "words": [
             {
               "w": "search",
@@ -2358,14 +2358,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "These are the questions asked in this show. |",
-          "zh": "这些是这场演出中提出的问题。 |",
+          "en": "These are the questions asked in this show.",
+          "zh": "这些是这场演出中提出的问题。",
           "words": []
         },
         {
           "para": 1,
-          "en": "| **Magic Class** | Friday, 10:00 am | Free | Call 3403 8470 to book your place | Centenary Community hub, 1 Dandenong Rd | Would you like to be a magician?",
-          "zh": "| “魔术课” | 星期五，上午 10:00 | 免费 | 拨打 3403 8470 来预订你的位置 | 百年社区中心，丹德农路 1 号 | 你想成为一名魔术师吗？",
+          "en": "**Magic Class** | Friday, 10:00 am | Free | Call 3403 8470 to book your place | Centenary Community hub, 1 Dandenong Rd | Would you like to be a magician?",
+          "zh": "“魔术课” | 星期五，上午 10:00 | 免费 | 拨打 3403 8470 来预订你的位置 | 百年社区中心，丹德农路 1 号 | 你想成为一名魔术师吗？",
           "words": [
             {
               "w": "book",
@@ -2386,8 +2386,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Then join David, the magician, to learn about real magic with playing cards, coins, ring ropes and DIY projects and be able to become the life of the party. |",
-          "zh": "那就和魔术师大卫一起，学习用扑克牌、硬币、圈绳和 DIY 项目变的真正的魔术，并且能够成为聚会上的活跃人物。 |",
+          "en": "Then join David, the magician, to learn about real magic with playing cards, coins, ring ropes and DIY projects and be able to become the life of the party.",
+          "zh": "那就和魔术师大卫一起，学习用扑克牌、硬币、圈绳和 DIY 项目变的真正的魔术，并且能够成为聚会上的活跃人物。",
           "words": [
             {
               "w": "playing card",
@@ -2413,8 +2413,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Science with Me: Making Your Own Guitar** | Saturday, 3:00 pm | Free | Phone 3403 1226 to book your place | 10, Egginton Close | Do you want to make a guitar with Katy and her mom?",
-          "zh": "| “和我一起学科学：制作你自己的吉他” | 星期六，下午 3:00 | 免费 | 拨打电话 3403 1226 来预订你的位置 | 埃金顿巷 10 号 | 你想和凯蒂还有她的妈妈一起制作一把吉他吗？",
+          "en": "**Science with Me: Making Your Own Guitar** | Saturday, 3:00 pm | Free | Phone 3403 1226 to book your place | 10, Egginton Close | Do you want to make a guitar with Katy and her mom?",
+          "zh": "“和我一起学科学：制作你自己的吉他” | 星期六，下午 3:00 | 免费 | 拨打电话 3403 1226 来预订你的位置 | 埃金顿巷 10 号 | 你想和凯蒂还有她的妈妈一起制作一把吉他吗？",
           "words": []
         },
         {
@@ -2425,8 +2425,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Remember to bring a piece of wood, a hammer, some rubber bands and some nails with you. |",
-          "zh": "记得随身带上一块木头、一把锤子、一些橡皮筋和一些钉子。 |",
+          "en": "Remember to bring a piece of wood, a hammer, some rubber bands and some nails with you.",
+          "zh": "记得随身带上一块木头、一把锤子、一些橡皮筋和一些钉子。",
           "words": [
             {
               "w": "remember to do sth",

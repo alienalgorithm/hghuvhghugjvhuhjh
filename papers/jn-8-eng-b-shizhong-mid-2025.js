@@ -490,8 +490,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "▲ If companies can use AI to produce popular music and make lots of money, it could put musicians like me out of work.",
-          "zh": "▲ 如果公司能用人工智能制作流行音乐并赚取大量金钱，这可能会让像我一样的音乐人失业。",
+          "en": "[[27|Using AI might be cheaper than paying a musician.]] If companies can use AI to produce popular music and make lots of money, it could put musicians like me out of work.",
+          "zh": "使用人工智能可能比给音乐人付报酬更便宜。如果公司能用人工智能制作流行音乐并赚取大量金钱，这可能会让像我一样的音乐人失业。",
           "words": [
             {
               "w": "put ... out of work",

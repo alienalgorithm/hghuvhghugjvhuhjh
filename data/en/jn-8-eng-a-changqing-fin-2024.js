@@ -303,7 +303,7 @@
   ask: "问的是：做这款奶昔需要几种原料。先找到写着 Ingredients（原料）那一栏，再一样一样数清楚。",
   m: [
     ["题目|ingredients", "就在这一栏里", 5, "Ingredients", "题目问需要多少种 ingredients（原料）。食谱里正好有一栏叫 Ingredients（原料），答案就在这一栏下面。", "原料", "原料"],
-    ["题目|How many kinds", "一共这五种", 6, "1 banana * 1/2 apple * 3 strawberries * 3/4 cup of milk * 4 ice cubes", "原料一栏列出五样：banana（香蕉）、apple（苹果）、strawberries（草莓）、milk（牛奶）和 ice cubes（冰块），一共五种。", "多少种", "1 根香蕉　• 1/2 个苹果　• 3 颗草莓　• 3/4 杯牛奶　• 4 块冰块"] ],
+    ["题目|How many kinds", "一共这五种", 6, "1 banana • 1/2 apple • 3 strawberries • 3/4 cup of milk • 4 ice cubes", "原料一栏列出五样：banana（香蕉）、apple（苹果）、strawberries（草莓）、milk（牛奶）和 ice cubes（冰块），一共五种。", "多少种", "1 根香蕉　• 1/2 个苹果　• 3 颗草莓　• 3/4 杯牛奶　• 4 块冰块"] ],
   l: "原料有香蕉、苹果、草莓、牛奶、冰块，一共五种，所以选 A。",
   w: {
     A: "香蕉、苹果、草莓、牛奶和冰块，数一数正好是五种。",

@@ -870,8 +870,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "heading": true,
-          "en": "1. ___△___",
-          "zh": "1. ___△___",
+          "en": "1. [[11|Always knock]]",
+          "zh": "1. 总是先敲门",
           "words": []
         },
         {

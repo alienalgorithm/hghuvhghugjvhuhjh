@@ -438,8 +438,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "But without enough water, they may grow ___★___.",
-          "zh": "但如果没有足够的水分，它们可能会长得___★___。",
+          "en": "But without enough water, they may grow [[24|slowly]].",
+          "zh": "但如果没有足够的水分，它们可能会长得很慢。",
           "words": [
             {
               "w": "enough",

@@ -1823,14 +1823,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "| Date / Time | Activity | Place |",
-          "zh": "| 日期 / 时间 | 活动 | 地点 |",
+          "en": "Date / Time | Activity | Place",
+          "zh": "日期 / 时间 | 活动 | 地点",
           "words": []
         },
         {
           "para": 1,
-          "en": "| 12 March 7 p.m.—11 p.m. | **Enjoy Shadow Play (皮影戏)!**",
-          "zh": "| 3 月 12 日晚上 7 点—11 点 | 欣赏皮影戏！",
+          "en": "12 March 7 p.m.—11 p.m. | **Enjoy Shadow Play (皮影戏)!**",
+          "zh": "3 月 12 日晚上 7 点—11 点 | 欣赏皮影戏！",
           "words": [
             {
               "w": "shadow play",
@@ -1853,8 +1853,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Get on the stage and join in the fun as well! | Arts and Cultural Center |",
-          "zh": "登上舞台，也加入这场乐趣吧！ | 艺术文化中心 |",
+          "en": "Get on the stage and join in the fun as well! | Arts and Cultural Center",
+          "zh": "登上舞台，也加入这场乐趣吧！ | 艺术文化中心",
           "words": [
             {
               "w": "stage",
@@ -1875,14 +1875,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| 13 March 10 a.m.—7 p.m. | **Cut and Learn!**",
-          "zh": "| 3 月 13 日上午 10 点—晚上 7 点 | 剪一剪，学一学！",
+          "en": "13 March 10 a.m.—7 p.m. | **Cut and Learn!**",
+          "zh": "3 月 13 日上午 10 点—晚上 7 点 | 剪一剪，学一学！",
           "words": []
         },
         {
           "para": 1,
-          "en": "Learn to make Chinese traditional paper cutting which has a history of five thousand years. | Creative Kids Center |",
-          "zh": "学习制作有着 5,000 年历史的中国传统剪纸。 | 创意儿童中心 |",
+          "en": "Learn to make Chinese traditional paper cutting which has a history of five thousand years. | Creative Kids Center",
+          "zh": "学习制作有着 5,000 年历史的中国传统剪纸。 | 创意儿童中心",
           "words": [
             {
               "w": "traditional",
@@ -1903,8 +1903,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| 14 March 12 a.m.—5 p.m. | **Let's Search!**",
-          "zh": "| 3 月 14 日中午 12 点—下午 5 点（原文作 12 a.m.） | 一起来寻找吧！",
+          "en": "14 March 12 a.m.—5 p.m. | **Let's Search!**",
+          "zh": "3 月 14 日中午 12 点—下午 5 点（原文作 12 a.m.） | 一起来寻找吧！",
           "words": [
             {
               "w": "search",
@@ -1932,8 +1932,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Look for a china shop that's in one of these places. | Sunshine Street |",
-          "zh": "找一找这些地方中某处的一家瓷器店。 | 阳光街 |",
+          "en": "Look for a china shop that's in one of these places. | Sunshine Street",
+          "zh": "找一找这些地方中某处的一家瓷器店。 | 阳光街",
           "words": [
             {
               "w": "china",
@@ -1944,8 +1944,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| 15 March 9 a.m.—5 p.m. | **Flying High!**",
-          "zh": "| 3 月 15 日上午 9 点—下午 5 点 | 高高飞翔！",
+          "en": "15 March 9 a.m.—5 p.m. | **Flying High!**",
+          "zh": "3 月 15 日上午 9 点—下午 5 点 | 高高飞翔！",
           "words": []
         },
         {
@@ -1972,8 +1972,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Let the kite take your tiredness away. | Green Beach |",
-          "zh": "让风筝带走你的疲惫。 | 格林海滩 |",
+          "en": "Let the kite take your tiredness away. | Green Beach",
+          "zh": "让风筝带走你的疲惫。 | 格林海滩",
           "words": [
             {
               "w": "tiredness",
@@ -2201,8 +2201,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Teamwork | Details |",
-          "zh": "| 团队合作 | 详情 |",
+          "en": "Teamwork | Details",
+          "zh": "团队合作 | 详情",
           "words": [
             {
               "w": "detail",
@@ -2213,8 +2213,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Discussion groups** | While discussing things in a group, it is important for students to show their own opinions—but they should also remember to listen to others carefully when others are speaking.",
-          "zh": "| 讨论小组 | 在小组里讨论事情时，学生表达自己的观点很重要——但当别人在说话时，他们也应该记住认真倾听别人。",
+          "en": "**Discussion groups** | While discussing things in a group, it is important for students to show their own opinions—but they should also remember to listen to others carefully when others are speaking.",
+          "zh": "讨论小组 | 在小组里讨论事情时，学生表达自己的观点很重要——但当别人在说话时，他们也应该记住认真倾听别人。",
           "words": [
             {
               "w": "discussion",
@@ -2247,14 +2247,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The groups can also help people to learn how to say what they think in front of other people. |",
-          "zh": "这些小组还能帮助人们学会如何在其他人面前说出自己的想法。 |",
+          "en": "The groups can also help people to learn how to say what they think in front of other people.",
+          "zh": "这些小组还能帮助人们学会如何在其他人面前说出自己的想法。",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **Communication** | Communication with others in a team is of great importance.",
-          "zh": "| 沟通 | 在团队中与他人沟通非常重要。",
+          "en": "**Communication** | Communication with others in a team is of great importance.",
+          "zh": "沟通 | 在团队中与他人沟通非常重要。",
           "words": [
             {
               "w": "communication",
@@ -2300,8 +2300,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Third, what is the role of each learner and what should they do? |",
-          "zh": "第三，每个学习者的角色是什么，以及他们应该做什么？ |",
+          "en": "Third, what is the role of each learner and what should they do?",
+          "zh": "第三，每个学习者的角色是什么，以及他们应该做什么？",
           "words": [
             {
               "w": "role",
@@ -2312,8 +2312,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Taking different roles** | In group work, learners often have certain roles to play.",
-          "zh": "| 承担不同角色 | 在小组合作中，学习者经常有特定的角色要扮演。",
+          "en": "**Taking different roles** | In group work, learners often have certain roles to play.",
+          "zh": "承担不同角色 | 在小组合作中，学习者经常有特定的角色要扮演。",
           "words": [
             {
               "w": "certain",
@@ -2341,8 +2341,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Sometimes, roles can be allocated randomly (随机分配), while at other times, students may be able to choose their roles in a task. |",
-          "zh": "有时，角色可以被随机分配，而在其他时候，学生也许能够在一项任务中选择自己的角色。 |",
+          "en": "Sometimes, roles can be allocated randomly (随机分配), while at other times, students may be able to choose their roles in a task.",
+          "zh": "有时，角色可以被随机分配，而在其他时候，学生也许能够在一项任务中选择自己的角色。",
           "words": [
             {
               "w": "allocate",
@@ -2363,8 +2363,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Commitment and compromise (投入和妥协)** | Everyone in a team should work hard at the task and give their best work, while remembering that they are still parts of a team.",
-          "zh": "| 投入和妥协 | 团队中的每个人都应该在任务上努力工作并付出自己最好的成果，同时记住他们仍然是团队的一部分。",
+          "en": "**Commitment and compromise (投入和妥协)** | Everyone in a team should work hard at the task and give their best work, while remembering that they are still parts of a team.",
+          "zh": "投入和妥协 | 团队中的每个人都应该在任务上努力工作并付出自己最好的成果，同时记住他们仍然是团队的一部分。",
           "words": [
             {
               "w": "commitment",
@@ -2397,8 +2397,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When there are clashes (冲突) between personalities, everyone may need to compromise for the good of the team. |",
-          "zh": "当个性之间出现冲突时，每个人也许都需要为了团队的利益而妥协。 |",
+          "en": "When there are clashes (冲突) between personalities, everyone may need to compromise for the good of the team.",
+          "zh": "当个性之间出现冲突时，每个人也许都需要为了团队的利益而妥协。",
           "words": [
             {
               "w": "clash",

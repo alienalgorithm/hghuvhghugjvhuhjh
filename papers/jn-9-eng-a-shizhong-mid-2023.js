@@ -1734,13 +1734,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Time | Development of Animated Films |",
+          "en": "Time | Development of Animated Films",
           "zh": "时间 ｜ 动画电影的发展",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **1900s** | The first animated films were made from drawings.",
+          "en": "**1900s** | The first animated films were made from drawings.",
           "zh": "20 世纪初 ｜ 第一批动画电影是由图画制成的。",
           "words": [
             {
@@ -1757,7 +1757,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The drawings were done by hand and took a long time. |",
+          "en": "The drawings were done by hand and took a long time.",
           "zh": "这些图画是手工完成的，并且花费了很长时间。",
           "words": [
             {
@@ -1769,7 +1769,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **1928** | Sound was added to cartoons for the first time.",
+          "en": "**1928** | Sound was added to cartoons for the first time.",
           "zh": "1928 年 ｜ 声音第一次被加入到卡通片中。",
           "words": [
             {
@@ -1791,7 +1791,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "*Mickey Mouse* was also born! |",
+          "en": "Mickey Mouse was also born!",
           "zh": "《米老鼠》也诞生了！",
           "words": [
             {
@@ -1803,7 +1803,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **1937** | *Snow White and the Seven Dwarfs*, the first **full-length** animated film, was made by Walt Disney, the owner of Disney. |",
+          "en": "**1937** | Snow White and the Seven Dwarfs, the first **full-length** animated film, was made by Walt Disney, the owner of Disney.",
           "zh": "1937 年 ｜ 第一部完整片长的动画电影《白雪公主和七个小矮人》由迪士尼的拥有者华特·迪士尼制作。",
           "words": [
             {
@@ -1815,7 +1815,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **1940s-1950s** | Disney films became popular and were watched by millions of people in cinemas. |",
+          "en": "**1940s-1950s** | Disney films became popular and were watched by millions of people in cinemas.",
           "zh": "20 世纪 40—50 年代 ｜ 迪士尼电影变得受欢迎，并且在电影院里被数百万人观看。",
           "words": [
             {
@@ -1832,13 +1832,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **1990s** | Computers were used for the first time to make animated films. |",
+          "en": "**1990s** | Computers were used for the first time to make animated films.",
           "zh": "20 世纪 90 年代 ｜ 计算机第一次被用来制作动画电影。",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **1995** | *Toy Story* was released (上映)—the first full-length film that was animated on computers. |",
+          "en": "**1995** | Toy Story was released (上映)—the first full-length film that was animated on computers.",
           "zh": "1995 年 ｜ 《玩具总动员》上映了——这是第一部在计算机上制作成动画的完整片长电影。",
           "words": [
             {
@@ -1855,7 +1855,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **2002** | *Shrek*, one of the most popular animated films of all time, became the first animated film to win an Oscar.",
+          "en": "**2002** | Shrek, one of the most popular animated films of all time, became the first animated film to win an Oscar.",
           "zh": "2002 年 ｜ 《怪物史莱克》是有史以来最受欢迎的动画电影之一，它成为了第一部获得奥斯卡奖的动画电影。",
           "words": [
             {
@@ -1867,7 +1867,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It had a clever storyline and was made with excellent computer-generated special effects (电脑特效). |",
+          "en": "It had a clever storyline and was made with excellent computer-generated special effects (电脑特效).",
           "zh": "它有着巧妙的故事情节，并且是用出色的电脑特效制作的。",
           "words": [
             {
@@ -2543,7 +2543,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Method | Details |",
+          "en": "Method | Details",
           "zh": "方法 ｜ 详情",
           "words": [
             {
@@ -2560,7 +2560,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Learn by themes (主题)** | Creating lists of words related to common themes, such as friendship, family and science, will be much more interesting.",
+          "en": "**Learn by themes (主题)** | Creating lists of words related to common themes, such as friendship, family and science, will be much more interesting.",
           "zh": "按主题学习 ｜ 创建与常见主题（如友谊、家庭和科学）相关的单词表会有趣得多。",
           "words": [
             {
@@ -2587,7 +2587,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In this way, words are given in logical (逻辑的) groups, which will help you understand and remember facts better. |",
+          "en": "In this way, words are given in logical (逻辑的) groups, which will help you understand and remember facts better.",
           "zh": "用这种方式，单词以有逻辑的分组给出，这将帮助你更好地理解和记住事实。",
           "words": [
             {
@@ -2604,7 +2604,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Learning system of word cards** | Here is a card system.",
+          "en": "**Learning system of word cards** | Here is a card system.",
           "zh": "单词卡学习系统 ｜ 这里有一个卡片系统。",
           "words": [
             {
@@ -2650,7 +2650,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "With such a single card, a student can learn not just one word but groups of related words. |",
+          "en": "With such a single card, a student can learn not just one word but groups of related words.",
           "zh": "借助这样一张单独的卡片，一名学生可以学到的不只是一个单词，而是成组的相关单词。",
           "words": [
             {
@@ -2662,7 +2662,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Repeated meetings** | When reading, words stand a good chance of being remembered if they have been met at least seven times.",
+          "en": "**Repeated meetings** | When reading, words stand a good chance of being remembered if they have been met at least seven times.",
           "zh": "反复遇见 ｜ 阅读时，如果单词已经被遇见至少七次，它们就很有可能被记住。",
           "words": [
             {
@@ -2684,7 +2684,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So, reading English magazines and novels is often suggested as a way of building vocabulary. |",
+          "en": "So, reading English magazines and novels is often suggested as a way of building vocabulary.",
           "zh": "所以，阅读英文杂志和小说经常被建议作为一种扩大词汇量的方法。",
           "words": [
             {
@@ -2711,7 +2711,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Learn by sounds** | In a study, students who read a sentence aloud including new words could remember words more easily than students who learned the words silently.",
+          "en": "**Learn by sounds** | In a study, students who read a sentence aloud including new words could remember words more easily than students who learned the words silently.",
           "zh": "通过声音学习 ｜ 在一项研究中，大声朗读包含生词的句子的学生，比默默学习这些单词的学生能更容易地记住单词。",
           "words": [
             {
@@ -2728,7 +2728,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So try to read aloud instead of keeping silent. |",
+          "en": "So try to read aloud instead of keeping silent.",
           "zh": "所以尽量大声朗读，而不是保持无声。",
           "words": [
             {
@@ -3986,7 +3986,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I can also deal with the difficulties in my study,\" he told *Killeen Daily Herald*.",
+          "en": "I can also deal with the difficulties in my study,\" he told Killeen Daily Herald.",
           "zh": "我还可以处理我学习中的困难，”他告诉《基林每日先驱报》。",
           "words": [
             {

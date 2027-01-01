@@ -1103,7 +1103,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It said that *John's work, April 2nd, 1959*.",
+          "en": "It said that John's work, April 2nd, 1959.",
           "zh": "上面写着“约翰的作品，1959年4月2日”。",
           "words": [
             {
@@ -2744,7 +2744,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"In your lives and careers, you [[68|will meet]] many people and they are important, so they each are worth your attention and care, even if all you do is smile and say *Hello*\".",
+          "en": "\"In your lives and careers, you [[68|will meet]] many people and they are important, so they each are worth your attention and care, even if all you do is smile and say Hello\".",
           "zh": "“在你们的生活和职业生涯中，你们会遇到很多人，而且他们都很重要，所以他们每一个人都值得你们的关注和关心，哪怕你们所做的只是微笑并说一声‘你好’。”",
           "words": [
             {

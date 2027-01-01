@@ -697,8 +697,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "______▲______ Some say it's due to its exciting story, well-developed characters, and modern adaptation (改编) of a traditional story.",
-          "zh": "（▲处）有人说这是因为精彩的故事、丰满的人物形象以及对传统故事的现代改编。",
+          "en": "[[28|Why is Ne Zha 2 so popular?]] Some say it's due to its exciting story, well-developed characters, and modern adaptation (改编) of a traditional story.",
+          "zh": "《哪吒 2》为什么如此受欢迎？有人说这是因为精彩的故事、丰满的人物形象以及对传统故事的现代改编。",
           "words": [
             {
               "w": "due to",
@@ -1246,8 +1246,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Those who find the rocks often feel a strong sense of gratitude (感激), leading them to join the group ______▲______.",
-          "zh": "捡到石头的人往往会油然而生强烈的感激之情，促使他们加入群组（▲处）。",
+          "en": "Those who find the rocks often feel a strong sense of gratitude (感激), leading them to join the group [[33|and share their stories]].",
+          "zh": "捡到石头的人往往会油然而生强烈的感激之情，促使他们加入群组并分享他们的故事。",
           "words": [
             {
               "w": "gratitude",

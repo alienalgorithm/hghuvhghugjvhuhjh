@@ -2288,7 +2288,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| Notice | Details |",
+          "en": "Notice | Details",
           "zh": "告示 ｜ 详情",
           "words": [
             {
@@ -2305,7 +2305,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **A Part-time Job** | We need your help.",
+          "en": "**A Part-time Job** | We need your help.",
           "zh": "兼职工作 ｜ 我们需要你的帮助。",
           "words": [
             {
@@ -2339,7 +2339,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "If you're good at playing soccer and like to be with children, please join us and work at Sunshine Center from 6:00 p.m. to 7:00 p.m. Call Mr. Brown at 629-7299. |",
+          "en": "If you're good at playing soccer and like to be with children, please join us and work at Sunshine Center from 6:00 p.m. to 7:00 p.m. Call Mr. Brown at 629-7299.",
           "zh": "如果你擅长踢足球并且喜欢和孩子们在一起，请加入我们，于下午 6:00 到 7:00 在阳光中心工作。拨打 629-7299 联系布朗先生。",
           "words": [
             {
@@ -2356,7 +2356,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Art Workers Wanted** | Are you good at drawing?",
+          "en": "**Art Workers Wanted** | Are you good at drawing?",
           "zh": "招聘美术工作人员 ｜ 你擅长画画吗？",
           "words": [
             {
@@ -2421,7 +2421,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Our address is No. 67, Green Street. |",
+          "en": "Our address is No. 67, Green Street.",
           "zh": "我们的地址是格林街 67 号。",
           "words": [
             {
@@ -2433,7 +2433,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Found** | A blue bag is in our clothes shop.",
+          "en": "**Found** | A blue bag is in our clothes shop.",
           "zh": "失物招领 ｜ 我们服装店里有一个蓝色的包。",
           "words": []
         },
@@ -2480,13 +2480,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "His telephone number is 929-3155. |",
+          "en": "His telephone number is 929-3155.",
           "zh": "他的电话号码是 929-3155。",
           "words": []
         },
         {
           "para": 1,
-          "en": "| **House of Noodles** | We have different kinds of delicious noodles.",
+          "en": "**House of Noodles** | We have different kinds of delicious noodles.",
           "zh": "面馆 ｜ 我们有不同种类的美味面条。",
           "words": [
             {
@@ -2522,7 +2522,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Address: 15 College Street / Tel: 398-2845 |",
+          "en": "Address: 15 College Street / Tel: 398-2845",
           "zh": "地址：学院街 15 号 / 电话：398-2845",
           "words": []
         }

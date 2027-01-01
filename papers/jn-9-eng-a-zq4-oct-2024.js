@@ -1093,8 +1093,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| Training Center | Courses | Time | Price | Place | Tel |",
-          "zh": "| 培训中心 | 课程 | 时间 | 价格 | 地点 | 电话 |",
+          "en": "Training Center | Courses | Time | Price | Place | Tel",
+          "zh": "培训中心 | 课程 | 时间 | 价格 | 地点 | 电话",
           "words": [
             {
               "w": "course",
@@ -1110,8 +1110,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Happy English Center** | Developing listening & speaking skills | Whole day classes on weekend | 3 months (700 yuan) | 8-minute walk from the school | 88992023 |",
-          "zh": "| **快乐英语中心** | 培养听力和口语技能 | 周末全天课程 | 3 个月（700 元） | 距离学校步行 8 分钟 | 88992023 |",
+          "en": "**Happy English Center** | Developing listening & speaking skills | Whole day classes on weekend | 3 months (700 yuan) | 8-minute walk from the school | 88992023",
+          "zh": "**快乐英语中心** | 培养听力和口语技能 | 周末全天课程 | 3 个月（700 元） | 距离学校步行 8 分钟 | 88992023",
           "words": [
             {
               "w": "develop",
@@ -1132,8 +1132,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Modern Language School** | Developing reading & writing skills | Sat. & Sun. from 2:00 p.m.~5:00 p.m. | 3 months (1050 yuan) | 12-minute from the school | 88992126 |",
-          "zh": "| **现代语言学校** | 培养阅读和写作技能 | 周六、周日下午 2:00～5:00 | 3 个月（1050 元） | 距离学校 12 分钟 | 88992126 |",
+          "en": "**Modern Language School** | Developing reading & writing skills | Sat. & Sun. from 2:00 p.m.~5:00 p.m. | 3 months (1050 yuan) | 12-minute from the school | 88992126",
+          "zh": "**现代语言学校** | 培养阅读和写作技能 | 周六、周日下午 2:00～5:00 | 3 个月（1050 元） | 距离学校 12 分钟 | 88992126",
           "words": [
             {
               "w": "modern",
@@ -1149,8 +1149,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **New Century English Training Center** | Developing listening & speaking skills | Evening classes on weekdays | three months and a half (900 yuan) | 10-minute walk from the school | 88993123 |",
-          "zh": "| **新世纪英语培训中心** | 培养听力和口语技能 | 工作日晚间课程 | 3 个半月（900 元） | 距离学校步行 10 分钟 | 88993123 |",
+          "en": "**New Century English Training Center** | Developing listening & speaking skills | Evening classes on weekdays | three months and a half (900 yuan) | 10-minute walk from the school | 88993123",
+          "zh": "**新世纪英语培训中心** | 培养听力和口语技能 | 工作日晚间课程 | 3 个半月（900 元） | 距离学校步行 10 分钟 | 88993123",
           "words": [
             {
               "w": "century",
@@ -1166,8 +1166,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **International House of English** | Developing reading & writing skill | 2:00 p.m.~5:00 p.m. on weekdays | 3 months (600 yuan) | 15-minute ride from the school | 88993231 |",
-          "zh": "| **国际英语之家** | 培养阅读和写作技能 | 工作日下午 2:00～5:00 | 3 个月（600 元） | 距离学校骑行 15 分钟 | 88993231 |",
+          "en": "**International House of English** | Developing reading & writing skill | 2:00 p.m.~5:00 p.m. on weekdays | 3 months (600 yuan) | 15-minute ride from the school | 88993231",
+          "zh": "**国际英语之家** | 培养阅读和写作技能 | 工作日下午 2:00～5:00 | 3 个月（600 元） | 距离学校骑行 15 分钟 | 88993231",
           "words": [
             {
               "w": "international",

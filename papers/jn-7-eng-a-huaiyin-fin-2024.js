@@ -2172,8 +2172,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "7:00 a.m. two eggs, some bread and milk, an apple or a banana — 10:00 a.m. one orange — 11:30 a.m. rice or noodles, chicken, vegetable salad, tomato and egg soup — 2:30 p.m. ______ — 5:30 p.m. rice or bread, one carrot, chicken — 9:30 p.m. milk",
-          "zh": "上午 7:00：两个鸡蛋、一些面包和牛奶、一个苹果或一根香蕉；上午 10:00：一个橙子；上午 11:30：米饭或面条、鸡肉、蔬菜沙拉、西红柿鸡蛋汤；下午 2:30：______；下午 5:30：米饭或面包、一根胡萝卜、鸡肉；晚上 9:30：牛奶",
+          "en": "7:00 a.m. two eggs, some bread and milk, an apple or a banana — 10:00 a.m. one orange — 11:30 a.m. rice or noodles, chicken, vegetable salad, tomato and egg soup — 2:30 p.m. [[44|a glass of fresh juice]] — 5:30 p.m. rice or bread, one carrot, chicken — 9:30 p.m. milk",
+          "zh": "上午 7:00：两个鸡蛋、一些面包和牛奶、一个苹果或一根香蕉；上午 10:00：一个橙子；上午 11:30：米饭或面条、鸡肉、蔬菜沙拉、西红柿鸡蛋汤；下午 2:30：一杯鲜果汁；下午 5:30：米饭或面包、一根胡萝卜、鸡肉；晚上 9:30：牛奶",
           "words": [
             {
               "w": "vegetable salad",

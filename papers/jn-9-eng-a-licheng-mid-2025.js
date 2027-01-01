@@ -1902,7 +1902,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "In today's world, we spend a lot of time online— whether chatting with friends after school, sharing daily photos with family, watching short videos during breaks, or playing games on weekends. But have you ever thought about what happens to all the information we leave on the Internet? This is called our \"digital footprint\".",
         "Every time you visit a website, post on social media, sign up for a free online tool, or even just search for something, you are adding to your digital footprint. This information is often collected by companies. They study your interests and use it to show you advertisements （广告） for products you might be interested in. For example, if you often search for basketball shoes, you will probably see more advertisements about sports products like socks or water bottles too.",
-        "Your digital footprint can also make a difference to your future in important ways. More and more colleges and companies are looking at applicants'（申请者） online activities before making decisions.A positive（有益的） digital footprint—such as great art projects, volunteer experience shares or well-written articles you've shared—can be helpful. However, a negative footprint, like unkind comments or improper photos, could cause you to lose a good chance. So, how can we manage our digital footprint wisely?",
+        "Your digital footprint can also make a difference to your future in important ways. More and more colleges and companies are looking at applicants'（申请者） online activities before making decisions. A positive（有益的） digital footprint—such as great art projects, volunteer experience shares or well-written articles you've shared—can be helpful. However, a negative footprint, like unkind comments or improper photos, could cause you to lose a good chance. So, how can we manage our digital footprint wisely?",
         "First, think carefully before you post. Ask yourself, \"Would I be okay if my teacher, parents or my future boss sees this?\" If the answer is no, don't post it. Second, check your personal information regularly. Make sure you know who can see it. Finally, create a positive footprint! Use the Internet to learn new skills, share your achievements, and be kind to others online.",
         "The Internet is a powerful tool. By being careful about our digital footprint, we can make sure it helps us instead of hurting us in the future."
       ],
@@ -2218,7 +2218,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "More and more colleges and companies are looking at applicants'（申请者） online activities before making decisions.A positive（有益的） digital footprint—such as great art projects, volunteer experience shares or well-written articles you've shared—can be helpful.",
+          "en": "More and more colleges and companies are looking at applicants'（申请者） online activities before making decisions. A positive（有益的） digital footprint—such as great art projects, volunteer experience shares or well-written articles you've shared—can be helpful.",
           "zh": "越来越多的大学和公司在做决定之前正在查看申请者的网上活动。一个有益的数字足迹——比如优秀的艺术项目、志愿经历分享或你分享过的写得很好的文章——可以有所帮助。",
           "words": [
             {

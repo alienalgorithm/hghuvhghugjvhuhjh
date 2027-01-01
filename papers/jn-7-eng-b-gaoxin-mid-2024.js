@@ -926,7 +926,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "* Wear comfortable shoes, a hat and sunglasses.",
+          "en": "• Wear comfortable shoes, a hat and sunglasses.",
           "zh": "• 穿舒适的鞋子，戴一顶帽子和太阳镜。",
           "words": [
             {
@@ -943,7 +943,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "* Take some necessary (必备的) medicine with you.",
+          "en": "• Take some necessary (必备的) medicine with you.",
           "zh": "• 随身带一些必备的药。",
           "words": [
             {
@@ -977,7 +977,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "* If you do lots of sports like walking or climbing during your trip, you should do some exercise for weeks or months before you leave.",
+          "en": "• If you do lots of sports like walking or climbing during your trip, you should do some exercise for weeks or months before you leave.",
           "zh": "• 如果你在你的旅行期间做很多运动，比如步行或者爬山，你应该在你出发前做一些锻炼，持续几周或者几个月。",
           "words": [
             {
@@ -1007,7 +1007,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "* Be sure not to eat dirty food or bad fruit.",
+          "en": "• Be sure not to eat dirty food or bad fruit.",
           "zh": "• 务必不要吃脏食物或者坏水果。",
           "words": [
             {
@@ -1024,7 +1024,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "* Have enough time to take a rest during your trip.",
+          "en": "• Have enough time to take a rest during your trip.",
           "zh": "• 在你的旅行期间要有足够的时间休息。",
           "words": [
             {
@@ -1041,7 +1041,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "* Tap (水龙头) water is not safe, so drink bottled water.",
+          "en": "• Tap (水龙头) water is not safe, so drink bottled water.",
           "zh": "• 水龙头里的水不安全，所以要喝瓶装水。",
           "words": [
             {
