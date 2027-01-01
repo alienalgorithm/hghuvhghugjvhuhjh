@@ -32,10 +32,12 @@ const bad = [], BAN = /孩子|没查到|未查到|查不到|来源|官网|undefi
         if (r.rows !== (p.l || []).length) bad.push(`${at}：学区应该 ${(p.l || []).length} 行，页面 ${r.rows} 行`);
         if (r.img.length !== (p.m ? 1 : 0)) bad.push(`${at}：学区图数量不对`);
         (p.to || []).forEach((x) => { if (!r.t.includes(by.get(x).name)) bad.push(`${at}：没有写对口初中`); });
+        (p.by || []).forEach(([z, x]) => { if (!r.t.includes(z) || (x && !r.t.includes(by.get(x).name))) bad.push(`${at}：按住址分初中少了 ${z}`); });
         if (!(p.to || []).length && !r.t.includes(p.toNote)) bad.push(`${at}：没有写升哪所初中`);
       } else {
         const fr = new Set(A.schools[id].ways.filter((x) => x.t === "feeder" || x.t === "direct").flatMap((x) => x.from || []));
         if (r.pp !== fr.size || r.tabs !== (fr.size > 1 ? fr.size : 0)) bad.push(`${at}：对口小学应该 ${fr.size} 所，页面 ${r.pp} 所`);
+        A.schools[id].ways.filter((x) => x.t === "zone").forEach((x) => { if (!r.t.includes(x.zone)) bad.push(`${at}：少了招生范围 ${x.zone.slice(0, 20)}`); });
         if (!r.t.includes(A.schools[id].line)) bad.push(`${at}：一句话说明没有显示`);
       }
     }

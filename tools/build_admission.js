@@ -35,6 +35,8 @@ for (const f of files) {
   }
   j.primaries.forEach((p) => {
     (p.to || []).forEach((id) => { if (!j.schools[id] || !j.schools[id].ways.some((w) => (w.from || []).includes(p.n))) bad.push(`${p.n} → ${id} 两边对不上`); });
+    // 初中按住址划片的区：by = [[地段, 初中 id 或者空, 说明]]，初中那边要有 zone
+    (p.by || []).forEach(([z, id]) => { if (!z) bad.push(`${p.n}：by 少了地段`); if (id && !(j.schools[id] && j.schools[id].ways.some((w) => w.t === "zone"))) bad.push(`${p.n}：${id} 没有写按住址的招生范围`); });
     if (!(p.to || []).length && !p.toNote) bad.push(`${p.n}：没有写升哪所初中`);
     // 学区图：看图用小的（名字.webp），放大看用大的（名字-b.webp），两张都要在，宽高要写对版面才不会跳
     if (p.m) { ["", "-b"].forEach((x) => { if (!fs.existsSync(path.join(root, `${p.m.f}${x}.webp`))) bad.push(`${p.n}：少了学区图 ${p.m.f}${x}.webp`); }); if (!p.m.w || !p.m.h || !p.m.cap) bad.push(`${p.n}：学区图没有写宽高或者说明`); }
