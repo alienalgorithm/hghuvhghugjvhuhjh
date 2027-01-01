@@ -554,6 +554,8 @@
   function favCard(it) {
     const open = FV.open.has(it.id), o = it.options || [], ov = it.optionVisuals || null;
     const rt = (t) => E.renderRichText(t, it.subject);
+  // 手机屏幕窄：这 5 个收进底栏的“更多”里
+  const IN_MORE = ["#/zujuan", "#/schools", "#/zongping", "#/wrong", "#/fav"];
     const inWrong = E.isIdInWrongBook(it.id);
     return `<article class="wb fv-card" data-fid="${esc(it.id)}">
       <div class="wb-h" data-subject="${esc(it.subject || "")}">
@@ -562,6 +564,7 @@
         ${it.grade ? `<span>${esc(it.grade)}</span>` : ""}
         ${it.addedAt ? `<span class="fv-date">${fmtFavDate(it.addedAt)}</span>` : ""}
       </div>
+  const navOpen = (on) => { $("#nav").classList.toggle("open", on); $("[data-nav-more]").setAttribute("aria-expanded", String(on)); };
       <div class="x-stem ${open ? "" : "clamp"}">${rt(it.stem || "")}</div>
       <div class="wpic" data-pic="${esc(it.visualId || "")}"></div>
       ${o.length ? `<div class="wb-opts">${o.map((x) => { const l = C.getOptionLetter(x), vid = ov && ov[l]; return `<span>${rt(x)}${vid ? `<span class="fv-opt-pic" data-opic="${esc(vid)}"></span>` : ""}</span>`; }).join("")}</div>` : ""}
@@ -654,6 +657,8 @@
   }
   function restore() {
     const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
+    if ("navMore" in d) return navOpen(!$("#nav").classList.contains("open"));
+    if (b.tagName === "A") e.preventDefault();
     inp.onchange = async () => {
       let b = null;
       try { b = JSON.parse(await inp.files[0].text()); } catch { /* 下面统一提示 */ }
@@ -670,22 +675,23 @@
   // ==================== 导航与网址 ====================
   const NAV = [
     ["#/", "试卷", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'],
-    ["#/knowledge", "知识点", "知识", '<path d="M4 19h4v-4h4v-4h4V7h4M4 19V5"/>'],
-    ["#/zujuan", "智能组卷", "组卷", '<path d="M9 5h10M9 10h10M9 15h6M5 5h.01M5 10h.01M5 15h.01M17 16v6M14 19h6"/>'],
-    ["#/study", "飞速进步", "进步", '<path d="M4 17l5.5-5.5 3.5 3.5L20 7.5M14.5 7.5H20V13"/>'],
-    ["#/schools", "济南学府", "学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
-    ["#/zongping", "推荐生", "推荐", '<circle cx="12" cy="9" r="5.2"/><path d="M9.2 13.5L7.8 21l4.2-2.2L16.2 21l-1.4-7.5"/>'],
-    ["#/wrong", "错题本", "错题", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],
+    ["#/knowledge", "知识点", "知识点", '<path d="M4 19h4v-4h4v-4h4V7h4M4 19V5"/>'],
+    ["#/zujuan", "智能组卷", "智能组卷", '<path d="M9 5h10M9 10h10M9 15h6M5 5h.01M5 10h.01M5 15h.01M17 16v6M14 19h6"/>'],
+    ["#/study", "飞速进步", "飞速进步", '<path d="M4 17l5.5-5.5 3.5 3.5L20 7.5M14.5 7.5H20V13"/>'],
+    ["#/schools", "济南学府", "济南学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
+    ["#/zongping", "推荐生", "推荐生", '<circle cx="12" cy="9" r="5.2"/><path d="M9.2 13.5L7.8 21l4.2-2.2L16.2 21l-1.4-7.5"/>'],
+    ["#/wrong", "错题本", "错题本", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],
     ["#/fav", "收藏", "收藏", '<path d="M12 3.8l2.5 5.1 5.6.8-4.1 4 .96 5.6L12 16.6l-4.96 2.7.96-5.6-4.1-4 5.6-.8z"/>'],
-    ["#/vocab", "单词本", "单词", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'],
-    ["#/countdown", "考试倒计时", "考试", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.6 1.6M9.5 2.8h5"/>'],
+    ["#/vocab", "单词本", "单词本", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'],
+    ["#/countdown", "考试倒计时", "倒计时", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.6 1.6M9.5 2.8h5"/>'],
     ["#/me", "我的", "我的", '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.700-5.700 7.5-5.700s6.700 1.900 7.5 5.700"/>']
   ];
   let base = "#/";
   function drawNav() {
     const w = E.getWrongBook().filter((x) => !x.ok).length, fq = E.getFavQuestions().length + favs.size, v = window.QuanchengVocab ? window.QuanchengVocab.count() : 0, z = window.QCZujuan ? window.QCZujuan.count() : 0;
     const activeBase = base === "#/history" ? "#/" : base;
-    $("#nav").innerHTML = NAV.map(([h, t, mt, d]) => { const n = h === "#/wrong" ? w : h === "#/fav" ? fq : h === "#/vocab" ? v : h === "#/zujuan" ? z : 0, cd = h === "#/countdown" && window.QCCountdown ? window.QCCountdown.days() : -1; return `<a href="${h}" class="${activeBase === h ? "on" : ""}"${activeBase === h ? ' aria-current="page"' : ""}>${svg(d, 23)}<span class="nav-d">${t}</span><span class="nav-m">${mt}</span>${n ? `<i>${n > 999 ? "999+" : n}</i>` : cd >= 0 ? `<i class="is-d">${cd ? `${cd}<span class="nav-d"> 天</span>` : "今"}</i>` : ""}</a>`; }).join("");
+    $("#nav").innerHTML = NAV.map(([h, t, mt, d]) => { const n = h === "#/wrong" ? w : h === "#/fav" ? fq : h === "#/vocab" ? v : h === "#/zujuan" ? z : 0, cd = h === "#/countdown" && window.QCCountdown ? window.QCCountdown.days() : -1; return `<a href="${h}" class="${activeBase === h ? "on" : ""}${IN_MORE.includes(h) ? " is-in" : ""}"${IN_MORE.includes(h) ? ` style="--n:${IN_MORE.length - 1 - IN_MORE.indexOf(h)}"` : ""}${activeBase === h ? ' aria-current="page"' : ""}>${svg(d, 23)}<span class="nav-d">${t}</span><span class="nav-m">${mt}</span>${n ? `<i>${n > 999 ? "999+" : n}</i>` : cd >= 0 ? `<i class="is-d">${cd ? `${cd}<span class="nav-d"> 天</span>` : "今"}</i>` : ""}</a>`; }).join("") + `<button type="button" class="nav-more${IN_MORE.includes(activeBase) ? " on" : ""}" data-nav-more aria-expanded="false">${svg('<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/>', 23)}<span>更多</span></button>`;
+    $("#nav").classList.remove("open");
     $("#prefChip").innerHTML = `${[me.grade, me.district].filter(Boolean).join(" · ") || "选年级和地区"}${E.ICO.chev}`;
   }
   const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
@@ -777,7 +783,8 @@
     if (e.target.matches("[data-h-sort]")) { H.sort = e.target.value; H.n = 50; drawHistory(); }
   });
   document.addEventListener("click", async (e) => {
-    const b = e.target.closest("button, [data-wzoom]");
+    const b = e.target.closest("button, [data-wzoom], a[data-fv-tab]");
+    if ($("#nav").classList.contains("open") && !(b && "navMore" in b.dataset)) navOpen(false);
     if (!b || $("#examWorkspace").contains(b)) return;
     const d = b.dataset;
     if (b.id === "prefChip") { go("#/me"); return; }
