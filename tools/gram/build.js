@@ -10,7 +10,7 @@ const d = require("./collect.js")(), wc = (s) => s.split(/\s+/).length, even = (
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT, { recursive: true });
 const pids = [], pi = new Map(), rows = {}, miss = [], all = [], byKey = new Map(); Object.values(d).forEach((x) => x.q.forEach((q) => byKey.set(q.k, q))); let size = 0;
 G.P.forEach(([id, name, kind]) => {
-  const f = path.join(SRC, id + ".json"); if (!fs.existsSync(f)) { miss.push(id); return; } const j = JSON.parse(fs.readFileSync(f, "utf8"));
+  const f = path.join(SRC, id + ".json"); if (!fs.existsSync(f)) { miss.push(id); return; } const j = JSON.parse(fs.readFileSync(f, "utf8").replace(/([A-Za-z]+)\*\*'/g, "**$1'")); // It**'s** 整个词一起加粗，不然撇号会显示成中文的
   const sList = (j.s || []).slice(), pool = FROM[id] ? FROM[id].flatMap((x) => even(rank(d[x].s), 12)) : rank(d[id].s), q = FROM[id] ? FROM[id].flatMap((x) => even(d[x].q.filter((y) => !y.long).sort((a, b) => b.ex - a.ex), 24)) : d[id].q.slice();
   const have = new Set(q.map((x) => x.k)); [...j.parts.flatMap((p) => p.q || []), ...(j.ask || []).flatMap((a) => a.q || [])].forEach((k) => { if (!have.has(k) && byKey.has(k)) { have.add(k); q.push(byKey.get(k)); } });
   const first = sList.map((k) => pool.find((x) => x.k === k)).filter(Boolean), sent = [...first, ...pool.filter((x) => !first.includes(x))].slice(0, 60);
