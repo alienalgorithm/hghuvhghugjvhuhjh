@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-lixia-fin-2026","title":"jn-7-eng-b-lixia-fin-2026","sections":[{"id":"x","translation":[{"en":"Weekday: 9:00-17:00"},{"en":"That woman looked at him in surprise and then smiled. Sam's face turned red at once. But he tried again."}]}]}];

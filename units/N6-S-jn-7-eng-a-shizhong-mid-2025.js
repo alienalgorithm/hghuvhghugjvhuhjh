@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-a-shizhong-mid-2025","title":"jn-7-eng-a-shizhong-mid-2025","sections":[{"id":"x","translation":[{"en":"☑A. Mum. ☐B. Dad. ☐C. I'm not sure. ☐D. Others: ________"}]}]}];

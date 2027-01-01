@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-licheng-fin-2026","title":"jn-7-eng-b-licheng-fin-2026","sections":[{"id":"x","translation":[{"en":"• One class lasts one hour."},{"en":"• Sign up before 28 June."},{"en":"• Members can get a sports water bottle."}]}]}];

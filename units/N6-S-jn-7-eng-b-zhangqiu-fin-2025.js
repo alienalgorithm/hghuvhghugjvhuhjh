@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-zhangqiu-fin-2025","title":"jn-7-eng-b-zhangqiu-fin-2025","sections":[{"id":"x","translation":[{"en":"Hiking Spring is a great time to see the world and get some exercise. Hiking will help you do both."}]}]}];

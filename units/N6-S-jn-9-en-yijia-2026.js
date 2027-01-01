@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-en-yijia-2026","title":"jn-9-en-yijia-2026","sections":[{"id":"x","translation":[{"en":"Still-life painters like Dutch artist Willem Kalf included lobsters in their paintings to show wealthy people's luxurious lifestyle."}]}]}];
