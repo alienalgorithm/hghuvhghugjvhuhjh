@@ -1,0 +1,43 @@
+{
+"id": "jn-9-eng-a-lixia-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "954247cd",
+"text": "The fabric could do what wool could, and more.",
+"ps": "ðə fˈæbɹɪk kʊd dˈu wˌʌt wˈʊl kˈʊd , ænd mˈɔɹ .",
+"ok": false,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"The fabric could do what will could, and more.",
+"the fabric could do what wool could, and more."
+],
+"said": "ð ə f æ b ɹ ɪ k ə d uː w ʌ t w ɪ l k ʊ d æ n d m oʊ",
+"diff": [
+[
+"wˈʊl",
+1,
+"ʊ",
+"ɪ",
+-4.7
+]
+],
+"weak": 4.7,
+"bad": [],
+"dur": 2.37,
+"peak": -6.6,
+"level": -21.9,
+"head": -61.9,
+"tail": -84.2,
+"floor": -99.6,
+"pause": 0.16,
+"click": 30.6,
+"blip": 0
+}
+],
+"alt": {
+"s:954247cd": 8
+}
+}
