@@ -1,0 +1,1448 @@
+{
+ "id": "N6-W-004",
+ "unknown": [
+  "bogged=bˈɑɡd"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Ever",
+   "pos": "adv.",
+   "key": "ever~5dbc3635",
+   "text": "Ever.",
+   "ps": "ˈɛvəɹ .",
+   "file": "audio/w/ever~5dbc3635.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evergreen",
+   "pos": "adj.",
+   "key": "evergreen",
+   "text": "evergreen.",
+   "ps": "ˈɛvəɹɡɹˌin .",
+   "file": "audio/w/evergreen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Everybody",
+   "pos": "pron.",
+   "key": "everybody~31a927c0",
+   "text": "Everybody.",
+   "ps": "ˈɛvɹibədi .",
+   "file": "audio/w/everybody~31a927c0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Everyone",
+   "pos": "pron.",
+   "key": "everyone~25219998",
+   "text": "Everyone.",
+   "ps": "ˈɛvɹiwən .",
+   "file": "audio/w/everyone~25219998.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evil",
+   "pos": "adj.",
+   "key": "evil",
+   "text": "evil.",
+   "ps": "ˈivᵊl .",
+   "file": "audio/w/evil.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Exactly",
+   "pos": "adv.",
+   "key": "exactly~e1773d13",
+   "text": "Exactly.",
+   "ps": "ɪɡzˈæktli .",
+   "file": "audio/w/exactly~e1773d13.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exaggeration",
+   "pos": "n.",
+   "key": "exaggeration",
+   "text": "exaggeration.",
+   "ps": "ɪɡzˌæʤəɹˈAʃən .",
+   "file": "audio/w/exaggeration.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excerpt",
+   "pos": "n.",
+   "key": "excerpt",
+   "text": "excerpt.",
+   "ps": "ˈɛksˌɜɹpt .",
+   "file": "audio/w/excerpt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excessively",
+   "pos": "adv.",
+   "key": "excessively",
+   "text": "excessively.",
+   "ps": "ɪksˈɛsəvli .",
+   "file": "audio/w/excessively.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchanged",
+   "pos": "v.",
+   "key": "exchanged",
+   "text": "exchanged.",
+   "ps": "ɪksʧˈAnʤd .",
+   "file": "audio/w/exchanged.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Excitedly",
+   "pos": "adv.",
+   "key": "excitedly~69a082f6",
+   "text": "Excitedly.",
+   "ps": "ɪksˈITədli .",
+   "file": "audio/w/excitedly~69a082f6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excuse",
+   "pos": "v.",
+   "key": "excuse_v",
+   "text": "excuse.",
+   "ps": "ɪkskjˈuz .",
+   "file": "audio/w/excuse_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excuse oneself",
+   "pos": "phr.",
+   "key": "excuse-oneself",
+   "text": "excuse oneself.",
+   "ps": "ɪkskjˈuz wˌʌnsˈɛlf .",
+   "file": "audio/w/excuse-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercised",
+   "pos": "v.",
+   "key": "exercised",
+   "text": "exercised.",
+   "ps": "ˈɛksəɹsˌIzd .",
+   "file": "audio/w/exercised.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expects",
+   "pos": "v.",
+   "key": "expects",
+   "text": "expects.",
+   "ps": "ɪkspˈɛkts .",
+   "file": "audio/w/expects.opus"
+  },
+  {
+   "kind": "w",
+   "w": "experienced",
+   "pos": "v.",
+   "key": "experienced",
+   "text": "experienced.",
+   "ps": "ɪkspˈɪɹiənst .",
+   "file": "audio/w/experienced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "explains",
+   "pos": "v.",
+   "key": "explains",
+   "text": "explains.",
+   "ps": "ɪksplˈAnz .",
+   "file": "audio/w/explains.opus"
+  },
+  {
+   "kind": "w",
+   "w": "express train",
+   "pos": "phr.",
+   "key": "express-train",
+   "text": "express train.",
+   "ps": "ɪkspɹˈɛs tɹˈAn .",
+   "file": "audio/w/express-train.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expressed",
+   "pos": "v.",
+   "key": "expressed",
+   "text": "expressed.",
+   "ps": "ɪkspɹˈɛst .",
+   "file": "audio/w/expressed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expressions",
+   "pos": "n.",
+   "key": "expressions",
+   "text": "expressions.",
+   "ps": "ɪkspɹˈɛʃənz .",
+   "file": "audio/w/expressions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "extensive",
+   "pos": "adj.",
+   "key": "extensive",
+   "text": "extensive.",
+   "ps": "ɪkstˈɛnsɪv .",
+   "file": "audio/w/extensive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fabric",
+   "pos": "n.",
+   "key": "fabric",
+   "text": "fabric.",
+   "ps": "fˈæbɹɪk .",
+   "file": "audio/w/fabric.opus"
+  },
+  {
+   "kind": "w",
+   "w": "faced",
+   "pos": "v.",
+   "key": "faced",
+   "text": "faced.",
+   "ps": "fˈAst .",
+   "file": "audio/w/faced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "facilitate",
+   "pos": "v.",
+   "key": "facilitate",
+   "text": "facilitate.",
+   "ps": "fəsˈɪlətˌAt .",
+   "file": "audio/w/facilitate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "facilities",
+   "pos": "n.",
+   "key": "facilities",
+   "text": "facilities.",
+   "ps": "fəsˈɪləTiz .",
+   "file": "audio/w/facilities.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fade away",
+   "pos": "phr.",
+   "key": "fade-away",
+   "text": "fade away.",
+   "ps": "fˈAd əwˈA .",
+   "file": "audio/w/fade-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fail to",
+   "pos": "phr.",
+   "key": "fail-to",
+   "text": "fail to.",
+   "ps": "fˈAl tu .",
+   "file": "audio/w/fail-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fairy",
+   "pos": "n.",
+   "key": "fairy",
+   "text": "fairy.",
+   "ps": "fˈɛɹi .",
+   "file": "audio/w/fairy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fall in love",
+   "pos": "phr.",
+   "key": "fall-in-love",
+   "text": "fall in love.",
+   "ps": "fˈɔl ɪn lˈʌv .",
+   "file": "audio/w/fall-in-love.opus"
+  },
+  {
+   "kind": "w",
+   "w": "family members",
+   "pos": "n. phr.",
+   "key": "family-members",
+   "text": "family members.",
+   "ps": "fˈæmᵊli mˈɛmbəɹz .",
+   "file": "audio/w/family-members.opus"
+  },
+  {
+   "kind": "w",
+   "w": "famous for",
+   "pos": "adj. phr.",
+   "key": "famous-for",
+   "text": "famous for.",
+   "ps": "fˈAməs fɔɹ .",
+   "file": "audio/w/famous-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fan club",
+   "pos": "phr.",
+   "key": "fan-club",
+   "text": "fan club.",
+   "ps": "fˈæn klˈʌb .",
+   "file": "audio/w/fan-club.opus"
+  },
+  {
+   "kind": "w",
+   "w": "far-off",
+   "pos": "adj.",
+   "key": "far-off~0f7232de",
+   "text": "far-off.",
+   "ps": "fˈɑɹˌɔf .",
+   "file": "audio/w/far-off~0f7232de.opus"
+  },
+  {
+   "kind": "w",
+   "w": "far side",
+   "pos": "phr.",
+   "key": "far-side",
+   "text": "far side.",
+   "ps": "fˈɑɹ sˈId .",
+   "file": "audio/w/far-side.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fare",
+   "pos": "n.",
+   "key": "fare",
+   "text": "fare.",
+   "ps": "fˈɛɹ .",
+   "file": "audio/w/fare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "farm machine",
+   "pos": "phr.",
+   "key": "farm-machine",
+   "text": "farm machine.",
+   "ps": "fˈɑɹm məʃˈin .",
+   "file": "audio/w/farm-machine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "farming family",
+   "pos": "phr.",
+   "key": "farming-family",
+   "text": "farming family.",
+   "ps": "fˈɑɹmɪŋ fˈæmᵊli .",
+   "file": "audio/w/farming-family.opus"
+  },
+  {
+   "kind": "w",
+   "w": "farther",
+   "pos": "adj.",
+   "key": "farther",
+   "text": "farther.",
+   "ps": "fˈɑɹðəɹ .",
+   "file": "audio/w/farther.opus"
+  },
+  {
+   "kind": "w",
+   "w": "farthest",
+   "pos": "adj.",
+   "key": "farthest",
+   "text": "farthest.",
+   "ps": "fˈɑɹðᵻst .",
+   "file": "audio/w/farthest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast-changing",
+   "pos": "adj.",
+   "key": "fast-changing~6e970cd5",
+   "text": "fast-changing.",
+   "ps": "fˌæstʧˈAnʤɪŋ .",
+   "file": "audio/w/fast-changing~6e970cd5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast-growing",
+   "pos": "adj.",
+   "key": "fast-growing~8b66b807",
+   "text": "fast-growing.",
+   "ps": "fˌæstɡɹˈOɪŋ .",
+   "file": "audio/w/fast-growing~8b66b807.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fastest",
+   "pos": "adj.",
+   "key": "fastest",
+   "text": "fastest.",
+   "ps": "fˈæstᵻst .",
+   "file": "audio/w/fastest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fastest-growing",
+   "pos": "adj.",
+   "key": "fastest-growing~903f30f9",
+   "text": "fastest-growing.",
+   "ps": "fˈæstᵻstɡɹˌOɪŋ .",
+   "file": "audio/w/fastest-growing~903f30f9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fed",
+   "pos": "v.",
+   "key": "fed",
+   "text": "fed.",
+   "ps": "fˈɛd .",
+   "file": "audio/w/fed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "federation",
+   "pos": "n.",
+   "key": "federation",
+   "text": "federation.",
+   "ps": "fˌɛdəɹˈAʃən .",
+   "file": "audio/w/federation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feed food to",
+   "pos": "phr.",
+   "key": "feed-food-to",
+   "text": "feed food to.",
+   "ps": "fˈid fˈud tu .",
+   "file": "audio/w/feed-food-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feeder",
+   "pos": "n.",
+   "key": "feeder",
+   "text": "feeder.",
+   "ps": "fˈidəɹ .",
+   "file": "audio/w/feeder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feel",
+   "pos": "n.",
+   "key": "feel",
+   "text": "feel.",
+   "ps": "fˈil .",
+   "file": "audio/w/feel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feel tired from",
+   "pos": "phr.",
+   "key": "feel-tired-from",
+   "text": "feel tired from.",
+   "ps": "fˈil tˈIəɹd fɹʌm .",
+   "file": "audio/w/feel-tired-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fell down",
+   "pos": "v. phr.",
+   "key": "fell-down",
+   "text": "fell down.",
+   "ps": "fˈɛl dˌWn .",
+   "file": "audio/w/fell-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fell into",
+   "pos": "v. phr.",
+   "key": "fell-into",
+   "text": "fell into.",
+   "ps": "fˈɛl ˈɪntu .",
+   "file": "audio/w/fell-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fell over",
+   "pos": "v. phr.",
+   "key": "fell-over",
+   "text": "fell over.",
+   "ps": "fˈɛl ˈOvəɹ .",
+   "file": "audio/w/fell-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fertilizer",
+   "pos": "n.",
+   "key": "fertilizer",
+   "text": "fertilizer.",
+   "ps": "fˈɜɹTəlˌIzəɹ .",
+   "file": "audio/w/fertilizer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "festivals",
+   "pos": "n.",
+   "key": "festivals",
+   "text": "festivals.",
+   "ps": "fˈɛstəvᵊlz .",
+   "file": "audio/w/festivals.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fight on",
+   "pos": "phr.",
+   "key": "fight-on",
+   "text": "fight on.",
+   "ps": "fˈIt ˌɔn .",
+   "file": "audio/w/fight-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fighting",
+   "pos": "v.",
+   "key": "fighting",
+   "text": "fighting.",
+   "ps": "fˈITɪŋ .",
+   "file": "audio/w/fighting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill in for",
+   "pos": "phr.",
+   "key": "fill-in-for",
+   "text": "fill in for.",
+   "ps": "fˈɪl ˈɪn fɔɹ .",
+   "file": "audio/w/fill-in-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill out",
+   "pos": "phr.",
+   "key": "fill-out",
+   "text": "fill out.",
+   "ps": "fˈɪl ˈWt .",
+   "file": "audio/w/fill-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fill ... up with",
+   "pos": "phr.",
+   "key": "fill-up-with~fa9e8479",
+   "text": "fill something up with something.",
+   "ps": "fˈɪl sˈʌmθˌɪŋ ˌʌp wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/fill-up-with~fa9e8479.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filled",
+   "pos": "adj.",
+   "key": "filled",
+   "text": "filled.",
+   "ps": "fˈɪld .",
+   "file": "audio/w/filled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "final match",
+   "pos": "phr.",
+   "key": "final-match",
+   "text": "final match.",
+   "ps": "fˈInᵊl mˈæʧ .",
+   "file": "audio/w/final-match.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finding",
+   "pos": "v.",
+   "key": "finding",
+   "text": "finding.",
+   "ps": "fˈIndɪŋ .",
+   "file": "audio/w/finding.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finds out",
+   "pos": "v. phr.",
+   "key": "finds-out",
+   "text": "finds out.",
+   "ps": "fˈIndz ˈWt .",
+   "file": "audio/w/finds-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finish with",
+   "pos": "phr.",
+   "key": "finish-with",
+   "text": "finish with.",
+   "ps": "fˈɪnəʃ wɪð .",
+   "file": "audio/w/finish-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finisher",
+   "pos": "n.",
+   "key": "finisher",
+   "text": "finisher.",
+   "ps": "fˈɪnɪʃəɹ .",
+   "file": "audio/w/finisher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire back",
+   "pos": "phr.",
+   "key": "fire-back",
+   "text": "fire back.",
+   "ps": "fˈIəɹ bˈæk .",
+   "file": "audio/w/fire-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire department",
+   "pos": "phr.",
+   "key": "fire-department",
+   "text": "fire department.",
+   "ps": "fˈIəɹ dəpˈɑɹtmənt .",
+   "file": "audio/w/fire-department.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fire up",
+   "pos": "phr.",
+   "key": "fire-up",
+   "text": "fire up.",
+   "ps": "fˈIəɹ ˌʌp .",
+   "file": "audio/w/fire-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "firmly",
+   "pos": "adv.",
+   "key": "firmly",
+   "text": "firmly.",
+   "ps": "fˈɜɹmli .",
+   "file": "audio/w/firmly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix one's eyes on",
+   "pos": "phr.",
+   "key": "fix-one-s-eyes-on~015094d9",
+   "text": "fix one's eyes on.",
+   "ps": "fˈɪks wˈʌnz ˈIz ˌɔn .",
+   "file": "audio/w/fix-one-s-eyes-on~015094d9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixed",
+   "pos": "v.",
+   "key": "fixed",
+   "text": "fixed.",
+   "ps": "fˈɪkst .",
+   "file": "audio/w/fixed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fixing up",
+   "pos": "v. phr.",
+   "key": "fixing-up",
+   "text": "fixing up.",
+   "ps": "fˈɪksɪŋ ˌʌp .",
+   "file": "audio/w/fixing-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flash",
+   "pos": "v.",
+   "key": "flash",
+   "text": "flash.",
+   "ps": "flˈæʃ .",
+   "file": "audio/w/flash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flash into one's mind",
+   "pos": "phr.",
+   "key": "flash-into-one-s-mind~58aca9c5",
+   "text": "flash into one's mind.",
+   "ps": "flˈæʃ ˈɪntu wˈʌnz mˈInd .",
+   "file": "audio/w/flash-into-one-s-mind~58aca9c5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flashcard",
+   "pos": "n.",
+   "key": "flashcard",
+   "text": "flashcard.",
+   "ps": "flˈæʃkˌɑɹd .",
+   "file": "audio/w/flashcard.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flashy",
+   "pos": "adj.",
+   "key": "flashy",
+   "text": "flashy.",
+   "ps": "flˈæʃi .",
+   "file": "audio/w/flashy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flawed",
+   "pos": "adj.",
+   "key": "flawed",
+   "text": "flawed.",
+   "ps": "flˈɔd .",
+   "file": "audio/w/flawed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flea market",
+   "pos": "phr.",
+   "key": "flea-market",
+   "text": "flea market.",
+   "ps": "flˈi mˈɑɹkət .",
+   "file": "audio/w/flea-market.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fleece",
+   "pos": "n.",
+   "key": "fleece",
+   "text": "fleece.",
+   "ps": "flˈis .",
+   "file": "audio/w/fleece.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flesh",
+   "pos": "n.",
+   "key": "flesh",
+   "text": "flesh.",
+   "ps": "flˈɛʃ .",
+   "file": "audio/w/flesh.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flock",
+   "pos": "n.",
+   "key": "flock",
+   "text": "flock.",
+   "ps": "flˈɑk .",
+   "file": "audio/w/flock.opus"
+  },
+  {
+   "kind": "w",
+   "w": "floss",
+   "pos": "v.",
+   "key": "floss",
+   "text": "floss.",
+   "ps": "flˈɔs .",
+   "file": "audio/w/floss.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flow over",
+   "pos": "phr.",
+   "key": "flow-over",
+   "text": "flow over.",
+   "ps": "flˈO ˈOvəɹ .",
+   "file": "audio/w/flow-over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flowing",
+   "pos": "adj.",
+   "key": "flowing",
+   "text": "flowing.",
+   "ps": "flˈOɪŋ .",
+   "file": "audio/w/flowing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "folded",
+   "pos": "v.",
+   "key": "folded",
+   "text": "folded.",
+   "ps": "fˈOldᵻd .",
+   "file": "audio/w/folded.opus"
+  },
+  {
+   "kind": "w",
+   "w": "folk-custom",
+   "pos": "adj.",
+   "key": "folk-custom~19f6bf01",
+   "text": "folk-custom.",
+   "ps": "fˌOkkˈʌstəm .",
+   "file": "audio/w/folk-custom~19f6bf01.opus"
+  },
+  {
+   "kind": "w",
+   "w": "folk story",
+   "pos": "phr.",
+   "key": "folk-story",
+   "text": "folk story.",
+   "ps": "fˈOk stˈɔɹi .",
+   "file": "audio/w/folk-story.opus"
+  },
+  {
+   "kind": "w",
+   "w": "follow in one's footsteps",
+   "pos": "phr.",
+   "key": "follow-in-one-s-footsteps~c1798b46",
+   "text": "follow in one's footsteps.",
+   "ps": "fˈɑlO ɪn wˈʌnz fˈʊtstˌɛps .",
+   "file": "audio/w/follow-in-one-s-footsteps~c1798b46.opus"
+  },
+  {
+   "kind": "w",
+   "w": "following",
+   "pos": "v.",
+   "key": "following",
+   "text": "following.",
+   "ps": "fˈɑlOɪŋ .",
+   "file": "audio/w/following.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foods",
+   "pos": "n.",
+   "key": "foods",
+   "text": "foods.",
+   "ps": "fˈudz .",
+   "file": "audio/w/foods.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foot print",
+   "pos": "phr.",
+   "key": "foot-print",
+   "text": "foot print.",
+   "ps": "fˈʊt pɹˈɪnt .",
+   "file": "audio/w/foot-print.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foot traffic",
+   "pos": "phr.",
+   "key": "foot-traffic",
+   "text": "foot traffic.",
+   "ps": "fˈʊt tɹˈæfɪk .",
+   "file": "audio/w/foot-traffic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foothill",
+   "pos": "n.",
+   "key": "foothill",
+   "text": "foothill.",
+   "ps": "fˈʊthˌɪl .",
+   "file": "audio/w/foothill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for good",
+   "pos": "phr.",
+   "key": "for-good",
+   "text": "for good.",
+   "ps": "fɔɹ ɡˈʊd .",
+   "file": "audio/w/for-good.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for the good of",
+   "pos": "phr.",
+   "key": "for-the-good-of",
+   "text": "for the good of.",
+   "ps": "fɔɹ ðə ɡˈʊd ʌv .",
+   "file": "audio/w/for-the-good-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "force sb. to do sth.",
+   "pos": "phr.",
+   "key": "force-sb-to-do-sth~8d08fbe0",
+   "text": "force somebody to do something.",
+   "ps": "fˈɔɹs sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/force-sb-to-do-sth~8d08fbe0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forced",
+   "pos": "v.",
+   "key": "forced",
+   "text": "forced.",
+   "ps": "fˈɔɹst .",
+   "file": "audio/w/forced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forcing",
+   "pos": "v.",
+   "key": "forcing",
+   "text": "forcing.",
+   "ps": "fˈɔɹsɪŋ .",
+   "file": "audio/w/forcing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foreign language",
+   "pos": "phr.",
+   "key": "foreign-language",
+   "text": "foreign language.",
+   "ps": "fˈɔɹən lˈæŋɡwɪʤ .",
+   "file": "audio/w/foreign-language.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foreign tourist",
+   "pos": "phr.",
+   "key": "foreign-tourist",
+   "text": "foreign tourist.",
+   "ps": "fˈɔɹən tˈʊɹɪst .",
+   "file": "audio/w/foreign-tourist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forgets",
+   "pos": "v.",
+   "key": "forgets",
+   "text": "forgets.",
+   "ps": "fəɹɡˈɛts .",
+   "file": "audio/w/forgets.opus"
+  },
+  {
+   "kind": "w",
+   "w": "form good living habits",
+   "pos": "phr.",
+   "key": "form-good-living-habits",
+   "text": "form good living habits.",
+   "ps": "fˈɔɹm ɡˈʊd lˈɪvɪŋ hˈæbəts .",
+   "file": "audio/w/form-good-living-habits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forming",
+   "pos": "v.",
+   "key": "forming",
+   "text": "forming.",
+   "ps": "fˈɔɹmɪŋ .",
+   "file": "audio/w/forming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fought",
+   "pos": "v.",
+   "key": "fought",
+   "text": "fought.",
+   "ps": "fˈɔt .",
+   "file": "audio/w/fought.opus"
+  },
+  {
+   "kind": "w",
+   "w": "found out",
+   "pos": "v. phr.",
+   "key": "found-out",
+   "text": "found out.",
+   "ps": "fˈWnd ˈWt .",
+   "file": "audio/w/found-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "four-sided",
+   "pos": "adj.",
+   "key": "four-sided~59657735",
+   "text": "four-sided.",
+   "ps": "fˌɔɹsˈIdᵻd .",
+   "file": "audio/w/four-sided~59657735.opus"
+  },
+  {
+   "kind": "w",
+   "w": "four treasures of the study",
+   "pos": "phr.",
+   "key": "four-treasures-of-the-study",
+   "text": "four treasures of the study.",
+   "ps": "fˈɔɹ tɹˈɛʒəɹz ʌv ðə stˈʌdi .",
+   "file": "audio/w/four-treasures-of-the-study.opus"
+  },
+  {
+   "kind": "w",
+   "w": "four-year-old",
+   "pos": "adj.",
+   "key": "four-year-old~2a8c6509",
+   "text": "four-year-old.",
+   "ps": "fˌɔɹjˈɪɹˈOld .",
+   "file": "audio/w/four-year-old~2a8c6509.opus"
+  },
+  {
+   "kind": "w",
+   "w": "foxes",
+   "pos": "n.",
+   "key": "foxes",
+   "text": "foxes.",
+   "ps": "fˈɑksᵻz .",
+   "file": "audio/w/foxes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "free ... from",
+   "pos": "phr.",
+   "key": "free-from~2a5469f3",
+   "text": "free something from something.",
+   "ps": "fɹˈi sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
+   "file": "audio/w/free-from~2a5469f3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "free will",
+   "pos": "phr.",
+   "key": "free-will",
+   "text": "free will.",
+   "ps": "fɹˈi wˈɪl .",
+   "file": "audio/w/free-will.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fresher",
+   "pos": "adj.",
+   "key": "fresher",
+   "text": "fresher.",
+   "ps": "fɹˈɛʃəɹ .",
+   "file": "audio/w/fresher.opus"
+  },
+  {
+   "kind": "w",
+   "w": "friendlier",
+   "pos": "adj.",
+   "key": "friendlier",
+   "text": "friendlier.",
+   "ps": "fɹˈɛndliəɹ .",
+   "file": "audio/w/friendlier.opus"
+  },
+  {
+   "kind": "w",
+   "w": "friendliest",
+   "pos": "adj.",
+   "key": "friendliest",
+   "text": "friendliest.",
+   "ps": "fɹˈɛndliᵻst .",
+   "file": "audio/w/friendliest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "From",
+   "pos": "prep.",
+   "key": "from~18743595",
+   "text": "From.",
+   "ps": "fɹˈʌm .",
+   "file": "audio/w/from~18743595.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from the air",
+   "pos": "phr.",
+   "key": "from-the-air",
+   "text": "from the air.",
+   "ps": "fɹʌm ði ˈɛɹ .",
+   "file": "audio/w/from-the-air.opus"
+  },
+  {
+   "kind": "w",
+   "w": "frozen",
+   "pos": "adj.",
+   "key": "frozen",
+   "text": "frozen.",
+   "ps": "fɹˈOzən .",
+   "file": "audio/w/frozen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fulfill",
+   "pos": "v.",
+   "key": "fulfill",
+   "text": "fulfill.",
+   "ps": "fʊlfˈɪl .",
+   "file": "audio/w/fulfill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "full mark",
+   "pos": "phr.",
+   "key": "full-mark",
+   "text": "full mark.",
+   "ps": "fˈʊl mˈɑɹk .",
+   "file": "audio/w/full-mark.opus"
+  },
+  {
+   "kind": "w",
+   "w": "full marks",
+   "pos": "phr.",
+   "key": "full-marks",
+   "text": "full marks.",
+   "ps": "fˈʊl mˈɑɹks .",
+   "file": "audio/w/full-marks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fully-grown",
+   "pos": "adj.",
+   "key": "fully-grown~9a815f05",
+   "text": "fully-grown.",
+   "ps": "fˌʊliɡɹˈOn .",
+   "file": "audio/w/fully-grown~9a815f05.opus"
+  },
+  {
+   "kind": "w",
+   "w": "game-like",
+   "pos": "adj.",
+   "key": "game-like~da0e7d95",
+   "text": "game-like.",
+   "ps": "ɡˌAmlˈIk .",
+   "file": "audio/w/game-like~da0e7d95.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gaming",
+   "pos": "n.",
+   "key": "gaming",
+   "text": "gaming.",
+   "ps": "ɡˈAmɪŋ .",
+   "file": "audio/w/gaming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "garage",
+   "pos": "n.",
+   "key": "garage",
+   "text": "garage.",
+   "ps": "ɡəɹˈɑʒ .",
+   "file": "audio/w/garage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "garbage classification",
+   "pos": "phr.",
+   "key": "garbage-classification",
+   "text": "garbage classification.",
+   "ps": "ɡˈɑɹbɪʤ klˌæsəfəkˈAʃən .",
+   "file": "audio/w/garbage-classification.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gave away",
+   "pos": "v. phr.",
+   "key": "gave-away",
+   "text": "gave away.",
+   "ps": "ɡˈAv əwˈA .",
+   "file": "audio/w/gave-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gave out",
+   "pos": "v. phr.",
+   "key": "gave-out",
+   "text": "gave out.",
+   "ps": "ɡˈAv ˈWt .",
+   "file": "audio/w/gave-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "general",
+   "pos": "n.",
+   "key": "general",
+   "text": "general.",
+   "ps": "ʤˈɛnəɹəl .",
+   "file": "audio/w/general.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generator",
+   "pos": "n.",
+   "key": "generator",
+   "text": "generator.",
+   "ps": "ʤˈɛnəɹˌATəɹ .",
+   "file": "audio/w/generator.opus"
+  },
+  {
+   "kind": "w",
+   "w": "genetic",
+   "pos": "adj.",
+   "key": "genetic",
+   "text": "genetic.",
+   "ps": "ʤənˈɛTɪk .",
+   "file": "audio/w/genetic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "geological",
+   "pos": "adj.",
+   "key": "geological",
+   "text": "geological.",
+   "ps": "ʤˌiəlˈɑʤəkᵊl .",
+   "file": "audio/w/geological.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gerontologist",
+   "pos": "n.",
+   "key": "gerontologist",
+   "text": "gerontologist.",
+   "ps": "ʤˌɛɹəntˈɑləʤɪst .",
+   "file": "audio/w/gerontologist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gerontology",
+   "pos": "n.",
+   "key": "gerontology",
+   "text": "gerontology.",
+   "ps": "ʤˌɛɹəntˈɑləʤi .",
+   "file": "audio/w/gerontology.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get along with",
+   "pos": "phr.",
+   "key": "get-along-with",
+   "text": "get along with.",
+   "ps": "ɡɛt əlˈɔŋ wɪð .",
+   "file": "audio/w/get-along-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get away with",
+   "pos": "phr.",
+   "key": "get-away-with",
+   "text": "get away with.",
+   "ps": "ɡɛt əwˈA wɪð .",
+   "file": "audio/w/get-away-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get bogged down",
+   "pos": "phr.",
+   "key": "get-bogged-down",
+   "text": "get bogged down.",
+   "ps": "ɡɛt bˈɑɡd dˌWn .",
+   "file": "audio/w/get-bogged-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... done",
+   "pos": "phr.",
+   "key": "get-done~0a461eb7",
+   "text": "get something done.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ dˈʌn .",
+   "file": "audio/w/get-done~0a461eb7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get engaged",
+   "pos": "phr.",
+   "key": "get-engaged",
+   "text": "get engaged.",
+   "ps": "ɡɛt ɪnɡˈAʤd .",
+   "file": "audio/w/get-engaged.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get hit",
+   "pos": "phr.",
+   "key": "get-hit",
+   "text": "get hit.",
+   "ps": "ɡɛt hˈɪt .",
+   "file": "audio/w/get-hit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ill",
+   "pos": "phr.",
+   "key": "get-ill",
+   "text": "get ill.",
+   "ps": "ɡɛt ˈɪl .",
+   "file": "audio/w/get-ill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get in touch",
+   "pos": "phr.",
+   "key": "get-in-touch",
+   "text": "get in touch.",
+   "ps": "ɡɛt ɪn tˈʌʧ .",
+   "file": "audio/w/get-in-touch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get injured",
+   "pos": "phr.",
+   "key": "get-injured",
+   "text": "get injured.",
+   "ps": "ɡɛt ˈɪnʤəɹd .",
+   "file": "audio/w/get-injured.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into better shape",
+   "pos": "phr.",
+   "key": "get-into-better-shape",
+   "text": "get into better shape.",
+   "ps": "ɡɛt ˈɪntu bˈɛTəɹ ʃˈAp .",
+   "file": "audio/w/get-into-better-shape.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into danger",
+   "pos": "phr.",
+   "key": "get-into-danger",
+   "text": "get into danger.",
+   "ps": "ɡɛt ˈɪntu dˈAnʤəɹ .",
+   "file": "audio/w/get-into-danger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get one's hair cut",
+   "pos": "phr.",
+   "key": "get-one-s-hair-cut~6fac9c27",
+   "text": "get one's hair cut.",
+   "ps": "ɡɛt wˈʌnz hˈɛɹ kˈʌt .",
+   "file": "audio/w/get-one-s-hair-cut~6fac9c27.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get one's name from",
+   "pos": "phr.",
+   "key": "get-one-s-name-from~55adc918",
+   "text": "get one's name from.",
+   "ps": "ɡɛt wˈʌnz nˈAm fɹʌm .",
+   "file": "audio/w/get-one-s-name-from~55adc918.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get ... out of",
+   "pos": "phr.",
+   "key": "get-out-of~b04c241a",
+   "text": "get something out of something.",
+   "ps": "ɡɛt sˈʌmθˌɪŋ ˈWt ʌv sˈʌmθˌɪŋ .",
+   "file": "audio/w/get-out-of~b04c241a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of bed",
+   "pos": "phr.",
+   "key": "get-out-of-bed",
+   "text": "get out of bed.",
+   "ps": "ɡɛt ˈWt ʌv bˈɛd .",
+   "file": "audio/w/get-out-of-bed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of trouble",
+   "pos": "phr.",
+   "key": "get-out-of-trouble",
+   "text": "get out of trouble.",
+   "ps": "ɡɛt ˈWt ʌv tɹˈʌbᵊl .",
+   "file": "audio/w/get-out-of-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get to the bottom of",
+   "pos": "phr.",
+   "key": "get-to-the-bottom-of",
+   "text": "get to the bottom of.",
+   "ps": "ɡɛt tə ðə bˈɑTəm ʌv .",
+   "file": "audio/w/get-to-the-bottom-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gift-giving",
+   "pos": "n.",
+   "key": "gift-giving~156e3860",
+   "text": "gift-giving.",
+   "ps": "ɡˌɪftɡˈɪvɪŋ .",
+   "file": "audio/w/gift-giving~156e3860.opus"
+  },
+  {
+   "kind": "w",
+   "w": "girl",
+   "pos": "n.",
+   "key": "girl",
+   "text": "girl.",
+   "ps": "ɡˈɜɹl .",
+   "file": "audio/w/girl.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give ... a lesson",
+   "pos": "phr.",
+   "key": "give-a-lesson~7603e7f3",
+   "text": "give somebody a lesson.",
+   "ps": "ɡˈɪv sˈʌmbədi ɐ lˈɛsən .",
+   "file": "audio/w/give-a-lesson~7603e7f3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a short talk",
+   "pos": "phr.",
+   "key": "give-a-short-talk",
+   "text": "give a short talk.",
+   "ps": "ɡˈɪv ɐ ʃˈɔɹt tˈɔk .",
+   "file": "audio/w/give-a-short-talk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give directions",
+   "pos": "phr.",
+   "key": "give-directions",
+   "text": "give directions.",
+   "ps": "ɡˈɪv dəɹˈɛkʃənz .",
+   "file": "audio/w/give-directions.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give it out",
+   "pos": "v. phr.",
+   "key": "give-it-out",
+   "text": "give it out.",
+   "ps": "ɡˈɪv ɪt ˈWt .",
+   "file": "audio/w/give-it-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give life to",
+   "pos": "phr.",
+   "key": "give-life-to",
+   "text": "give life to.",
+   "ps": "ɡˈɪv lˈIf tu .",
+   "file": "audio/w/give-life-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "given",
+   "pos": "v.",
+   "key": "given",
+   "text": "given.",
+   "ps": "ɡˈɪvən .",
+   "file": "audio/w/given.opus"
+  },
+  {
+   "kind": "w",
+   "w": "given up",
+   "pos": "v. phr.",
+   "key": "given-up",
+   "text": "given up.",
+   "ps": "ɡˈɪvən ˌʌp .",
+   "file": "audio/w/given-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gives up",
+   "pos": "v. phr.",
+   "key": "gives-up",
+   "text": "gives up.",
+   "ps": "ɡˈɪvz ˌʌp .",
+   "file": "audio/w/gives-up.opus"
+  }
+ ]
+}
