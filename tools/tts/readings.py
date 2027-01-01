@@ -108,8 +108,9 @@ CONTEXT = [
     ("\"*Hmmm*, that is interesting", "hˈʌm"), ("Let me think...*hmm*...I know", "hˈʌm"), ("But... *hmm*... I think", "hˈʌm"), ("But...*hmm*...I think", "hˈʌm"),
     ("before *borrowing* your books again", "bˈɑɹOɪŋ"), ("The Smart *Borrowing* System", "bˈɑɹOɪŋ"), ("The *Xuelong* 2 is special", "ʃwˌɛlˈɔŋ"), ("In *Dayao*, a town", "dˌɑ jˈW"), ("craftsman Wang *Dayan*", "dˌɑ jˈɛn"),
     ("important, *either* when you disagree", "ˈIðəɹ"), ("By the 6th century *BCE*, feathers", "bˌi sˌi ˈi"),
+    ("But they were *wrong*", "ɹˈɑŋ"),      # with ɔ there is a faint hiss after the word with every seed
     ("healthy cow on *his* small farm", "hˈɪz"), ("sheep and cows on *his* small farm", "hˈɪz"), ("One student at *his* school, Wu Deyi", "hˈɪz"), ("his school, Wu *Deyi*, had", "dˌʌ jˈi"), ("any book from *this* shelf", "ðˈɪs"),
-    ("what *wool* could", "wˈʊᵊl"), ("the *scientists* were able to see inside", "sˈIəntˌɪsts"), ("*Scientists* with Me is", "sˈIəntˌɪsts"), ("he told *Linda* about", "lˈɪndˌʌ"), ("a *panda* in an ice shell", "pˈændˌʌ"),
+    ("what *wool* could", "wˈʊᵊl"), ("the *scientists* were able to see inside", "sˈIəntˌɪsts"), ("he told *Linda* about", "lˈɪndˌʌ"), ("a *panda* in an ice shell", "pˈændˌʌ"),
     ("mascot *Bing* Dwen", "bˈɪŋ"), ("wished to travel around *Europe*", "jˈʊɹˌʌp"),
 ]
 
