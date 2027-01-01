@@ -110,8 +110,8 @@
     bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.built}-${IDX.papers.length}-bio15`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
     zujuan: () => zujuanJob || (zujuanJob = script(`data/zujuan.js?v=${IDX.built}-${IDX.papers.length}-bio15`).then(() => window.QC_ZUJUAN, (e) => { zujuanJob = null; throw e; })),
     memorize: () => memoJob || (memoJob = script(`data/memorize.js?v=${IDX.built}-1`).then(() => window.QC_MEMORIZE, (e) => { memoJob = null; throw e; })),
-    schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.built}-${IDX.papers.length}-6`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
-    admission: () => admJob || (admJob = script(`data/admission.js?v=${IDX.built}-${IDX.papers.length}-3`).then(() => window.QC_ADMISSION, (e) => { admJob = null; throw e; })),
+    schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.built}-${IDX.papers.length}-7`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
+    admission: () => admJob || (admJob = script(`data/admission.js?v=${IDX.built}-${IDX.papers.length}-4`).then(() => window.QC_ADMISSION, (e) => { admJob = null; throw e; })),
     quota: () => quotaJob || (quotaJob = script(`data/quota.js?v=${IDX.built}-${IDX.papers.length}-2`).then(() => window.QC_QUOTA, (e) => { quotaJob = null; throw e; })),
     highschools: () => hsJob || (hsJob = script(`data/highschools.js?v=${IDX.built}-${IDX.papers.length}-7`).then(() => window.QC_HIGHSCHOOLS, (e) => { hsJob = null; throw e; })),
     // 直接用 <script> 引入、还没写进索引的新试卷：补加载总配图文件，保证照常可用
