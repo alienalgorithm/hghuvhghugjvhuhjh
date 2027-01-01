@@ -1,0 +1,43 @@
+{
+"id": "jn-9-eng-b-lixia-mock2-2023",
+"clips": [
+{
+"kind": "s",
+"key": "a54dd302",
+"text": "You can borrow any book from this shelf after class.",
+"ps": "jˌu kæn bˈɑɹO ˈɛni bˈʊk fɹʌm ðɪs ʃˈɛlf ˈæftəɹ klˈæs .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.057,
+"asr": [
+"You can borrow any book from the shelf after class.",
+"You can borrow any book from the shelf after class."
+],
+"said": "j uː k ə n b ɑːɹ ɹ oʊ ɛ n i b ʊ k f ɹ ʌ m ð ə ʃ ɛ l f æ f t ɚ k l æ s",
+"diff": [
+[
+"ðɪs",
+2,
+"s",
+"ə",
+-8.3
+]
+],
+"weak": 8.3,
+"bad": [],
+"dur": 2.74,
+"peak": -5.2,
+"level": -21.8,
+"head": -61.3,
+"tail": -85.6,
+"floor": -95.3,
+"pause": 0.06,
+"click": 24.6,
+"blip": 0
+}
+],
+"alt": {
+"s:a54dd302": 19
+}
+}
