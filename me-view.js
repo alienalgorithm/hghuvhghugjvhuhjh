@@ -31,10 +31,10 @@
   const title = (t) => { document.title = `${t} - 济南本地题库`; };
 
   // ==================== 档案 ====================
+  const lineOf = (u) => { const a = M.age(u), l = [a ? `${a} 岁` : "", u.grade, u.school || u.district].filter(Boolean).join("，"); return l ? esc(l) : "填好年级和地区，网站就按你的年级、你们区的卷子来安排。"; };
   async function drawProfile() {
     const u = M.profile(), a = M.age(u), [by, bm] = String(u.birth || "-").split("-"), y = new Date().getFullYear();
-    const line = [a ? `${a} 岁` : "", u.grade, u.school || u.district].filter(Boolean).join("，");
-    root.innerHTML = `${meNav("#/me")}<div class="xf-h wd-h"><div><h1>${esc(u.name || "我的档案")}</h1><p>${line ? esc(line) : "填好年级和地区，网站就按你的年级、你们区的卷子来安排。"}</p></div></div>
+    root.innerHTML = `${meNav("#/me")}<div class="xf-h wd-h"><div><h1>${esc(u.name || "我的档案")}</h1><p>${lineOf(u)}</p></div></div>
       ${u.up && u.was && M.gap(u.up, M.today()) < 60 ? `<p class="me-tip">新学年开始了，年级已经从${esc(u.was)}改成${esc(u.grade)}。<button type="button" class="btn-link" data-m="grade" data-v="${esc(u.was)}">不对，改回${esc(u.was)}</button></p>` : ""}
       <div class="panel xf-sheet">
       ${sec("档案", `<div class="me-form">
@@ -51,7 +51,10 @@
     title("我的档案");
     $("#meSc").innerHTML = brief();
     D.schools().then((s) => { const l = (s && s.schools) || (window.QC_SCHOOLS || {}).schools || [], d = $("#meSch"); if (d) d.innerHTML = l.map((x) => `<option value="${esc(x.name)}">${esc(x.district)}</option>`).join(""); }).catch(() => 0);
-    const ov = await M.overview(); if (!$("#meWk")) return;
+    fillLists();
+  }
+  async function fillLists() {
+    const u = M.profile(), ov = await M.overview(); if (!$("#meWk")) return;
     $("#meWk").innerHTML = ov.subs.some((s) => s.n) ? `<ol class="me-wl">${best(ov, 4).map(weakLine).join("")}</ol><div class="wd-act is-s"><a class="btn btn-primary" href="#/study">看今天要做的</a><a class="btn" href="#/study/weak">所有薄弱点</a></div>` : noData();
     const subs = ov.subs.slice().sort((a, b) => (a.avg ?? 0.7) - (b.avg ?? 0.7)).slice(0, 4), name = ov.key === "zk" ? "中考和模拟" : ov.exam.name.replace(/^.年级|考试$/g, "");
     $("#mePp").innerHTML = `<p class="kp-p">${u.grade ? "" : "还没选年级，先按九年级挑。"}${esc(name)}卷，先挑${u.district ? `${esc(u.district)}的、` : ""}新的、你没做过的。做的时候按考试时间来，做完把成绩记下来。</p><dl class="me-pp">${subs.map((s) => `<div><dt>${s.sub}</dt><dd>${M.papersFor(s.sub, ov.grade, ov.key, 2).map((p) => `<a href="#/p/${encodeURIComponent(p.id)}">${esc(window.QCFind.label(p))}</a>`).join("")}</dd></div>`).join("")}</dl>`;
@@ -304,7 +307,9 @@
       const k = t.dataset && t.dataset.pf; if (!k || !here("#/me")) return;
       if (k === "by" || k === "bm") { const y = $('[data-pf="by"]').value, m = $('[data-pf="bm"]').value; M.saveProfile({ birth: y && m ? `${y}-${m}` : "" }); if (y && m) drawProfile(); return; }
       const x = { [k]: t.value.trim() }; if (k === "school") { const s = ((window.QC_SCHOOLS || {}).schools || []).find((y) => y.name === x.school || y.shortName === x.school); if (s) { x.school = s.name; x.district = s.district; } }
-      M.saveProfile(x); drawProfile();
+      // 只改上面的名字和选中的区，不整页重画：填完名字直接去点年级，那一下不会落空
+      const u = M.saveProfile(x); $(".xf-h h1").textContent = u.name || "我的档案"; $(".xf-h p").innerHTML = lineOf(u);
+      if (k === "school") { t.value = u.school || ""; root.querySelectorAll('[data-m="district"]').forEach((b) => b.classList.toggle("on", b.dataset.v === u.district)); fillLists(); }
     });
     root.addEventListener("submit", (e) => {
       if (e.target.id === "meAdd") { e.preventDefault(); saveAdd(e.target); }
