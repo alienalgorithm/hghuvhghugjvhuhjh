@@ -55,7 +55,7 @@
     const dl = (l) => `<dl class="xf-dl">${l.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
     const sec = (t, h, id) => `<section class="xf-sec"${id ? ` id="${id}"` : ""}><h2>${t}</h2><div>${h}</div></section>`;
     const tr = (a, b, c) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`;
-    const pr = (s, t) => `<a href="#/practice?s=${encodeURIComponent(s)}&g=${encodeURIComponent("九年级")}">${t}</a>`;
+    const pr = (s, t) => `<a href="#/knowledge/${encodeURIComponent(s)}">${t}</a>`;
     el.innerHTML = `${window.QCHighSchools.topTabsHTML("")}
       <header class="xf-h"><h1>综合评价招生<small>以前叫“推荐生”</small></h1><p>12 所高中在 5 月先考一次。<b>录上了，就不用参加 6 月的中考；没录上，照常参加中考，什么都不影响。</b>2026 年一共招 ${SUM.total.toLocaleString()} 人，比 2025 年的 ${SUM.last} 人多。</p></header>
       <article class="panel xf-sheet">

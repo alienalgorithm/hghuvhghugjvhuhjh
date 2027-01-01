@@ -3,7 +3,7 @@
  * 1) 济南中考精准倒计时（按年级自动对齐 6月12–14日中考 & 八年级地生会考 + 全年官方里程碑时间轴 + 3日科目时间表）
  * 2) 每日一练打卡（基于全站 716 套 14,678 真题按日精准抽 5 题/情景运用，支持自动判题打卡、连续天数、7日周环、70天热力图、成就徽章与 Word 导出）
  * 3) 薄弱知识点诊断（融合历次判题记录与错题本，生成 9 学科多维能力雷达图 + 全考点掌握度矩阵 + 3 分钟快速摸底 + 一键按短板组卷直连 #/zujuan 与 #/do）
- * 首页仅调用 renderHomeStrip()（零懒加载开销，首页 0 KB 增量），点击进入 #/study 或启动今日一练时按需加载 data/zujuan.js。
+ * 点击进入 #/study 或启动今日一练时按需加载 data/zujuan.js。
  */
 (function () {
   const E = window.QuanchengExamEngine, D = window.QCData, UI = window.QCUI, T = window.QCTopics;
@@ -202,85 +202,8 @@
     return (raw && typeof raw === "object" && !Array.isArray(raw)) ? raw : {};
   }
 
-  // ==================== 分年级考试倒计时引擎（按距离从近到远纵向排列） ====================
-  function computeCountdown(cfg) {
-    const now = new Date();
-    const yNow = now.getFullYear(), mNow = now.getMonth() + 1;
-    // 当前所属学年（每年 8 月起进入新学年 ayStart–ayEnd）
-    const ayStart = mNow >= 8 ? yNow : yNow - 1;
-    const ayEnd = ayStart + 1;
-
-    const grade = GRADES.includes(cfg.cdGrade) ? cfg.cdGrade : "九年级";
-    const zkYear = grade === "七年级" ? ayEnd + 2 : grade === "八年级" ? ayEnd + 1 : ayEnd;
-
-    const rawByGrade = {
-      "七年级": [
-        { key: "g7_mid1", name: "七年级上学期期中统考",       date: new Date(ayStart, 10, 12, 8, 30), dateText: `${ayStart}年11月中旬`, desc: "检验初一过渡期首轮同步基础与学习习惯", href: "#/?g=七年级&t=mid", tag: "阶段大考" },
-        { key: "g7_fin1", name: "七年级上学期期末统考",       date: new Date(ayEnd, 0, 22, 8, 30),    dateText: `${ayEnd}年1月下旬`,     desc: "七上全区统考，全面检验语数英及政史地生基础", href: "#/?g=七年级&t=final", tag: "全区统考", important: true },
-        { key: "g7_mid2", name: "七年级下学期期中统考",       date: new Date(ayEnd, 3, 22, 8, 30),    dateText: `${ayEnd}年4月下旬`,     desc: "七下半程阶段统考，检测几何入门与代数运算", href: "#/?g=七年级&t=mid", tag: "阶段大考" },
-        { key: "g7_fin2", name: "七年级下学期期末统考",       date: new Date(ayEnd, 6, 4, 8, 30),     dateText: `${ayEnd}年7月上旬`,     desc: "初一学年收官统考，稳固基础迎接八年级物理新课", href: "#/?g=七年级&t=final", tag: "学年大考", important: true },
-        { key: "g7_bg",   name: "八年级生物·地理中考会考",    date: new Date(ayEnd + 1, 5, 14, 14, 0), dateText: `${ayEnd + 1}年6月14日`, desc: "初二下提前开考，等级成绩直接记入济南中考", href: "#/?g=八年级&s=生物", tag: "中考等级考" },
-        { key: "g7_zk",   name: `${zkYear} 年济南市中考`,     date: new Date(zkYear, 5, 12, 9, 0),    dateText: `${zkYear}年6月12–14日`, desc: "文化课 600 分 + 体育 60 分 = 满分 660 分（远景目标）", href: "#/?t=zk", tag: "中考目标" }
-      ],
-      "八年级": [
-        { key: "g8_mid1", name: "八年级上学期期中统考",       date: new Date(ayStart, 10, 12, 8, 30), dateText: `${ayStart}年11月中旬`, desc: "物理学科首次大型全区统考，把握力学与光学起点", href: "#/?g=八年级&t=mid", tag: "阶段大考" },
-        { key: "g8_fin1", name: "八年级上学期期末统考",       date: new Date(ayEnd, 0, 22, 8, 30),    dateText: `${ayEnd}年1月下旬`,     desc: "初二上全区大考，稳住数学几何与物理分化关键期", href: "#/?g=八年级&t=final", tag: "全区统考", important: true },
-        { key: "g8_mid2", name: "八年级下学期期中统考",       date: new Date(ayEnd, 3, 22, 8, 30),    dateText: `${ayEnd}年4月下旬`,     desc: "八下力学压强浮力与英语核心语法阶段检验", href: "#/?g=八年级&t=mid", tag: "阶段大考" },
-        { key: "g8_bg",   name: "八年级生物·地理学业水平会考", date: new Date(ayEnd, 5, 14, 14, 0),   dateText: `${ayEnd}年6月14日下午`, desc: "中考的一部分，只给等级。等级会影响能报哪些高中", href: "#/?g=八年级&s=地理", tag: "正式中考科目", important: true },
-        { key: "g8_fin2", name: "八年级下学期期末统考",       date: new Date(ayEnd, 6, 4, 8, 30),     dateText: `${ayEnd}年7月上旬`,     desc: "升入初三前综合定级，衔接九年级化学与一轮复习", href: "#/?g=八年级&t=final", tag: "学年大考" },
-        { key: "g8_zk",   name: `${zkYear} 年济南市中考`,     date: new Date(zkYear, 5, 12, 9, 0),    dateText: `${zkYear}年6月12–14日`, desc: "文化课 600 分 + 体育 60 分 = 满分 660 分（终极目标）", href: "#/?t=zk", tag: "中考目标" }
-      ],
-      "九年级": [
-        { key: "g9_mid1", name: "九年级上学期期中统考",       date: new Date(ayStart, 10, 12, 8, 30), dateText: `${ayStart}年11月中旬`, desc: "化学首次全区期中大考 + 数理英一轮进度摸底", href: "#/?g=九年级&t=mid", tag: "阶段大考" },
-        { key: "g9_fin1", name: "九年级上学期期末统考",       date: new Date(ayEnd, 0, 22, 8, 30),    dateText: `${ayEnd}年1月下旬`,     desc: "全区统考定校内排位，检验新课收官与一轮起跑线", href: "#/?g=九年级&t=final", tag: "全区统考", important: true },
-        { key: "g9_m1",   name: "九年级各区一模统考",         date: new Date(ayEnd, 3, 20, 8, 30),    dateText: `${ayEnd}年4月中下旬`,   desc: "题目最接近当年中考，能看出自己在本校大概排第几", href: "#/?g=九年级&t=mock", tag: "核心模考", important: true },
-        { key: "g9_zp",   name: "综合评价招生（以前叫推荐生）", date: new Date(ayEnd, 4, 16, 8, 30), dateText: `${ayEnd}年5月16–17日`, desc: "12 所高中先考一次，录上了就不用参加中考", href: "#/zongping", tag: "不用中考", important: true },
-        { key: "g9_m2",   name: "九年级各区二模统考",         date: new Date(ayEnd, 4, 26, 8, 30),    dateText: `${ayEnd}年5月下旬`,     desc: "考前最后一次全真模拟，精准清零薄弱知识点", href: "#/?g=九年级&t=mock", tag: "考前冲刺" },
-        { key: "g9_zk",   name: `${zkYear} 年济南市中考正考`, date: new Date(zkYear, 5, 12, 9, 0),    dateText: `${zkYear}年6月12–14日`, desc: "文化课 600 分 + 体育 60 分 = 满分 660 分", href: "#/?t=zk", tag: "终极决战", important: true }
-      ]
-    };
-
-    const exams = (rawByGrade[grade] || rawByGrade["九年级"]).map((m) => {
-      const dLeft = Math.ceil((m.date.getTime() - now.getTime()) / 86400000);
-      return Object.assign({}, m, { daysLeft: dLeft, isPast: dLeft < 0 });
-    });
-
-    // 严格按「离得最近 → 下一个 → 再下一个」升序排列，已过去的排到最后并弱化显示
-    const upcoming = exams.filter((x) => !x.isPast).sort((a, b) => a.daysLeft - b.daysLeft);
-    const past = exams.filter((x) => x.isPast).sort((a, b) => b.daysLeft - a.daysLeft);
-    if (upcoming[0]) upcoming[0].isNearest = true;
-    const orderedExams = [...upcoming, ...past];
-
-    const zkExam = exams.find((x) => x.key.endsWith("_zk")) || exams[exams.length - 1];
-    const bgExam = exams.find((x) => x.key.endsWith("_bg")) || null;
-    const nearestExam = upcoming[0] || zkExam;
-
-    // 顶部主倒计时规则：自定义日期 > 手动固定某场 > 七/八年级默认显示最近一场大考、九年级默认显示中考正考
-    let primary = grade === "九年级" ? zkExam : nearestExam;
-    let label = primary.name, subBadge = primary.dateText, targetDate = primary.date;
-    if (cfg.customDate && /^\d{4}-\d{2}-\d{2}$/.test(cfg.customDate)) {
-      const [yy, mm, dd] = cfg.customDate.split("-").map(Number);
-      targetDate = new Date(yy, mm - 1, dd, 9, 0, 0);
-      label = `${yy}年${mm}月${dd}日 自定义目标考试`;
-      subBadge = "自定义备考日";
-      primary = { key: "_custom", name: label, date: targetDate, dateText: subBadge, desc: "你手动设定的专属考试倒计时目标" };
-    } else if (cfg.pinnedExamKey) {
-      const hit = orderedExams.find((x) => x.key === cfg.pinnedExamKey && !x.isPast);
-      if (hit) { primary = hit; label = hit.name; subBadge = hit.dateText; targetDate = hit.date; }
-    }
-
-    const diffMs = Math.max(0, targetDate.getTime() - now.getTime());
-    const days = Math.floor(diffMs / 86400000);
-    const hours = Math.floor((diffMs % 86400000) / 3600000);
-    const mins = Math.floor((diffMs % 3600000) / 60000);
-    const secs = Math.floor((diffMs % 60000) / 1000);
-
-    return {
-      grade, targetDate, targetYear: zkYear, zkDays: Math.max(0, zkExam.daysLeft), bgDays: bgExam ? Math.max(0, bgExam.daysLeft) : 0,
-      label, subBadge, primary, nearestExam, days, hours, mins, secs,
-      exams: orderedExams, upcomingCount: upcoming.length, nextMilestone: nearestExam
-    };
-  }
+  // 考试日期在 countdown-view.js
+  const computeCountdown = (cfg) => window.QCCountdown.compute(cfg);
 
   // ==================== 打卡统计与热力图计算 ====================
   function computeCheckinStats() {
@@ -801,50 +724,6 @@
     </svg>`;
   }
 
-  // ==================== 首页精炼备考驾驶舱条（0 KB 懒加载开销！） ====================
-  function renderHomeStrip() {
-    const cfg = getCfg();
-    const cd = computeCountdown(cfg);
-    const ck = computeCheckinStats();
-    const todoWrong = E.getWrongBook().filter((w) => !w.ok).length;
-    const weakTopicsCnt = Object.entries(getMastery()).filter(([, v]) => v && v.a > 0 && ((v.c + 0.5 * v.p) / v.a) < 0.65).length;
-    const diagBadge = todoWrong > 0
-      ? `错题本 <b>${todoWrong}</b> 题待消灭${weakTopicsCnt ? ` · ${weakTopicsCnt} 考点偏弱` : ""}`
-      : weakTopicsCnt > 0
-      ? `识别到 <b>${weakTopicsCnt}</b> 个薄弱考点`
-      : "9 科能力雷达 · 3 分钟快速摸底";
-
-    return `<section class="st-home-strip" aria-label="泉城备考驾驶舱">
-      <a class="st-hs-cell is-cd" href="#/study/countdown">
-        <span class="st-hs-ico">${ICO.clock}</span>
-        <div class="st-hs-body">
-          <div class="st-hs-top"><span>距 ${cd.targetYear} 济南中考</span><em>${esc(cd.nextMilestone.name)} · ${cd.nextMilestone.daysLeft >= 0 ? `余 ${cd.nextMilestone.daysLeft} 天` : "进行中"}</em></div>
-          <div class="st-hs-val"><b data-st-home-days>${cd.days}</b><span>天</span>${cd.grade === "八年级" && cd.bgDays > 0 ? `<i class="st-hs-sub">地生会考余 ${cd.bgDays} 天</i>` : ""}</div>
-        </div>
-      </a>
-      <div class="st-hs-cell is-daily">
-        <span class="st-hs-ico${ck.todayChecked ? " is-done" : ""}">${ICO.flame}</span>
-        <div class="st-hs-body">
-          <div class="st-hs-top"><span>飞速进步 · ${esc(cfg.dailySubject)}</span><em>${ck.streak > 0 ? `已连打 ${ck.streak} 天` : "开启第 1 天进步"}</em></div>
-          <div class="st-hs-subrow">
-            <span class="st-hs-stat${ck.todayChecked ? " is-ok" : ""}">${ck.todayChecked ? `今日已打卡（${ck.todayRec.qCount || 5} 题）` : "今日 5 道靶向提分题待刷"}</span>
-            <button type="button" class="btn btn-primary btn-xs" data-st-quick-daily>${ck.todayChecked ? "今日加练 →" : "开始进步 →"}</button>
-          </div>
-        </div>
-      </div>
-      <a class="st-hs-cell is-diag" href="#/study/diagnosis">
-        <span class="st-hs-ico">${ICO.radar}</span>
-        <div class="st-hs-body">
-          <div class="st-hs-top"><span>薄弱知识点诊断</span><em>智能组卷直连</em></div>
-          <div class="st-hs-subrow">
-            <span class="st-hs-stat">${diagBadge}</span>
-            <span class="st-hs-go">诊断出卷 →</span>
-          </div>
-        </div>
-      </a>
-    </section>`;
-  }
-
   // ==================== 「我的」页面嵌入式速览卡 ====================
   function renderMeSummary() {
     const ck = computeCheckinStats();
@@ -858,7 +737,7 @@
         <div class="st-me-acts">
           <a class="btn btn-primary btn-sm" href="#/study/daily">去飞速进步 →</a>
           <a class="btn btn-sm" href="#/study/diagnosis">薄弱知识点诊断</a>
-          <a class="btn btn-sm" href="#/study/countdown">考试倒计时</a>
+          <a class="btn btn-sm" href="#/countdown">考试倒计时</a>
         </div>
       </div>
       <div class="st-week-mini">${ck.week.map((w) => `<div class="st-wd${w.done ? " is-done" : ""}${w.isToday ? " is-today" : ""}"><span>周${w.label}</span><i>${w.done ? ICO.check : w.dayNum}</i></div>`).join("")}</div>
@@ -866,9 +745,9 @@
   }
 
   // ==================== 主页面状态 & 渲染（#/study） ====================
-  let rootEl = null, bound = false, timerId = 0, itemsCache = null, memoCache = null;
+  let rootEl = null, bound = false, itemsCache = null, memoCache = null;
   const S = {
-    tab: "all", // all | daily | diagnosis | memorize | hot | countdown
+    tab: "all", // all | daily | diagnosis | memorize | hot
     diagSubject: "数学",
     diagGrade: "",
     diagFilter: "all", // all | weak | wrong | untested
@@ -885,116 +764,9 @@
     memoFlipped: false,
     memoResult: null,
     heatSelected: "",
-    showSchedule: false,
     gradeSynced: false,
     pkChallenge: null
   };
-
-  function stopClock() { if (timerId) { clearInterval(timerId); timerId = 0; } }
-  function startClock() {
-    stopClock();
-    const tick = () => {
-      if (!rootEl || !rootEl.querySelector("#stCdD")) { stopClock(); return; }
-      const cd = computeCountdown(getCfg());
-      const set = (id, v) => { const el = rootEl.querySelector(id); if (el) el.textContent = v; };
-      set("#stCdD", String(cd.days));
-      set("#stCdH", String(cd.hours).padStart(2, "0"));
-      set("#stCdM", String(cd.mins).padStart(2, "0"));
-      set("#stCdS", String(cd.secs).padStart(2, "0"));
-    };
-    tick();
-    timerId = setInterval(tick, 1000);
-  }
-
-  function countdownSectionHTML(cfg) {
-    const cd = computeCountdown(cfg);
-    const u = getUserPref();
-    const gDesc = {
-      "七年级": `默认倒数最近一场七年级大考（${cd.nearestExam.name}），并同步推算 ${cd.targetYear} 年济南中考远景进度。`,
-      "八年级": `默认倒数最近一场八年级大考（${cd.nearestExam.name}），重点盯紧 6 月 14 日生物/地理正式中考会考（余 ${cd.bgDays} 天）。`,
-      "九年级": `顶部直显 ${cd.targetYear} 年济南中考正考倒计时；最近一场大考为「${cd.nearestExam.name}」（仅剩 ${cd.nearestExam.daysLeft} 天）。`
-    };
-    const noteText = (cfg.customDate && /^\d{4}-\d{2}-\d{2}$/.test(cfg.customDate))
-      ? "当前正在为你倒数手动设定的自定义目标考试日，清空日期即可恢复按年级智能倒计时。"
-      : (cfg.pinnedExamKey && cd.primary && cd.primary.key === cfg.pinnedExamKey)
-      ? `已将「${cd.label}」固定为顶部主倒计时（${cd.primary.desc}）；再点一次「主倒计时中」即可恢复默认。`
-      : (gDesc[cd.grade] || "");
-    let seq = 0;
-
-    return `<section class="panel st-cd-panel">
-      <div class="st-cd-grade-bar">
-        <div class="st-cd-gtabs-w">
-          <div class="st-cd-gtabs" role="tablist" aria-label="按所在年级切换考试倒计时">
-            ${GRADES.map((g) => `<button type="button" class="st-cd-gtab${cd.grade === g ? " on" : ""}" data-st-cdg="${g}">${g}${u.grade === g ? '<span class="st-cd-my"> · 我的</span>' : ""}</button>`).join("")}
-          </div>
-          ${u.grade !== cd.grade ? `<button type="button" class="btn-link st-set-grade-btn" data-st-set-my-grade="${esc(cd.grade)}">将${esc(cd.grade)}设为全站默认年级</button>` : ""}
-        </div>
-        <div class="st-cd-right-ctrl">
-          <label class="st-date-pick"><span>自定义目标日</span><input type="date" value="${esc(cfg.customDate || "")}" data-st-cdate aria-label="自定义目标考试日期" /></label>
-          <button type="button" class="btn-link" data-st-sched>${S.showSchedule ? "收起济南中考 3 日科目表" : "看济南中考 3 日科目表"}</button>
-        </div>
-      </div>
-
-      <div class="st-cd-top">
-        <div class="st-cd-lead">
-          <div class="st-cd-eyebrow">
-            <span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${esc(cd.label)}</b><i>${esc(cd.subBadge)}</i></span>
-            ${cd.grade !== "九年级" ? `<span class="sc-pill">距 ${cd.targetYear} 济南中考余 <b>${cd.zkDays}</b> 天</span>` : (cd.primary && cd.nearestExam && cd.primary.key !== cd.nearestExam.key ? `<span class="sc-pill">最近一场：${esc(cd.nearestExam.name)} 余 <b>${cd.nearestExam.daysLeft}</b> 天</span>` : "")}
-            ${cd.grade === "八年级" && cd.bgDays > 0 ? `<span class="sc-pill">地生会考余 <b>${cd.bgDays}</b> 天</span>` : ""}
-          </div>
-          <h2>距离「${esc(cd.label)}」还有</h2>
-          <p class="st-cd-note">${esc(noteText)}</p>
-        </div>
-        <div class="st-cd-digits" aria-label="考试倒计时实时时钟">
-          <div class="st-cd-box is-days"><b id="stCdD">${cd.days}</b><span>天</span></div>
-          <div class="st-cd-box"><b id="stCdH">${String(cd.hours).padStart(2, "0")}</b><span>时</span></div>
-          <div class="st-cd-box"><b id="stCdM">${String(cd.mins).padStart(2, "0")}</b><span>分</span></div>
-          <div class="st-cd-box"><b id="stCdS">${String(cd.secs).padStart(2, "0")}</b><span>秒</span></div>
-        </div>
-      </div>
-
-      ${S.showSchedule ? `<div class="st-sched-grid">
-        <div><b>6 月 12 日（第一天）</b><span>上午 09:00–11:00 语文（150分）</span><span>下午 14:30–16:30 物理（90分）＋化学（60分）</span></div>
-        <div><b>6 月 13 日（第二天）</b><span>上午 09:00–11:00 数学（150分）</span><span>下午 14:30–16:30 道德与法治＋历史（等级考）</span></div>
-        <div><b>6 月 14 日（第三天）</b><span>上午 09:00–11:00 英语（150分，含听力30分）</span><span>下午 14:30–16:30 八年级 生物＋地理（初中学业水平会考）</span></div>
-      </div>` : ""}
-
-      <div class="st-cd-list-h">
-        <h3>${esc(cd.grade)}重大考试日程清单（按距离从近到远排序）</h3>
-        <span>共 ${cd.upcomingCount} 场即将到来的重要考试 · 点击任意一场可设为顶部主倒计时</span>
-      </div>
-
-      <div class="st-exam-rows">
-        ${cd.exams.map((m) => {
-          if (!m.isPast) seq++;
-          const isPinned = cd.primary && cd.primary.key === m.key;
-          const urgencyPct = m.isPast ? 100 : Math.max(8, Math.min(96, Math.round(100 - Math.min(365, m.daysLeft) / 3.65)));
-          return `<div class="st-exam-row${m.isPast ? " is-past" : ""}${m.isNearest ? " is-nearest" : ""}${isPinned ? " is-pinned" : ""}">
-            <div class="st-er-order">
-              <span class="st-er-seq${m.isNearest ? " is-first" : ""}">${m.isPast ? "已过" : m.isNearest ? "最近一场" : `第 ${seq} 场`}</span>
-              <em>${esc(m.dateText)}</em>
-            </div>
-            <div class="st-er-main">
-              <div class="st-er-top">
-                <b>${esc(m.name)}</b>
-                <span class="sc-pill">${esc(m.tag)}</span>
-                ${m.important && !m.isPast ? '<span class="sc-acc is-exact">核心大考</span>' : ""}
-              </div>
-              <p>${esc(m.desc)}</p>
-              <div class="st-er-prog"><i style="width:${urgencyPct}%"></i></div>
-            </div>
-            <div class="st-er-right">
-              <div class="st-er-days">${m.isPast ? "<span>本学年已考</span>" : `<b>${m.daysLeft}</b><span>天后</span>`}</div>
-              <div class="st-er-acts">
-                ${!m.isPast ? `<button type="button" class="btn btn-xs${isPinned ? " on" : ""}" data-st-pin="${esc(m.key)}">${isPinned ? "主倒计时中" : "设为主倒计时"}</button>` : ""}
-                <a class="btn btn-xs btn-primary" href="${m.href}">刷历年真题 →</a>
-              </div>
-            </div>
-          </div>`;
-        }).join("")}
-      </div>
-    </section>`;
-  }
 
   function dailySectionHTML(cfg, items) {
     const ck = computeCheckinStats();
@@ -1641,7 +1413,6 @@
           <button type="button" class="sc-mode-tab${S.tab === "diagnosis" ? " on" : ""}" data-st-tab="diagnosis">薄弱诊断</button>
           <button type="button" class="sc-mode-tab${S.tab === "memorize" ? " on" : ""}" data-st-tab="memorize">口袋必背</button>
           <button type="button" class="sc-mode-tab${S.tab === "hot" ? " on" : ""}" data-st-tab="hot">高频压轴</button>
-          <button type="button" class="sc-mode-tab${S.tab === "countdown" ? " on" : ""}" data-st-tab="countdown">考试倒计时</button>
         </div>
       </div>
       <div class="st-stack">
@@ -1650,11 +1421,8 @@
         ${(S.tab === "all" || S.tab === "diagnosis") ? trendSectionHTML() : ""}
         ${S.tab === "memorize" ? memorizeSectionHTML() : ""}
         ${S.tab === "hot" ? hotTopicsSectionHTML(itemsCache) : ""}
-        ${(S.tab === "all" || S.tab === "countdown") ? countdownSectionHTML(cfg) : ""}
       </div>`;
 
-    if (S.tab === "all" || S.tab === "countdown") startClock();
-    else stopClock();
   }
 
   async function ensureMemoLoaded() {
@@ -1765,13 +1533,6 @@
     if (bound) return;
     bound = true;
 
-    document.addEventListener("change", (e) => {
-      if (!e.target || !e.target.matches("[data-st-cdate]")) return;
-      const cfg = getCfg();
-      cfg.customDate = e.target.value || "";
-      saveCfg(cfg);
-      renderAll();
-    });
 
     document.addEventListener("click", async (e) => {
       const quickBtn = e.target.closest("[data-st-quick-daily]");
@@ -1895,24 +1656,6 @@
       }
       if ("finalDo" in d) { await launchFinalZone(d.finalDo, false); return; }
       if ("finalZj" in d) { await launchFinalZone(d.finalZj, true); return; }
-      if ("stCdg" in d) {
-        const cfg = getCfg();
-        cfg.cdGrade = d.stCdg;
-        cfg.cdGradeManual = true;
-        cfg.pinnedExamKey = "";
-        cfg.customDate = "";
-        saveCfg(cfg);
-        renderAll();
-        return;
-      }
-      if ("stPin" in d) {
-        const cfg = getCfg();
-        cfg.pinnedExamKey = cfg.pinnedExamKey === d.stPin ? "" : d.stPin;
-        cfg.customDate = "";
-        saveCfg(cfg);
-        renderAll();
-        return;
-      }
       if ("stSetMyGrade" in d) {
         const g = d.stSetMyGrade;
         if (GRADES.includes(g)) {
@@ -1929,7 +1672,6 @@
         }
         return;
       }
-      if ("stSched" in d) { S.showSchedule = !S.showSchedule; renderAll(); return; }
       if ("stDsub" in d) {
         const cfg = getCfg();
         const u = getUserPref();
@@ -2013,7 +1755,7 @@
     rootEl = el;
     bindEvents();
     const sr = String(subRoute || "").split("/")[0];
-    if (["daily", "diagnosis", "memorize", "hot", "countdown", "all"].includes(sr)) S.tab = sr;
+    if (["daily", "diagnosis", "memorize", "hot", "all"].includes(sr)) S.tab = sr;
     else S.tab = "all";
     if (S.tab === "memorize" && !memoCache) ensureMemoLoaded().then(() => { if (rootEl === el) renderAll(); }).catch(() => {});
 
@@ -2064,5 +1806,5 @@
   }
 
   bindEvents();
-  window.QCStudy = { render, renderHomeStrip, renderMeSummary, computeCheckinStats, computeCountdown, launchDaily };
+  window.QCStudy = { render, renderMeSummary, computeCheckinStats, computeCountdown, launchDaily };
 })();
