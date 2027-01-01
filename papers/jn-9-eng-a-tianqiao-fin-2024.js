@@ -2098,7 +2098,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · Four Fun Activities",
       "passage": [
-        "| Activity | Time | Cost | Bookings | Address | Note |\n| --- | --- | --- | --- | --- | --- |\n| **Secret of the Dragon** | Monday, 10:30 am | Adult: $7.40; Children (under 15 years): half | Phone the booking office: 3403 2578 | Brisbane Botanic Gardens | *Secret of the Dragon* is a magical story about two children who are taken on a dragon ride to explore the universe. |\n| **The Search for Life: Are We Alone?** | Thursday, 2:00 pm | Adult: $14.50; Children (under 15 years): $8.70 | Phone the booking office: 3403 7689 | Brisbane Botanic Gardens | Are we truly alone in space? Is there any life out there? These are the questions asked in this show. |\n| **Magic Class** | Friday, 10:00 am | Free | Call 3403 8470 to book your place | Centenary Community hub, 1 Dandenong Rd | Would you like to be a magician? Then join David, the magician, to learn about real magic with playing cards, coins, ring ropes and DIY projects and be able to become the life of the party. |\n| **Science with Me: Making Your Own Guitar** | Saturday, 3:00 pm | Free | Phone 3403 1226 to book your place | 10, Egginton Close | Do you want to make a guitar with Katy and her mom? Scientists with Me is going to be with you. Remember to bring a piece of wood, a hammer, some rubber bands and some nails with you. |"
+        "| Activity | Time | Cost | Bookings | Address | Note |\n| --- | --- | --- | --- | --- | --- |\n| **Secret of the Dragon** | Monday, 10:30 am | Adult: $7.40; Children (under 15 years): half | Phone the booking office: 3403 2578 | Brisbane Botanic Gardens | *Secret of the Dragon* is a magical story about two children who are taken on a dragon ride to explore the universe. |\n| **The Search for Life: Are We Alone?** | Thursday, 2:00 pm | Adult: $14.50; Children (under 15 years): $8.70 | Phone the booking office: 3403 7689 | Brisbane Botanic Gardens | Are we truly alone in space? Is there any life out there? These are the questions asked in this show. |\n| **Magic Class** | Friday, 10:00 am | Free | Call 3403 8470 to book your place | Centenary Community hub, 1 Dandenong Rd | Would you like to be a magician? Then join David, the magician, to learn about real magic with playing cards, coins, ring ropes and DIY projects and be able to become the life of the party. |\n| **Science with Me: Making Your Own Guitar** | Saturday, 3:00 pm | Free | Phone 3403 1226 to book your place | 10, Egginton Close | Do you want to make a guitar with Katy and her mom? Science with Me is going to be with you. Remember to bring a piece of wood, a hammer, some rubber bands and some nails with you. |"
       ],
       "questions": [
         {
@@ -2419,8 +2419,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Scientists with Me is going to be with you.",
-          "zh": "“和我一起的科学家”将会和你在一起。",
+          "en": "Science with Me is going to be with you.",
+          "zh": "“和我一起学科学”将会陪着你。",
           "words": []
         },
         {

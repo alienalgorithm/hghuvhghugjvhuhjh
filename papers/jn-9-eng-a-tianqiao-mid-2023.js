@@ -2311,14 +2311,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Can you help me?",
-          "zh": "你能帮我吗？",
+          "en": "Can you help me? — Bob",
+          "zh": "你能帮我吗？——鲍勃",
           "words": []
         },
         {
           "para": 1,
-          "en": "— Bob | **Dear Bob,**",
-          "zh": "——鲍勃 | 亲爱的鲍勃：",
+          "en": "Dear Bob,",
+          "zh": "亲爱的鲍勃：",
           "words": []
         },
         {
