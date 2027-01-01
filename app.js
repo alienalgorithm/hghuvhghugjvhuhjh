@@ -676,8 +676,8 @@
       if (!p) return;
       if (g && started(g)) {
         const msg = g.submitted
-          ? "你之前交卷的记录会自动归档保留在「做题历史」中，并为你开启全新作答。"
-          : `这套卷子你已答 ${g.answeredCount}/${g.totalCount} 题，重做前会自动把当前进度归档保存到「做题历史」，不会丢失。`;
+          ? "上次的成绩会留在做题历史里。"
+          : `做到 ${g.answeredCount}/${g.totalCount} 题的这一次，会留在做题历史里。`;
         if (!(await UI.confirm({ title: `重新做一遍《${info(p).title}》？`, body: msg, ok: "归档并重做", cancel: "取消" }))) return;
         if (E.appendHistoryLog) {
           E.appendHistoryLog({

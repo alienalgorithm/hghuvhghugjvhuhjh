@@ -6,6 +6,7 @@
   "use strict";
 
   const STORE_KEY = "quancheng_vocab_v1";
+  const titleOf = (p) => { const x = !p.virtual && window.QCFind && window.QCData && window.QCData.get(p.id); return x && x.k ? window.QCFind.label(x) : p.shortTitle || p.title; };
   const DEFAULT_BOOK = { id: "default", name: "我的单词本" };
   // ==================== 存储与记忆模型迁移 ====================
   function todayStr() {
@@ -146,7 +147,7 @@
   function resolveRealPaperSource(paper, sec, qNum) {
     if (!paper) return null;
     if (!paper.virtual && paperById(paper.id)) {
-      return { paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
+      return { paperId: paper.id, paperTitle: titleOf(paper), secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
     }
     if (sec && sec.fromPaper && paperById(sec.fromPaper.paperId)) {
       const fp = sec.fromPaper;
@@ -157,7 +158,7 @@
     if (qHit && qHit.from) {
       return { paperId: qHit.from.paperId, paperTitle: qHit.from.title, secId: qHit.from.secId, secTitle: shortSecTitle(qHit.from.secTitle), q: String(qHit.from.num || "") };
     }
-    return { paperId: "", paperTitle: paper.shortTitle || paper.title, secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
+    return { paperId: "", paperTitle: titleOf(paper), secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
   }
   function buildDictIndex() {
     if (dict) return;
@@ -460,7 +461,7 @@
       if (wd) { zh = wd.zh; pos = wd.pos || ""; }
     }
     if (!zh) { const d = lookup(text); if (d) { zh = d.zh; pos = pos || d.pos; } }
-    return { w: text, pos, zh, ex: { en, zh: enzh, wzh: zh, q: (realSrc && realSrc.q) || "", paperId: (realSrc && realSrc.paperId) || "", paperTitle: (realSrc && realSrc.paperTitle) || paper.shortTitle || paper.title, secId: (realSrc && realSrc.secId) || secId, secTitle: (realSrc && realSrc.secTitle) || shortSecTitle(sec && sec.title), at: Date.now() }, paper };
+    return { w: text, pos, zh, ex: { en, zh: enzh, wzh: zh, q: (realSrc && realSrc.q) || "", paperId: (realSrc && realSrc.paperId) || "", paperTitle: (realSrc && realSrc.paperTitle) || titleOf(paper), secId: (realSrc && realSrc.secId) || secId, secTitle: (realSrc && realSrc.secTitle) || shortSecTitle(sec && sec.title), at: Date.now() }, paper };
   }
   function onSelectionEnd() {
     setTimeout(() => {

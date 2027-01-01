@@ -936,11 +936,7 @@ select.sel::picker-icon { display: none; }
 /* ==================== 分享弹窗 & 成绩战报长图弹窗 ==================== */
 .sh-modal { width: min(560px, 100%); display: grid; gap: 14px; }
 .sh-poster-modal { width: min(620px, 100%); max-height: 92vh; display: flex; flex-direction: column; gap: 14px; }
-.sh-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.sh-block { display: grid; gap: 6px; }
-.sh-block label { font-size: 13px; font-weight: 600; color: var(--ink2); }
-.sh-row { display: flex; gap: 8px; align-items: center; }
-.sh-row input, .sh-block textarea { flex: 1; min-width: 0; padding: 9px 12px; border-radius: 9px; border: 1px solid var(--line2); background: var(--soft); color: var(--ink); font-size: 13.5px; line-height: 1.55; }
+.sh-modal textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--line2); border-radius: 10px; background: var(--soft); color: var(--ink); font-size: 16px; line-height: 1.75; resize: none; }
 .sh-acts { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
 .sh-poster-prev { overflow-y: auto; flex: 1; min-height: 0; border-radius: 12px; border: 1px solid var(--line); background: var(--soft); padding: 10px; text-align: center; }
 .sh-poster-prev img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow); }
@@ -1204,40 +1200,7 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 }
 
 /* ==================== 飞速进步 · 考点覆盖、成长段位与朋友圈海报 ==================== */
-.sh-mode-tabs {
-  display: inline-flex;
-  gap: 4px;
-  padding: 4px;
-  margin-bottom: 12px;
-  border-radius: 10px;
-  background: var(--soft);
-  border: 1px solid var(--line);
-}
-.sh-mode-tabs button {
-  height: 32px;
-  padding: 0 14px;
-  border-radius: 7px;
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--ink2);
-}
-.sh-mode-tabs button.on {
-  background: var(--card);
-  color: var(--brand);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, .08);
-}
-.sh-qr-hint {
-  margin: 10px 0 12px;
-  padding: 8px 12px;
-  border-radius: 9px;
-  background: color-mix(in srgb, var(--ok, #0f7a55) 10%, var(--card));
-  border: 1px solid color-mix(in srgb, var(--ok, #0f7a55) 26%, transparent);
-  font-size: 13px;
-  color: var(--ink);
-}
 @media (max-width: 640px) {
-  .sh-mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
-  .sh-mode-tabs button { min-height: 34px; height: auto; padding: 6px 4px; font-size: 12px; line-height: 1.25; white-space: nowrap; }
 }
 
 /* ==================== 所有知识点 · 阶梯攀升知识图谱 (#/knowledge) ==================== */
