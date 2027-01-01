@@ -492,7 +492,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "When you practice reading, you are not only repeating the words on the page, but also improving your reading abilities, learning and using background knowledge and learning new vocabulary, etc. While reading, you will learn around one new word for every 1,000 words you read.",
         "We did a survey about reading times among 300 students. The diagram (图表) shows the result of the survey.",
-        "According to the survey, there is a huge difference between the number of vocabulary words learned by students who read for less than 15 minutes daily and 30+ minutes every day. Unfortunately, the study also shows that the kids who read for half an hour or more daily take up less than 20% of students-about 50% of students read less than 15 minutes.",
+        "According to the survey, there is a huge difference between the number of vocabulary words learned by students who read for less than 15 minutes daily and 30+ minutes every day. Unfortunately, the study also shows that the kids who read for half an hour or more daily take up less than 20% of students—about 50% of students read less than 15 minutes.",
         "Reading is important. We'd better read books in our free time. The more time we spend on it, the more we will get."
       ],
       "questions": [
@@ -752,7 +752,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Unfortunately, the study also shows that the kids who read for half an hour or more daily take up less than 20% of students-about 50% of students read less than 15 minutes.",
+          "en": "Unfortunately, the study also shows that the kids who read for half an hour or more daily take up less than 20% of students—about 50% of students read less than 15 minutes.",
           "zh": "不幸的是，这项研究还表明，每天阅读半小时或更长时间的孩子在学生中所占比例不到 20%——大约 50% 的学生阅读不到 15 分钟。",
           "words": [
             {
@@ -3069,7 +3069,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "B: [[27|Why not play the <em>dizi</em>?]] You are so good at it.",
+          "en": "B: [[27|Why not play the dizi?]] You are so good at it.",
           "zh": "B：为什么不吹笛子呢？你非常擅长吹笛子。",
           "words": []
         },
@@ -3111,7 +3111,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "A: [[29|I like <em>Erquan Yingyue</em>.]] What about you?",
+          "en": "A: [[29|I like Erquan Yingyue.]] What about you?",
           "zh": "A：我喜欢《二泉映月》。你呢？",
           "words": []
         },

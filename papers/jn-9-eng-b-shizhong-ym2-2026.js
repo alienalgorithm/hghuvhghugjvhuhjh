@@ -540,8 +540,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But there is a problem that some students may leave all the work to others when they are doing group work. <u> ▲ </u>",
-          "zh": "但是有一个问题：有些学生在做小组作业时，可能会把所有的活儿都留给别人。▲",
+          "en": "But there is a problem that some students may leave all the work to others when they are doing group work. [[23|Not everyone can play a part.]]",
+          "zh": "但是有一个问题：有些学生在做小组作业时，可能会把所有的活儿都留给别人。并不是每个人都能发挥作用。",
           "words": [
             {
               "w": "leave",

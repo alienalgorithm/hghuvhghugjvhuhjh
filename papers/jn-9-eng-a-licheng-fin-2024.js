@@ -2412,7 +2412,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| App | Introduction |",
+          "en": "App | Introduction",
           "zh": "应用程序 ｜ 简介",
           "words": [
             {
@@ -2424,13 +2424,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Duolingo** | This is a great app for anyone wanting to learn a new language.",
+          "en": "**Duolingo** | This is a great app for anyone wanting to learn a new language.",
           "zh": "Duolingo ｜ 对于任何想学习一门新语言的人来说，这都是一款很棒的应用程序。",
           "words": []
         },
         {
           "para": 2,
-          "en": "You'll pick up lots of words in no time. |",
+          "en": "You'll pick up lots of words in no time.",
           "zh": "你很快就会学会很多单词。",
           "words": [
             {
@@ -2447,13 +2447,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **CLUB HUB** | Do you want to make new friends in your community?",
+          "en": "**CLUB HUB** | Do you want to make new friends in your community?",
           "zh": "CLUB HUB ｜ 你想在你的社区结交新朋友吗？",
           "words": []
         },
         {
           "para": 2,
-          "en": "It can help you discover lots of local activities from sports clubs to art classes. |",
+          "en": "It can help you discover lots of local activities from sports clubs to art classes.",
           "zh": "它能帮助你发现从体育俱乐部到美术课的许多当地活动。",
           "words": [
             {
@@ -2475,7 +2475,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **WORLD ATLAS** | Do you want to learn more about the world?",
+          "en": "**WORLD ATLAS** | Do you want to learn more about the world?",
           "zh": "WORLD ATLAS ｜ 你想更多地了解这个世界吗？",
           "words": []
         },
@@ -2493,7 +2493,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "You can fly all around a 3D world and find out about its different parts and environments, meeting people and wildlife along the way. |",
+          "en": "You can fly all around a 3D world and find out about its different parts and environments, meeting people and wildlife along the way.",
           "zh": "你可以飞遍一个 3D 世界，了解它不同的地区和环境，并沿途遇见人们和野生动物。",
           "words": [
             {
@@ -2515,7 +2515,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **OLIO** | This helps you reduce (减少) waste by sharing unwanted food and other things with neighbors—exactly the kind of community app you could design.",
+          "en": "**OLIO** | This helps you reduce (减少) waste by sharing unwanted food and other things with neighbors—exactly the kind of community app you could design.",
           "zh": "OLIO ｜ 这款应用通过与邻居分享不需要的食物和其他物品，帮助你减少浪费——这正是你可以设计的那种社区应用程序。",
           "words": [
             {
@@ -2542,7 +2542,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Download it and your family can do their bit for the environment. |",
+          "en": "Download it and your family can do their bit for the environment.",
           "zh": "下载它，你的家人就能为环境尽自己的一份力。",
           "words": [
             {

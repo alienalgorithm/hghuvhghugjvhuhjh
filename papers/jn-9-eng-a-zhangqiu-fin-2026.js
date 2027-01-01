@@ -2730,7 +2730,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "**41. ______** Taking action to protect mental health has become a top concern for schools and families.",
+          "en": "[[41|These problems can stop students from developing well.]] Taking action to protect mental health has become a top concern for schools and families.",
           "zh": "这些问题可能会妨碍学生良好地发展。采取行动保护心理健康，已经成为学校和家庭最关心的一件事。",
           "words": [
             {
@@ -2791,7 +2791,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**42. ______** For example, setting \"no-homework days\" and stopping grade ranking can give students more space to relax.",
+          "en": "[[42|Schools are using different ways to solve this problem.]] For example, setting \"no-homework days\" and stopping grade ranking can give students more space to relax.",
           "zh": "学校正在用不同的方法解决这个问题。例如，设立“无作业日”和停止成绩排名，可以给学生更多放松的空间。",
           "words": [
             {
@@ -2840,7 +2840,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "**43. ______** Doing sports for at least 2 hours a day can help relieve pressure, while getting enough sleep keeps the mind clear.",
+          "en": "[[43|Second, good sleep and exercise are closely linked to mental health.]] Doing sports for at least 2 hours a day can help relieve pressure, while getting enough sleep keeps the mind clear.",
           "zh": "第二，良好的睡眠和运动与心理健康密切相关。每天做至少2小时运动，可以帮助缓解压力，而得到充足的睡眠能让头脑保持清醒。",
           "words": [
             {
@@ -2911,7 +2911,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "**44. ______** Talking with parents regularly and sharing feelings can help students feel understood.",
+          "en": "[[44|Families should create a warm environment for children to express themselves.]] Talking with parents regularly and sharing feelings can help students feel understood.",
           "zh": "家庭应该为孩子创造一个温暖的环境，让他们表达自己。经常和父母交谈、分享感受，能帮助学生感到被理解。",
           "words": [
             {
@@ -2994,7 +2994,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "**45. ______** There are also \"AI mental assistants\" and hotlines to provide quick help when needed.",
+          "en": "[[45|They work with psychologists to give timely help to those in need.]] There are also \"AI mental assistants\" and hotlines to provide quick help when needed.",
           "zh": "他们和心理学家合作，为有需要的人提供及时的帮助。还有“AI心理助手”和热线，在需要时提供快速的帮助。",
           "words": [
             {

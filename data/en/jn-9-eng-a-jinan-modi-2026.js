@@ -458,7 +458,7 @@
 "54": {
   z: "人物",
   m: [
-    ["It","指的是",7,"the book *Robinson Crusoe*","这一句开头的 It（那）和后面的 its（它的），指的都是上一句提到的《鲁滨逊漂流记》这本书。","那","《鲁滨逊漂流记》这本书"],
+    ["It","指的是",7,"the book Robinson Crusoe","这一句开头的 It（那）和后面的 its（它的），指的都是上一句提到的《鲁滨逊漂流记》这本书。","那","《鲁滨逊漂流记》这本书"],
     ["____","指的就是他",8,"Robinson","空格后面紧跟着人名 Robinson（鲁滨逊）。鲁滨逊是这本书里的主人公，也就是 main character（主要人物）。","","鲁滨逊"],
     ["____","第 1 段用过",5,"characters","第 1 段说过 The characters in the books（书中的人物），说书里的人物用的正是 character 这个词。","","人物"] ],
   l: "鲁滨逊是这本书的主要人物，main character 是“主要人物”，所以选 character。",

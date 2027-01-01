@@ -442,6 +442,7 @@
   k: "猜词义：用 for example 猜词",
   e: "容易不看前一句就瞎猜；看到 for example（例如），就说明这一句是在重复前一句的“不允许”。" },
 "53": {
+  z: "为什么政府和老师们会采取这样的举措",
   ask: "问的是：哪一句适合填在第 ⑤ 段开头的空里。先看后面紧跟着的 This（这）指什么，再看整段在讲什么。",
   m: [
     ["9|This","指的是",7,"Apart from bans, teachers are making changes to their classes","第 ③、④ 段写的是学校发 bans（禁令）、老师改变课堂。第 ⑤ 段紧接着说 This comes from the worries（这源于人们的担忧），This 指的正是前面学校和老师的这些举措。","这","除了禁令之外，老师们正在对他们的课堂做出改变"],

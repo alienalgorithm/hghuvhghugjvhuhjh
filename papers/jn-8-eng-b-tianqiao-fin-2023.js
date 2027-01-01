@@ -2851,7 +2851,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"In your lives and careers, you [[67|will meet]] many people and they are important, so they each are worth your attention and care, even if all you do is smile and say *Hello*\".",
+          "en": "\"In your lives and careers, you [[67|will meet]] many people and they are important, so they each are worth your attention and care, even if all you do is smile and say Hello\".",
           "zh": "“在你们的生活和职业生涯中，你们将会遇到许多人，而且他们都很重要，所以他们每一个人都值得你们的关注和关心，即使你们所做的只是微笑并说一声‘你好’。”",
           "words": [
             {

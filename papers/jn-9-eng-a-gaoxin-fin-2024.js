@@ -2122,7 +2122,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "| | Open | Close |",
+          "en": "| Open | Close",
           "zh": "开放 ｜ 闭馆",
           "words": [
             {
@@ -2134,13 +2134,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "| Monday to Friday | 10:00 am | 7:00 pm |",
+          "en": "Monday to Friday | 10:00 am | 7:00 pm",
           "zh": "周一至周五 ｜ 上午 10:00 ｜ 晚上 7:00",
           "words": []
         },
         {
           "para": 5,
-          "en": "| Weekends & holidays | 10:00 am | 9:00 pm |",
+          "en": "Weekends & holidays | 10:00 am | 9:00 pm",
           "zh": "周末及节假日 ｜ 上午 10:00 ｜ 晚上 9:00",
           "words": [
             {
@@ -2165,7 +2165,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "| Age | Price |",
+          "en": "Age | Price",
           "zh": "年龄 ｜ 价格",
           "words": [
             {
@@ -2177,7 +2177,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "| Under 6 | free |",
+          "en": "Under 6 | free",
           "zh": "6 岁以下 ｜ 免费",
           "words": [
             {
@@ -2189,19 +2189,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "| 6—18 | 19 yuan |",
+          "en": "6—18 | 19 yuan",
           "zh": "6—18 岁 ｜ 19 元",
           "words": []
         },
         {
           "para": 7,
-          "en": "| 19—60 | 38 yuan |",
+          "en": "19—60 | 38 yuan",
           "zh": "19—60 岁 ｜ 38 元",
           "words": []
         },
         {
           "para": 7,
-          "en": "| Over 60 | 19 yuan |",
+          "en": "Over 60 | 19 yuan",
           "zh": "60 岁以上 ｜ 19 元",
           "words": []
         },

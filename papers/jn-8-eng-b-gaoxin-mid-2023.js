@@ -1899,7 +1899,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Long before the Disney cartoon movie *Mulan* 20 years ago, Hua Mulan was already a famous heroine (女英雄) in China.",
+          "en": "Long before the Disney cartoon movie Mulan 20 years ago, Hua Mulan was already a famous heroine (女英雄) in China.",
           "zh": "早在 20 年前的迪士尼动画电影《花木兰》之前，花木兰就已经是中国一位著名的女英雄了。",
           "words": [
             {
@@ -1933,7 +1933,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In the first written record known to people, *The Poem of Mulan*, Mulan dressed up as a boy.",
+          "en": "In the first written record known to people, The Poem of Mulan, Mulan dressed up as a boy.",
           "zh": "在人们所知的最早书面记载《木兰诗》中，木兰装扮成了一个男孩。",
           "words": [
             {
@@ -2028,7 +2028,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The most famous is the 16th-century play *Mulan Joins the Army in Place of Her Father*.",
+          "en": "The most famous is the 16th-century play Mulan Joins the Army in Place of Her Father.",
           "zh": "最著名的是 16 世纪的戏剧《木兰替父从军》。",
           "words": [
             {
@@ -2142,7 +2142,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "With the 2020 live-action Disney movie *Mulan*, our heroine will help people know about Chinese culture worldwide.",
+          "en": "With the 2020 live-action Disney movie Mulan, our heroine will help people know about Chinese culture worldwide.",
           "zh": "借助 2020 年迪士尼真人版电影《花木兰》，我们的女英雄将帮助全世界的人们了解中国文化。",
           "words": [
             {

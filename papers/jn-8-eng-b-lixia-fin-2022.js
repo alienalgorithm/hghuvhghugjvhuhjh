@@ -1951,7 +1951,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "At the age of 10, Sidney started *Books and Bros*, a book club, to encourage African-American boys in his neighborhood to meet and read together.",
+          "en": "At the age of 10, Sidney started Books and Bros, a book club, to encourage African-American boys in his neighborhood to meet and read together.",
           "zh": "在 10 岁时，西德尼创办了一个读书俱乐部“书籍与兄弟”，来鼓励他社区里的非裔美国男孩见面并一起阅读。",
           "words": [
             {
@@ -1995,7 +1995,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At the *Books and Bros* meetings, 7 to 16-year-old boys discuss a book.",
+          "en": "At the Books and Bros meetings, 7 to 16-year-old boys discuss a book.",
           "zh": "在“书籍与兄弟”的聚会上，7 到 16 岁的男孩们会讨论一本书。",
           "words": [
             {

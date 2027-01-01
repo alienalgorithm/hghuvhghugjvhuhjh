@@ -2359,7 +2359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Time: Sundays and Saturdays: 5:00 p.m. - 7:00 p.m.; Mondays, Tuesdays and Thursdays: 5:00 p.m. - 6:00 p.m.; Wednesdays and Fridays: 4:10 p.m. - 6:00 p.m. Please book(预定) before 2:00 p.m. on the day.",
-          "zh": "时间：周日和周六：下午5:00 - 晚上7:00 · 周一、周二和周四：下午5:00 - 6:00 · 周三和周五：下午4:10 - 6:00 · *请于当天下午2:00前预定。",
+          "zh": "时间：周日和周六：下午5:00 - 晚上7:00 · 周一、周二和周四：下午5:00 - 6:00 · 周三和周五：下午4:10 - 6:00 · 请于当天下午2:00前预定。",
           "words": [
             {
               "w": "book",
@@ -2407,7 +2407,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Fees(费用): 4:10 p.m. - 6:00 p.m.: $3; 6:00 p.m. - 7:00 p.m.: $5. Free fruit and drinks.",
-          "zh": "费用：下午4:10 - 6:00  3美元 · 下午6:00 - 7:00  5美元 · *免费提供水果和饮品。",
+          "zh": "费用：下午4:10 - 6:00  3美元 · 下午6:00 - 7:00  5美元 · 免费提供水果和饮品。",
           "words": [
             {
               "w": "fee",

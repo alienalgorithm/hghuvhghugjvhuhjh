@@ -647,8 +647,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Meanwhile, Skyler often hears people praise her for \"sacrificing\" for a disabled athlete. <u> ▲ </u>.",
-          "zh": "与此同时，Skyler 常常听到人们称赞她为残疾运动员作出了“牺牲”。______",
+          "en": "Meanwhile, Skyler often hears people praise her for \"sacrificing\" for a disabled athlete.",
+          "zh": "与此同时，Skyler 常常听到人们称赞她为残疾运动员作出了“牺牲”。",
           "words": [
             {
               "w": "meanwhile",
@@ -674,7 +674,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But she's always quick to correct that idea.",
+          "en": "[[29|But she's always quick to correct that idea.]]",
           "zh": "但她总是立刻纠正这种看法。",
           "words": []
         },
@@ -1062,14 +1062,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "However, not everyone is happy about this change.",
+          "en": "[[33|However, not everyone is happy about this change.]]",
           "zh": "然而，并不是每个人都对这一变化感到高兴。",
           "words": []
         },
         {
           "para": 4,
-          "en": "<u> ▲ </u> In a recent survey by Ipsos, 9,000 people listened to both AI-made and human-made music.",
-          "zh": "______在益普索（Ipsos）最近的一项调查中，9000 人既听了人工智能创作的音乐，也听了人类创作的音乐。",
+          "en": "In a recent survey by Ipsos, 9,000 people listened to both AI-made and human-made music.",
+          "zh": "在益普索（Ipsos）最近的一项调查中，9000 人既听了人工智能创作的音乐，也听了人类创作的音乐。",
           "words": [
             {
               "w": "survey",

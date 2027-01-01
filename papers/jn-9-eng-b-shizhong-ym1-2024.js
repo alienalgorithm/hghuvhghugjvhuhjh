@@ -405,8 +405,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "#3 ________: Are you interested in taking photos and learning how to paint pictures?",
-          "zh": "#3 ________：你对拍照和学习画画感兴趣吗？",
+          "en": "#3 [[24|Art Team]]: Are you interested in taking photos and learning how to paint pictures?",
+          "zh": "#3 艺术队：你对拍照和学习画画感兴趣吗？",
           "words": [
             {
               "w": "take photos",

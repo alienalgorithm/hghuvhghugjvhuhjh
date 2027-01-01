@@ -259,8 +259,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Coupon | Offer & Validity |",
-          "zh": "| 优惠券 | 优惠内容与有效期 |",
+          "en": "Coupon | Offer & Validity",
+          "zh": "优惠券 | 优惠内容与有效期",
           "words": [
             {
               "w": "offer",
@@ -276,8 +276,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Coupon (优惠券) A** | Buy a bucket of 50 hot wings (辣鸡翅) and get a second at half price. ※ Valid (有效的) until 8th December. |",
-          "zh": "| 优惠券 A | 买一桶 50 个辣鸡翅，并半价获得第二桶。※ 至 12 月 8 日有效。 |",
+          "en": "**Coupon (优惠券) A** | Buy a bucket of 50 hot wings (辣鸡翅) and get a second at half price. ※ Valid (有效的) until 8th December.",
+          "zh": "优惠券 A | 买一桶 50 个辣鸡翅，并半价获得第二桶。※ 至 12 月 8 日有效。",
           "words": [
             {
               "w": "bucket",
@@ -303,8 +303,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Coupon B** | Save $1 on anything you buy for $10 or more with this coupon. ※ Valid until 15th December. |",
-          "zh": "| 优惠券 B | 凭此优惠券，你购买任何 10 美元或以上的商品省 1 美元。※ 至 12 月 15 日有效。 |",
+          "en": "**Coupon B** | Save $1 on anything you buy for $10 or more with this coupon. ※ Valid until 15th December.",
+          "zh": "优惠券 B | 凭此优惠券，你购买任何 10 美元或以上的商品省 1 美元。※ 至 12 月 15 日有效。",
           "words": [
             {
               "w": "save",
@@ -315,8 +315,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Coupon C** | Get a free large soda and fries (苏打水和薯条) with a Barbecue Chicken Sandwich. ※ Valid until 20th December. |",
-          "zh": "| 优惠券 C | 点一份烧烤鸡肉三明治，免费获得一大份苏打水和薯条。※ 至 12 月 20 日有效。 |",
+          "en": "**Coupon C** | Get a free large soda and fries (苏打水和薯条) with a Barbecue Chicken Sandwich. ※ Valid until 20th December.",
+          "zh": "优惠券 C | 点一份烧烤鸡肉三明治，免费获得一大份苏打水和薯条。※ 至 12 月 20 日有效。",
           "words": [
             {
               "w": "soda",
@@ -337,8 +337,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Coupon D** | Buy a 12-piece bucket of fried chicken and get a 6-piece bucket for free. ※ Valid until 31st December. |",
-          "zh": "| 优惠券 D | 买一桶 12 块装炸鸡，并免费获得一桶 6 块装炸鸡。※ 至 12 月 31 日有效。 |",
+          "en": "**Coupon D** | Buy a 12-piece bucket of fried chicken and get a 6-piece bucket for free. ※ Valid until 31st December.",
+          "zh": "优惠券 D | 买一桶 12 块装炸鸡，并免费获得一桶 6 块装炸鸡。※ 至 12 月 31 日有效。",
           "words": [
             {
               "w": "piece",

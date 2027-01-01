@@ -829,7 +829,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you know the book *The Rough Patch* (《走出荒园》)? It is a nice picture book by the US writer Brian Lies.",
+          "en": "Do you know the book The Rough Patch (《走出荒园》)? It is a nice picture book by the US writer Brian Lies.",
           "zh": "你知道《走出荒园》这本书吗？它是美国作家布莱恩·里斯创作的一本精美的图画书。",
           "words": [
             {

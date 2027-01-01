@@ -696,8 +696,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Hiking** <u> ▲ </u> Hiking will help you do both.",
-          "zh": "徒步　▲　徒步会帮你把这两件事都做到。",
+          "en": "**Hiking** [[5|Spring is a great time to see the world and get some exercise.]] Hiking will help you do both.",
+          "zh": "徒步：春天是看世界、做些运动的极好时候。徒步会帮你把这两件事都做到。",
           "words": [
             {
               "w": "hiking",

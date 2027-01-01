@@ -712,8 +712,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Club | Introduction | Time & Place |",
-          "zh": "| 社团 | 介绍 | 时间和地点 |",
+          "en": "Club | Introduction | Time & Place",
+          "zh": "社团 | 介绍 | 时间和地点",
           "words": [
             {
               "w": "introduction",
@@ -724,8 +724,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **(1) Sky Lantern Club** | Sky Lanterns are made of bamboo and covered with paper.",
-          "zh": "| （1）孔明灯社团 | 孔明灯由竹子制成，并且覆盖着纸。",
+          "en": "**(1) Sky Lantern Club** | Sky Lanterns are made of bamboo and covered with paper.",
+          "zh": "（1）孔明灯社团 | 孔明灯由竹子制成，并且覆盖着纸。",
           "words": [
             {
               "w": "sky lantern",
@@ -790,14 +790,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Place:** Building 3 Room 501 |",
-          "zh": "地点：3 号楼 501 室 |",
+          "en": "**Place:** Building 3 Room 501",
+          "zh": "地点：3 号楼 501 室",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **(2) Paper Cutting Club** | Paper Cutting turns a simple thing like a piece of paper into a beautiful piece of art.",
-          "zh": "| （2）剪纸社团 | 剪纸把像一张纸这样一件简单的东西变成一件美丽的艺术品。",
+          "en": "**(2) Paper Cutting Club** | Paper Cutting turns a simple thing like a piece of paper into a beautiful piece of art.",
+          "zh": "（2）剪纸社团 | 剪纸把像一张纸这样一件简单的东西变成一件美丽的艺术品。",
           "words": [
             {
               "w": "paper cutting",
@@ -840,14 +840,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Place:** Building 3 Room 502 |",
-          "zh": "地点：3 号楼 502 室 |",
+          "en": "**Place:** Building 3 Room 502",
+          "zh": "地点：3 号楼 502 室",
           "words": []
         },
         {
           "para": 2,
-          "en": "| **(3) Chinese Knot (中国结) Club** | Chinese Knots are usually made of red and yellow ropes (绳子).",
-          "zh": "| （3）中国结社团 | 中国结通常由红色和黄色的绳子制成。",
+          "en": "**(3) Chinese Knot (中国结) Club** | Chinese Knots are usually made of red and yellow ropes (绳子).",
+          "zh": "（3）中国结社团 | 中国结通常由红色和黄色的绳子制成。",
           "words": [
             {
               "w": "Chinese knot",
@@ -880,8 +880,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Place:** Building 3 Room 603 |",
-          "zh": "地点：3 号楼 603 室 |",
+          "en": "**Place:** Building 3 Room 603",
+          "zh": "地点：3 号楼 603 室",
           "words": []
         }
       ]

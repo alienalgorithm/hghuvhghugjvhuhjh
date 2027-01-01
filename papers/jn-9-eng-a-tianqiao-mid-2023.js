@@ -2258,8 +2258,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| Letter for Help | Reply from George |",
-          "zh": "| 求助信 | 乔治的回复 |",
+          "en": "Letter for Help | Reply from George",
+          "zh": "求助信 | 乔治的回复",
           "words": [
             {
               "w": "reply",
@@ -2270,8 +2270,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "| **Dear George,**",
-          "zh": "| 亲爱的乔治：",
+          "en": "**Dear George,**",
+          "zh": "亲爱的乔治：",
           "words": []
         },
         {
@@ -2317,7 +2317,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*— Bob* | **Dear Bob,**",
+          "en": "— Bob | **Dear Bob,**",
           "zh": "——鲍勃 | 亲爱的鲍勃：",
           "words": []
         },
@@ -2388,14 +2388,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*— George* |",
-          "zh": "——乔治 |",
+          "en": "— George",
+          "zh": "——乔治",
           "words": []
         },
         {
           "para": 1,
-          "en": "| **Dear George,**",
-          "zh": "| 亲爱的乔治：",
+          "en": "**Dear George,**",
+          "zh": "亲爱的乔治：",
           "words": []
         },
         {
@@ -2453,7 +2453,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*— Alice* | **Dear Alice,**",
+          "en": "— Alice | **Dear Alice,**",
           "zh": "——爱丽丝 | 亲爱的爱丽丝：",
           "words": []
         },
@@ -2501,8 +2501,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*— George* |",
-          "zh": "——乔治 |",
+          "en": "— George",
+          "zh": "——乔治",
           "words": []
         }
       ]

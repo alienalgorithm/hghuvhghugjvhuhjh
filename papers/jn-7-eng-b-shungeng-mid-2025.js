@@ -1829,8 +1829,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Horses are working animals that live and work on farms. ______.",
-          "zh": "马是在农场生活和工作的役用动物。______。",
+          "en": "Horses are working animals that live and work on farms. [[33|People also ride horses for fun.]]",
+          "zh": "马是在农场生活和工作的役用动物。人们也骑马娱乐。",
           "words": [
             {
               "w": "working animal",

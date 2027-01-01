@@ -846,8 +846,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "▲ The researchers think it might be because many people have the same ideas about names.",
-          "zh": "▲ 研究人员认为，这可能是因为许多人对名字都有着相同的看法。",
+          "en": "[[28|Why does this happen?]] The researchers think it might be because many people have the same ideas about names.",
+          "zh": "为什么会发生这种情况？研究人员认为，这可能是因为许多人对名字都有着相同的看法。",
           "words": []
         },
         {

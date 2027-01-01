@@ -840,8 +840,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "That woman looked at him in surprise and then smiled. <u> ▲ </u> But he tried again.",
-          "zh": "那位女子惊讶地看着他，然后笑了。______ 但是他又试了一次。",
+          "en": "That woman looked at him in surprise and then smiled. [[27|Sam's face turned red at once.]] But he tried again.",
+          "zh": "那位女子惊讶地看着他，然后笑了。萨姆的脸立刻红了。但是他又试了一次。",
           "words": [
             {
               "w": "in surprise",

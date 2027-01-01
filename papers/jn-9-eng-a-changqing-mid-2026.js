@@ -707,8 +707,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The following are some ____▲____.",
-          "zh": "以下是一些____▲____。",
+          "en": "The following are some [[21|examples]].",
+          "zh": "以下是一些例子。",
           "words": [
             {
               "w": "the following",
@@ -719,8 +719,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| App | Introduction |",
-          "zh": "| 应用 | 简介 |",
+          "en": "App | Introduction",
+          "zh": "应用 | 简介",
           "words": [
             {
               "w": "introduction",
@@ -731,8 +731,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Quizlet** | It is well-known for its AI flashcards system.",
-          "zh": "| **Quizlet** | 它以自己的 AI 抽认卡系统而闻名。",
+          "en": "**Quizlet** | It is well-known for its AI flashcards system.",
+          "zh": "**Quizlet** | 它以自己的 AI 抽认卡系统而闻名。",
           "words": [
             {
               "w": "be well-known for",
@@ -792,8 +792,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It works well when you prepare for small tests. |",
-          "zh": "当你为小测验做准备时，它很好用。 |",
+          "en": "It works well when you prepare for small tests.",
+          "zh": "当你为小测验做准备时，它很好用。",
           "words": [
             {
               "w": "work well",
@@ -809,8 +809,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Duolingo** | This app focuses on language learning.",
-          "zh": "| **Duolingo** | 这款应用专注于语言学习。",
+          "en": "**Duolingo** | This app focuses on language learning.",
+          "zh": "**Duolingo** | 这款应用专注于语言学习。",
           "words": [
             {
               "w": "focus on",
@@ -875,8 +875,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It uses game-like activities to keep learners interested in English or other foreign languages. |",
-          "zh": "它使用类似游戏的活动，让学习者对英语或其他外语保持兴趣。 |",
+          "en": "It uses game-like activities to keep learners interested in English or other foreign languages.",
+          "zh": "它使用类似游戏的活动，让学习者对英语或其他外语保持兴趣。",
           "words": [
             {
               "w": "game-like",
@@ -897,8 +897,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Khanmigo** | As the AI tutor of Khan Academy, it follows Socratic teaching methods.",
-          "zh": "| **Khanmigo** | 作为可汗学院的 AI 导师，它遵循苏格拉底式教学方法。",
+          "en": "**Khanmigo** | As the AI tutor of Khan Academy, it follows Socratic teaching methods.",
+          "zh": "**Khanmigo** | 作为可汗学院的 AI 导师，它遵循苏格拉底式教学方法。",
           "words": [
             {
               "w": "follow",
@@ -941,8 +941,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It helps students think through problems in math, science and humanities subjects. |",
-          "zh": "它帮助学生深入思考数学、科学和人文学科中的问题。 |",
+          "en": "It helps students think through problems in math, science and humanities subjects.",
+          "zh": "它帮助学生深入思考数学、科学和人文学科中的问题。",
           "words": [
             {
               "w": "think through",
@@ -958,8 +958,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Xiaoyuan AI** | It is a popular Chinese AI learning app for all school subjects.",
-          "zh": "| **小猿 AI** | 它是一款适用于所有学校科目的热门中国 AI 学习应用。",
+          "en": "**Xiaoyuan AI** | It is a popular Chinese AI learning app for all school subjects.",
+          "zh": "**小猿 AI** | 它是一款适用于所有学校科目的热门中国 AI 学习应用。",
           "words": []
         },
         {
@@ -976,8 +976,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It offers step-by-step explanations and collects your wrong exercises into a digital notebook for later review. |",
-          "zh": "它提供分步讲解，并把你的错题收集到一个电子笔记本里，以供以后复习。 |",
+          "en": "It offers step-by-step explanations and collects your wrong exercises into a digital notebook for later review.",
+          "zh": "它提供分步讲解，并把你的错题收集到一个电子笔记本里，以供以后复习。",
           "words": [
             {
               "w": "step-by-step",

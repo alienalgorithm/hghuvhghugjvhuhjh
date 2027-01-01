@@ -724,7 +724,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| Performers | Role |",
+          "en": "Performers | Role",
           "zh": "演员 ｜ 角色",
           "words": [
             {
@@ -741,25 +741,25 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "| **Annie** | Town Mouse |",
+          "en": "**Annie** | Town Mouse",
           "zh": "安妮 ｜ 城市老鼠",
           "words": []
         },
         {
           "para": 3,
-          "en": "| **Jill** | Country Mouse |",
+          "en": "**Jill** | Country Mouse",
           "zh": "吉尔 ｜ 乡下老鼠",
           "words": []
         },
         {
           "para": 3,
-          "en": "| **Emily** | Bluebell |",
+          "en": "**Emily** | Bluebell",
           "zh": "埃米莉 ｜ 布鲁贝尔",
           "words": []
         },
         {
           "para": 3,
-          "en": "| **Alfred** | Barney |",
+          "en": "**Alfred** | Barney",
           "zh": "阿尔弗雷德 ｜ 巴尼",
           "words": []
         },
@@ -1262,8 +1262,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I then fell, ___▲___ and shocked, to the floor.",
-          "zh": "接着，我 ___▲___ 而又震惊地倒在地上。",
+          "en": "I then fell, [[29|weak]] and shocked, to the floor.",
+          "zh": "接着，我虚弱而又震惊地倒在地上。",
           "words": [
             {
               "w": "shocked",

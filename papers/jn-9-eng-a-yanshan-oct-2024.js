@@ -1430,8 +1430,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Name & Origin | Opinion |",
-          "zh": "| 姓名与籍贯 | 看法 |",
+          "en": "Name & Origin | Opinion",
+          "zh": "姓名与籍贯 | 看法",
           "words": [
             {
               "w": "origin",
@@ -1442,8 +1442,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Li Minyi**, 14, Beijing | This special walkway can keep people who are always looking at their phones safe and protect them from accidents.",
-          "zh": "| **Li Minyi**，14 岁，北京 | 这条专用步行道能够让总是看他们手机的人保持安全，并保护他们免遭事故。",
+          "en": "**Li Minyi**, 14, Beijing | This special walkway can keep people who are always looking at their phones safe and protect them from accidents.",
+          "zh": "**Li Minyi**，14 岁，北京 | 这条专用步行道能够让总是看他们手机的人保持安全，并保护他们免遭事故。",
           "words": [
             {
               "w": "walkway",
@@ -1464,8 +1464,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "People might feel much freer when using this walkway, because they used to knock into someone else on a crowded <u>one</u>. |",
-          "zh": "人们在使用这条步行道时可能会感到自在得多，因为他们过去常常在一条拥挤的步行道上撞到别人。 |",
+          "en": "People might feel much freer when using this walkway, because they used to knock into someone else on a crowded <u>one</u>.",
+          "zh": "人们在使用这条步行道时可能会感到自在得多，因为他们过去常常在一条拥挤的步行道上撞到别人。",
           "words": [
             {
               "w": "used to",
@@ -1486,8 +1486,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Huang Xi**, 15, Jiangsu | It just encourages people to keep looking at their phones.",
-          "zh": "| **Huang Xi**，15 岁，江苏 | 它只是鼓励人们继续看他们的手机。",
+          "en": "**Huang Xi**, 15, Jiangsu | It just encourages people to keep looking at their phones.",
+          "zh": "**Huang Xi**，15 岁，江苏 | 它只是鼓励人们继续看他们的手机。",
           "words": [
             {
               "w": "encourage",
@@ -1498,8 +1498,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Just imagine if everyone only paid attention to their mobile phones while walking, walkways like this would be useless and accidents would still happen. |",
-          "zh": "就想象一下，如果每个人在走路时都只关注他们的手机，像这样的步行道就会没有用，并且事故仍然会发生。 |",
+          "en": "Just imagine if everyone only paid attention to their mobile phones while walking, walkways like this would be useless and accidents would still happen.",
+          "zh": "就想象一下，如果每个人在走路时都只关注他们的手机，像这样的步行道就会没有用，并且事故仍然会发生。",
           "words": [
             {
               "w": "imagine",
@@ -1520,8 +1520,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Chen Yecheng**, 14, Hubei | Mobile phones have made a big difference in our lives.",
-          "zh": "| **Chen Yecheng**，14 岁，湖北 | 手机已经在我们的生活中产生了很大的影响。",
+          "en": "**Chen Yecheng**, 14, Hubei | Mobile phones have made a big difference in our lives.",
+          "zh": "**Chen Yecheng**，14 岁，湖北 | 手机已经在我们的生活中产生了很大的影响。",
           "words": [
             {
               "w": "make a difference",
@@ -1578,8 +1578,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The special walkways can protect them from danger. |",
-          "zh": "这些专用步行道能够保护他们免遭危险。 |",
+          "en": "The special walkways can protect them from danger.",
+          "zh": "这些专用步行道能够保护他们免遭危险。",
           "words": [
             {
               "w": "danger",
@@ -1590,8 +1590,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Sun Run**, 14, Zhejiang | Smart phones are making a difference to our lives too much.",
-          "zh": "| **Sun Run**，14 岁，浙江 | 智能手机正在对我们的生活产生过多影响。",
+          "en": "**Sun Run**, 14, Zhejiang | Smart phones are making a difference to our lives too much.",
+          "zh": "**Sun Run**，14 岁，浙江 | 智能手机正在对我们的生活产生过多影响。",
           "words": [
             {
               "w": "smart phone",
@@ -1653,8 +1653,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This is what we should encourage. |",
-          "zh": "这是我们应该鼓励的。 |",
+          "en": "This is what we should encourage.",
+          "zh": "这是我们应该鼓励的。",
           "words": []
         }
       ]

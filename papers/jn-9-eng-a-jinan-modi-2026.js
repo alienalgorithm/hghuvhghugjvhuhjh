@@ -1941,7 +1941,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| **Boxed Excerpt（原卷方框内选段）** |",
+          "en": "**Boxed Excerpt（原卷方框内选段）**",
           "zh": "方框内选段",
           "words": [
             {
@@ -1953,7 +1953,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| One summer morning, Aunt Polly tells Tom to paint the long fence in front of the house.",
+          "en": "One summer morning, Aunt Polly tells Tom to paint the long fence in front of the house.",
           "zh": "一个夏天的早晨，波莉姨妈让汤姆刷房子前面那道长长的栅栏。",
           "words": []
         },
@@ -1999,7 +1999,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He moves his brush slowly and carefully, looking very happy. |",
+          "en": "He moves his brush slowly and carefully, looking very happy.",
           "zh": "他慢慢地、仔细地移动着他的刷子，看起来非常开心。",
           "words": [
             {
@@ -2011,7 +2011,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "| Ben stops and watches.",
+          "en": "Ben stops and watches.",
           "zh": "本停下来看着。",
           "words": []
         },
@@ -2083,7 +2083,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They give Tom toys, candies and other small things to get a turn. |",
+          "en": "They give Tom toys, candies and other small things to get a turn.",
           "zh": "他们给汤姆玩具、糖果和其他小东西，来获得一次机会。",
           "words": [
             {
@@ -3269,7 +3269,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A few days ago, I finished reading the book *Robinson Crusoe*.",
+          "en": "A few days ago, I finished reading the book Robinson Crusoe.",
           "zh": "几天前，我读完了《鲁滨逊漂流记》这本书。",
           "words": []
         },

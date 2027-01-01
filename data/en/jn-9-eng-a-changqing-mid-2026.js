@@ -1,6 +1,7 @@
 // 英语逐题精讲（写法见 tools/en_guide.md）
 (window.QC_EN = window.QC_EN || {})["jn-9-eng-a-changqing-mid-2026"] = {
 "21": {
+  z: "例子",
   ask: "问的是：可以把哪个词填入第 1 段末尾的空里。先看这一句前面说了什么，再看下面的表格列出了什么。",
   m: [
     ["4|The following", "指的是", 3, "four popular AI study tools", "第 1 段说，一些学生在网上分享四款热门 AI 学习工具的真实体验。后面的 The following（以下）指的就是紧接着列出的这四款工具。", "以下", "四款热门 AI 学习工具"],

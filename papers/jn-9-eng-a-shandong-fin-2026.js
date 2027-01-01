@@ -3981,8 +3981,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This means ___________________.",
-          "zh": "这意味着 ______。",
+          "en": "This means [[65|we will be able to treat them more successfully]].",
+          "zh": "这意味着我们将能够更成功地医治它们。",
           "words": [
             {
               "w": "mean",

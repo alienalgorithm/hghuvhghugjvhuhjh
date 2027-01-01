@@ -917,8 +917,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "heading": true,
-          "en": "___▲___",
-          "zh": "___▲___",
+          "en": "[[24|Yu Gong Moves a Mountain.]]",
+          "zh": "愚公移山",
           "words": []
         },
         {
