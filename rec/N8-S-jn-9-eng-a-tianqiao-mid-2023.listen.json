@@ -1,0 +1,58 @@
+{
+"id": "jn-9-eng-a-tianqiao-mid-2023",
+"clips": [
+{
+"kind": "s",
+"key": "298a617b",
+"text": "Can you help me? Bob.",
+"ps": "kˌæn ju hˈɛlp mˌi ? bˈɑb .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Can you help me, Bob?"
+],
+"said": "k ɛ n uː h ɛ l p m i b ɑː b",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.53,
+"peak": -6.9,
+"level": -21.8,
+"head": -57.3,
+"tail": -83.9,
+"floor": -101.2,
+"pause": 0.11,
+"click": 26.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "7198568a",
+"text": "Dear Bob.",
+"ps": "dˈɪɹ bˈɑb .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Dear Bob"
+],
+"said": "d iː b ɑː b",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.95,
+"peak": -7.9,
+"level": -22.1,
+"head": -76.7,
+"tail": -82.8,
+"floor": -102.4,
+"pause": 0.01,
+"click": 12.1,
+"blip": 0
+}
+],
+"alt": {}
+}
