@@ -66,7 +66,7 @@
 
   // ---------- 目录 ----------
   const subs = () => `<nav class="xf-nav kp-nav" aria-label="学科">${Object.keys(SUB).map((s) => `<a href="${href(s)}"${s === at.sub ? ' class="on" aria-current="page"' : ""}>${s}</a>`).join("")}</nav>`;
-  const row = (o) => `<a class="kp-r${o.line ? " is-ln" : ""}${at.sub === "英语" ? " is-en" : ""}" href="${href(at.sub, o.id)}"><b>${esc(o.name)}${isOk(o) ? "<em>学会了</em>" : ""}</b>${o.line ? `<span class="kp-ln">${esc(o.line)}</span>` : `<span class="kp-bk">${esc(pref.by === "book" ? o.kind : o.book)}</span><span class="kp-fq${o.fr < 2 ? " is-hi" : ""}">${FREQ[o.fr][1]}</span>`}<span class="kp-n">${o.gram ? o.s.qn : o.rows.length} ${unit(o)}</span></a>`;
+  const row = (o) => `<a class="kp-r${o.line ? " is-ln" : ""}${at.sub === "英语" ? " is-en" : ""}" href="${href(at.sub, o.id)}"><b>${esc(o.name)}${isOk(o) ? "<em>学会了</em>" : ""}</b>${o.line ? `<span class="kp-ln">${esc(o.line)}</span>` : `<span class="kp-bk">${esc(pref.by === "book" ? o.kind : o.book)}</span><span class="kp-fq${o.fr < 2 ? " is-hi" : ""}">${FREQ[o.fr][1]}</span>`}<span class="kp-n">${o.gram ? o.s.qn + (o.s.dr || []).length : o.rows.length} ${unit(o)}</span></a>`;
   function listHTML(d) {
     const q = S.q.trim().toLowerCase(), l = q ? d.list.filter((o) => (o.name + o.kind + (o.s ? o.s.say + o.s.parts.map((c) => c.t).join("") : "")).toLowerCase().includes(q)) : d.list;
     if (!l.length) return '<div class="empty"><h3>没有这个知识点</h3><p>换个说法试试，或者换一个学科。</p></div>';
@@ -109,7 +109,7 @@
     const s = st(o), k = isOk(o) ? 3 : s.k || 0, wr = o.key === "__cn_writing", l = [["一步一步学", `一屏只讲一件事，看完马上考一下。大约 ${Math.max(5, Math.round(o.s.parts.length * 2.5))} 分钟`, "learn"], wr ? ["写一篇", "挑一道济南的作文题，写完对照范文看", "papers"] : ["再练 5 道", "都是济南试卷里的题，隔几天再做，看看还会不会", "do1"], wr ? null : ["考自己 5 道", "再隔几天，对 4 道以上才算真的会了", "do2"]].filter(Boolean);
     return `<ol class="kp-step">${l.map(([t, w, a], i) => { const ok = k > i, now = k === i || (wr && i === 1 && k >= 1), lg = now && i < 3; return `<li class="${ok ? "ok" : now ? "on" : ""}"><i>${ok ? E.ICO.check || "✓" : i + 1}</i><div><b>${t}</b><span>${ok && i === 0 && k < 3 && s.due && !wr ? "看懂了" : w}${now && i && s.due ? `。${M.gap(M.today(), s.due) <= 0 ? "今天就可以做" : `${DAY(s.due)}做最合适`}` : ""}</span></div>${ok || lg ? `<button type="button" class="btn${now && !(ok && wr) ? " btn-primary" : ""}" data-kp-do="${a}">${ok ? "再来一遍" : "开始"}</button>` : ""}</li>`; }).join("")}</ol>${k < 3 ? '<p class="xf-note">已经会了？<button type="button" class="btn-link" data-kp-ok>直接标成学会了</button></p>' : '<p class="kp-okd">这个知识点学会了。<button type="button" class="btn-link" data-kp-ok>还想再学一遍</button></p>'}`;
   }
-  const oftenT = (d, o) => (o.gram ? `济南的试卷里，有 ${o.rows.length} 道题直接考它。` : d.all ? `${d.n} 套济南试卷里，${o.hit} 套考了它。` : [d.zkN && o.zk ? `${d.zkN} 套济南中考真题里 ${o.zk} 套考了它` : "", `${d.mkN} 套一模、二模、三模里 ${o.mk} 套考了它`].filter(Boolean).join("，") + "。");
+  const oftenT = (d, o) => (o.gram ? (o.rows.length > 4 ? `济南的试卷里，有 ${o.rows.length} 道题直接考它。` : "试卷上很少单独考它，读句子、写句子都要用到。") : d.all ? `${d.n} 套济南试卷里，${o.hit} 套考了它。` : [d.zkN && o.zk ? `${d.zkN} 套济南中考真题里 ${o.zk} 套考了它` : "", `${d.mkN} 套一模、二模、三模里 ${o.mk} 套考了它`].filter(Boolean).join("，") + "。");
   function one(d, o) {
     const s = o.s, sub = at.sub, i = d.list.indexOf(o), a = d.list[i - 1], b = d.list[i + 1], wr = o.key === "__cn_writing", t = (x) => tx(x, sub);
     return `<p class="xf-crumb"><a href="${href(sub)}">${sub}知识点</a><span>${esc(o.kind)}</span></p>

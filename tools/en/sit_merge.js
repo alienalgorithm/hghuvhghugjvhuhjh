@@ -6,12 +6,14 @@ for(const id of Object.keys(J)){const X=load(id);const Q={};for(const s of X.P.s
 for(const k of Object.keys(J[id])){const d=J[id][k],q=Q[k];
  for(const f of ['see','ask','e','k'])if(d[f])d[f]=tidy(d[f]);for(const p of d.parts||[])p[2]=tidy(p[2]);for(const p of d.also||[])if(p[1])p[1]=tidy(p[1]);if(!q){err(k,'没有这道题');continue}
  for(const f of ['en','zh','ask','k'])if(!String(d[f]||'').trim())err(k,`缺 ${f}`);if(!Array.isArray(d.parts)||!d.parts.length){err(k,'缺 parts');continue}
- const acc=[].concat(q.accept||[],String(q.answer).split('|')).map(N);const blank=/_{3,}/.test(q.stem);
+ const ob=(x)=>typeof x==='string'?x.replace(/^\s*[A-G]\s*[.．、:]?\s*/,''):x.text,ok=(x,i)=>typeof x==='string'?(x.match(/^\s*([A-G])\b/)||[])[1]||'ABCDEFG'[i]:x.key,OP=q.options&&!/^[A-G]$/.test(d.fill||'')?q.options:null; // 选择题：fill 写选项的文字，no 写其他选项为什么不对
+ const acc=OP?OP.filter((x,i)=>ok(x,i)===String(q.answer).trim()).map(ob).map(N):[].concat(q.accept||[],String(q.answer).split('|')).map(N);if(OP){const no=d.no||{},w=OP.map(ok).filter(x=>x!==String(q.answer).trim());if(d.fill===undefined)err(k,'选择题要写 fill（选项的文字）');if(w.join()!==Object.keys(no).sort().join())err(k,`no 要写 ${w.join('、')} 为什么不对`);for(const x of Object.keys(no))no[x]=tidy(no[x])}const blank=/_{3,}/.test(q.stem);
  if(d.fill===undefined&&!acc.includes(N(d.en))&&N(d.en).split(' ').length>N(q.answer).split(' ').length)err(k,'填词的题要写 fill');
  if(d.fill!==undefined){if(!acc.includes(N(d.fill)))err(k,`fill “${d.fill}” 不在官方答案里：${q.answer}`);
-  const bare=(t)=>N(String(t).replace(/^\s*第\s*\d+\s*空[:：]/,'').replace(/^\s*\(?\d{1,3}[.)]\s*/,'').replace(/[（(]\s*Picture \d\s*[)）]/gi,'').replace(/[（(][^（）()]*[)）](?=\s|[.,?!，。]|$)/g,(m,i,a)=>/_{3,}\s*$/.test(a.slice(0,i))||/[\u4e00-\u9fff]/.test(m)?'':m).replace(/\/[^\/\s]{1,24}\//g,'').replace(/_{3,}/g,' '+d.fill+' '));
-  const letter=/^[A-G]$/.test(d.fill);if(blank||letter){if(N(d.en)!==bare(q.stem))err(k,`en 和题目填好以后不一样：“${d.en}” 应为 “${bare(q.stem)}”`)}else if(N(d.en)!==bare(q.stem)&&!N(d.en).split(' ').includes(N(d.fill)))ask(k,`en 里没有 “${d.fill}”，也和题目不一样`);
-  if(blank&&!(d.parts||[]).some(p=>N(p[0])===N(d.fill)))err(k,`“${d.fill}” 要单独作 parts 的一块`);
+  const two=OP&&/;/.test(d.fill)&&(q.stem.match(/_{3,}/g)||[]).length>1?d.fill.split(/;\s*/):null;let bi=0; // 一题两空：Have; arrived
+  const bare=(t)=>N(String(t).replace(/^\s*第\s*\d+\s*空[:：]/,'').replace(/^\s*\(?\d{1,3}[.)]\s*/,'').replace(/[（(]\s*Picture \d\s*[)）]/gi,'').replace(/[（(][^（）()]*[)）](?=\s|[.,?!，。]|$)/g,(m,i,a)=>/_{3,}\s*$/.test(a.slice(0,i))||/[\u4e00-\u9fff]/.test(m)?'':m).replace(/\/[^\/\s]{1,24}\//g,'').replace(/_{3,}/g,()=>' '+(two?two[bi++]:d.fill)+' '));
+  const letter=/^[A-G]$/.test(d.fill);if(blank||letter){if(N(d.en)!==(bi=0,bare(q.stem)))err(k,`en 和题目填好以后不一样：“${d.en}” 应为 “${bi=0,bare(q.stem)}”`)}else if(N(d.en)!==bare(q.stem)&&!N(d.en).split(' ').includes(N(d.fill)))ask(k,`en 里没有 “${d.fill}”，也和题目不一样`);
+  if(blank&&!(two||[d.fill]).every(y=>(d.parts||[]).some(p=>N(p[0])===N(y))))err(k,`“${d.fill}” 要单独作 parts 的一块`);
   if(!(d.w||[]).length)err(k,'填词的题要写 w')}
  else if(!acc.includes(N(d.en)))err(k,`en “${d.en}” 不在官方答案里：${[...new Set(String(q.answer).split('|'))].join(' | ')}`);
  let at=0;for(const [f,z,why] of d.parts){const i=d.en.indexOf(f,at);if(i<0)err(k,`“${f}” 没有按顺序出现在 en 里`);else{const gap=d.en.slice(at,i);if(/[A-Za-z0-9]/.test(gap))err(k,`en 里漏讲了 “${gap.trim()}”`);at=i+f.length}if(z){const m=z.match(/^(.*)#(\d)$/),b=m?m[1]:z;if(d.zh.split(b).length-1<(m?+m[2]:1))err(k,`“${z}” 不在 zh 里`)}if(!String(why||'').trim())err(k,`“${f}” 没写为什么`)}
@@ -19,7 +21,7 @@ for(const k of Object.keys(J[id])){const d=J[id][k],q=Q[k];
  {const used=[];for(const [f,z] of d.parts)if(z){const m=z.match(/^(.*)#(\d)$/),b=m?m[1]:z;let i=-1;for(let n=0;n<(m?+m[2]:1);n++)i=d.zh.indexOf(b,i+1);if(used.some(([x,y])=>i<y&&i+b.length>x))err(k,`“${z}” 和别的块在 zh 里重叠`);used.push([i,i+b.length])}}
  for(const [x] of d.also||[])if(!acc.includes(N(x)))ask(k,`also “${x}” 不在试卷认可的答案里，会被判错`);
  const pic=q.visual||q.imageId;if(pic&&!d.see)err(k,'有图，缺 see');
- const all=[d.see,d.ask,d.e,d.k,...d.parts.map(x=>x[2]),...(d.also||[]).map(x=>x[1])].join('\n');const j=all.match(JARGON);if(j)ask(k,`有不好懂的词“${j[0]}”`);if(/——/.test(all))ask(k,'有破折号');
+ const all=[d.see,d.ask,d.e,d.k,...Object.values(d.no||{}),...d.parts.map(x=>x[2]),...(d.also||[]).map(x=>x[1])].join('\n');const j=all.match(JARGON);if(j)ask(k,`有不好懂的词“${j[0]}”`);if(/——/.test(all))ask(k,'有破折号');
  for(const w of d.w||[])if(!w[0]||!w[2])err(k,'生词缺内容');
  for(const x of d.accept||[])if(!/[A-Za-z]/.test(x)||/[\u4e00-\u9fff]/.test(x))err(k,`accept “${x}” 不是英文句子`);
  {const zq=String(q.stem).match(/汉译英[:：]\s*(.+)/);if(zq&&zq[1].trim()!==d.zh.trim())ask(k,`zh 和题目里的中文不一样：${zq[1]}`)}

@@ -20,6 +20,8 @@ function one(q, sec) {
 }
 // 解析只留“为什么”，去掉最后的代入验证和题号
 const why = (s) => String(s || "").replace(/<[^>]+>/g, "").replace(/\*\*/g, "").split(/\n+/).map((x) => x.trim()).filter((x) => x && !/代入|验证|通顺|检查|^结论/.test(x.slice(0, 14))).map((x) => x.replace(/[，。；]?\s*(?:故填|故答案[为是]|(?:结论：)?(?:官方|参考)答案[：为是])[^。]*。?\s*$/, "。").replace(/^[①②③④]\s*/, "").replace(/`/g, "").replace(/官方。?$/, "").replace(/^。$/, "").trim()).filter(Boolean).join("\n").slice(0, 420);
+// 讲解放在三个地方：试卷的 sit（单句题）、试卷的 analysis、data/en/卷子.js（短文里的题）
+const tell = (q, E) => { const d = q.sit, e = E[q.num]; if (d && d.ask) return String(d.ask).slice(0, 420); return why(q.analysis) || (e ? [e.l, e.r].filter(Boolean).join("\n").slice(0, 420) : ""); };
 const flat = (t) => clean(t).toLowerCase().replace(/[^a-z0-9]/g, "");
 module.exports = function collect() {
   const ctx = vm.createContext({ console: { log() {}, warn() {}, error() {} }, setTimeout() {}, document: { addEventListener() {}, querySelectorAll: () => [], getElementById: () => null } }); ctx.window = ctx; ctx.globalThis = ctx;
@@ -28,6 +30,7 @@ module.exports = function collect() {
   ctx.QC_INDEX.papers.filter((p) => p.subject === "英语" && !p.same && /^[七八九]年级$/.test(p.grade)).forEach((m) => {
     const c2 = vm.createContext({ console: { log() {}, warn() {}, error() {} } }); c2.window = c2; c2.JINAN_PAPERS = []; vm.runInContext(rd(m.src), c2);
     const p = [...(c2.JINAN_PAPERS || []), ...(c2.JINAN_EXAMS || [])].find((x) => x.id === m.id); if (!p) return; C.normalizePaper(p); const ex = F.isZk(m) ? 2 : F.isMock(m) ? 1 : 0;
+    const E = {}; if (fs.existsSync(path.join(ROOT, `data/en/${m.id}.js`))) { const c3 = vm.createContext({}); c3.window = c3; vm.runInContext(rd(`data/en/${m.id}.js`), c3); Object.assign(E, c3.QC_EN[m.id]); }
     (p.sections || []).forEach((s) => {
       const zhOf = new Map((s.translation || []).map((x) => [flat(x.en), clean(x.zh)]));
       (s.translation || []).forEach((x, i) => (x.grammar || []).forEach((z) => {
@@ -35,16 +38,16 @@ module.exports = function collect() {
         out[t].s.push({ k: `${m.id}|${s.id}|${i}`, gr: m.grade, ex, en, zh: clean(x.zh), part: clean(z.part), g: z.g, note: clean(z.note).replace(/^第\s*\d+\s*空\s*[：:]\s*/, "") });
       }));
       if (s.type === "fill") (s.questions || []).forEach((q) => {
-        const t = G.pick(q); if (!t) return; const st = one(q, s), a = G.first(q.answer), long = a.split(/\s+/).length > 4, k = st + a; if (seenQ.has(k)) return;
-        if (!long && (!/_{6,}/.test(st) || wc(st) < 4 || st.length > 330)) return; if (/图|表格|短文|文中/.test(st) || (long && (q.visual || /图|表格|海报|名片/.test(q.analysis || "")))) return; seenQ.add(k);
+        const t = G.pick(q); if (!t) return; const st = one(q, s), a = G.first(q.answer), see = q.visual || q.imageId, long = a.split(/\s+/).length > 4 || /situation|transl/.test(s.id), k = st + a; if (seenQ.has(k)) return;
+        if (!long && (!/_{6,}/.test(st) || wc(st) < 4 || st.length > 330)) return; if (see || /图|表格|短文|文中/.test(st) || (long && /图|表格|海报|名片/.test(q.analysis || ""))) return; // 要看图才能答的不要 seenQ.add(k);
         const al = [...new Set([...String(q.answer).split("|"), ...(Array.isArray(q.accept) ? q.accept : [])].map((y) => clean(y)).filter(Boolean))];
-        out[t].q.push({ k: `${m.id}|${s.id}|${q.num}`, gr: m.grade, ex, st, zh: zhOf.get(flat(st.replace(/_{6,}(?:\s*[（(][^）)]*[）)])?/, a))) || (/_{3,}/.test(String(q.stemZh || "")) || long ? "" : clean(q.stemZh).replace(/^第\s*\d+\s*空\s*[：:]\s*/, "")), a: al, kp: q.knowledgePoint, why: why(q.analysis), long: long ? 1 : 0, pts: +q.score || 0 });
+        out[t].q.push({ k: `${m.id}|${s.id}|${q.num}`, gr: m.grade, ex, st, zh: zhOf.get(flat(st.replace(/_{6,}(?:\s*[（(][^）)]*[）)])?/, a))) || (/_{3,}/.test(String(q.stemZh || "")) || long ? "" : clean(q.stemZh).replace(/^第\s*\d+\s*空\s*[：:]\s*/, "")), a: al, kp: q.knowledgePoint, why: tell(q, E), long: long ? 1 : 0, pts: +q.score || 0 });
       });
       // 一句话一个空、从选项里选的题
       if (/mcq/.test(s.type || "") && !s.passage && /choice/.test(s.id)) (s.questions || []).forEach((q) => {
         const o = (q.options || []).map((x) => clean(typeof x === "string" ? x : x.text || x.en || "").replace(/^[A-D]\s*[.．、]\s*/, "")), i = "ABCD".indexOf(q.answer), right = o[i]; if (o.length < 3 || !right) return;
         const t = G.pick(Object.assign({}, q, { answer: right })); if (!t) return; const st = one(q, s), k = st + right; if (seenQ.has(k) || !/_{6,}/.test(st)) return; seenQ.add(k);
-        out[t].q.push({ k: `${m.id}|${s.id}|${q.num}`, gr: m.grade, ex, st, zh: zhOf.get(flat(st.replace(/_{6,}/, right))) || clean(q.stemZh).replace(/_{3,}/g, "").length < 2 || /_{3,}/.test(q.stemZh || "") ? "" : clean(q.stemZh), a: [right], kp: q.knowledgePoint, why: why(q.analysis), long: 0, pts: +q.score || 0, o });
+        out[t].q.push({ k: `${m.id}|${s.id}|${q.num}`, gr: m.grade, ex, st, zh: zhOf.get(flat(st.replace(/_{6,}/, right))) || clean(q.stemZh).replace(/_{3,}/g, "").length < 2 || /_{3,}/.test(q.stemZh || "") ? "" : clean(q.stemZh), a: [right], kp: q.knowledgePoint, why: tell(q, E), long: 0, pts: +q.score || 0, o });
       });
     });
   });
