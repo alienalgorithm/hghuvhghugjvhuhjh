@@ -74,21 +74,36 @@
   const memo = new Map();
   let bank = null;
   let gram = [];                                                                                   // 英语里能归到某个语法点的填空题
-  const ready = async (sub) => { bank = bank || (await D.bank()); const d = await window.QCKnowledge.need(sub); if (sub === "英语" && !gram.length) { gram = d.list.filter((o) => o.gram).flatMap((o) => o.rows.map((r) => [r.paperId, r.secId, o.key, r.pts || 0])); [...memo.keys()].filter((k) => k.startsWith("w|英语")).forEach((k) => memo.delete(k)); } return d; };
+  const tops = {};   // 每科的知识点目录
+  const ready = async (sub) => { bank = bank || (await D.bank()); if (sub === "英语") await needParts().catch(() => 0); const d = await window.QCKnowledge.need(sub); tops[sub] = d.list; if (sub === "英语" && !gram.length) { gram = d.list.filter((o) => o.gram).flatMap((o) => o.rows.map((r) => [r.paperId, r.secId, o.key, r.pts || 0])); [...memo.keys()].filter((k) => k.startsWith("w|英语")).forEach((k) => memo.delete(k)); } return d; };
   const { isZk } = window.QCFind;
   // 和要考的那场一样的卷子：同年级、同学期、同一种考试；太少就放宽
+  // 同一种考试的卷子：期中看期中、一模看一模；中考真题每科只有几套，和模拟考放在一起；生物、地理中考用八年级下学期的
+  function sameKind(sub, grade, key) {
+    const F = window.QCFind, up = (p) => !F.info(p).down, K = (k, u) => (p) => F.kind(p) === k && up(p) === u, big = (p) => F.isZk(p) || F.isMock(p);
+    const f = { zk: big, zp: big, m1: (p) => F.kind(p) === "ym1", m2: (p) => F.kind(p) === "ym2", bg: (p) => !up(p), mid1: K("mid", true), fin1: K("final", true), mid2: K("mid", false), fin2: K("final", false) }[key];
+    return f ? window.QC_INDEX.papers.filter((p) => p.subject === sub && p.grade === grade && !p.same && f(p)) : [];
+  }
   function scope(sub, grade, key) {
-    const F = window.QCFind, all = window.QC_INDEX.papers.filter((p) => p.subject === sub && !p.same), g = all.filter((p) => p.grade === grade), big = (p) => F.isZk(p) || F.isMock(p);
-    const up = (p) => !F.info(p).down, K = (k, u) => (p) => F.kind(p) === k && up(p) === u, same = { zk: big, m1: big, m2: big, zp: big, bg: (p) => F.isMock(p) || K("final", false)(p), mid1: K("mid", true), fin1: K("final", true), mid2: K("mid", false), fin2: K("final", false) }[key];
+    const F = window.QCFind, all = window.QC_INDEX.papers.filter((p) => p.subject === sub && !p.same), g = all.filter((p) => p.grade === grade), up = (p) => !F.info(p).down;
     const half = (p) => (/1$/.test(key) && key !== "m1" ? up(p) : !up(p));
-    return [same ? g.filter(same) : [], g.filter(half), g, all].find((l) => l.length >= 3) || all;
+    return [sameKind(sub, grade, key), key === "m1" || key === "m2" ? sameKind(sub, grade, "zk") : [], g.filter(half), g, all].find((l) => l.length >= 3) || all;
   }
   // 每个知识点在这种卷子上平均占几分（换算成这一科的满分）
+  // 七年级上册的道法、历史、地理、生物，题库里还没有上册的卷子。不能拿下册的卷子排，按课本：上册学的是这几个知识点
+  const UP7 = { 道法: ["d01", "d02", "d03"], 历史: ["h01", "h02", "h03", "h04", "h05"], 地理: ["g01", "g02", "g03", "g04"], 生物: ["b01", "b02"] };
+  const noPaper = (sub, grade, key) => grade === "七年级" && UP7[sub] && (key === "mid1" || key === "fin1") && !window.QC_INDEX.papers.some((p) => p.subject === sub && p.grade === grade && !p.same && !window.QCFind.info(p).down);
   function worth(sub, grade, key) {
     const mk = `w|${sub}|${grade}|${key}`; if (memo.has(mk)) return memo.get(mk);
+    if (noPaper(sub, grade, key)) {
+      const big = ["生物", "地理"].includes(sub), b = worth(sub, big ? "八年级" : "九年级", big ? "bg" : "zk").by, l = (tops[sub] || []).filter((o) => UP7[sub].includes(o.id) && b[o.key]), sum = l.reduce((a, o) => a + b[o.key], 0), by = {};
+      l.forEach((o) => { by[o.key] = Math.min(15, (b[o.key] / sum) * FULL[sub]); }); const r = { by, n: 0, est: true }; memo.set(mk, r); return r;   // 只用来排先后，不写“一套考几分”
+    }
     const ps = new Map(scope(sub, grade, key).map((p) => [p.id, { full: +p.totalScore || FULL[sub], sum: 0, by: {} }]));
     const put1 = (pid, t, n) => { const x = ps.get(pid); if (x) { x.sum += n; x.by[t] = (x.by[t] || 0) + n; } };
     bank.r.forEach((r) => put1(bank.p[r[0]], bank.t[r[3]], r[5] || 0)); (bank.w || []).forEach((r) => put1(bank.p[r[0]], r[2], r[3] || 0));
+    // 英语有的卷子文件里没有听力题，按题型表算（听力的分在里面），不然别的题型会偏多
+    if (sub === "英语" && parts) ps.forEach((x, id) => { const l = parts.x.includes(id) ? null : partsFor(id); if (!l) return; x.by = {}; x.sum = 0; l.forEach((y) => { const t = SAME.英语[y.k] || y.k; x.by[t] = (x.by[t] || 0) + y.n; x.sum += y.n; }); x.full = x.sum; });
     if (sub === "英语") { const of = new Map(bank.r.map((r) => [`${bank.p[r[0]]}|${r[1]}`, bank.t[r[3]]])); gram.forEach(([pid, sec, key, n]) => { const x = ps.get(pid), t = of.get(`${pid}|${sec}`); if (!x || !n || !t || (x.by[t] || 0) < n) return; x.by[t] -= n; x.by[key] = (x.by[key] || 0) + n; }); }   // 填空题的分，归到它考的语法点
     const ok = [...ps.values()].filter((x) => x.sum > x.full * 0.7 && x.sum < x.full * 1.06), by = {};
     ok.forEach((x) => Object.entries(x.by).forEach(([t, n]) => { by[t] = (by[t] || 0) + (n / x.sum) * FULL[sub]; }));
@@ -185,9 +200,9 @@
       const ex = new Set(l.filter((x) => x.ref.part).map((x) => x.ref.rec)).size, got = l.reduce((a, x) => a + x.v * (x.full || 3), 0), full = l.reduce((a, x) => a + (x.full || 3), 0), raw = w ? V(l) / w : null, self = pk.includes(`${sub}|${id}`);
       const st = n < 3 && w < 2.5 ? (self ? "weak" : "few") : s < 0.62 ? "weak" : s < 0.8 ? "mid" : self ? "mid" : "ok";
       const per = wt.by[t] || 0;
-      return Object.assign({ sub, id, t, nm: en ? partName(sub, t) : t === "作文" && o ? o.name : t, o, n, ex, got, full, raw, s: self ? Math.min(s, 0.6) : s, st, per, self, ev: l }, weakFirst(value(t, per, self ? Math.min(s, 0.6) : s, st, avg === null), ex && s));
+      return Object.assign({ sub, id, t, est: wt.est, nm: en ? partName(sub, t) : t === "作文" && o ? o.name : t, o, n, ex, got, full, raw, s: self ? Math.min(s, 0.6) : s, st, per, self, ev: l }, weakFirst(value(t, per, self ? Math.min(s, 0.6) : s, st, avg === null), ex && s));
     });
-    const res = { sub, grade, avg, n: allE.length, exams: sc.length, pts: pts.sort((a, b) => b.gph - a.gph || b.per - a.per), papers: wt.n, seen: pts.filter((p) => p.n).reduce((a, p) => a + p.per, 0) / (pts.reduce((a, p) => a + p.per, 0) || 1), guess: pts.reduce((a, p) => a + p.per * p.s, 0) / (pts.reduce((a, p) => a + p.per, 0) || 1) };
+    const res = { sub, grade, avg, exact: sameKind(sub, grade, key).length >= 3, n: allE.length, exams: sc.length, pts: pts.sort((a, b) => b.gph - a.gph || b.per - a.per), papers: wt.n, seen: pts.filter((p) => p.n).reduce((a, p) => a + p.per, 0) / (pts.reduce((a, p) => a + p.per, 0) || 1), guess: pts.reduce((a, p) => a + p.per * p.s, 0) / (pts.reduce((a, p) => a + p.per, 0) || 1) };
     memo.set(mk, res); return res;
   }
   // 补一个知识点：大约能多拿几分、要花几分钟、每小时拿几分。半懂不懂的最划算，完全不会的要多花时间，已经会的没多少可拿；占分多的内容也多，时间跟着长
@@ -217,12 +232,28 @@
   const target = () => window.QCCountdown.compute();
   const subjects = (grade) => (OF[grade] || OF.九年级);
   // 中考里这一科的 1 分算几分：物理按 90%、化学按 60%；道法和历史只算等级，排在后面
-  const factor = (sub, key) => (["zk", "m1", "m2"].includes(key) ? { 物理: 0.9, 化学: 0.6, 道法: 0.3, 历史: 0.3 }[sub] || 1 : key === "bg" ? (["生物", "地理"].includes(sub) ? 1 : 0.4) : 1);
-  async function overview() {
-    const u = profile(), c = target(), grade = c.grade, key = c.main.key === "my" ? (c.next.find((e) => e.key !== "my") || c.main).key : c.main.key, off = plan().off;
-    const l = (await Promise.all(subjects(grade).map((s) => analyse(s, grade, key).catch(() => null)))).filter(Boolean).map((a) => Object.assign({}, a, { f: factor(a.sub, key), off: off.includes(a.sub) }));
+  const factor = (sub, key) => (["zk", "m1", "m2"].includes(key) ? { 物理: 0.9, 化学: 0.6, 道法: 0.3, 历史: 0.3, 生物: 0.3, 地理: 0.3 }[sub] || 1 : key === "zp" ? ({ 道法: 0.3, 历史: 0.3 }[sub] || 1) : key === "bg" ? (["生物", "地理"].includes(sub) ? 1 : 0.4) : 1);
+  // 一个知识点是哪个学期学的：七上 0、七下 1……九上 4（九下都是中考复习，不算）
+  function home(sub, o) {
+    if (UP7[sub] && UP7[sub].includes(o.id)) return 0; const F = window.QCFind, at = (p) => { const i = GRADES.indexOf(p.grade) * 2 + (F.info(p).down ? 1 : 0); return F.isZk(p) || F.isMock(p) || i > 4 ? -1 : i; };
+    const mk = `h|${sub}`; let all = memo.get(mk); if (!all) { all = [0, 0, 0, 0, 0]; window.QC_INDEX.papers.forEach((p) => { if (p.subject === sub && !p.same && at(p) >= 0) all[at(p)] += 1; }); memo.set(mk, all); }
+    const c = [0, 0, 0, 0, 0]; o.rows.forEach((r) => { const i = at(r.p); if (i >= 0) c[i] += 1; }); const v = c.map((x, i) => (all[i] ? x / all[i] : 0)), top = Math.max(...v); return top ? v.indexOf(top) : 9;
+  }
+  // 七、八年级看中考，按中考的卷子算分，但是只留现在这个年级已经在学的知识点；生物、地理中考是八年级的卷子
+  const examGrade = (sub, grade, key) => (key === "zk" ? "九年级" : key === "bg" && ["生物", "地理"].includes(sub) ? "八年级" : grade);
+  async function analyseFor(sub, grade, key) {
+    const eg = examGrade(sub, grade, key), a = await analyse(sub, eg, key); if (eg === grade) return a;
+    // 语文、英语的每一样从七年级考到九年级；别的学科看它在哪个学期的卷子里考得最多，到了那个学期才算学过
+    const d = new Date(), mo = d.getMonth(), n = GRADES.indexOf(grade), now = n * 2 + ((mo === 1 && d.getDate() >= 20) || (mo > 1 && mo < 8) ? 1 : 0), always = ["语文", "英语"].includes(sub);
+    const known = (x) => !x.o || (always ? x.o.rows.filter((r) => GRADES.indexOf(r.p.grade) >= 0 && GRADES.indexOf(r.p.grade) <= n).length >= 3 : home(sub, x.o) <= now);
+    return Object.assign({}, a, { pts: a.pts.filter(known) });
+  }
+  // e：看哪一场考试；不写就是现在倒计时的那一场
+  async function overview(e) {
+    const u = profile(), c = target(), x = e || c.main, grade = c.grade, key = x.key === "my" ? (c.next.find((y) => y.key !== "my") || x).key : x.key, off = plan().off;
+    const l = (await Promise.all(subjects(grade).map((s) => analyseFor(s, grade, key).catch(() => null)))).filter(Boolean).map((a) => Object.assign({}, a, { f: factor(a.sub, key), off: off.includes(a.sub) }));
     if (l.some((a) => a.exams || a.n)) l.forEach((a) => { if (!a.exams && !a.n) a.f *= 0.6; });   // 有成绩的学科先排，没成绩的往后放
-    return { u, grade, key, exam: c.main, days: c.main.daysLeft, phase: phase(c.main.daysLeft), zk: c.zk, subs: l };
+    return { u, grade, key, exam: x, days: x.daysLeft, phase: phase(x.daysLeft), zk: c.zk, subs: l };
   }
   // 每科该占多少时间：看它最划算的四个知识点，每小时能多拿几分；不到 6% 的先不排。返回 w = 占几成
   function share(ov) {
@@ -287,12 +318,13 @@
     put(K.plan, p); memo.clear();
   }
   // 从今天到考试，哪一段补哪几个知识点。七天以内一天一行，再长一周一行；留出两成时间做整套卷子和看错题
-  function roadmap(ov) {
-    const N = ov.days, p = plan(); if (N < 2) return null;
+  // skip：从几天以后开始排（先考完最近的一场，再排这一场）
+  function roadmap(ov, skip) {
+    const N = ov.days - (skip || 0), p = plan(); if (N < 2) return null;
     const tail = N > 7 ? 3 : 1, days = N - tail, unit = N <= 3 ? 20 : N <= 7 ? 30 : 40, cap = Math.max(1, Math.floor((days * p.min * 0.8) / unit)), sh = share(Object.assign({}, ov, { phase: Object.assign({}, ov.phase, { band: ov.phase.band || [0.4, 0.95] }) })), b = ov.phase.band || [0.4, 0.95];
     const qs = sh.map((x) => ({ x, l: x.a.pts.filter((y) => y.o && (y.self || (y.s >= b[0] && y.s <= b[1])) && y.per >= 1 && (p.st[`${y.sub}|${y.id}`] || { k: 0 }).k < 3).sort((a, c) => (c.self ? 1 : 0) - (a.self ? 1 : 0) || c.gph - a.gph).slice(0, Math.max(1, Math.round(cap * x.w))) }));
     const all = []; for (let i = 0; qs.some((q) => q.l[i]); i++) qs.forEach((q) => { if (q.l[i]) all.push([q.l[i], q.x.a.f]); });
-    const use = all.slice(0, cap), rows = [], len = N <= 7 ? 1 : 7, n = Math.ceil(days / len), t = today(), per = Math.max(1, Math.ceil(use.length / n)); let k = 0;
+    const use = all.slice(0, cap), rows = [], len = N <= 7 ? 1 : 7, n = Math.ceil(days / len), t = plus(today(), skip || 0), per = Math.max(1, Math.ceil(use.length / n)); let k = 0;
     for (let i = 0; i < n && k < use.length; i++) { const from = i * len, to = Math.min(days - 1, from + len - 1), m = Math.round((use.length * (to + 1)) / days) - k, l = use.slice(k, k + Math.max(i === n - 1 ? use.length : 0, m || (i ? 0 : Math.min(per, 1)))); k += l.length; if (l.length) rows.push({ from: plus(t, from), to: plus(t, to), l: l.map((x) => x[0]) }); }
     return { rows, tail, last: [plus(t, days), plus(t, N - 1)], n: use.length, gain: use.reduce((a, x) => a + x[0].gain * x[1], 0) };
   }
