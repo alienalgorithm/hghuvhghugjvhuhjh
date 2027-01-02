@@ -6,6 +6,7 @@
  *   data/index.js        全部试卷的卡片信息（首页只加载它，不再加载全部试卷）
  *   data/vis/<id>.js     该试卷自己的配图（打开试卷时才加载）
  *   data/conv/<id>.js    旧格式（EXAM_PAPERS）试卷转换后的版本
+ *   data/parts.js        每套试卷的题型和分值（按题型填分、按题型练）
  *   data/bank.js         专项练习用的题目目录（题号 + 知识点，不含题目正文）
  *   data/dict.js         划词释义用的小词典
  * 如果忘记运行：在 index.html 里用 <script> 引入的新试卷仍能显示，只是首页会变慢。
@@ -112,6 +113,8 @@ const index = all.map((p) => {
   if (badKind.length || bad.length) { console.error("是哪种考试说不清的：\n  " + badKind.join("\n  ") + "\n年级、学科、地区不对的：\n  " + bad.map((p) => `${p.id} ${p.grade} ${p.subject} ${p.district}`).join("\n  ")); process.exit(1); }
 }
 fs.writeFileSync(path.join(ROOT, "data/bank.js"), `/* 由 tools/build_index.js 生成，请勿手改：[试卷, 大题, 题号(整篇为空), 知识点, 解答题, 分值]；w 是听力和作文：[试卷, 大题, 名字, 分值] */\nwindow.QC_BANK=${JSON.stringify(T.pack(bank, rest))};\n`);
+// 每套试卷有哪些题型、各几分：记成绩的时候按它列题型（tools/parts.js）
+fs.writeFileSync(path.join(ROOT, "data/parts.js"), `/* 由 tools/build_index.js 生成，请勿手改，格式见 tools/parts.js */\nwindow.QC_PARTS=${JSON.stringify(require("./parts.js").pack(index.filter((m) => !m.same).map((m) => [all.find((p) => p.id === m.id), F.isZk(m) || F.isMock(m)])))};\n`);
 // 划词释义用的小词典：取自全站逐句翻译的生词和作文词汇，同一个词取出现次数最多的释义
 const dic = {}, nk = (w) => String(w || "").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").replace(/^[\s"'(]+|[\s"'.,!?;:)]+$/g, "").trim();
 all.forEach((p) => (p.sections || []).forEach((s) => [...(s.translation || []).flatMap((x) => x.words || []), ...((s.writingGuide && s.writingGuide.keyVocab) || [])].forEach((x) => { const k = x && nk(x.w); if (!k || !x.zh) return; const d = (dic[k] = dic[k] || {}), z = `${x.pos || ""}\t${x.zh}`; (d[z] = d[z] || { w: x.w, n: 0 }).n++; })));

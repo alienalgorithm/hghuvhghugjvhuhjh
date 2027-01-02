@@ -49,7 +49,7 @@
       ${sec("给你挑的卷子", `<div id="mePp">${wait}</div>`)}
       ${sec("做过的", doneHTML())}</div>`;
     title("我的档案");
-    $("#meSc").innerHTML = brief();
+    $("#meSc").innerHTML = brief(); fillWeak();
     D.schools().then((s) => { const l = (s && s.schools) || (window.QC_SCHOOLS || {}).schools || [], d = $("#meSch"); if (d) d.innerHTML = l.map((x) => `<option value="${esc(x.name)}">${esc(x.district)}</option>`).join(""); }).catch(() => 0);
     fillLists();
   }
@@ -71,9 +71,9 @@
   const diffT = (d) => (d === null ? "" : Math.abs(d) < 0.005 ? "没变" : `${d > 0 ? "高了" : "低了"} ${Math.round(Math.abs(d) * 100) || 1} 个百分点`);
   function subTable(l) {
     const subs = M.SUBJECTS.filter((s) => l.some((r) => r.sub === s));
-    return `<table class="xf-tb me-tb"><thead><tr><th>学科</th><th>最近一次</th><th>平均得分率</th><th>和上一次比</th></tr></thead><tbody>${subs.map((s) => { const x = l.filter((r) => r.sub === s), t = stat(x); return `<tr><td><a href="#/me/scores?s=${encodeURIComponent(s)}">${s}</a></td><td data-t="最近一次"><b>${n1(x[0].got)}</b> / ${n1(x[0].full)}</td><td data-t="平均得分率">${pc(t.avg)}</td><td data-t="和上一次比">${diffT(t.diff) || "只记过一次"}</td></tr>`; }).join("")}</tbody></table>`;
+    return `<table class="xf-tb me-tb"><thead><tr><th>学科</th><th>最近一次</th><th>平均得分率</th><th>和上一次比</th><th>最弱的题型</th></tr></thead><tbody>${subs.map((s) => { const x = l.filter((r) => r.sub === s), t = stat(x); return `<tr><td><a href="#/me/scores?s=${encodeURIComponent(s)}">${s}</a></td><td data-t="最近一次"><b>${n1(x[0].got)}</b> / ${n1(x[0].full)}</td><td data-t="平均得分率">${pc(t.avg)}</td><td data-t="和上一次比">${diffT(t.diff) || "只记过一次"}</td><td data-t="最弱的题型" data-wk="${s}"></td></tr>`; }).join("")}</tbody></table>`;
   }
-  const brief = () => { const l = M.scores(); return l.length ? `${subTable(l)}<div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记一次成绩</a><a class="btn" href="#/me/scores">所有成绩</a></div>` : `<p class="kp-p">每次考完，把各科分数填进来。能填每道题得几分最好，网站就知道分丢在哪个知识点。</p><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记一次成绩</a></div>`; };
+  const brief = () => { const l = M.scores(); return l.length ? `${subTable(l)}<div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记一次成绩</a><a class="btn" href="#/me/scores">所有成绩</a></div>` : `<p class="kp-p">每次考完，把各科分数填进来。按题型填最好，网站就知道你哪种题型弱，给你排哪种题型的练习。</p><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记一次成绩</a></div>`; };
   // 得分率的变化：一条线，不同满分的考试也能放在一起看
   function curve(box, l) {
     const p = l.slice().reverse(), W = Math.max(300, box.clientWidth), H = W < 560 ? 200 : 240, L = 44, R = 46, T = 18, B = 34, v = p.map((r) => M.rate(r) * 100), lo = Math.max(0, Math.floor((Math.min(...v) - 6) / 10) * 10), t0 = M.toD(p[0].date), span = M.gap(p[0].date, p[p.length - 1].date) || 1, same = new Set(p.map((r) => r.date)).size < p.length;
@@ -84,34 +84,76 @@
     const move = (e) => { const b = svg.getBoundingClientRect(), x = ((e.clientX - b.left) / b.width) * W; let k = 0; X.forEach((a, i) => { if (Math.abs(a - x) < Math.abs(X[k] - x)) k = i; }); c.setAttribute("x1", X[k]); c.setAttribute("x2", X[k]); c.classList.add("on"); tip.hidden = false; tip.innerHTML = `<b>${n1(p[k].got)} / ${n1(p[k].full)}，${Math.round(v[k])}%</b>${esc(recName(p[k]))}，${day(p[k].date)}`; const w = tip.offsetWidth; tip.style.left = `${Math.min(W - w, Math.max(0, X[k] - w / 2))}px`; tip.style.top = `${Math.max(0, Y(v[k]) - tip.offsetHeight - 14)}px`; };
     svg.addEventListener("pointermove", move); svg.addEventListener("pointerdown", move); svg.addEventListener("pointerleave", () => { tip.hidden = true; c.classList.remove("on"); });
   }
-  const recLine = (r, withSub) => `<li><a href="#/me/score/${r.id}"><b>${withSub ? r.sub : esc(recName(r))}</b><span>${withSub ? "" : day(r.date)}</span><strong>${n1(r.got)}<small> / ${n1(r.full)}</small></strong><em>${r.q || (r.t || []).length ? "看丢分的地方" : r.src === "site" ? "站内做的" : "填每题得分"}</em></a></li>`;
+  const recLine = (r, withSub) => `<li><a href="#/me/score/${r.id}"><b>${withSub ? r.sub : esc(recName(r))}</b><span>${withSub ? "" : day(r.date)}</span><strong>${n1(r.got)}<small> / ${n1(r.full)}</small></strong><em>${r.q || r.p || (r.t || []).length ? "看丢分的地方" : r.src === "site" ? "站内做的" : "按题型填分"}</em></a></li>`;
+  // 一科历次考试每种题型的情况
+  async function typeTable(s) {
+    let t; try { t = await M.types(s, ...mine()); } catch { const b = $("#meTs"); if (b) b.innerHTML = '<p class="kp-p">没有加载出来，看看网络，再打开一次。</p>'; return; } const b = $("#meTs"), r = lastRec(s); if (!b || !r) return; const l = t.list.filter((x) => x.n || x.site);
+    b.innerHTML = l.length ? `<p class="xf-big">${esc(sayAll(t) || "填的还少，再记一次就看得准了。")}</p>${typeList(l)}` : `<p class="kp-p">只记过总分，看不出哪种题型弱。把最近一次的按题型填上就能看出来。</p><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add?id=${r.id}&w=p">按题型填分</a></div>`;
+  }
+  const typeList = (l, want) => `<ul class="me-ty is-all${want ? " is-w" : ""}">${l.map((x) => `<li><b>${esc(x.nm)}</b><span>${[x.n ? `考过 ${x.n} 次` : "", x.last ? `最近 ${n1(x.last[0])}/${n1(x.last[1])}` : "", x.diff !== null && Math.abs(x.diff) >= 0.005 ? `比上次${x.diff > 0 ? "高" : "低"} ${Math.round(Math.abs(x.diff) * 100)} 个百分点` : "", x.site ? `站内做过 ${x.site} 题` : ""].filter(Boolean).join("，") || `一套卷子大约考 ${n1(x.per)} 分`}</span><div>${x.raw === null ? "" : bar(x.raw)}</div><em>${x.raw === null ? "还没做过" : x.st === "few" ? "还看不准" : x.drop >= 0.5 ? `一套大约丢 ${n1(x.drop)} 分` : "几乎不丢分"}</em><p>${doT(x.sub, x.k)}${want ? want(x) : ""}</p></li>`).join("")}</ul>`;
   function drawScores(qs) {
     const all = M.scores(), s = new URLSearchParams(qs || "").get("s") || "", l = s ? all.filter((r) => r.sub === s) : all, subs = M.SUBJECTS.filter((x) => all.some((r) => r.sub === x));
     const head = `${meNav("#/me/scores")}<div class="xf-h wd-h"><div><h1>成绩档案</h1><p>每次考试、每次自己测验都记在这里。</p></div>${M.scores().length ? `<div class="wd-act"><a class="btn btn-primary" href="#/me/add${s ? `?s=${encodeURIComponent(s)}` : ""}">记一次成绩</a></div>` : ""}</div>`;
     title("成绩档案");
-    if (!all.length) { root.innerHTML = `${head}<div class="panel xf-sheet">${sec("怎么记", `<ol class="me-how"><li><b>填分数</b><span>选什么考试、哪一天，各科得了多少分。只填总分也行。</span></li><li><b>找卷子</b><span>网站按你的年级、地区和日期找出那套卷子。题库里没有的，可以拍照存下来。</span></li><li><b>填每题得分</b><span>点一下丢分的题就行。填完就能看到分丢在哪几个知识点，学习安排也跟着变。</span></li></ol><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记第一次成绩</a></div>`)}</div>`; return; }
+    if (!all.length) { root.innerHTML = `${head}<div class="panel xf-sheet">${sec("怎么记", `<ol class="me-how"><li><b>按题型填分</b><span>选什么考试、哪一天，每种题型得了几分，总分自己加出来。只填总分也行。</span></li><li><b>看哪种题型弱</b><span>填完马上看到最弱的是完形还是阅读，是计算还是几何，点一下就去练这种题。</span></li><li><b>再细一点</b><span>找到那套卷子，点一下丢分的题，就能看到分丢在哪几个知识点。题库里没有的，可以拍照存下来。</span></li></ol><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add">记第一次成绩</a></div>`)}</div>`; return; }
     const g = []; l.forEach((r) => { const k = `${r.date}|${recName(r)}`; let x = g.find((y) => y.k === k); if (!x) g.push((x = { k, r, l: [] })); x.l.push(r); });
     const t = s ? stat(l) : null;
     root.innerHTML = `${head}<div class="xf-ds me-sub" role="group" aria-label="学科">${["", ...subs].map((x) => `<a class="${x === s ? "on" : ""}" href="#/me/scores${x ? `?s=${encodeURIComponent(x)}` : ""}">${x || "全部"}</a>`).join("")}</div><div class="panel xf-sheet">
-      ${s ? sec("变化", `<dl class="me-st"><div><dt>平均得分率</dt><dd>${pc(t.avg)}</dd></div><div><dt>最高的一次</dt><dd>${pc(t.max)}</dd></div><div><dt>最近一次</dt><dd>${pc(t.last)}</dd></div><div><dt>和上一次比</dt><dd class="is-t">${diffT(t.diff) || "只记过一次"}</dd></div></dl>${l.length > 1 ? '<div class="me-cv" id="meCv"></div>' : '<p class="xf-note">再记一次，这里就能看到变化的曲线。</p>'}`) + sec("每一次", `<ul class="me-rl">${l.map((r) => recLine(r)).join("")}</ul><div class="wd-act is-s"><a class="btn" href="#/study/weak?s=${encodeURIComponent(s)}">${s}的薄弱点</a></div>`)
+      ${s ? sec("变化", `<dl class="me-st"><div><dt>平均得分率</dt><dd>${pc(t.avg)}</dd></div><div><dt>最高的一次</dt><dd>${pc(t.max)}</dd></div><div><dt>最近一次</dt><dd>${pc(t.last)}</dd></div><div><dt>和上一次比</dt><dd class="is-t">${diffT(t.diff) || "只记过一次"}</dd></div></dl>${l.length > 1 ? '<div class="me-cv" id="meCv"></div>' : '<p class="xf-note">再记一次，这里就能看到变化的曲线。</p>'}`) + sec("每种题型", `<div id="meTs">${wait}</div>`) + sec("每一次", `<ul class="me-rl">${l.map((r) => recLine(r)).join("")}</ul><div class="wd-act is-s"><a class="btn" href="#/study/weak?s=${encodeURIComponent(s)}">${s}的薄弱点</a></div>`)
         : sec("各科现在怎样", subTable(l)) + sec("每次考试", g.map((x) => `<div class="me-ex"><h3>${esc(recName(x.r))}<small>${day(x.r.date)}${x.l.length > 1 ? `，${x.l.length} 科一共 ${n1(x.l.reduce((a, r) => a + r.got, 0))} 分` : ""}</small></h3><ul class="me-rl is-s">${x.l.sort((a, b) => M.SUBJECTS.indexOf(a.sub) - M.SUBJECTS.indexOf(b.sub)).map((r) => recLine(r, 1)).join("")}</ul></div>`).join(""))}</div>`;
-    const c = $("#meCv"); if (c) curve(c, l);
+    const c = $("#meCv"); if (c) curve(c, l); if (s) typeTable(s); else fillWeak();
   }
 
   // ==================== 记一次成绩 ====================
+  // 两种填法：按题型填（总分自己加出来）；只填总分。A.v[学科] = { rows: [{ k 题型, n 满分, no 题号, g 得分 }], tp 照着哪套卷子列的, l 可以换的卷子, tot 自己填的总分, full 只填总分时的满分 }
   let A = null;
-  function drawAdd(qs) {
-    const p = new URLSearchParams(qs || ""), id = p.get("id"), r = id && M.scores().find((x) => x.id === id), u = M.profile();
-    A = { id: r ? r.id : "", type: r ? r.type : "", date: r ? r.date : M.today(), name: r ? r.name || "" : "", only: r ? r.sub : p.get("s") || "" };
-    const subs = r ? [r.sub] : M.subjects(u.grade || "九年级"), site = r ? [] : siteDone().slice(0, 4);
+  const num = (x) => (String(x ?? "").trim() === "" ? null : +x), r1 = (x) => Math.round(x * 10) / 10;
+  const wayOf = () => { try { return localStorage.getItem("quancheng_add_way_v1") === "t" ? "t" : "p"; } catch { return "p"; } };
+  async function drawAdd(qs) {
+    const p = new URLSearchParams(qs || ""), id = p.get("id"), r = id && M.scores().find((x) => x.id === id), u = M.profile(), subs = r ? [r.sub] : M.subjects(u.grade || "九年级"), only = r ? r.sub : p.get("s") || "";
+    A = { id: r ? r.id : "", r: r || null, type: r ? r.type : "", date: r ? r.date : M.today(), name: r ? r.name || "" : "", subs, sub: subs.includes(only) ? only : subs[0], way: p.get("w") || wayOf(), v: {}, ok: true };
+    const site = r ? [] : siteDone().slice(0, 4), me = A;
     root.innerHTML = `${meNav("#/me/scores")}<p class="xf-crumb"><a href="#/me/scores">成绩档案</a><span>${r ? "改这次成绩" : "记一次成绩"}</span></p><div class="xf-h wd-h"><div><h1>${r ? `改${r.sub}成绩` : "记一次成绩"}</h1>${r ? "" : "<p>考了哪几科就填哪几科，没考的空着。</p>"}</div></div>
-      <form class="panel xf-sheet" id="meAdd">
+      <form class="panel xf-sheet" id="meAdd" novalidate autocomplete="off">
       ${sec("什么考试", `${chips("type", KINDS, A.type)}<div class="me-form is-2"><label><span>哪一天</span><input type="date" name="date" value="${A.date}" max="${M.today()}" required /></label><label><span>名字（可以不填）</span><input type="text" name="name" maxlength="20" value="${esc(A.name)}" placeholder="比如 第二次月考" autocomplete="off" /></label></div>`)}
-      ${sec("得了多少分", `<div class="me-in">${subs.map((s) => `<div${A.only === s ? ' class="on"' : ""}><b>${s}</b><input type="number" inputmode="decimal" step="0.5" min="0" max="200" name="g_${s}" value="${r ? n1(r.got) : ""}" aria-label="${s}得分" placeholder="得分" /><i>满分</i><input type="number" inputmode="numeric" step="1" min="1" max="200" name="f_${s}" value="${r ? n1(r.full) : M.FULL[s]}" aria-label="${s}满分" /></div>`).join("")}</div>`)}
+      ${sec("得了多少分", `<div id="meWay"></div><div id="meIn">${wait}</div>`)}
       <div class="wd-act"><button type="submit" class="btn btn-primary btn-lg">存好</button><a class="btn btn-lg" href="#/me/scores">不记了</a></div></form>
       ${site.length ? `<div class="panel xf-sheet me-site">${sec("站内做完的", `<p class="kp-p">这几套在网站上做完了，还没记进成绩档案。</p><ul class="me-rl is-b">${site.map((x) => `<li><div><b>${esc(window.QCFind.label(x.p))}</b><span>${day(x.date)}</span><strong>${n1(x.got)}<small> / ${n1(x.full)}</small></strong><button type="button" class="btn btn-sm" data-m="site" data-v="${esc(x.p.id)}">记进档案</button></div></li>`).join("")}</ul>`)}</div>` : ""}`;
     title(r ? "改成绩" : "记一次成绩");
-    const f = A.only && !r && root.querySelector(`[name="g_${A.only}"]`); if (f) f.focus();
+    try { await M.needParts(); } catch { me.ok = false; me.way = "t"; }
+    if (A !== me || !$("#meIn")) return; inHTML(); if (only && !r) { const f = root.querySelector(A.way === "p" ? "[data-g]" : `[name="g_${only}"]`); if (f) f.focus({ preventScroll: true }); }
+  }
+  // 一科的题型：改旧成绩用原来填的；新的照着最像的卷子列。什么考试、哪一天改了，还没填过的重新列
+  function sheet(s) {
+    const key = `${A.type}|${A.date}`, v = A.v[s]; if (v && (v.key === key || v.set || v.rows.some((x) => x.g !== ""))) return v;
+    const r = A.r, w = (A.v[s] = { key, rows: [], tp: "", l: [], tot: v ? v.tot : r ? n1(r.got) : "", full: v ? v.full : r ? n1(r.full) : M.FULL[s] }); if (!A.ok) return w;
+    w.l = M.shapes(s, { type: A.type, date: A.date, g: r ? r.g : "" }, 14).map((p) => p.id); const mine = r && r.pid && M.partsFor(r.pid); if (mine && !w.l.includes(r.pid)) w.l.unshift(r.pid);
+    if (r && (r.p || []).length) { w.tp = r.tp || ""; w.set = 1; const t = M.partsFor(w.tp) || []; w.rows = r.p.map(([k, g, n]) => ({ k, n, no: (t.find((x) => x.k === k) || {}).no || "", g: g === null ? "" : n1(g) })); if (w.tp && !w.l.includes(w.tp)) w.l.unshift(w.tp); return w; }
+    w.tp = mine ? r.pid : w.l[0] || ""; w.rows = (M.partsFor(w.tp) || []).map((x) => ({ k: x.k, n: x.n, no: x.no, g: "" })); return w;
+  }
+  function calc(v) { const on = v.rows.filter((x) => x.n > 0), had = on.filter((x) => num(x.g) !== null), sum = r1(had.reduce((a, x) => a + +x.g, 0)), full = r1(on.reduce((a, x) => a + x.n, 0)), left = on.filter((x) => num(x.g) === null), all = on.length > 0 && !left.length; return { sum, full, left, all, n: had.length, got: all ? sum : num(v.tot) }; }
+  const wayHTML = () => `${A.ok ? `<div class="xf-ds is-pick me-way">${[["p", "按题型填"], ["t", "只填总分"]].map(([k, t]) => `<button type="button" class="${A.way === k ? "on" : ""}" data-m="way" data-v="${k}" aria-pressed="${A.way === k}">${t}</button>`).join("")}</div>` : ""}<p class="kp-p">${A.way === "p" ? "每种题型得了几分，挨个填，总分自己加出来。填完就知道哪种题型最弱。" : "填每科的总分。知道每种题型得了几分的，按题型填更好，能看出哪里弱。"}</p>`;
+  function inHTML() {
+    $("#meWay").innerHTML = wayHTML(); const b = $("#meIn");
+    if (A.way === "t") { b.innerHTML = `<div class="me-in">${A.subs.map((s) => { const v = sheet(s), c = calc(v); return `<div${A.sub === s ? ' class="on"' : ""}><b>${s}</b><input type="number" inputmode="decimal" step="any" min="0" max="200" name="g_${s}" value="${c.all ? n1(c.sum) : esc(v.tot)}" aria-label="${s}得分" placeholder="得分" /><i>满分</i><input type="number" inputmode="decimal" step="any" min="1" max="200" name="f_${s}" value="${c.n ? n1(c.full) : esc(v.full)}" aria-label="${s}满分" /></div>`; }).join("")}</div>`; return; }
+    const s = A.sub, v = sheet(s), F = window.QCFind, kinds = M.partKinds(s).filter((k) => !v.rows.some((x) => x.k === k));
+    b.innerHTML = `${A.subs.length > 1 ? `<div class="xf-ds me-as" role="group" aria-label="学科">${A.subs.map((x) => `<button type="button" class="${x === s ? "on" : ""}" data-m="asub" data-v="${x}">${x}<i data-as="${x}"></i></button>`).join("")}</div>` : ""}
+      <label class="me-tp"><span>题型照着这套卷子列的</span><select data-tp>${v.tp ? "" : '<option value="">自己列的</option>'}${v.l.map((id) => { const p = D.get(id); return p ? `<option value="${esc(id)}"${id === v.tp ? " selected" : ""}>${esc(F.label(p))}</option>` : ""; }).join("")}</select></label>
+      <table class="me-pf"><thead><tr><th>题型</th><th>得了几分</th><th>满分</th><th></th></tr></thead><tbody>${v.rows.map((x, i) => { const nm = esc(M.partName(s, x.k)); return `<tr><td><b>${nm}</b>${x.no ? `<span>第 ${esc(x.no)} 题</span>` : ""}</td><td><input type="number" inputmode="decimal" step="any" min="0" data-g="${i}" value="${esc(x.g)}" aria-label="${nm}得了几分" /></td><td><input type="number" inputmode="decimal" step="any" min="0" data-n="${i}" value="${n1(x.n)}" aria-label="${nm}满分" /></td><td><button type="button" class="btn-link" data-m="prm" data-v="${i}" aria-label="去掉${nm}">去掉</button></td></tr>`; }).join("")}</tbody>
+      <tfoot><tr><td><b>${s}总分</b></td><td><input type="number" inputmode="decimal" step="any" min="0" data-tot aria-label="${s}总分" /></td><td><b data-full></b></td><td></td></tr></tfoot></table>
+      <p class="me-hint" id="meHint" aria-live="polite"></p>
+      ${kinds.length ? `<label class="me-tp is-add"><span>卷子上还有别的题型</span><select data-padd><option value="">加一种</option>${kinds.map((k) => `<option value="${esc(k)}">${esc(M.partName(s, k))}</option>`).join("")}</select></label>` : ""}`;
+    sumHTML();
+  }
+  // 填一个数，总分和提示跟着变，不重画表格，光标不会跳走
+  const bad = (x) => num(x.g) !== null && (!(+x.g >= 0) || +x.g > x.n);
+  function sumHTML() {
+    const s = A.sub, v = sheet(s), c = calc(v), t = $("[data-tot]"), h = $("#meHint"), nm = (x) => M.partName(s, x.k), wrong = v.rows.find(bad); if (!t) return;
+    t.readOnly = c.all; if (c.all) t.value = n1(c.sum); else if (document.activeElement !== t) t.value = v.tot; $("[data-full]").textContent = n1(c.full);
+    root.querySelectorAll("[data-g]").forEach((i) => i.classList.toggle("is-bad", bad(v.rows[i.dataset.g]))); t.classList.toggle("is-bad", !c.all && c.got !== null && (c.got < c.sum || c.got > r1(c.sum + c.left.reduce((a, x) => a + x.n, 0))));
+    const few = c.left.length > 3 ? `${c.left.slice(0, 3).map(nm).join("、")}等 ${c.left.length} 种` : c.left.map(nm).join("、"), off = c.full !== M.FULL[s] && M.FULL[s] >= 100;
+    h.classList.toggle("is-bad", Boolean(wrong)); h.innerHTML = wrong ? `${esc(nm(wrong))}满分是 ${n1(wrong.n)} 分，填的 ${esc(wrong.g)} 分不对，看一下。` : `${c.all ? "总分是每种题型加起来的。" : c.n ? `已经填的加起来是 <b>${n1(c.sum)}</b> 分，还有${esc(few)}没填。记不清的可以空着，在上面写上总分。` : "也可以不填题型，直接在上面写总分。"}${off ? `各题型满分加起来是 ${n1(c.full)} 分。你的卷子满分是 ${M.FULL[s]} 分的话，看看哪种题型的满分要改。` : ""}`;
+    root.querySelectorAll("[data-as]").forEach((i) => { const w = A.v[i.dataset.as], g = w && calc(w).got; i.textContent = g === null || g === undefined ? "" : n1(g); });
   }
   // 站内交过的整套卷子，客观题和自己判的题都有结果的，能算出总分
   function siteDone() {
@@ -119,16 +161,56 @@
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!k || !k.startsWith("quancheng_paper_prog_v1_")) continue; const id = k.slice(24), p = D.get(id); if (!p || had.has(id)) continue; try { const g = JSON.parse(localStorage.getItem(k)); if (g.submitted && g.gradableCount && g.answeredCount >= (g.totalCount || 1) * 0.6) { const full = +p.totalScore || M.FULL[p.subject] || 100; l.push({ p, g, full, got: Math.round((full * g.correctCount) / g.gradableCount), date: M.iso(new Date(g.updatedAt || Date.now())), at: g.updatedAt || 0 }); } } catch { /* 坏的跳过 */ } }
     return l.sort((a, b) => b.at - a.at);
   }
-  function saveAdd(f) {
-    const v = new FormData(f), date = String(v.get("date")), name = String(v.get("name") || "").trim(), subs = M.SUBJECTS.filter((s) => String(v.get("g_" + s) || "").trim() !== "");
-    if (!A.type) { UI.toast("先选是什么考试"); $("#meAdd").scrollIntoView({ block: "start" }); return; }
+  function saveAdd() {
+    const f = $("#meAdd"), date = f.elements.date.value, name = f.elements.name.value.trim(), go = (s, sel) => { if (A.way === "p") { A.sub = s; inHTML(); } const e = root.querySelector(sel); if (e) { e.scrollIntoView({ block: "center" }); e.focus({ preventScroll: true }); } };
+    if (!A.type) { UI.toast("先选是什么考试"); f.scrollIntoView({ block: "start" }); return; }
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date > M.today()) { UI.toast("日期不对，看一下"); return; }
-    if (!subs.length) { UI.toast("至少填一科的得分"); return; }
-    for (const s of subs) { const g = +v.get("g_" + s), F = +v.get("f_" + s); if (!(F > 0) || g < 0 || g > F) { UI.toast(`${s}的得分比满分还高，看一下`); return; } }
-    const old = A.id && M.scores().find((x) => x.id === A.id);
-    const out = subs.map((s, i) => M.putScore(Object.assign({}, old || {}, { id: old ? old.id : `s${Date.now().toString(36)}${i}`, sub: s, type: A.type, date, name, got: +v.get("g_" + s), full: +v.get("f_" + s), g: old ? old.g : M.gradeAt(date) })));
+    const out = [];
+    for (const s of A.subs) {
+      const v = A.v[s]; if (!v) continue; const c = calc(v), t = num(v.tot), one = A.way === "t";
+      if (one ? t === null && !c.all : !c.n && t === null) continue;
+      if (one) {
+        const g = c.all && (t === null || t === c.sum) ? c.sum : t, keep = c.n && !v.rows.some(bad) && (c.all ? g === c.sum : g >= c.sum && g <= c.sum + c.left.reduce((a, x) => a + x.n, 0)), F = keep ? c.full : num(v.full);
+        if (!(F > 0) || g < 0 || g > F) { UI.toast(`${s}的得分比满分还高，看一下`); go(s, `[name="g_${s}"]`); return; }
+        out.push([s, g, F, keep ? v : null]); continue;
+      }
+      const w = v.rows.findIndex(bad); if (w >= 0) { UI.toast(`${s}的${M.partName(s, v.rows[w].k)}比满分还高，看一下`); go(s, `[data-g="${w}"]`); return; }
+      if (c.got === null) { UI.toast(`${s}还有题型没填。填上，或者写上总分`); go(s, `[data-g="${v.rows.indexOf(c.left[0])}"]`); return; }
+      const top = r1(c.sum + c.left.reduce((a, x) => a + x.n, 0));
+      if (c.got < c.sum || c.got > top) { UI.toast(c.got < c.sum ? `${s}的总分比填了的题型加起来还低，看一下` : `${s}的总分太高了，最多 ${n1(top)} 分`); go(s, "[data-tot]"); return; }
+      out.push([s, c.got, c.full, c.n ? v : null]);
+    }
+    if (!out.length) { UI.toast("至少填一科的得分"); return; }
+    const old = A.r; try { localStorage.setItem("quancheng_add_way_v1", A.way); } catch { /* 存不上就不记 */ }
+    const l = out.map(([s, got, full, v], i) => M.putScore(Object.assign({}, old || {}, { id: old ? old.id : `s${Date.now().toString(36)}${i}`, sub: s, type: A.type, date, name, got, full, g: old ? old.g : M.gradeAt(date), p: v ? v.rows.filter((x) => x.n > 0).map((x) => [x.k, num(x.g), x.n]) : undefined, tp: v ? v.tp : undefined })));
     M.clear();
-    if (old || out.length === 1) location.hash = `#/me/score/${out[0].id}`; else { UI.toast(`记好了 ${out.length} 科。点一科，接着填每题得分`); location.hash = "#/me/scores"; }
+    if (old || l.length === 1) location.hash = `#/me/score/${l[0].id}`; else { UI.toast(`记好了 ${l.length} 科`); location.hash = "#/me/scores"; }
+  }
+
+  // ==================== 每种题型 ====================
+  // 得分率的短横线：不到六成红，六成到八成黄，八成以上绿；旁边都写着百分数
+  const bar = (x) => `<span class="me-br"><i class="${x < 0.6 ? "is-l" : x < 0.8 ? "is-m" : "is-h"}" style="width:${Math.max(2, Math.round(x * 100))}%"></i></span><b>${pc(x)}</b>`;
+  const doT = (sub, k) => { const h = M.partLink(sub, k); return h ? `<a class="btn btn-sm" href="${h}">${k === "听力" ? "练听力" : "看写法"}</a>` : k === "听力" ? "<span></span>" : `<button type="button" class="btn btn-sm" data-m="pdo" data-v="${esc(`${sub}|${k}`)}">练这种题</button>`; };
+  // 英语的题型在知识点里就有编号，别的学科用“t-题型”
+  const typeId = (a, x) => { const t = { 读后续写: "作文", 汉译英: "词汇与句子" }[x.k] || x.k, o = x.sub === "英语" && a.pts.find((y) => y.o && y.t === t); return o ? o.id : x.id; };
+  const mostly = (l) => l.filter((x) => x[2] >= 5 || l.length < 4);
+  // 一次考试里，哪种题型最弱、哪种丢分最多
+  function sayOne(sub, l) {
+    const nm = (x) => M.partName(sub, x[0]), a = mostly(l), low = a.slice().sort((x, y) => x[1] / x[2] - y[1] / y[2] || y[2] - x[2])[0], top = l.slice().sort((x, y) => r1(y[2] - y[1] - (x[2] - x[1])) || x[1] / x[2] - y[1] / y[2])[0], lost = (x) => r1(x[2] - x[1]);
+    if (!lost(top)) return "每种题型都是满分。"; if (low[1] / low[2] >= 0.85) return `每种题型都在八成半以上。丢分最多的是${nm(top)}，丢了 ${n1(lost(top))} 分。`;
+    return low === top ? `最弱的是${nm(low)}，${n1(low[2])} 分得了 ${n1(low[1])} 分，丢的分也最多。` : `最弱的是${nm(low)}，${n1(low[2])} 分得了 ${n1(low[1])} 分。丢分最多的是${nm(top)}，丢了 ${n1(lost(top))} 分。`;
+  }
+  async function typesHTML() {
+    const r = P.r, b = $("#meTy"); if (!b) return; try { await M.needParts(); } catch { b.innerHTML = ""; return; } if (!P || P.r !== r || !$("#meTy")) return;
+    const l = M.partsIn(r), miss = (r.p || []).filter((x) => x[1] === null).length;
+    b.innerHTML = sec("每种题型", l.length ? `<p class="xf-big">${esc(sayOne(r.sub, l))}</p><ul class="me-ty">${l.map(([k, g, f]) => `<li><b>${esc(M.partName(r.sub, k))}</b><strong>${n1(g)}<small> / ${n1(f)}</small></strong><div>${bar(g / f)}</div><em>${f - g >= 0.05 ? `丢 ${n1(f - g)} 分` : "没丢分"}</em>${doT(r.sub, k)}</li>`).join("")}</ul>${miss ? `<p class="xf-note">还有 ${miss} 种题型没填，<a href="#/me/add?id=${r.id}&w=p">接着填</a>。</p>` : ""}` : `<p class="kp-p">这次只有总分，看不出哪种题型弱。${r.pid ? "按题型填，或者把下面每道题的得分点好，都能看出来。" : "把每种题型的得分填上就能看出来。"}</p><div class="wd-act is-s"><a class="btn btn-primary" href="#/me/add?id=${r.id}&w=p">按题型填分</a></div>`);
+  }
+  const mine = () => { const c = M.target(); return [c.grade, c.main.key === "my" ? "zk" : c.main.key]; };
+  const sayAll = (t) => { const w = t.weak, m = t.most, got = (x) => `${x.n + x.site > 1 ? "平均得" : "得了"} ${pc(x.raw)}`; return !w ? "" : w.s >= 0.85 ? `每种题型都不错。丢分最多的是${m.nm}，一套卷子大约丢 ${n1(m.drop)} 分。` : w === m ? `最弱的是${w.nm}，${got(w)}，一套卷子大约丢 ${n1(w.drop)} 分，丢的也最多。` : `最弱的是${w.nm}，${got(w)}。丢分最多的是${m.nm}，一套卷子大约丢 ${n1(m.drop)} 分。`; };
+  const lastRec = (s) => M.scores().find((r) => r.sub === s);
+  // 各科最弱的题型，填进成绩表最后一列
+  async function fillWeak() {
+    const l = [...root.querySelectorAll("[data-wk]")]; await Promise.all(l.map(async (td) => { const s = td.dataset.wk; let t; try { t = await M.types(s, ...mine()); } catch { return; } if (!td.isConnected) return; const r = lastRec(s); td.innerHTML = t.exams && t.weak ? `<a href="#/me/scores?s=${encodeURIComponent(s)}">${esc(t.weak.nm)}</a>，得 ${pc(t.weak.raw)}` : r ? `<a href="#/me/add?id=${r.id}&w=p">按题型填分</a>` : ""; }));
   }
 
   // ==================== 一科成绩 ====================
@@ -136,7 +218,7 @@
   // 按学科、年级、考试、日期、地区找最像的卷子
   function guess(r, kw) {
     const F = window.QCFind, g = r.g || M.gradeAt(r.date), d = M.profile().district || "", y = +r.date.slice(0, 4), m = +r.date.slice(5, 7), down = m >= 2 && m <= 7;
-    const k = { 期中: "mid", 期末: "final", 月考: "mon", 单元测验: "unit", 一模: "ym1", 二模: "ym2", 三模: "ym3", 中考: "zk" }[r.type];
+    const k = M.KIND[r.type];
     return window.QC_INDEX.papers.filter((p) => p.subject === r.sub && !p.same && (kw ? F.test(p, kw) : p.grade === g && F.kind(p) === k && F.info(p).down === down)).map((p) => {
       const t = F.info(p); return [p, (p.grade === g ? 20 : 0) + (t.kind === k ? 40 : 0) + (d && t.ds.includes(d) ? 18 : 0) + Math.max(0, 16 - Math.abs(t.y * 12 + t.mo - y * 12 - m)) + (t.down === down ? 8 : 0)];
     }).sort((a, b) => b[1] - a[1]).slice(0, kw ? 12 : 4).map((x) => x[0]);
@@ -148,11 +230,12 @@
     root.innerHTML = `${meNav("#/me/scores")}<p class="xf-crumb"><a href="#/me/scores">成绩档案</a><span>${esc(recName(r))}，${day(r.date)}</span></p>
       <div class="xf-h wd-h"><div><h1>${r.sub} ${n1(r.got)} 分<small>满分 ${n1(r.full)}，得分率 ${pc(M.rate(r))}</small></h1></div><div class="wd-act"><a class="btn" href="#/me/add?id=${r.id}">改分数</a><button type="button" class="btn" data-m="del" data-v="${r.id}">删掉</button></div></div>
       <div class="panel xf-sheet">
+      <div id="meTy">${sec("每种题型", wait)}</div>
       ${sec("是哪套卷子", `<div id="mePick">${pickHTML()}</div>`)}
       <div id="meQ">${p ? sec("每题得了几分", wait) : manualHTML()}</div>
       <div id="meLost"></div>
       ${sec("卷子照片", `<p class="kp-p">把自己的卷子拍下来，以后好对照。一次拍一页，放平、光线亮，字要能看清。</p><div class="me-ph" id="mePh"></div><label class="btn me-up"><input type="file" accept="image/*" multiple data-ph />拍照或者选照片</label><p class="xf-note">照片只存在这台设备的浏览器里，不会传到网上。</p>`)}</div>`;
-    photosHTML(); if (p) await loadQ(); lostHTML();
+    photosHTML(); typesHTML(); if (p) await loadQ(); lostHTML();
   }
   function pickHTML() {
     const r = P.r, p = r.pid && D.get(r.pid);
@@ -216,7 +299,7 @@
 
   // ==================== 薄弱点 ====================
   const where = (x) => (x.o ? know(x.sub, x.id) : "");
-  const evid = (x) => (x.n ? `做过 ${x.n} 题，得了 ${n1(x.got)}/${n1(x.full)} 分` : x.self ? "你自己选的" : "还没做过");
+  const evid = (x) => (x.n ? `${[x.ex ? `考过 ${x.ex} 次` : "", x.n > x.ex ? `做过 ${x.n - x.ex} 题` : ""].filter(Boolean).join("，")}，得了 ${n1(x.got)}/${n1(x.full)} 分` : x.self ? "你自己选的" : "还没做过");
   const lostT = (x) => (x.per < 0.5 ? "" : x.st === "few" ? `一套卷子大约考 ${n1(x.per)} 分` : x.lost >= 0.5 ? `每套卷子大约丢 ${n1(x.lost)} 分` : `一套卷子大约考 ${n1(x.per)} 分`);
   const weakLine = (x) => `<li>${where(x) ? `<a href="${where(x)}">${esc(x.nm)}</a>` : `<b>${esc(x.nm)}</b>`}<span>${x.sub}，${evid(x)}</span><em>${x.self ? "你自己排的" : lostT(x)}</em></li>`;
   const best = (ov, n) => ov.subs.filter((a) => !a.off).flatMap((a) => a.pts.filter((x) => x.o && (x.st === "weak" || x.st === "mid")).map((x) => [x, x.gph * a.f])).sort((a, b) => (b[0].self ? 1 : 0) - (a[0].self ? 1 : 0) || b[1] - a[1]).slice(0, n).map((x) => x[0]);
@@ -229,11 +312,16 @@
     try { a = await M.analyse(s, c.grade, ov.key); } catch { if ($("#meWeak")) $("#meWeak").innerHTML = '<div class="empty"><h3>没有加载出来</h3><p>看看网络，再试一次。</p></div>'; return; }
     if (!$("#meWeak") || W.sub !== s) return; const pk = M.plan().pick, st = M.plan().st;
     const row = (x) => { const k = `${x.sub}|${x.id}`, on = pk.includes(k), lg = st[k]; return `<li><div>${where(x) ? `<a href="${where(x)}">${esc(x.t)}</a>` : `<b>${esc(x.t)}</b>`}<span>${evid(x)}${lg && lg.k ? `，${lg.k >= 3 ? "已经学会" : `学到第 ${lg.k} 步`}` : ""}</span></div><em>${lostT(x)}</em>${x.o ? `<button type="button" class="btn btn-sm${on ? " on" : ""}" data-m="want" data-v="${esc(k)}">${on ? "已排进计划" : "排进计划"}</button>` : "<span></span>"}</li>`; };
-    const G = (k) => a.pts.filter((x) => x.st === k && (x.per >= 0.3 || x.n || x.self)), few = G("few").sort((x, y) => y.per - x.per), ul = (l) => `<ul class="me-wk">${l.map(row).join("")}</ul>`, weak = G("weak"), mid = G("mid"), ok = G("ok");
-    $("#meWeak").innerHTML = `<div class="panel xf-sheet">${weak.length ? sec("没学会", ul(weak)) : ""}${mid.length ? sec("不太稳", ul(mid)) : ""}${!weak.length && !mid.length ? sec("现在的情况", `<p class="xf-big">${a.n ? "做过的题里，还没有看出明显的薄弱点。" : a.exams ? `${s}只记过总分，看不出分丢在哪里。把每题得分填上，或者做 10 道摸底题。` : `${s}还没有成绩和做题记录，看不出哪里弱。`}</p><div class="wd-act is-s"><button type="button" class="btn btn-primary" data-m="probe">做 10 道摸底题</button><a class="btn" href="#/me/${a.exams ? "scores" : "add"}?s=${encodeURIComponent(s)}">${a.exams ? "填每题得分" : "记一次成绩"}</a></div>`) : ""}
+    let ty = null; try { ty = await M.types(s, c.grade, ov.key); } catch { /* 题型没加载出来，就只看知识点 */ } if (!$("#meWeak") || W.sub !== s) return;
+    // 英语的题型在上面已经列过，下面只列语法和词汇，不重复
+    const tl = ty ? ty.list.filter((x) => x.n || x.site) : [], shown = new Set(tl.map((x) => x.k));
+    const want = (x) => { if (M.partLink(x.sub, x.k) || x.k === "听力") return ""; const k = `${x.sub}|${typeId(a, x)}`, on = pk.includes(k); return `<button type="button" class="btn btn-sm${on ? " on" : ""}" data-m="want" data-v="${esc(k)}">${on ? "已排进计划" : "排进计划"}</button>`; };
+    const G = (k) => a.pts.filter((x) => x.st === k && !(s === "英语" && shown.has(x.t)) && (x.per >= 0.3 || x.n || x.self)), few = G("few").sort((x, y) => y.per - x.per), ul = (l) => `<ul class="me-wk">${l.map(row).join("")}</ul>`, weak = G("weak"), mid = G("mid"), ok = G("ok");
+    const lr = lastRec(s), T = !ty ? "" : sec("按题型看", tl.length ? `<p class="xf-big">${esc(sayAll(ty) || "做的题还少，先不下结论。")}</p>${typeList(tl, want)}${ty.exams ? "" : `<p class="xf-note">这是按站内做的题算的。<a href="${lr ? `#/me/add?id=${lr.id}&w=p` : `#/me/add?s=${encodeURIComponent(s)}&w=p`}">把考试的得分按题型填上</a>，看得更准。</p>`}` : `<p class="kp-p">${s === "英语" ? "是完形弱，还是七选五、阅读理解弱" : s === "数学" ? "是选择填空弱，还是计算、几何、压轴题弱" : "哪种题型弱"}，把考试的得分按题型填上就知道。</p><div class="wd-act is-s"><a class="btn btn-primary" href="${lr ? `#/me/add?id=${lr.id}&w=p` : `#/me/add?s=${encodeURIComponent(s)}&w=p`}">按题型填分</a></div>`);
+    $("#meWeak").innerHTML = `<div class="panel xf-sheet">${T}${weak.length || mid.length ? '<p class="me-by">下面按知识点看</p>' : ""}${weak.length ? sec("没学会", ul(weak)) : ""}${mid.length ? sec("不太稳", ul(mid)) : ""}${!weak.length && !mid.length ? sec(tl.length ? "按知识点看" : "现在的情况", `<p class="xf-big">${tl.length ? "哪个知识点弱，还看不出来。把每题得分填上，或者做 10 道摸底题。" : a.n ? "做过的题里，还没有看出明显的薄弱点。" : a.exams ? `${s}还看不出哪个知识点弱。把每题得分填上，或者做 10 道摸底题。` : `${s}还没有成绩和做题记录，看不出哪里弱。`}</p><div class="wd-act is-s"><button type="button" class="btn btn-primary" data-m="probe">做 10 道摸底题</button><a class="btn" href="#/me/${a.exams ? "scores" : "add"}?s=${encodeURIComponent(s)}">${a.exams ? "填每题得分" : "记一次成绩"}</a></div>`) : ""}
       ${few.length ? sec("还看不准", `<p class="kp-p">这些做的题太少，先不下结论。按考得多少分排的。</p>${ul(few.slice(0, W.all ? 99 : 8))}<div class="wd-act is-s">${weak.length || mid.length ? '<button type="button" class="btn btn-primary" data-m="probe">做 10 道摸底题</button>' : ""}${few.length > 8 && !W.all ? `<button type="button" class="btn" data-m="wall">看全部 ${few.length} 个</button>` : ""}</div>`) : ""}
       ${ok.length ? sec("会了的", `<details class="xf-fold"><summary>${ok.length} 个，做的题得分都在八成以上</summary>${ul(ok)}</details>`) : ""}
-      ${sec("怎么判断的", `<p class="kp-p">看两样：你填的考试每题得分，还有在网站上做过的题。</p><ul class="me-why"><li>分值大的题、最近做的题、学校考试的题，算得重一些。</li><li>得分不到六成算没学会，六成到八成算不太稳，八成以上算会了。</li><li>一个知识点做过不到 3 道题，就写“还看不准”，不会因为错一道题就说你不会。</li><li>“一套卷子大约考几分”，是把${a.papers} 套济南的卷子一题一题加起来算的。</li></ul>`)}</div>`;
+      ${sec("怎么判断的", `<p class="kp-p">看两样：你填的考试得分，还有在网站上做过的题。</p><ul class="me-why"><li>分值大的题、最近做的题、学校考试的题，算得重一些。</li><li>得分不到六成算没学会，六成到八成算不太稳，八成以上算会了。</li><li>一个知识点做过不到 3 道题，就写“还看不准”，不会因为错一道题就说你不会。</li><li>“一套卷子大约考几分”，是把${a.papers} 套济南的卷子一题一题加起来算的。</li></ul>`)}</div>`;
   }
 
   // ==================== 今天要做的 ====================
@@ -246,12 +334,16 @@
     $("#meDay").innerHTML = `<div class="xf-h wd-h"><div><h1>${list.length && !left.length ? "今天的做完了" : "今天要做的"}</h1><p>离${esc(ov.exam.name)}还有 ${ov.days} 天。${esc(ov.phase.say)}<a href="#/countdown">看到考试为止的安排</a></p></div></div>
       ${blank ? `<div class="panel xf-sheet me-b">${sec("先做这个", noData())}</div>` : ""}
       <div class="panel xf-sheet">
-      ${sec("今天", list.length ? `<ol class="me-day">${list.map((x, i) => { const y = pt(x); return `<li class="${x.ok ? "ok" : ""}"><div><b>${esc(x.name)}</b><span>${x.sub}，${M.STEP[x.step].t}，${x.min} 分钟</span>${y && !x.ok ? `<em>${y.self ? "你自己排的" : lostT(y)}</em>` : ""}</div>${go(x, i)}</li>`; }).join("")}</ol><p class="xf-note">${left.length ? `还剩 ${left.length} 件，大约 ${min} 分钟。做完会自己记上。` : "明天再来，会有新的。"}${left.length ? '<button type="button" class="btn-link" data-m="swap">换一批</button>' : ""}</p>` : `<p class="xf-big">${ov.days === 0 ? "今天考试，不安排了。" : "今天没有要做的。"}</p>`)}
+      ${sec("今天", list.length ? `<ol class="me-day">${list.map((x, i) => { const y = pt(x); return `<li class="${x.ok ? "ok" : ""}"><div><b>${esc(x.name)}</b><span>${x.sub}，${direct(x) && x.step < 3 ? ["练这种题", "再练一次", "考自己一次"][x.step] : M.STEP[x.step].t}，${x.min} 分钟</span>${x.ok ? "" : x.tip ? `<em>${esc(x.tip)}</em>` : y ? `<em>${y.self ? "你自己排的" : lostT(y)}</em>` : ""}</div>${go(x, i)}</li>`; }).join("")}</ol><p class="xf-note">${left.length ? `还剩 ${left.length} 件，大约 ${min} 分钟。做完会自己记上。` : "明天再来，会有新的。"}${left.length ? '<button type="button" class="btn-link" data-m="swap">换一批</button>' : ""}</p>` : `<p class="xf-big">${ov.days === 0 ? "今天考试，不安排了。" : "今天没有要做的。"}</p>`)}
       ${sec("每天多长时间", `${chips("min", [[20, "20 分钟"], [30, "30 分钟"], [45, "45 分钟"], [60, "1 小时"], [90, "1 个半小时"], [120, "2 小时"]], p.min)}<h3>排哪几科</h3><div class="xf-ds is-pick">${ov.subs.map((a) => `<button type="button" class="${a.off ? "" : "on"}" data-m="off" data-v="${a.sub}" aria-pressed="${!a.off}">${a.sub}</button>`).join("")}</div>`)}
-      ${doing.length || ok ? sec("正在学的", `${doing.length ? `<ul class="me-wk is-3">${doing.map(([k, s]) => { const [sub, id] = k.split("|"); return `<li><div>${sub === "英语" && !/^e\d/.test(id) ? `<b>${esc(s.name)}</b>` : `<a href="${know(sub, id)}">${esc(s.name)}</a>`}<span>${sub}，${s.k === 1 ? "讲解看过了" : "练过一次了"}</span></div><em>${s.due <= M.today() ? "今天" : day(s.due, false)}${s.k === 1 ? "再练 5 题" : "考自己 5 题"}</em></li>`; }).join("")}</ul>` : ""}${ok ? `<p class="xf-note">已经学会 ${ok} 个。</p>` : ""}`) : ""}
-      ${sec("怎么排的", `<ul class="me-why"><li>先排每小时能多拿分最多的：考得多、又不太会的排在前面。</li><li>一个知识点分三次：先看讲解，过两三天再练 5 题，再过几天考自己 5 题。对了八成才往下走，没到八成第二天再练。</li><li>离考试越近，越只做快要会的，不碰完全不会的。</li></ul>`)}</div>`;
+      ${doing.length || ok ? sec("正在学的", `${doing.length ? `<ul class="me-wk is-3">${doing.map(([k, s]) => { const [sub, id] = k.split("|"); return `<li><div>${direct({ sub, id }) ? `<b>${esc(s.name)}</b>` : `<a href="${know(sub, id)}">${esc(s.name)}</a>`}<span>${sub}，${s.k > 1 || direct({ sub, id }) ? `练过 ${s.k} 次了` : "讲解看过了"}</span></div><em>${s.due <= M.today() ? "今天" : day(s.due, false)}${direct({ sub, id }) ? "再练一次" : s.k === 1 ? "再练 5 题" : "考自己 5 题"}</em></li>`; }).join("")}</ul>` : ""}${ok ? `<p class="xf-note">已经学会 ${ok} 个。</p>` : ""}`) : ""}
+      ${sec("怎么排的", `<ul class="me-why"><li>按题型填过考试得分的，每天先练一种又弱、丢分又多的题型。</li><li>先排每小时能多拿分最多的：考得多、又不太会的排在前面。</li><li>一个知识点分三次：先看讲解，过两三天再练 5 题，再过几天考自己 5 题。对了八成才往下走，没到八成第二天再练。</li><li>离考试越近，越只做快要会的，不碰完全不会的。</li></ul>`)}</div>`;
   }
+  // 英语的题型、按题型练的，没有讲解页，直接做题
+  const direct = (x) => M.isType(x.id) || (x.sub === "英语" && !/^e\d/.test(x.id));
+  const drill = (sub, k) => window.QCPractice.startCustom(M.partName(sub, k), M.partRows(sub, k), M.partSize(sub, k));
   async function start(x) {
+    if (M.isType(x.id)) { await M.needParts(); M.startDoing({ sub: x.sub, id: x.id, name: x.name, step: x.step }); drill(x.sub, x.id.slice(2)); return; }
     if (x.step === 0 && (x.sub !== "英语" || /^e\d/.test(x.id))) { location.hash = know(x.sub, x.id, "/learn"); return; }
     if (x.step === 3) { M.stepSeen(x.sub, x.id); location.hash = know(x.sub, x.id, "/rem"); return; }
     const d = await M.ready(x.sub), o = d.list.find((y) => y.id === x.id); if (!o) return;
@@ -276,19 +368,24 @@
   }
 
   // ==================== 点击 ====================
+  const keep = (f) => { const y = window.scrollY; f(); window.scrollTo({ top: y, behavior: "instant" }); };
   function bind() {
     if (bound) return; bound = true;
     root.addEventListener("click", async (e) => {
       const b = e.target.closest("button[data-m]"); if (!b || !(here("#/me") || here("#/study"))) return; const k = b.dataset.m, v = b.dataset.v;
       if (k === "grade" || k === "district") { M.saveProfile({ [k]: v }); if (k === "grade") window.QCApp.setUserGrade(v); drawProfile(); return; }
-      if (k === "type") { A.type = v; b.parentNode.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b)); return; }
+      if (k === "type") { A.type = v; b.parentNode.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b)); if ($("[data-tp]")) keep(inHTML); return; }
+      if (k === "way") { A.way = v; keep(inHTML); return; }
+      if (k === "asub") { A.sub = v; keep(inHTML); return; }
+      if (k === "prm") { const w = A.v[A.sub]; w.rows.splice(+v, 1); w.set = 1; keep(inHTML); return; }
+      if (k === "pdo") { const [s, t] = v.split("|"); await M.needParts(); drill(s, t); return; }
       if (k === "site") { const x = siteDone().find((y) => y.p.id === v); if (!x) return; const r = M.putScore({ sub: x.p.subject, type: "自己测验", date: x.date, name: "", got: x.got, full: x.full, pid: x.p.id, src: "site", g: M.gradeAt(x.date) }); M.clear(); location.hash = `#/me/score/${r.id}`; return; }
       if (k === "del") { if (await UI.confirm({ title: "删掉这次成绩？", body: "分数、每题得分和卷子照片都会删掉，找不回来。", ok: "删掉", cancel: "不删", danger: true })) { M.delScore(v); M.clear(); location.hash = "#/me/scores"; } return; }
       if (k === "find") { P.find = true; $("#mePick").innerHTML = pickHTML(); return; }
       if (k === "pick") { const r = M.putScore(Object.assign({}, P.r, { pid: v, q: v === P.r.pid ? P.r.q : undefined, t: undefined })); M.clear(); await drawScore(r.id); const q = $("#meQ"); if (q) q.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
       if (k === "q") { const x = P.secs.flatMap((y) => y.l).find((y) => y[0] === v), y = window.scrollY; if (x[2] <= 5 && !x[3] && !(x[2] > 3 && !/mcq|cloze|gap/.test(P.secs.find((s) => s.l.includes(x)).s.type))) { if (P.q[v]) delete P.q[v]; else P.q[v] = [0, x[2]]; P.on = ""; } else P.on = P.on === v ? "" : v; gridHTML(); window.scrollTo({ top: y, behavior: "instant" }); return; }
       if (k === "pt") { const x = P.secs.flatMap((y) => y.l).find((y) => y[0] === P.on), y = window.scrollY; if (+v >= x[2]) delete P.q[P.on]; else P.q[P.on] = [+v, x[2]]; P.on = ""; gridHTML(); window.scrollTo({ top: y, behavior: "instant" }); return; }
-      if (k === "saveq") { const q = {}; P.secs.flatMap((x) => x.l).forEach((x) => { q[x[0]] = P.q[x[0]] || [x[2], x[2]]; }); P.r = M.putScore(Object.assign({}, P.r, { q, src: undefined })); M.clear(); await lostHTML(); const t = $("#meLostS"); if (t) t.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
+      if (k === "saveq") { const q = {}; P.secs.flatMap((x) => x.l).forEach((x) => { q[x[0]] = P.q[x[0]] || [x[2], x[2]]; }); P.r = M.putScore(Object.assign({}, P.r, { q, src: undefined })); M.clear(); typesHTML(); await lostHTML(); const t = $("#meLostS"); if (t) t.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
       if (k === "tdel") { P.r = M.putScore(Object.assign({}, P.r, { t: P.r.t.filter((_, i) => i !== +v) })); M.clear(); $("#meQ").innerHTML = manualHTML(); lostHTML(); return; }
       if (k === "phdel") { const l = await M.photos.get(P.r.id); l.splice(+v, 1); await M.photos.put(P.r.id, l); photosHTML(); return; }
       if (k === "want") { const [s, id] = v.split("|"), on = M.togglePick(s, id); b.classList.toggle("on", on); b.textContent = on ? "已排进计划" : "排进计划"; return; }
@@ -301,8 +398,19 @@
       if (k === "go") { const { list } = await M.todayTasks(); if (list[+v]) start(list[+v]); return; }
       if (k === "theme") { E.setPref("theme", v); drawSet(); }
     });
+    // 按题型填分：边填边加
+    root.addEventListener("input", (e) => {
+      const t = e.target; if (!A || !t.closest("#meAdd")) return; const d = t.dataset, v = A.v[A.sub];
+      if ("g" in d) { v.rows[d.g].g = t.value; sumHTML(); } else if ("n" in d) { v.rows[d.n].n = num(t.value) || 0; v.set = 1; sumHTML(); } else if ("tot" in d) { v.tot = t.value; sumHTML(); } else if (/^[gf]_/.test(t.name || "")) { const w = A.v[t.name.slice(2)]; if (w) w[t.name[0] === "g" ? "tot" : "full"] = t.value; }
+    });
+    root.addEventListener("keydown", (e) => { if (e.key !== "Enter" || !e.target.matches("#meAdd [data-g]")) return; e.preventDefault(); const l = [...root.querySelectorAll("#meAdd [data-g]")], n = l[l.indexOf(e.target) + 1] || (calc(A.v[A.sub]).all ? $('#meAdd [type="submit"]') : $("[data-tot]")); n.focus(); });
     root.addEventListener("change", (e) => {
-      const t = e.target; if (t.matches("[data-ph]") && here("#/me")) { addPhotos([...t.files]); t.value = ""; return; } // 先抄一份：清空选择框的时候，原来那份也会变空
+      const t = e.target; if (A && t.closest("#meAdd")) {
+        const v = A.v[A.sub]; if (t.name === "date") { A.date = t.value || A.date; if ($("[data-tp]")) keep(inHTML); return; } if (t.name === "name") return;
+        if (t.matches("[data-tp]")) { const had = new Map(v.rows.filter((x) => x.g !== "").map((x) => [x.k, x])), l = (M.partsFor(t.value) || []).map((x) => ({ k: x.k, n: x.n, no: x.no, g: had.has(x.k) ? had.get(x.k).g : "" })); v.rows = [...l, ...[...had.values()].filter((x) => !l.some((y) => y.k === x.k))]; v.tp = t.value; v.set = 1; keep(inHTML); return; }
+        if (t.matches("[data-padd]") && t.value) { const p = M.partsFor(v.tp) || [], x = p.find((y) => y.k === t.value); v.rows.push({ k: t.value, n: x ? x.n : 10, no: x ? x.no : "", g: "" }); v.set = 1; keep(inHTML); const f = root.querySelector(`[data-g="${v.rows.length - 1}"]`); if (f) f.focus({ preventScroll: true }); return; }
+        return;
+      } if (t.matches("[data-ph]") && here("#/me")) { addPhotos([...t.files]); t.value = ""; return; } // 先抄一份：清空选择框的时候，原来那份也会变空
       if (t.matches("[data-pt]") && P) { const x = P.secs.flatMap((y) => y.l).find((y) => y[0] === P.on), v = parseFloat(t.value); if (x && v >= 0 && v <= x[2]) { if (v === x[2]) delete P.q[P.on]; else P.q[P.on] = [v, x[2]]; P.on = ""; gridHTML(); } return; }
       const k = t.dataset && t.dataset.pf; if (!k || !here("#/me")) return;
       if (k === "by" || k === "bm") { const y = $('[data-pf="by"]').value, m = $('[data-pf="bm"]').value; M.saveProfile({ birth: y && m ? `${y}-${m}` : "" }); if (y && m) drawProfile(); return; }
@@ -312,7 +420,7 @@
       if (k === "school") { t.value = u.school || ""; root.querySelectorAll('[data-m="district"]').forEach((b) => b.classList.toggle("on", b.dataset.v === u.district)); fillLists(); }
     });
     root.addEventListener("submit", (e) => {
-      if (e.target.id === "meAdd") { e.preventDefault(); saveAdd(e.target); }
+      if (e.target.id === "meAdd") { e.preventDefault(); saveAdd(); }
       else if (e.target.matches("[data-find]")) { e.preventDefault(); P.kw = new FormData(e.target).get("kw").trim(); $("#mePick").innerHTML = pickHTML(); }
       else if (e.target.matches("[data-tadd]")) { e.preventDefault(); const v = new FormData(e.target), f = +v.get("f"), g = +v.get("g"); if (g > f) { UI.toast("得分比满分还高，看一下"); return; } P.r = M.putScore(Object.assign({}, P.r, { t: [...(P.r.t || []), [String(v.get("t")), g, f, String(v.get("n")).trim()]] })); M.clear(); $("#meQ").innerHTML = manualHTML(); lostHTML(); const n = root.querySelector('[data-tadd] [name="n"]'); if (n) n.focus(); }
     });
@@ -324,7 +432,7 @@
   }
   async function render(el, path, qs) {
     root = el; bind(); const s = String(path || "").split("/"); at = s[0]; root.innerHTML = ""; M.profile();
-    if (at === "scores") drawScores(qs); else if (at === "add") drawAdd(qs); else if (at === "score") await drawScore(s[1]); else if (at === "set") drawSet(); else await drawProfile();
+    A = null; if (at === "scores") drawScores(qs); else if (at === "add") await drawAdd(qs); else if (at === "score") await drawScore(s[1]); else if (at === "set") drawSet(); else await drawProfile();
   }
   async function study(el, path, qs) { root = el; bind(); root.innerHTML = ""; M.profile(); await (path === "weak" ? drawWeak(qs) : drawToday()); M.backfill().then((n) => { if (n && here("#/study")) (path === "weak" ? drawWeak() : 0); }); }
   window.QCMeView = { render, study, advice, studyNav };
