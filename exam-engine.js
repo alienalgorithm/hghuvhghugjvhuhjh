@@ -5,6 +5,7 @@
  */
 (function () {
   const PROGRESS_PREFIX = "quancheng_paper_prog_v1_";
+  const ZP_PROGRESS_PREFIX = "quancheng_zp_prog_v1_";
   const WRONG_BOOK_KEY = "quancheng_wrong_book_v1";
   const FAV_Q_KEY = "quancheng_fav_q_v1";
   const PREFS_KEY = "quancheng_exam_prefs_v1";
@@ -172,7 +173,7 @@
       _subOverride = sub;
       try { return renderRichText(str); } finally { _subOverride = prev; }
     }
-    if (subjectNow() === "数学" && str != null && String(str).indexOf("$") !== -1) {
+    if ((subjectNow() === "数学" || (engineState.paper && engineState.paper._zongping && subjectNow() !== "英语")) && str != null && String(str).indexOf("$") !== -1) {
       const stash = [];
       const masked = String(str).replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, (m) => {
         const isDisp = m.startsWith("$$") && m.endsWith("$$") && m.length > 4;
@@ -577,12 +578,21 @@
 
 
   // ==================== 进度 & 错题本存储 ====================
-  function getProgressStorageKey(paperId) {
-    return `${PROGRESS_PREFIX}${paperId}`;
+  function getProgressStorageKey(paperId, isZp) {
+    const zp = isZp !== undefined ? Boolean(isZp) : Boolean(engineState.paper && engineState.paper.id === paperId && engineState.paper._zongping);
+    return `${zp ? ZP_PROGRESS_PREFIX : PROGRESS_PREFIX}${paperId}`;
   }
 
   function loadPaperProgress(paperId) {
-    return loadJSON(getProgressStorageKey(paperId), null);
+    return loadJSON(getProgressStorageKey(paperId, false), null);
+  }
+
+  function loadZpPaperProgress(paperId) {
+    return loadJSON(getProgressStorageKey(paperId, true), null);
+  }
+
+  function clearZpPaperProgress(paperId) {
+    try { localStorage.removeItem(getProgressStorageKey(paperId, true)); } catch {}
   }
 
   function savePaperProgress() {
@@ -708,6 +718,7 @@
   }
 
   function toggleFavQuestion(paper, sec, q) {
+    if (paper && paper._zongping) return false;
     const list = getFavQuestions();
     const { id } = questionIdentity(paper, sec, q);
     const idx = list.findIndex((it) => it.id === id);
@@ -743,6 +754,7 @@
   // 手动点击红圈 ✕ 才收录错题本（严格遵循：交卷批改不自动塞题，只有主动点红圈 ✕ 才进错题本）
   const SRS_DAYS = [1, 3, 7, 15];
   function addManualWrong(paper, sec, q) {
+    if (paper && paper._zongping) return;
     const list = getWrongBook();
     const map = new Map(list.map((it) => [it.id, it]));
     const now = Date.now();
@@ -794,6 +806,7 @@
   }
 
   function resolveManualWrong(paper, sec, q, mode) {
+    if (paper && paper._zongping) return;
     const { id, f, src, topic } = questionIdentity(paper, sec, q);
     const list = getWrongBook();
     const idx = list.findIndex((it) => it.id === id);
@@ -840,6 +853,7 @@
 
   // 交卷批改 / 核对本大题：仅统计判题广播（驱动薄弱诊断雷达、打卡与成绩走势）并在抗遗忘复习卷中推进已掌握进度，绝不自动向错题本塞入新错题！
   function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit, selfPaperStats) {
+    if (paper && paper._zongping) return 0;
     const map = new Map(getWrongBook().map((it) => [it.id, it]));
     let touched = false, srsUp = 0, srsDone = 0;
     const now = Date.now();
@@ -1947,23 +1961,24 @@
     const listenOnly = isListeningNoScript(sec);
     const hideAna = engineState.mock && !engineState.submitted;
     const mark = engineState.selfMarks[key];
-    const inWrong = isQuestionInWrongBook(engineState.paper, sec, q);
+    const isZpPaper = Boolean(engineState.paper && engineState.paper._zongping);
+    const inWrong = isZpPaper ? mark === "wrong" : isQuestionInWrongBook(engineState.paper, sec, q);
     const isOkOn = mark === "right";
     const isBadOn = mark === "wrong" && inWrong;
-    const isFavQ = isFavQuestion(engineState.paper, sec, q);
+    const isFavQ = isZpPaper ? false : isFavQuestion(engineState.paper, sec, q);
     let st = "", badge = "";
     if (isOkOn) {
       st = "is-ok";
       badge = `<span class="x-st is-ok">${ICO.check}已判对</span>`;
     } else if (isBadOn) {
       st = "is-bad";
-      badge = `<span class="x-st is-bad">${ICO.cross}已入错题本</span>`;
+      badge = `<span class="x-st is-bad">${ICO.cross}${isZpPaper ? "已标错" : "已入错题本"}</span>`;
     } else if (graded) {
       if (res.self && res.pending) badge = '<span class="x-st is-wait">看解析后点 ✓ / ✕ 自评</span>';
       else if (res.pending) badge = '<span class="x-st is-wait">答案待补录</span>';
       else if (res.correct) { st = "is-ok"; badge = `<span class="x-st is-ok">${ICO.check}正确</span>`; }
       else if (res.partial) { st = "is-part"; badge = `<span class="x-st is-part">${res.self ? "部分正确" : `漏选，得 ${res.partialPts} 分`}</span>`; }
-      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}答错（点 ✕ 收错题）</span>`; }
+      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}${isZpPaper ? "答错" : "答错（点 ✕ 收错题）"}</span>`; }
       else { st = "is-none"; badge = '<span class="x-st is-none">未作答</span>'; }
     }
     const visId = getQuestionVisualId(engineState.paper, sec, q);
@@ -1977,9 +1992,9 @@
     const stem = cut > 40 ? `<div class="x-st2"><div>${renderRichText(raw.slice(0, cut))}</div><div>${renderRichText(raw.slice(cut + 1))}</div></div>` : (open ? (x) => kStem(q, x) : renderRichText)(raw);
     const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
     const src = q.from ? `<button type="button" class="x-from" data-goto-src="${escapeHTML(`${q.from.paperId}::${q.from.secId}::${q.from.num}`)}">${escapeHTML(q.from.title)} · 第 ${escapeHTML(String(q.from.num))} 题</button>` : "";
-    const judgeGrp = `<div class="x-judge-grp" role="group" aria-label="自主批改与收藏">
-      ${hideAna ? "" : `<button type="button" class="x-jbtn is-ok-btn ${isOkOn ? "on" : ""}" data-judge-ok="${escapeHTML(key)}" aria-pressed="${isOkOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做对了" title="${isOkOn ? "取消做对标记" : "标记为做对了"}">${ICO.judgeOk}</button><button type="button" class="x-jbtn is-bad-btn ${isBadOn ? "on" : ""}" data-judge-bad="${escapeHTML(key)}" aria-pressed="${isBadOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做错了并收入错题本" title="${isBadOn ? "取消错题标记并移出错题本" : "标记为错题并收入错题本"}">${ICO.judgeBad}</button>`}
-      <button type="button" class="x-jbtn is-fav-btn ${isFavQ ? "on" : ""}" data-fav-q="${escapeHTML(key)}" aria-pressed="${isFavQ}" aria-label="${isFavQ ? "取消收藏第" : "收藏第"} ${escapeHTML(String(q.num))} 题" title="${isFavQ ? "取消收藏本题" : "收藏本题到收藏题库"}">${ICO.star}<span class="x-jbtn-t">${isFavQ ? "已收藏" : "收藏"}</span></button>
+    const judgeGrp = `<div class="x-judge-grp" role="group" aria-label="自主批改${isZpPaper ? "" : "与收藏"}">
+      ${hideAna ? "" : `<button type="button" class="x-jbtn is-ok-btn ${isOkOn ? "on" : ""}" data-judge-ok="${escapeHTML(key)}" aria-pressed="${isOkOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做对了" title="${isOkOn ? "取消做对标记" : "标记为做对了"}">${ICO.judgeOk}</button><button type="button" class="x-jbtn is-bad-btn ${isBadOn ? "on" : ""}" data-judge-bad="${escapeHTML(key)}" aria-pressed="${isBadOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做错了" title="${isBadOn ? (isZpPaper ? "取消错题标记" : "取消错题标记并移出错题本") : (isZpPaper ? "标记为错题" : "标记为错题并收入错题本")}">${ICO.judgeBad}</button>`}
+      ${isZpPaper ? "" : `<button type="button" class="x-jbtn is-fav-btn ${isFavQ ? "on" : ""}" data-fav-q="${escapeHTML(key)}" aria-pressed="${isFavQ}" aria-label="${isFavQ ? "取消收藏第" : "收藏第"} ${escapeHTML(String(q.num))} 题" title="${isFavQ ? "取消收藏本题" : "收藏本题到收藏题库"}">${ICO.star}<span class="x-jbtn-t">${isFavQ ? "已收藏" : "收藏"}</span></button>`}
     </div>`;
     const ctrl = write ? "" : renderControl(sec, q, key, userVal, res, open), ana = open ? renderAnswerPanel(sec, q, key, res) : "";
     // 选项（或填空框）至少要多宽才能和图并排，放不下时图排在上面；单位是字宽，按最长的选项算
@@ -2376,7 +2391,7 @@
       <div class="x-disp-r"><h4>背景</h4><div class="x-seg x-themes">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="t-${v} ${(p.theme || "light") === v ? "on" : ""}" data-pref-theme="${v}">${t}</button>`).join("")}</div></div>
       <div class="x-disp-r hide-m"><h4>阅读题布局</h4><div class="x-seg"><button type="button" class="${p.splitView ? "on" : ""}" data-pref-split="1">左文右题</button><button type="button" class="${p.splitView ? "" : "on"}" data-pref-split="0">上下排列</button></div></div>
       <div class="x-disp-r only-w"><h4>页面宽度</h4><div class="x-seg"><button type="button" class="${p.pageWidth === "mid" ? "" : "on"}" data-pref-width="full">铺满屏幕</button><button type="button" class="${p.pageWidth === "mid" ? "on" : ""}" data-pref-width="mid">居中</button></div></div>
-      ${paper.virtual ? "" : `<div class="x-disp-a only-m"><button type="button" class="btn" data-open-export="1">${ICO.down}下载试卷</button><button type="button" class="btn" data-fav-paper="1">${ICO.star}${isFav ? "取消收藏" : "收藏试卷"}</button></div>`}`;
+      ${paper.virtual ? "" : `<div class="x-disp-a only-m"><button type="button" class="btn" data-open-export="1">${ICO.down}下载试卷</button>${paper._zongping ? "" : `<button type="button" class="btn" data-fav-paper="1">${ICO.star}${isFav ? "取消收藏" : "收藏试卷"}</button>`}</div>`}`;
   }
   function currentFont(paper) {
     const p = engineState.prefs;
@@ -2408,15 +2423,15 @@
     const wrong = stats.gradable - stats.correct;
     const dur = paperMinutes(paper);
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
-    const canDrill = (t) => !["听力", "作文"].includes(t);
-    if (!stats.gradable) return `<section class="x-report"><h2>交卷了</h2><p class="x-rep-s">${self ? `${self} 道题写在纸上，对照解析自己判：做对点 ✓，做错点 ✕，点了 ✕ 的题会放进错题本。` : "这套卷子暂时没有答案，不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">重做一遍</button></div></section>`;
+    const canDrill = (t) => !paper._zongping && !["听力", "作文"].includes(t);
+    if (!stats.gradable) return `<section class="x-report"><h2>交卷了</h2><p class="x-rep-s">${self ? `${self} 道题写在纸上，对照解析自己判：做对点 ✓，做错点 ✕${paper._zongping ? "，记录独立保存在推荐生题库里。" : "，点了 ✕ 的题会放进错题本。"}` : "这套卷子暂时没有答案，不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">重做一遍</button></div></section>`;
     return `
       <section class="x-report">
         <div class="x-rep-top">
           <div class="x-ring" style="--p:${stats.accuracy}"><b>${stats.accuracy}<small>%</small></b><span>正确率</span></div>
           <div class="x-rep-t">
             <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
-            <p class="x-rep-s">用了 ${used} 分钟${dur ? `，考试时间是 ${dur} 分钟` : ""}。${blank > 0 ? `${blank} 道题没有做。` : ""}${self ? `${self} 道题写在纸上，对照解析自己判。` : ""}做错的题点 ✕，就放进错题本。</p>
+            <p class="x-rep-s">用了 ${used} 分钟${dur ? `，考试时间是 ${dur} 分钟` : ""}。${blank > 0 ? `${blank} 道题没有做。` : ""}${self ? `${self} 道题写在纸上，对照解析自己判。` : ""}${paper._zongping ? "本卷成绩独立保存，不与主试卷库混杂。" : "做错的题点 ✕，就放进错题本。"}</p>
             <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">做一张成绩图</button><button type="button" class="btn" data-exam-retry="1">重做一遍</button></div>
           </div>
         </div>
@@ -2482,7 +2497,7 @@
           <button type="button" class="btn" data-toggle-scratch="1" title="打草稿，也可以直接画在题目的图上"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>草稿纸</button>
           ${S.mock && !S.submitted ? "" : `<button type="button" class="btn ${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${S.showAllHandouts ? "收起全部解析" : "展开全部解析"}</button>`}
           <div class="x-pop-w"><button type="button" class="btn" data-pop="disp" aria-expanded="false">${ICO.text}显示</button><div class="x-pop" data-pop-box="disp" hidden>${disp}</div></div>
-          ${paper.virtual ? "" : `<button type="button" class="btn" data-open-export="1">${ICO.down}下载</button><button type="button" class="x-ic ${isFav ? "fav" : ""}" data-fav-paper="1" aria-label="${isFav ? "取消收藏" : "收藏试卷"}" title="${isFav ? "取消收藏" : "收藏试卷"}">${ICO.star}</button>`}
+          ${paper.virtual ? "" : `<button type="button" class="btn" data-open-export="1">${ICO.down}下载</button>${paper._zongping ? "" : `<button type="button" class="x-ic ${isFav ? "fav" : ""}" data-fav-paper="1" aria-label="${isFav ? "取消收藏" : "收藏试卷"}" title="${isFav ? "取消收藏" : "收藏试卷"}">${ICO.star}</button>`}`}
           ${S.submitted ? '<button type="button" class="btn" data-exam-retry="1">重做</button>' : '<button type="button" class="btn btn-primary" data-exam-submit="1">交卷</button>'}
         </div>
       </div></div>
@@ -2704,7 +2719,7 @@
   async function retryFullPaper() {
     const has = Object.values(engineState.answers).some((v) => String(v || "").trim());
     if (has && !(await UI.confirm({ title: "从头再做一遍？", body: "这次的记录会留在做题历史里，作文草稿和错题本不变。", ok: "重做", cancel: "取消", danger: true }))) return;
-    if (engineState.paper && !engineState.paper.virtual) {
+    if (engineState.paper && !engineState.paper.virtual && !engineState.paper._zongping) {
       const st = computePaperStats(engineState.paper, engineState.answers);
       if (st.answered > 0 || engineState.submitted) {
         const prev = loadPaperProgress(engineState.paper.id);
@@ -2763,7 +2778,7 @@
       drill: (v) => window.QCPractice && window.QCPractice.start({ subject: set.paper.subject, grade: set.paper.grade, topic: v.startsWith("阅读 · ") ? "阅读理解" : v, exclude: set.paper.id }),
       gotoSrc: (v) => { const [p, s, q] = v.split("::"); openPaper(p, s, q); },
       favPaper: () => { getBridge().toggleFavPaper(set.paper.id); const y = window.scrollY; renderExamWorkspace(); window.scrollTo({ top: y, behavior: "instant" }); },
-      openExport: () => { closeOverlays(); openExportModal(set.paper.id); },
+      openExport: () => { closeOverlays(); openExportModal(set.paper._zongping ? set.paper : set.paper.id); },
       closeSheet: () => closeOverlays(),
       openSheet: (v) => { root.querySelector(`[data-drawer="${v}"]`).hidden = false; document.body.classList.add("no-scroll"); },
       pop: (v, b) => { const box = root.querySelector(`[data-pop-box="${v}"]`), open = box.hidden; closeOverlays(); box.hidden = !open; b.setAttribute("aria-expanded", String(open)); },
@@ -2783,7 +2798,7 @@
           if (!done) { UI.toast("这一大题还没有作答，先做几道再核对"); return; }
           set.checkedSections.add(v);
           recordWrongQuestions(set.paper, v);
-          UI.toast("核对好了。做错的题点 ✕，放进错题本");
+          UI.toast(set.paper._zongping ? "核对好了，可对照逐题精讲自查" : "核对好了。做错的题点 ✕，放进错题本");
         }
         savePaperProgress();
         patchSection(v);
@@ -2813,15 +2828,16 @@
       judgeBad: (v) => {
         const hit = findQ(v);
         if (!hit) return;
-        const wasBad = set.selfMarks[v] === "wrong" && isQuestionInWrongBook(set.paper, hit.sec, hit.q);
+        const isZp = Boolean(set.paper && set.paper._zongping);
+        const wasBad = set.selfMarks[v] === "wrong" && (isZp || isQuestionInWrongBook(set.paper, hit.sec, hit.q));
         if (wasBad) {
           delete set.selfMarks[v];
           resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
-          UI.toast("取消了，也从错题本拿掉了");
+          UI.toast(isZp ? "已取消错题标记" : "取消了，也从错题本拿掉了");
         } else {
           set.selfMarks[v] = "wrong";
           addManualWrong(set.paper, hit.sec, hit.q);
-          UI.toast("放进错题本了");
+          UI.toast(isZp ? "已标记为错题" : "放进错题本了");
         }
         savePaperProgress();
         patchQuestion(v);
@@ -3145,6 +3161,17 @@
     enterPaper(paper, "", null, null);
     if (getBridge().onExamOpened) getBridge().onExamOpened(paper);
   }
+  // 推荐生专属试卷：进度独立存在 quancheng_zp_prog_v1_*，不混入主题库、错题本、收藏和做题历史
+  function openZongpingPaper(paper, targetSecId, targetQNum) {
+    if (!paper) return false;
+    openTicket++;
+    if (engineState.paper && engineState.paper !== paper) savePaperProgress();
+    paper._zongping = true;
+    window.QCCore.normalizePaper(paper);
+    enterPaper(paper, targetSecId || "", targetQNum, loadZpPaperProgress(paper.id));
+    if (getBridge().onExamOpened) getBridge().onExamOpened(paper);
+    return true;
+  }
 
   function hideVocabReturnPill() {
     const p = document.getElementById("vbReturnPill");
@@ -3331,7 +3358,7 @@
     const wrongBtn = document.getElementById("exportWrongBtn");
     if (sub) sub.textContent = nameOf(paper);
     if (wrongBtn) {
-      const prog = isObj ? null : loadPaperProgress(paper.id);
+      const prog = paper._zongping ? loadZpPaperProgress(paper.id) : isObj ? null : loadPaperProgress(paper.id);
       wrongBtn.classList.toggle("hidden", !(prog && prog.submitted && prog.correctCount < (prog.gradableCount === undefined ? prog.totalCount : prog.gradableCount)));
     }
     modal.classList.remove("hidden");
@@ -3452,7 +3479,7 @@
     UI.toast("正在准备下载");
     let paper = isObj ? paperOrId : (engineState.paper && engineState.paper.id === pid ? engineState.paper : null);
     try { if (!paper) paper = await window.QCData.load(pid); await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
-    const cur = !isObj && engineState.paper && engineState.paper.id === paper.id, saved = (cur || isObj) ? null : loadPaperProgress(paper.id);
+    const cur = engineState.paper && engineState.paper.id === paper.id, saved = cur ? null : paper._zongping ? loadZpPaperProgress(paper.id) : isObj ? null : loadPaperProgress(paper.id);
     const html = asPaper(paper, () => docPaper(paper, mode, cur ? engineState.answers : (saved && saved.answers) || {}, cur ? engineState.selfMarks : (saved && saved.selfMarks) || {}));
     const kind = docKind(paper, mode);
     try { await window.QCDocx.save(html, nameOf(paper), kind); } catch { UI.toast("没有下载成功，再试一次"); return; }
@@ -3525,8 +3552,8 @@
 
   window.QuanchengExamEngine = {
     renderAnswerFor, typesetMath, gradeSaved, evaluateQuestion,
-    getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
-    downloadPaperWord, downloadWrongBookWord, downloadFavQuestionsWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
+    getPaperProvenance, openPaper, openVirtual, openZongpingPaper, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
+    downloadPaperWord, downloadWrongBookWord, downloadFavQuestionsWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress, loadZpPaperProgress, clearZpPaperProgress,
     getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, isIdInWrongBook, addWrongFromSnapshot,
     getFavQuestions, saveFavQuestions, removeFavQuestion, updateFavQuestionNote, clearFavQuestions, isIdFavQuestion,
     getHistoryLog, saveHistoryLog, appendHistoryLog,
