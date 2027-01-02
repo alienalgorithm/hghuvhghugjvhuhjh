@@ -300,7 +300,7 @@
   // ==================== 薄弱点 ====================
   const where = (x) => (x.o ? know(x.sub, x.id) : "");
   const evid = (x) => (x.n ? `${[x.ex ? `考过 ${x.ex} 次` : "", x.n > x.ex ? `做过 ${x.n - x.ex} 题` : ""].filter(Boolean).join("，")}，得了 ${n1(x.got)}/${n1(x.full)} 分` : x.self ? "你自己选的" : "还没做过");
-  const lostT = (x) => (x.per < 0.5 ? "" : x.st === "few" ? `一套卷子大约考 ${n1(x.per)} 分` : x.lost >= 0.5 ? `每套卷子大约丢 ${n1(x.lost)} 分` : `一套卷子大约考 ${n1(x.per)} 分`);
+  const lostT = (x) => (x.per < 0.5 || x.est ? "" : x.st === "few" ? `一套卷子大约考 ${n1(x.per)} 分` : x.lost >= 0.5 ? `每套卷子大约丢 ${n1(x.lost)} 分` : `一套卷子大约考 ${n1(x.per)} 分`);
   const weakLine = (x) => `<li>${where(x) ? `<a href="${where(x)}">${esc(x.nm)}</a>` : `<b>${esc(x.nm)}</b>`}<span>${x.sub}，${evid(x)}</span><em>${x.self ? "你自己排的" : lostT(x)}</em></li>`;
   const best = (ov, n) => ov.subs.filter((a) => !a.off).flatMap((a) => a.pts.filter((x) => x.o && (x.st === "weak" || x.st === "mid")).map((x) => [x, x.gph * a.f])).sort((a, b) => (b[0].self ? 1 : 0) - (a[0].self ? 1 : 0) || b[1] - a[1]).slice(0, n).map((x) => x[0]);
   const W = { sub: "", all: false };
@@ -353,17 +353,30 @@
   }
 
   // ==================== 倒计时页面里的安排 ====================
-  async function advice(box) {
-    box.innerHTML = `<section class="xf-sec"><h2>这段时间怎么学</h2><div>${wait}</div></section>`;
-    let ov; try { ov = await M.overview(); } catch { box.innerHTML = ""; return; } if (!box.isConnected) return;
-    const ph = ov.phase, p = M.plan(), sh = M.share(ov), rd = M.roadmap(ov), blank = !ov.subs.some((s) => s.n || s.exams), b = best(ov, 6), top = b.length >= 3 ? b : ov.subs.filter((a) => !a.off).flatMap((a) => a.pts.filter((x) => x.o).slice(0, 2).map((x) => [x, x.gph * a.f])).sort((x, y) => y[1] - x[1]).slice(0, 6).map((x) => x[0]);
-    const rows = ov.subs.map((a) => ({ a, lost: a.pts.reduce((n, x) => n + x.lost, 0), m: Math.round(((sh.find((x) => x.sub === a.sub) || { w: 0 }).w * p.min * 7) / 10) * 10 })).sort((x, y) => y.m - x.m || y.lost * y.a.f - x.lost * x.a.f);
-    const list = (l) => `<ul class="me-do">${l.map((x) => `<li>${x}</li>`).join("")}</ul>`, when = (r) => (r.from === r.to ? day(r.from, false) : `${day(r.from, false)}到${day(r.to, false)}`);
-    box.innerHTML = `${sec("这段时间怎么学", `<p class="xf-big">${esc(ph.t)}：${esc(ph.say)}</p>${list(ph.do)}<p class="xf-warn">${esc(ph.not)}</p>
-      <details class="xf-fold"><summary>别的时候怎么学</summary><div class="me-ph2">${M.PHASE.slice().reverse().filter((x) => x !== ph).map((x) => `<div><h3>${esc(x.t)}</h3><p>${esc(x.say)}</p>${list(x.do)}<p class="is-n">${esc(x.not)}</p></div>`).join("")}</div></details>`)}
+  // e：看哪一场（countdown-view.js 里 compute 算出来的一场），c：这个年级所有的考试。每一场都有自己的方案：考什么、现在做什么、后面每一段做什么、哪一科先花时间、哪些知识点分多
+  const SHOWN = { bg: ["生物", "地理"], zp: ["语文", "数学", "英语", "物理", "化学"], zk: ["语文", "数学", "英语", "物理", "化学", "道法", "历史"] };
+  const big1 = (x) => (x.t === "作文" && x.sub === "语文" ? "作文" : x.nm);
+  // 从今天到考试那天，按剩下的天数分成几段，每段写上日期和中间的考试
+  function stages(e, c) {
+    const N = e.daysLeft, P = M.PHASE, at = (n) => M.plus(M.today(), N - n), far = N > 330, y = (s, t) => far && s.slice(0, 4) !== t;
+    return P.map((p, i) => { const lo = i ? P[i - 1].to + 1 : 0, hi = Math.min(p.to, N); if (hi < lo) return null; const from = at(hi), to = at(lo); return { p, t: p.k === "today" && N ? "考试那天" : p.t, when: from === to ? day(from, y(from)) : `${day(from, y(from))}到 ${day(to, y(to, from.slice(0, 4)))}`, mid: c.next.filter((x) => x !== e && M.iso(x.date) >= from && M.iso(x.date) <= to && x.daysLeft < N) }; }).filter(Boolean).reverse();
+  }
+  async function advice(box, e, c) {
+    box.innerHTML = `<section class="xf-sec"><h2>怎么准备</h2><div>${wait}</div></section>`;
+    let ov; try { ov = await M.overview(e); } catch { box.innerHTML = ""; return; } if (!box.isConnected) return;
+    const now = e === c.main, near = c.next[0], see = SHOWN[ov.key], subs = ov.subs.filter((a) => !see || see.includes(a.sub)), mine = Object.assign({}, ov, { subs });
+    const ph = ov.phase, p = M.plan(), sh = M.share(ov), early = ov.grade !== "九年级" && (ov.key === "zk" || (ov.key === "bg" && ov.grade === "七年级")), skip = now || e === near ? 0 : near.daysLeft + 1, rd = early ? null : M.roadmap(mine, skip), learn = e.ahead, blank = !subs.some((s) => s.n || s.exams), b = best(mine, 40).filter((x) => x.self || x.per >= 0.5).slice(0, 6), top = b.length >= 3 ? b : subs.filter((a) => !a.off).flatMap((a) => a.pts.filter((x) => x.o && x.per >= 0.5).slice(0, subs.length < 3 ? 3 : 2).map((x) => [x, x.gph * a.f])).sort((x, y) => y[1] - x[1]).slice(0, 6).map((x) => x[0]);
+    const rows = subs.map((a) => ({ a, lost: a.pts.reduce((n, x) => n + x.lost, 0), m: Math.round(((sh.find((x) => x.sub === a.sub) || { w: 0 }).w * p.min * 7) / 10) * 10 })).sort((x, y) => y.m - x.m || y.lost * y.a.f - x.lost * x.a.f);
+    const list = (l) => `<ul class="me-do">${l.map((x) => `<li>${x}</li>`).join("")}</ul>`, when = (r) => (r.from === r.to ? day(r.from, false) : `${day(r.from, false)}到 ${day(r.to, false)}`), st = stages(e, c), later = st.slice(1);
+    const big = subs.filter((a) => a.exact).map((a) => [a.sub, a.pts.filter((x) => x.per >= 2).sort((x, y) => y.per - x.per).slice(0, 4)]).filter((x) => x[1].length), lack = subs.filter((a) => !a.exact).map((a) => a.sub);
+    const kind = { mid1: "期中", mid2: "期中", fin1: "期末", fin2: "期末", m1: "一模", m2: "二模", zk: "中考和模拟考", zp: "中考和模拟考", bg: "八年级下学期" }[ov.key] || "";
+    box.innerHTML = `${sec("怎么准备", `<p class="xf-big">${esc(e.about)}</p>${near !== e ? `<p class="kp-p">最近的一场是<a href="#/countdown?e=${near.key}">${esc(near.name)}</a>，${near.daysLeft ? `还有 ${near.daysLeft} 天` : "就是今天"}，先准备它。</p>` : ""}`)}
+      ${sec("现在做什么", `<p class="xf-big">${esc(ph.t)}：${esc(ph.say)}</p>${list(ph.do)}<p class="xf-warn">${esc(ph.not)}</p>`)}
+      ${later.length ? sec("后面怎么安排", `<ol class="cd-st${e.daysLeft > 330 ? " is-y" : ""}">${later.map((x) => `<li><details><summary><b>${x.when}</b><span>${esc(x.t)}：${esc(x.p.say)}${x.mid.length ? `<em>这一段里有${x.mid.map((m) => esc(m.name)).join("、")}</em>` : ""}</span></summary><div>${list(x.p.do)}<p>${esc(x.p.not)}</p></div></details></li>`).join("")}</ol>${e.sure ? "" : `<p class="xf-note">按 ${day(M.iso(e.date), e.daysLeft > 330)}考试算的。日子定下来以后，填到下面“自己加一场”里，会重新排。</p>`}`) : ""}
       ${sec("哪一科先花时间", `${blank ? '<p class="kp-p">还没有你的成绩，下面先按一般情况排。<a href="#/me/add">记一次成绩</a>，就会按你自己的情况重新排。</p>' : ""}<table class="xf-tb me-tb"><thead><tr><th>学科</th><th>现在大约</th><th>每套卷子丢</th><th>每周给它</th></tr></thead><tbody>${rows.map(({ a, lost, m }) => `<tr><td><a href="#/study/weak?s=${encodeURIComponent(a.sub)}">${a.sub}</a></td><td data-t="现在大约">${a.avg === null ? "还没有成绩" : `得 ${Math.round(a.avg * 100)}%`}</td><td data-t="每套卷子丢">${a.avg === null ? "看不出来" : `${Math.round(lost)} 分`}</td><td data-t="每周给它">${a.off ? "没排" : m ? `<b>${m} 分钟</b>` : ph.band ? "先不排" : "看一遍要记住的"}</td></tr>`).join("")}</tbody></table><p class="xf-note">按每天 ${p.min} 分钟算的，<a href="#/study">要改点这里</a>。排在前面的，是同样花一小时能多拿分最多的学科，不一定是分最低的学科。</p>`)}
-      ${top.length ? sec("先补这几个", `<ol class="me-wl is-n">${top.map(weakLine).join("")}</ol><div class="wd-act is-s"><a class="btn btn-primary" href="#/study">开始今天的</a><a class="btn" href="#/study/weak">所有薄弱点</a></div>`) : ""}
-      ${rd && rd.rows.length ? sec("到考试为止的安排", `<p class="kp-p">一共补 ${rd.n} 个知识点。${ov.days > 7 ? "每个周末留出时间做一套卷子，把成绩记下来，后面的安排会跟着变。" : ""}</p><ol class="me-rd">${rd.rows.map((r, i) => `<li${i > 3 ? " hidden" : ""}><b>${when(r)}</b><span>${r.l.map((x) => `<a href="${where(x) || "#/study"}">${x.sub}<i>${esc(x.nm)}</i></a>`).join("")}</span></li>`).join("")}<li><b>${rd.last[0] === rd.last[1] ? day(rd.last[0], false) : `${day(rd.last[0], false)}到${day(rd.last[1], false)}`}</b><span class="is-t">${rd.tail === 1 ? "只看要记住的和做错的题，不做新题，早点睡。" : "不学新的了。把要记住的过一遍，错题再看一遍，最后一天早点睡。"}</span></li></ol>${rd.rows.length > 4 ? `<button type="button" class="btn" data-more-rd>看后面 ${rd.rows.length - 4} 段</button>` : ""}`) : ""}`;
+      ${big.length ? sec("分最多的知识点", `<p class="kp-p">${early ? `${ov.key === "zk" ? "中考" : "这场考试"}要考、你现在这个年级已经在学的，按分多少排。现在学牢，以后不用再补。` : `把济南往年的${kind}卷子一题一题加起来，一套大约考这么多分。`}</p><ul class="cd-k">${big.map(([s, l]) => `<li><b>${s}</b><p>${l.map((x) => `<span>${where(x) ? `<a href="${where(x)}">${esc(big1(x))}</a>` : esc(big1(x))}<i>${n1(x.per)} 分</i></span>`).join("")}</p></li>`).join("")}</ul>${lack.length ? `<p class="xf-note">${lack.join("、")}往年的${kind}卷子还不多，先不列。</p>` : ""}`) : ""}
+      ${top.length ? sec(learn ? "先看这几个" : "先补这几个", `<ol class="me-wl is-n">${top.map(weakLine).join("")}</ol><div class="wd-act is-s">${now ? '<a class="btn btn-primary" href="#/study">开始今天的</a>' : ""}<a class="btn" href="#/study/weak">所有薄弱点</a></div>`) : ""}
+      ${rd && rd.rows.length ? sec("到考试为止的安排", `<p class="kp-p">${skip ? `先把${esc(near.name)}考好，考完从 ${day(M.plus(M.today(), skip), false)}开始。` : ""}一共${learn ? "学" : "补"} ${rd.n} 个知识点。${ov.days > 7 ? "每个周末留出时间做一套卷子，把成绩记下来，后面的安排会跟着变。" : ""}</p><ol class="me-rd">${rd.rows.map((r, i) => `<li${i > 3 ? " hidden" : ""}><b>${when(r)}</b><span>${r.l.map((x) => `<a href="${where(x) || "#/study"}">${x.sub}<i>${esc(x.nm)}</i></a>`).join("")}</span></li>`).join("")}<li><b>${rd.last[0] === rd.last[1] ? day(rd.last[0], false) : `${day(rd.last[0], false)}到 ${day(rd.last[1], false)}`}</b><span class="is-t">${rd.tail === 1 ? "只看要记住的和做错的题，不做新题，早点睡。" : "不学新的了。把要记住的过一遍，错题再看一遍，最后一天早点睡。"}</span></li></ol>${rd.rows.length > 4 ? `<button type="button" class="btn" data-more-rd>看后面 ${rd.rows.length - 4} 段</button>` : ""}`) : ""}`;
     const m = box.querySelector("[data-more-rd]"); if (m) m.onclick = () => { box.querySelectorAll(".me-rd li[hidden]").forEach((x) => { x.hidden = false; }); m.remove(); };
   }
 
