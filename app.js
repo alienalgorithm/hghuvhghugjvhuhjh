@@ -548,14 +548,15 @@
     ["#/study", "飞速进步", "飞速进步", '<path d="M4 17l5.5-5.5 3.5 3.5L20 7.5M14.5 7.5H20V13"/>'],
     ["#/schools", "济南学府", "济南学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
     ["#/zongping", "推荐生", "推荐生", '<circle cx="12" cy="9" r="5.2"/><path d="M9.2 13.5L7.8 21l4.2-2.2L16.2 21l-1.4-7.5"/>'],
+    ["#/xsc", "小升初", "小升初", '<path d="M4 18V8l8-4 8 4v10M9 18v-5h6v5"/>'],
     ["#/wrong", "错题本", "错题本", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],
     ["#/fav", "收藏", "收藏", '<path d="M12 3.8l2.5 5.1 5.6.8-4.1 4 .96 5.6L12 16.6l-4.96 2.7.96-5.6-4.1-4 5.6-.8z"/>'],
     ["#/vocab", "单词本", "单词本", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'],
     ["#/countdown", "考试倒计时", "倒计时", '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.6 1.6M9.5 2.8h5"/>'],
     ["#/me", "我的", "我的", '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.700-5.700 7.5-5.700s6.700 1.900 7.5 5.700"/>']
   ];
-  // 手机屏幕窄：这 5 个收进底栏的“更多”里
-  const IN_MORE = ["#/zujuan", "#/schools", "#/zongping", "#/wrong", "#/fav"];
+  // 手机屏幕窄：这 6 个收进底栏的“更多”里
+  const IN_MORE = ["#/zujuan", "#/schools", "#/zongping", "#/xsc", "#/wrong", "#/fav"];
   let base = "#/";
   function drawNav() {
     const w = E.getWrongBook().filter((x) => !x.ok).length, fq = E.getFavQuestions().length + favs.size, v = window.QuanchengVocab ? window.QuanchengVocab.count() : 0, z = window.QCZujuan ? window.QCZujuan.count() : 0;
@@ -570,13 +571,19 @@
   let cur = null, internal = 0, pendingVocabReturn = null, vocabAt = "#/vocab";
   function route() {
     const h = location.hash || "#/", parts = h.slice(2).split("?")[0].split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
-    if (cur && !cur.startsWith("#/p/") && !cur.startsWith("#/zongping/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
+    if (cur && !cur.startsWith("#/p/") && !cur.startsWith("#/zongping/p/") && !cur.startsWith("#/xsc/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
     const from = cur; cur = h;
     if (parts[0] === "p" && parts[1]) { E.openPaper(parts[1], parts[2] || "", parts[3]); return; }
     if (parts[0] === "zongping" && parts[1] === "p" && parts[2]) {
       base = "#/zongping";
       drawNav();
       if (window.QCZongping && window.QCZongping.openPaper) window.QCZongping.openPaper(parts[2], parts[3] || "", parts[4]);
+      return;
+    }
+    if (parts[0] === "xsc" && parts[1] === "p" && parts[2]) {
+      base = "#/xsc";
+      drawNav();
+      if (window.QCXsc && window.QCXsc.openPaper) window.QCXsc.openPaper(parts[2], parts[3] || "", parts[4]);
       return;
     }
     if (parts[0] === "share" && parts[1]) {
@@ -590,12 +597,12 @@
     if (parts[0] === "practice") { const q = new URLSearchParams(h.split("?")[1] || ""); const to = `#/knowledge${q.get("s") ? "/" + encodeURIComponent(q.get("s")) : ""}`; history.replaceState(null, "", to); route(); return; }
     if (parts[0] === "study" && parts[1] === "countdown") { history.replaceState(null, "", "#/countdown"); route(); return; }
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
-    base = { history: "#/history", knowledge: "#/knowledge", countdown: "#/countdown", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
+    base = { history: "#/history", knowledge: "#/knowledge", countdown: "#/countdown", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", xsc: "#/xsc", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
     if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
     const voc = base === "#/vocab"; if (voc) vocabAt = h;
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": () => window.QCMeView.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/xsc": () => window.QCXsc && window.QCXsc.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": () => window.QCMeView.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 济南本地题库" : navHit ? `${navHit[1]} - 济南本地题库` : "备考冲刺与诊断 - 济南本地题库";
     if (base === "#/vocab" && pendingVocabReturn) {
@@ -604,7 +611,7 @@
       requestAnimationFrame(() => { if (window.QuanchengVocab && window.QuanchengVocab.returnFromTrace) window.QuanchengVocab.returnFromTrace(vr); });
       return;
     }
-    const y = from && (from.startsWith("#/p/") || from.startsWith("#/zongping/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
+    const y = from && (from.startsWith("#/p/") || from.startsWith("#/zongping/p/") || from.startsWith("#/xsc/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
     requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
   }
   const TITLE = document.title;
@@ -615,7 +622,7 @@
     toggleFavPaper: (id) => { id = String(id); const on = !favs.has(id); on ? favs.add(id) : favs.delete(id); save(KEY.fav, [...favs]); drawNav(); UI.toast(on ? "收藏好了" : "取消收藏了"); return on; },
     showToast: UI.toast,
     setView: (v) => go(v === "vocab" ? "#/vocab" : "#/"),
-    onExamOpened: (p) => { document.title = `${C.typo(E.cleanPaperTitle(p.title))} - 济南本地题库`; const h = p._zongping ? `#/zongping/p/${p.id}` : `#/p/${p.id}`; if (!p.virtual && location.hash !== h && !location.hash.startsWith(h + "/")) { history.pushState(null, "", h); cur = h; internal++; } },
+    onExamOpened: (p) => { document.title = `${C.typo(E.cleanPaperTitle(p.title))} - 济南本地题库`; const h = p._xsc ? `#/xsc/p/${p.id}` : p._zongping ? `#/zongping/p/${p.id}` : `#/p/${p.id}`; if (!p.virtual && location.hash !== h && !location.hash.startsWith(h + "/")) { history.pushState(null, "", h); cur = h; internal++; } },
     onExamClosed: () => {}, onProgressChanged: () => {}, onWrongBookChanged: () => drawNav(),
     returnToVocab: (ctx) => {
       internal = 0;
@@ -626,6 +633,10 @@
     },
     leaveExam: () => {
       const curP = E.getCurrentPaper();
+      if (curP && curP._xsc) {
+        go("#/xsc");
+        return;
+      }
       if (curP && curP._zongping) {
         const backZp = (window.QCZongping && window.QCZongping.backHash && window.QCZongping.backHash()) || "#/zongping/bank";
         go(backZp);

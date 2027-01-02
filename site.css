@@ -464,9 +464,9 @@ var { font-family: "QC Math", "KaTeX_Math", "Times New Roman", serif; font-style
   .nav a.on::after { inset: auto 7px -1px; }
   .pref-chip { font-size: 13px; padding: 0 7px 0 10px; }
 }
-/* 平板竖着拿：一排放不下 11 个栏目，和手机一样放到最下面 */
+/* 平板竖着拿：一排放不下 12 个栏目，和手机一样放到最下面 */
 @media (min-width: 721px) and (max-width: 920px) {
-  .nav { position: fixed; inset: auto 0 0; z-index: 35; height: auto; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 0; padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--line); }
+  .nav { position: fixed; inset: auto 0 0; z-index: 35; height: auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0; padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--line); }
   .nav svg { display: block; width: 19px; height: 19px; } .nav .nav-d { display: none; } .nav .nav-m { display: block; }
   .nav a { flex-direction: column; justify-content: center; gap: 3px; min-height: 50px; padding: 0; font-size: 12px; } .nav a.on::after { display: none; }
   .nav i { position: absolute; top: 3px; left: calc(50% + 7px); min-width: 17px; height: 17px; padding: 0 4px; border-radius: 99px; background: var(--brand); color: var(--on-brand); font-size: 11px; font-weight: 600; line-height: 17px; text-align: center; box-shadow: 0 0 0 1.5px var(--card); pointer-events: none; }
@@ -489,7 +489,7 @@ var { font-family: "QC Math", "KaTeX_Math", "Times New Roman", serif; font-style
   .nav { position: fixed; inset: auto 0 0; z-index: 35; height: auto; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0; padding: 5px 4px calc(5px + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--line); } .nav svg { display: block; width: 21px; height: 21px; } .nav .nav-d { display: none; } .nav .nav-m { display: block; } .nav a, .nav .nav-more { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 48px; padding: 0; font-size: 11.5px; letter-spacing: 0; white-space: nowrap; } .nav a.on::after { display: none; }
   .nav i { position: absolute; top: 1px; left: calc(50% + 6px); min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: var(--brand); color: var(--on-brand); font-size: 10.5px; font-weight: 600; line-height: 16px; text-align: center; box-shadow: 0 0 0 1.5px var(--card); pointer-events: none; }
   .nav .is-in { display: none; } .nav .nav-more { color: var(--ink2); } .nav .nav-more.on, .nav.open .nav-more { color: var(--brand); font-weight: 600; } .nav.open .is-in { position: fixed; right: 12px; bottom: calc(70px + env(safe-area-inset-bottom) + var(--n) * 50px); z-index: 2; display: flex; flex-direction: row; justify-content: flex-start; gap: 14px; width: 190px; min-height: 50px; padding: 0 20px; font-size: 16px; } .nav.open .is-in i { position: static; margin-left: auto; box-shadow: none; }
-  .nav.open::before { content: ""; position: fixed; right: 12px; bottom: calc(64px + env(safe-area-inset-bottom)); width: 190px; height: 262px; border-radius: 16px; background: var(--card); box-shadow: var(--pop); }
+  .nav.open::before { content: ""; position: fixed; right: 12px; bottom: calc(64px + env(safe-area-inset-bottom)); width: 190px; height: 312px; border-radius: 16px; background: var(--card); box-shadow: var(--pop); }
   .page { padding: 18px 0 100px; } .page-t h1 { font-size: 22px; } .site-f { padding-bottom: 96px; }
   .search input { height: 48px; font-size: 16px; } .search > svg { top: 14px; } .search .x-ic { top: 5px; }
   .filters { margin: 12px 0 18px; } .frow { grid-template-columns: 1fr; } .frow > span { display: none; } .fopts { margin: 0 -10px; gap: 0; } .fopts button { min-height: 40px; padding: 0 10px; } .f-sep { display: none; }
@@ -1617,8 +1617,8 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 }
 /* ==================== 我的、今天要做的、薄弱点到这里 ==================== */
 
-/* 换成“济南本地题库 + 网址”的商标以后，901～1060 宽的顶栏放不下，收紧一点 */
-@media (min-width: 901px) and (max-width: 1060px) { .site-h .wrap { gap: 10px; } .brand { gap: 7px; } .brand img { height: 42px; } .nav a { padding: 0 5px; font-size: 13px; } .nav a.on::after { inset: auto 5px -1px; } .pref-chip { padding: 0 5px 0 9px; font-size: 13px; } }
+/* 换成“济南本地题库 + 网址”的商标以后，921～1140 宽的顶栏放不下 12 栏，收紧一点 */
+@media (min-width: 921px) and (max-width: 1140px) { .site-h .wrap { gap: 8px; } .brand { gap: 6px; } .brand img { height: 40px; } .nav a { padding: 0 5px; font-size: 13px; } .nav a.on::after { inset: auto 5px -1px; } .pref-chip { padding: 0 5px 0 8px; font-size: 12.5px; } }
 
 /* ---------- 英语语法：拆句子、时间轴、合句、树、造句、单句练习（gram-view.js） ---------- */
 .kg-c { --k: var(--ink3); display: inline-grid; justify-items: center; gap: 3px; } .kg-c b { padding: 0 2px 2px; border-bottom: 3px solid var(--k); font: 500 20px/1.5 var(--en); color: var(--ink); } .kg-c i { font-size: 14px; line-height: 1.5; font-style: normal; color: var(--ink2); white-space: nowrap; }
@@ -1683,7 +1683,7 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 .zp-sub-banner b { font-size: 15.5px; color: var(--ink); }
 .zp-sub-banner span { font-size: 14px; line-height: 1.7; color: var(--ink2); }
 @media (max-width: 760px) {
-  .zp-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zp-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .zp-head-act { width: 100%; } .zp-head-act .btn { flex: 1; text-align: center; }
   .zp-fp .xf-fr { grid-template-columns: 1fr; padding: 6px 0; } .zp-fp .xf-fr > span { margin-bottom: 4px; }
   .zp-iso-note { display: none; }
