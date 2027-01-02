@@ -2,7 +2,7 @@
  * 学情数据（没有界面）：档案、成绩、每道题的对错、薄弱点、提分计划。界面在 me-view.js，倒计时页面也用它。
  * 全部存在浏览器里，不上传：
  *   quancheng_user_pref_v1   档案：name 姓名、school 学校、birth 出生年月、grade 年级、gy 填年级的那个学年、district 区
- *   quancheng_scores_v1      成绩：[{id,date,sub,type,name,full,got,pid,q:{"大题|题号":[得分,满分]},t:[[知识点,得分,满分]],avg,rank,at}]
+ *   quancheng_scores_v1      成绩：[{id,date,sub,type,name,full,got,pid,p:[[题型,得分或 null（没填）,满分]],tp:题型照着哪套卷子列的,q:{"大题|题号":[得分,满分]},t:[[知识点,得分,满分]],avg,rank,at}]
  *   quancheng_marks_v1       站内做过的题：{"试卷|大题|题号":[[对了百分之几, 哪一天], …最近两次]}
  *   quancheng_plan_v1        计划：min 每天几分钟、off 不排的学科、pick 自己选的薄弱点、st 每个知识点学到哪一步、day 今天的任务
  * 判断薄弱点的办法写在 交接文件.md 第十六节，改算法以前先看那里。
@@ -96,7 +96,65 @@
     const r = { by, n: ok.length }; memo.set(mk, r); return r;
   }
 
+  // ---------- 题型 ----------
+  // 每套卷子的题型和分值在 data/parts.js（tools/parts.js 生成）。题型名和题库里的一样，显示的时候换成卷子上常见的叫法
+  let parts = null;
+  const needParts = async () => (parts = parts || (await D.parts()));
+  const SHOW = { 英语: { "还原选句（七选五）": "七选五", 作文: "书面表达" } }, partName = (sub, k) => (SHOW[sub] || {})[k] || k;
+  const KIND = { 期中: "mid", 期末: "final", 月考: "mon", 单元测验: "unit", 一模: "ym1", 二模: "ym2", 三模: "ym3", 中考: "zk" };
+  const partsFor = (pid) => {
+    if (!parts || !parts.p[pid]) return null; const l = parts.p[pid].map(([t, n, no, s]) => ({ k: parts.t[t], n, no, s }));
+    // 卷子里没有听力题的，后面从第 21 题开始，听力就是前 20 题
+    const h = l.find((x) => x.k === "听力" && !x.no), m = Math.min(...l.map((x) => parseInt(x.no, 10) || 999)); if (h && m > 1 && m < 40) h.no = `1～${m - 1}`; return l;
+  };
+  const partKinds = (sub) => { const m = new Map(); window.QC_INDEX.papers.forEach((p) => { if (p.subject === sub && parts.p[p.id]) parts.p[p.id].forEach((x) => m.set(x[0], (m.get(x[0]) || 0) + 1)); }); return [...m].filter((x) => x[1] > 2).sort((a, b) => b[1] - a[1]).map((x) => parts.t[x[0]]); };
+  // 题型照着哪套卷子列：同年级、同一种考试、同一个区、日期近的排前面；没填区的，先挑最常见的样子
+  function shapes(sub, r, n) {
+    const F = window.QCFind, g = r.g || gradeAt(r.date), d = profile().district || "", y = +r.date.slice(0, 4), m = +r.date.slice(5, 7), down = m >= 2 && m <= 7, k = KIND[r.type], bad = new Set(parts.x), sig = (id) => parts.p[id].map((x) => `${x[0]}:${x[1]}`).sort().join();
+    const l = window.QC_INDEX.papers.filter((p) => p.subject === sub && !p.same && parts.p[p.id] && !bad.has(p.id)), same = l.filter((p) => p.grade === g), cnt = {}; same.forEach((p) => { const s = sig(p.id); cnt[s] = (cnt[s] || 0) + 1; });
+    return l.map((p) => { const t = F.info(p); return [p, (p.grade === g ? 50 : 0) + (k && t.kind === k ? 30 : 0) + (d && t.ds.includes(d) ? 18 : 0) + Math.max(0, 16 - Math.abs(t.y * 12 + t.mo - y * 12 - m)) + (t.down === down ? 10 : 0) + ((cnt[sig(p.id)] || 0) / (same.length || 1)) * (d ? 6 : 24)]; }).sort((a, b) => b[1] - a[1]).slice(0, n || 12).map((x) => x[0]);
+  }
+  // 一次成绩里每种题型得了几分：自己填的优先；没填全、又记过每题得分的，按每题得分加起来
+  const partOf = (pid) => { const m = new Map(); (partsFor(pid) || []).forEach((x) => x.s.forEach(([sec, l]) => { if (!l) m.set(`${sec}|`, x.k); else l.split(",").forEach((n) => m.set(`${sec}|${n}`, x.k)); })); return (sec, num) => m.get(`${sec}|${num}`) || m.get(`${sec}|`); };
+  function partsIn(r) {
+    const p = (r.p || []).filter((x) => x[1] !== null && x[2] > 0); if (p.length && (p.length === r.p.length || !r.q)) return p;
+    if (!r.q || !r.pid || !parts) return p; const of = partOf(r.pid), m = new Map();
+    Object.entries(r.q).forEach(([k, [got, full]]) => { const [sec, num] = k.split("|"), t = of(sec, num); if (!t || !full) return; const x = m.get(t) || [t, 0, 0]; x[1] += got; x[2] += full; m.set(t, x); });
+    return [...m.values()].map((x) => [x[0], Math.round(x[1] * 10) / 10, Math.round(x[2] * 10) / 10]);
+  }
+  // 每种题型的掌握程度：考试填的题型分，加上站内做过的题。算法和知识点一样，只是一种题型一次就有十几分，分量按分值算、不封顶到 12 分
+  async function types(sub, grade, key) {
+    const mk = `y|${sub}|${grade}|${key}|${today()}`; if (memo.has(mk)) return memo.get(mk); await needParts();
+    const sc = scores().filter((x) => x.sub === sub), ev = {}, add = (k, v, full, day, src, ref) => (ev[k] = ev[k] || []).push({ v, full, day, src, ref, w: (Math.min(40, Math.max(2, full)) / 4) * decay(day) * (src === "exam" ? 1.4 : 1) }), had = new Set();
+    sc.forEach((r) => { const l = partsIn(r); if (l.length && r.pid) had.add(r.pid); l.forEach(([k, got, full]) => add(k, got / full, full, r.date, "exam", r.id)); });
+    const of = {}, mine = new Set(window.QC_INDEX.papers.filter((p) => p.subject === sub).map((p) => p.id));
+    Object.entries(marks()).forEach(([k, l]) => { const [pid, sec, num] = k.split("|"); if (!mine.has(pid) || had.has(pid)) return; of[pid] = of[pid] || partOf(pid); const t = of[pid](sec, num); if (t) l.forEach((x) => add(t, x[0] / 100, 2, x[1], "site", k)); });
+    const ps = scope(sub, grade, key).filter((p) => parts.p[p.id] && !parts.x.includes(p.id)), per = {}; ps.forEach((p) => { const a = partsFor(p.id), all = a.reduce((n, x) => n + x.n, 0); a.forEach((x) => { per[x.k] = (per[x.k] || 0) + ((x.n / all) * FULL[sub]) / ps.length; }); });
+    const W = (l) => l.reduce((a, x) => a + x.w, 0), V = (l) => l.reduce((a, x) => a + x.w * x.v, 0), E = Object.values(ev).flat(), prior = W(E) > 2 ? V(E) / W(E) : sc.length ? rate(sc[0]) : 0.7;
+    const list = [...new Set([...Object.keys(per), ...Object.keys(ev)])].map((k) => {
+      const l = ev[k] || [], w = W(l), ex = l.filter((x) => x.src === "exam").sort((a, b) => (a.day < b.day ? 1 : -1)), site = new Set(l.filter((x) => x.src === "site").map((x) => x.ref)).size, s = (V(l) + 1.5 * prior) / (w + 1.5), n = ex.length, st = !n && site < 5 ? "few" : w < 1 ? "few" : s < 0.62 ? "weak" : s < 0.8 ? "mid" : "ok", f = per[k] || (ex[0] || {}).full || 0;
+      return { sub, k, id: `t-${k}`, nm: partName(sub, k), per: f, n, site, raw: w ? V(l) / w : null, s, st, lost: f * (1 - s), drop: w ? (ex[0] ? ex[0].full : f) * (1 - V(l) / w) : 0, last: ex[0] ? [ex[0].v * ex[0].full, ex[0].full, ex[0].day] : null, diff: n > 1 ? ex[0].v - ex[1].v : null };
+    }).filter((x) => x.per >= 0.5 || x.n || x.site);
+    const sure = list.filter((x) => x.st !== "few"), res = { sub, list: list.sort((a, b) => (a.st === "few" ? 1 : 0) - (b.st === "few" ? 1 : 0) || a.s - b.s || b.per - a.per), exams: list.some((x) => x.n), weak: sure.sort((a, b) => a.s - b.s)[0] || null, most: sure.slice().sort((a, b) => Math.round((b.drop - a.drop) * 10) || a.s - b.s)[0] || null };
+    memo.set(mk, res); return res;
+  }
+  // 这种题型的真题：同年级的。英语和有整篇材料的按篇，别的按大题
+  function partRows(sub, k) {
+    const g = profile().grade, all = window.QC_INDEX.papers.filter((p) => p.subject === sub && !p.same && parts.p[p.id]), same = all.filter((p) => p.grade === g), go = (l) => l.flatMap((p) => (partsFor(p.id) || []).filter((x) => x.k === k).flatMap((x) => x.s.flatMap(([sec, ns]) => (!ns ? [{ paperId: p.id, secId: sec, num: "" }] : [...new Map(ns.split(",").map((n) => [(n.match(/^\d+/) || [n])[0], n])).entries()].map(([b]) => ({ paperId: p.id, secId: sec, num: ns.split(",").find((n) => (n.match(/^\d+/) || [n])[0] === b) }))))));
+    const a = g ? go(same) : []; return a.length >= 4 ? a : go(all);
+  }
+  const SIZE = { 选择题: 10, 单选题: 10, 多选题: 5, 填空题: 6, 计算题: 4, 几何题: 3, 作图题: 4, 积累与运用: 6, 默写: 2, 压轴题: 1 };
+  const partSize = (sub, k) => (sub === "英语" ? (k === "阅读理解" ? 2 : 1) : SIZE[k] || (sub === "语文" ? 1 : 2));
+  // 听力要有录音的卷子，作文看写法和范文：直接去那套卷子的那一部分
+  function partLink(sub, k) {
+    if (k !== "听力" && k !== "作文" && k !== "读后续写") return ""; const u = profile(), seen = (id) => localStorage.getItem("quancheng_paper_prog_v1_" + id) !== null;
+    const l = window.QC_INDEX.papers.filter((p) => p.subject === sub && !p.same && parts.p[p.id] && (k === "听力" ? /l/.test(p.f || "") : /w/.test(p.f || "") || sub === "语文")).map((p) => [p, (partsFor(p.id) || []).find((x) => x.k === k && x.s.length), (p.grade === u.grade ? 40 : 0) + (seen(p.id) ? -50 : 0) + (u.district && window.QCFind.districts(p).includes(u.district) ? 10 : 0) + (+p.year || 2020) - 2020]).filter((x) => x[1]).sort((a, b) => b[2] - a[2])[0];
+    return l ? `#/p/${encodeURIComponent(l[0].id)}/${encodeURIComponent(l[1].s[0][0])}` : "";
+  }
+
   // ---------- 薄弱点 ----------
+  // 只填了题型分、没填每题得分的：一种题型正好就是一个知识点的，也拿来判断知识点
+  const SAME = { 英语: { 读后续写: "作文", 汉译英: "词汇与句子" }, 语文: { 默写: "古诗文名句默写", 作文: "作文" }, 数学: { 圆: "圆", 解直角三角形: "锐角三角函数" } };
   /**
    * 每做一道题就是一条证据：得了百分之几 × 这道题的分量。
    * 分量 = 分值（2～12 分）÷ 4 × 新旧（75 天减一半）× 来源（学校考试 1.4，站内做题 1）。
@@ -108,7 +166,7 @@
     const d = await ready(sub), at = new Map(), en = sub === "英语", list = d.list.filter((o) => !String(o.key).startsWith("__"));
     list.forEach((o) => o.rows.forEach((r) => at.set(`${r.paperId}|${r.secId}|${r.num}`, [o.key, r.pts || 0])));
     (bank.w || []).forEach((r) => at.set(`${bank.p[r[0]]}|${r[1]}|`, [r[2], 0]));
-    const ev = {}, add = (t, v, full, day, src, ref) => (ev[t] = ev[t] || []).push({ v, full, day, src, ref, w: (Math.min(12, Math.max(2, full || 3)) / 4) * decay(day) * (src === "exam" ? 1.4 : 1) });
+    const ev = {}, add = (t, v, full, day, src, ref, max) => (ev[t] = ev[t] || []).push({ v, full, day, src, ref, w: (Math.min(max || 12, Math.max(2, full || 3)) / 4) * decay(day) * (src === "exam" ? 1.4 : 1) });
     const find = (pid, sec, num) => at.get(`${pid}|${sec}|${num}`) || at.get(`${pid}|${sec}|`);
     const full1 = new Set(scores().filter((r) => r.pid && r.q).map((r) => r.pid)), ids = new Set(window.QC_INDEX.papers.filter((p) => p.subject === sub && !full1.has(p.id)).map((p) => p.id)); // 成绩里填过每题得分的卷子，不再算一遍站内的
     Object.entries(marks()).forEach(([k, l]) => { const [pid, sec, num] = k.split("|"); if (!ids.has(pid)) return; const h = find(pid, sec, num); if (h) l.forEach((x, i) => add(h[0], x[0] / 100, en ? 2 : h[1] || 3, x[1], "site", { pid, sec, num, old: i })); });
@@ -116,6 +174,7 @@
     sc.forEach((r) => {
       Object.entries(r.q || {}).forEach(([k, [got, full]]) => { const [sec, num] = k.split("|"), h = find(r.pid, sec, num); if (h && full) add(h[0], got / full, full, r.date, "exam", { pid: r.pid, sec, num, rec: r.id }); });
       (r.t || []).forEach(([t, got, full]) => { if (full) add(t, got / full, full, r.date, "exam", { rec: r.id }); });
+      if (!r.q) (r.p || []).forEach(([k, got, full]) => { const t = (SAME[sub] || {})[k] || (en ? k : ""); if (t && got !== null && full) add(t, got / full, full, r.date, "exam", { rec: r.id, part: k }, 40); });
     });
     const W = (l) => l.reduce((a, x) => a + x.w, 0), V = (l) => l.reduce((a, x) => a + x.w * x.v, 0), allE = Object.values(ev).flat();
     const tw = sc.reduce((a, r) => a + decay(r.date), 0), tv = sc.reduce((a, r) => a + decay(r.date) * rate(r), 0), ew = W(allE), ev0 = V(allE);
@@ -123,15 +182,17 @@
     const names = [...list.map((o) => o.key), ...["听力", "作文"].filter((t) => wt.by[t])];
     const pts = names.map((t) => {
       const o = list.find((x) => x.key === t) || (sub === "语文" && t === "作文" ? d.list.filter((x) => x.key === "__cn_writing").sort((x, y) => ((plan().st[`${sub}|${x.id}`] || {}).k >= 3) - ((plan().st[`${sub}|${y.id}`] || {}).k >= 3))[0] : null) || null, l = ev[t] || [], w = W(l), s = (V(l) + 1.5 * prior) / (w + 1.5), n = new Set(l.map((x) => (x.ref.pid ? `${x.ref.pid}|${x.ref.sec}|${x.ref.num}` : x.ref.rec))).size, id = o ? o.id : t;
-      const got = l.reduce((a, x) => a + x.v * (x.full || 3), 0), full = l.reduce((a, x) => a + (x.full || 3), 0), raw = w ? V(l) / w : null, self = pk.includes(`${sub}|${id}`);
+      const ex = new Set(l.filter((x) => x.ref.part).map((x) => x.ref.rec)).size, got = l.reduce((a, x) => a + x.v * (x.full || 3), 0), full = l.reduce((a, x) => a + (x.full || 3), 0), raw = w ? V(l) / w : null, self = pk.includes(`${sub}|${id}`);
       const st = n < 3 && w < 2.5 ? (self ? "weak" : "few") : s < 0.62 ? "weak" : s < 0.8 ? "mid" : self ? "mid" : "ok";
       const per = wt.by[t] || 0;
-      return Object.assign({ sub, id, t, nm: t === "作文" && o ? o.name : t, o, n, got, full, raw, s: self ? Math.min(s, 0.6) : s, st, per, self, ev: l }, value(t, per, self ? Math.min(s, 0.6) : s, st, avg === null));
+      return Object.assign({ sub, id, t, nm: en ? partName(sub, t) : t === "作文" && o ? o.name : t, o, n, ex, got, full, raw, s: self ? Math.min(s, 0.6) : s, st, per, self, ev: l }, weakFirst(value(t, per, self ? Math.min(s, 0.6) : s, st, avg === null), ex && s));
     });
     const res = { sub, grade, avg, n: allE.length, exams: sc.length, pts: pts.sort((a, b) => b.gph - a.gph || b.per - a.per), papers: wt.n, seen: pts.filter((p) => p.n).reduce((a, p) => a + p.per, 0) / (pts.reduce((a, p) => a + p.per, 0) || 1), guess: pts.reduce((a, p) => a + p.per * p.s, 0) / (pts.reduce((a, p) => a + p.per, 0) || 1) };
     memo.set(mk, res); return res;
   }
   // 补一个知识点：大约能多拿几分、要花几分钟、每小时拿几分。半懂不懂的最划算，完全不会的要多花时间，已经会的没多少可拿；占分多的内容也多，时间跟着长
+  // 考试填过分的题型，弱的先练：阅读 40 分得 32 分，丢得再多也排在只得一半的完形后面
+  const weakFirst = (v, s) => (s ? Object.assign(v, { gph: v.gph * Math.min(1, 2 * (1 - s)) }) : v);
   function value(t, per, s, st, blank) {
     const lost = per * (1 - s), back = s < 0.35 ? 0.45 : s < 0.85 ? 0.6 : 0.3, base = s < 0.35 ? 70 : s < 0.65 ? 50 : s < 0.85 ? 35 : 25;
     const min = t === "作文" ? 240 : t === "听力" ? 150 : Math.round((base * Math.min(1.6, Math.max(0.75, Math.sqrt(per / 5)))) / 5) * 5;
@@ -174,6 +235,12 @@
     const g = profile().grade, en = o.rows.every((r) => r.num === ""), by = [(r) => (!r.big || en) && (!g || r.p.grade === g) && (step < 2 || r.ex || g !== "九年级"), (r) => !r.big || en, () => true];
     return by.map((f) => o.rows.filter(f)).find((l) => l.length >= (en ? 1 : 8)) || o.rows;
   }
+  const isType = (id) => /^t-/.test(id);
+  // 所有学科里，又弱、丢分又多的题型。英语的题型在知识点里就有，用那边的编号，不重复排
+  async function weakType(ov, no) {
+    const l = (await Promise.all(ov.subs.filter((a) => !a.off && a.exams).map((a) => types(a.sub, ov.grade, ov.key).then((t) => t.list.filter((x) => x.n && (x.st === "weak" || x.st === "mid") && !partLink(a.sub, x.k)).map((x) => { const o = a.sub === "英语" && a.pts.find((y) => y.o && y.t === ((SAME.英语)[x.k] || x.k)); return Object.assign({}, x, { id: o ? o.id : x.id, v: x.lost * (1 - x.s) * a.f }); })).catch(() => [])))).flat();
+    return l.filter((x) => !no(`${x.sub}|${x.id}`)).sort((a, b) => b.v - a.v)[0];
+  }
   // 考试、时间、学科、自己选的和成绩有变化，今天没做的就重新排
   const sigOf = (p) => { const c = target(), l = scores(); return [c.main.key, c.main.dateText, c.grade, p.min, p.off.join(), p.pick.join(), l.length, Math.max(0, ...l.map((x) => x.up || x.at || 0))].join("|"); };
   async function todayTasks(force, swap) {
@@ -181,11 +248,13 @@
     if (!force && p.day && p.day.d === t && p.day.sig === sig) return { ov, p, list: p.day.l };
     const keep = p.day && p.day.d === t ? p.day.l.filter((x) => x.ok) : [], skip = [...((p.day && p.day.d === t && p.day.skip) || []), ...(swap && p.day ? p.day.l.filter((x) => !x.ok && x.step === 0).map((x) => `${x.sub}|${x.id}`) : [])], l = keep.slice(), had = (k) => l.some((x) => `${x.sub}|${x.id}` === k), b = ov.phase.band;
     let used = l.reduce((n, x) => n + x.min, 0);
-    const add = (sub, id, name, step) => { l.push({ sub, id, name, step, min: STEP[step].min }); used += STEP[step].min; };
+    const add = (sub, id, name, step, tip) => { l.push({ sub, id, name, step, min: STEP[step].min, tip }); used += STEP[step].min; };
     if (b) {
       Object.entries(p.st).filter(([k, s]) => s.due && s.due <= t && s.k < 3 && !had(k) && !p.off.includes(k.split("|")[0])).sort((x, y) => (x[1].due < y[1].due ? -1 : 1)).forEach(([k, s]) => { if (used < p.min) add(...k.split("|"), s.name, s.k); });
       // 自己排进计划的先做，最多占一半时间
-      p.pick.filter((k) => !had(k) && !skip.includes(k) && !(p.st[k] || {}).k && !p.off.includes(k.split("|")[0])).forEach((k) => { const [s1, id] = k.split("|"), a = ov.subs.find((x) => x.sub === s1), q = a && a.pts.find((y) => y.id === id); if (q && used < p.min / 2) add(s1, id, q.nm, 0); });
+      p.pick.filter((k) => !had(k) && !skip.includes(k) && !(p.st[k] || {}).k && !p.off.includes(k.split("|")[0])).forEach((k) => { const [s1, id] = k.split("|"), a = ov.subs.find((x) => x.sub === s1), q = a && (isType(id) ? { nm: partName(s1, id.slice(2)) } : a.pts.find((y) => y.id === id)); if (q && used < p.min / 2) add(s1, id, q.nm, 0, isType(id) ? "你自己排的" : ""); });
+      // 考试里最弱的题型，一天排一种
+      if (used + STEP[0].min <= p.min && !l.some((x) => x.ty)) { const w = await weakType(ov, (k) => had(k) || skip.includes(k) || (p.st[k] || {}).k); if (w) { add(w.sub, w.id, w.nm, 0, `这种题你得 ${Math.round(w.raw * 100)}%`); l[l.length - 1].ty = 1; } }
       // 最近七天哪一科学得比该学的少，就先排哪一科
       const sh = share(ov), did = {}, wk = plus(t, -6); Object.entries(p.st).forEach(([k, s]) => (s.log || []).forEach((g) => { if (g[0] >= wk) { const s1 = k.split("|")[0]; did[s1] = (did[s1] || 0) + (g[3] === 0 ? 20 : 10); } })); l.filter((x) => !x.ok).forEach((x) => { did[x.sub] = (did[x.sub] || 0) + x.min; });
       while (used < p.min && sh.length) { const sum = Object.values(did).reduce((a, n) => a + n, 0) + 20, x = sh.slice().sort((c, e) => e.w - (did[e.sub] || 0) / sum - (c.w - (did[c.sub] || 0) / sum))[0], q = x.a.pts.find((y) => y.o && y.s >= b[0] && (y.s <= b[1] || y.self) && y.per >= 1 && !skip.includes(`${y.sub}|${y.id}`) && !had(`${y.sub}|${y.id}`) && !(p.st[`${y.sub}|${y.id}`] || {}).k); if (q) { add(q.sub, q.id, q.nm, 0); did[q.sub] = (did[q.sub] || 0) + 20; } else sh.splice(sh.indexOf(x), 1); }
@@ -198,7 +267,7 @@
   // 从任务或者知识点页面开始练：交卷以后自动记到计划里。有要自己判分的题，等全部判完再记
   const startDoing = (x) => put(K.doing, Object.assign({ at: Date.now(), m: {} }, x));
   function doingEvent(d) {
-    const x = ls(K.doing, null), p = d.paper; if (!x || !p || !p.virtual || Date.now() - x.at > 4 * 3600e3) return;
+    const x = ls(K.doing, null), p = d.paper; if (!x || !p || !p.virtual || p.title !== x.name || Date.now() - x.at > 4 * 3600e3) return; // 中途去练了别的题，不能算到这件事上
     const key = (f) => `${f.paperId}|${f.secId}|${f.num}`; x.m = x.m || {};
     (d.records || []).forEach((r) => { x.m[`${r.paperId}|${r.secId}|${r.qNum}`] = r.correct ? 1 : r.partial ? 0.5 : 0; });
     if (d.isFullSubmit) x.sent = 1;
@@ -262,5 +331,5 @@
   }
 
   profile();                                                                                       // 一打开就看看要不要升年级
-  window.QCMe = { GRADES, SUBJECTS, FULL, PHASE, STEP, iso, today, toD, plus, gap, profile, saveProfile, age, schoolYear, scores, putScore, delScore, rate, photos, ready, analyse, overview, share, todayTasks, startDoing, stepDone, taskDone, addMarks, roadmap, stepSeen, lostOf, rowsFor, gradeAt, papersFor, probe, isZk, togglePick, plan, savePlan, subjects, phase, target, backfill, clear: () => memo.clear(), marks };
+  window.QCMe = { KIND, needParts, partName, partsFor, partKinds, shapes, partsIn, types, partRows, partSize, partLink, isType, GRADES, SUBJECTS, FULL, PHASE, STEP, iso, today, toD, plus, gap, profile, saveProfile, age, schoolYear, scores, putScore, delScore, rate, photos, ready, analyse, overview, share, todayTasks, startDoing, stepDone, taskDone, addMarks, roadmap, stepSeen, lostOf, rowsFor, gradeAt, papersFor, probe, isZk, togglePick, plan, savePlan, subjects, phase, target, backfill, clear: () => memo.clear(), marks };
 })();

@@ -100,7 +100,7 @@
     pending.set(id, job);
     return job;
   }
-  let bankJob = null, zujuanJob = null, memoJob = null, schoolsJob = null, hsJob = null, admJob = null, quotaJob = null;
+  let bankJob = null, partsJob = null, zujuanJob = null, memoJob = null, schoolsJob = null, hsJob = null, admJob = null, quotaJob = null;
   window.QCData = {
     index: IDX, load, get: (id) => byId.get(id),
     vis(ill, map) {
@@ -108,6 +108,7 @@
       Object.keys(map || {}).forEach((k) => { MAP[k] = Object.assign(MAP[k] || {}, map[k]); });
     },
     bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.fv.bank}`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
+    parts: () => partsJob || (partsJob = script(`data/parts.js?v=${IDX.fv.parts}`).then(() => window.QC_PARTS, (e) => { partsJob = null; throw e; })),
     zujuan: () => zujuanJob || (zujuanJob = script(`data/zujuan.js?v=${IDX.fv.zujuan}`).then(() => window.QC_ZUJUAN, (e) => { zujuanJob = null; throw e; })),
     memorize: () => memoJob || (memoJob = script(`data/memorize.js?v=${IDX.fv.memorize}`).then(() => window.QC_MEMORIZE, (e) => { memoJob = null; throw e; })),
     schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.fv.schools}`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
