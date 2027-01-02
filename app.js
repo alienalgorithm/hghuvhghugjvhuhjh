@@ -47,11 +47,11 @@
     return `<span class="st going"><b>${g.answeredCount}/${g.totalCount}</b>做到这里</span>`;
   }
   function row(p) {
-    const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], fav = favs.has(p.id), f = p.f || "";
+    const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], z = C.shownSize(p), fav = favs.has(p.id), f = p.f || "";
     const tags = [f.includes("l") ? { t: "有听力" } : null, f.includes("s") ? { t: "有精讲" } : null, f.includes("t") ? { t: "有逐句翻译" } : null, f.includes("p") ? { t: "部分答案待补" } : null].filter(Boolean);
     return `<li class="prow s-${esc(p.subject)}"><span class="subj">${esc(p.subject)}</span>
       <div><h3><a href="#/p/${esc(p.id)}">${esc(m.title)}</a></h3>
-        <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((x) => `<em>${x.t}</em>`).join("")}</p></div>
+        <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${z.mins} 分钟</span>` : ""}${p.totalScore ? `<span>${z.full} 分</span>` : ""}${tags.map((x) => `<em>${x.t}</em>`).join("")}</p></div>
       <div class="pst">${status(p)}<button type="button" class="x-ic" data-dl="${esc(p.id)}" aria-label="下载《${esc(m.title)}》" title="下载">${E.ICO.down}</button><button type="button" class="x-ic ${fav ? "fav" : ""}" data-fav="${esc(p.id)}" aria-pressed="${fav}" aria-label="${fav ? "取消收藏" : "收藏"}《${esc(m.title)}》" title="${fav ? "取消收藏" : "收藏"}">${E.ICO.star}</button></div></li>`;
   }
   const pass = (p, skip) => {

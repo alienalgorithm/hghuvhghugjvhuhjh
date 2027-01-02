@@ -16,8 +16,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市东南片区（历城/高新/章丘等）联考统考",
   "examDate": "2026年1月",
   "examType": "八年级上册期末质量检测真题",
-  "totalScore": 130,
-  "examTime": "笔试 95 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026真题",
     "东南片区",
@@ -28,6 +29,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市东南片区（历城/高新等）八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、七选五、补全对话、完形填空、阅读填空、汉译英、书面表达，共 65 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1 分，满分 20 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "What are you reading?"
+            },
+            {
+              "key": "B",
+              "text": "When does it end?"
+            },
+            {
+              "key": "C",
+              "text": "How was your vacation?"
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "You're welcome."
+            },
+            {
+              "key": "B",
+              "text": "That sounds great."
+            },
+            {
+              "key": "C",
+              "text": "It's a great idea."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are you free tomorrow?"
+            },
+            {
+              "key": "B",
+              "text": "Can you see me?"
+            },
+            {
+              "key": "C",
+              "text": "Do you have any idea?"
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "He won't go there."
+            },
+            {
+              "key": "B",
+              "text": "They were not late."
+            },
+            {
+              "key": "C",
+              "text": "We can't swim."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Add some salt and sugar."
+            },
+            {
+              "key": "B",
+              "text": "Mix the eggs in a bowl."
+            },
+            {
+              "key": "C",
+              "text": "Cut them into pieces."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 6,
+          "stem": "How does Linda's father go to work?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By subway."
+            },
+            {
+              "key": "B",
+              "text": "By car."
+            },
+            {
+              "key": "C",
+              "text": "By bus."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 7,
+          "stem": "How many tomatoes do they need?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Two."
+            },
+            {
+              "key": "B",
+              "text": "Three."
+            },
+            {
+              "key": "C",
+              "text": "Four."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 8,
+          "stem": "What is Peter going to be?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A teacher."
+            },
+            {
+              "key": "B",
+              "text": "A fireman."
+            },
+            {
+              "key": "C",
+              "text": "A musician."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 9,
+          "stem": "How was Emma's holiday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Great."
+            },
+            {
+              "key": "B",
+              "text": "Terrible."
+            },
+            {
+              "key": "C",
+              "text": "Boring."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 10,
+          "stem": "What is the relationship between the two speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mother and son."
+            },
+            {
+              "key": "B",
+              "text": "Brother and sister."
+            },
+            {
+              "key": "C",
+              "text": "Father and daughter."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 11,
+          "stem": "When is Eric going to take art lessons?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Every Friday."
+            },
+            {
+              "key": "B",
+              "text": "Every Saturday."
+            },
+            {
+              "key": "C",
+              "text": "Every Sunday."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 12,
+          "stem": "How long does Eric plan to practice drawing every day?",
+          "options": [
+            {
+              "key": "A",
+              "text": "For 15 minutes."
+            },
+            {
+              "key": "B",
+              "text": "For 30 minutes."
+            },
+            {
+              "key": "C",
+              "text": "For an hour."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 13,
+          "stem": "What's Eric's first art lesson about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Drawing animals."
+            },
+            {
+              "key": "B",
+              "text": "Drawing flowers."
+            },
+            {
+              "key": "C",
+              "text": "Drawing trees."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 14,
+          "stem": "Which sport is Becky's favourite?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Baseball."
+            },
+            {
+              "key": "B",
+              "text": "Soccer."
+            },
+            {
+              "key": "C",
+              "text": "Ping-pong."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 15,
+          "stem": "Who will Becky ask to be her baseball coach?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her uncle."
+            },
+            {
+              "key": "B",
+              "text": "Her PE teacher."
+            },
+            {
+              "key": "C",
+              "text": "A professional coach."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 16,
+          "stem": "What is Nancy's dream?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Being a doctor."
+            },
+            {
+              "key": "B",
+              "text": "Being a writer."
+            },
+            {
+              "key": "C",
+              "text": "Being a teacher."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 17,
+          "stem": "Who cares about nature?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nancy."
+            },
+            {
+              "key": "B",
+              "text": "John."
+            },
+            {
+              "key": "C",
+              "text": "Daniel."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 18,
+          "stem": "What's Daniel's prediction?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The weather will be hotter."
+            },
+            {
+              "key": "B",
+              "text": "There will be fewer trees."
+            },
+            {
+              "key": "C",
+              "text": "The future will be better."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 19,
+          "stem": "In Mandy's opinion, where will people live in the future?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the sea."
+            },
+            {
+              "key": "B",
+              "text": "In outer space."
+            },
+            {
+              "key": "C",
+              "text": "On the moon."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        },
+        {
+          "num": 20,
+          "stem": "What does the text talk about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Students' dream jobs."
+            },
+            {
+              "key": "B",
+              "text": "The importance of dreams."
+            },
+            {
+              "key": "C",
+              "text": "Predictions about the future."
+            }
+          ],
+          "answer": "",
+          "score": 1
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 · A篇",

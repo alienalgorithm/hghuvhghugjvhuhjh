@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "examDate": "2026年1月",
   "examType": "八年级上册期末真题",
-  "totalScore": 120,
-  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026期末",
     "天桥区",
@@ -26,6 +27,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市天桥区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "What chores did Ann do?"
+            },
+            {
+              "key": "B",
+              "text": "How do you make soup?"
+            },
+            {
+              "key": "C",
+              "text": "When will the movie start?"
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Shall we hang out together?"
+            },
+            {
+              "key": "B",
+              "text": "Do they look the same?"
+            },
+            {
+              "key": "C",
+              "text": "Is Julie talking on the phone?"
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I took an art lesson."
+            },
+            {
+              "key": "B",
+              "text": "Harry will be the winner."
+            },
+            {
+              "key": "C",
+              "text": "Tom is good at badminton."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "How delicious it tastes!"
+            },
+            {
+              "key": "B",
+              "text": "What luck we have!"
+            },
+            {
+              "key": "C",
+              "text": "How quickly plants grow!"
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "We shouldn't give up."
+            },
+            {
+              "key": "B",
+              "text": "It won't rain tomorrow."
+            },
+            {
+              "key": "C",
+              "text": "Julie doesn't invite me."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "What will Eric do this weekend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Go camping."
+            },
+            {
+              "key": "B",
+              "text": "Go swimming."
+            },
+            {
+              "key": "C",
+              "text": "Go shopping."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "What does Peter want to be?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A pilot."
+            },
+            {
+              "key": "B",
+              "text": "A musician."
+            },
+            {
+              "key": "C",
+              "text": "A doctor."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "How did Alan like the festival?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Terrible."
+            },
+            {
+              "key": "B",
+              "text": "Great."
+            },
+            {
+              "key": "C",
+              "text": "Relaxing."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "Which ingredient do they need to put now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Green onions."
+            },
+            {
+              "key": "B",
+              "text": "Some salt."
+            },
+            {
+              "key": "C",
+              "text": "Black pepper."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "Who is better for the host?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emily."
+            },
+            {
+              "key": "B",
+              "text": "Emma."
+            },
+            {
+              "key": "C",
+              "text": "John."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "Why was Daisy unhappy at the beginning?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She was a poor cook."
+            },
+            {
+              "key": "B",
+              "text": "She forgot to buy a gift."
+            },
+            {
+              "key": "C",
+              "text": "Her mother was always busy."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "What is Daisy's mom's job?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A nurse."
+            },
+            {
+              "key": "B",
+              "text": "A cook."
+            },
+            {
+              "key": "C",
+              "text": "A teacher."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "What food does Daisy plan to make?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Beef and fruit."
+            },
+            {
+              "key": "B",
+              "text": "Salad and hamburgers."
+            },
+            {
+              "key": "C",
+              "text": "Chicken and hamburgers."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "When does Daisy decide to make the meal?",
+          "options": [
+            {
+              "key": "A",
+              "text": "This evening."
+            },
+            {
+              "key": "B",
+              "text": "Tomorrow afternoon."
+            },
+            {
+              "key": "C",
+              "text": "Tomorrow morning."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "What are the speakers mainly talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A birthday gift."
+            },
+            {
+              "key": "B",
+              "text": "A family dinner."
+            },
+            {
+              "key": "C",
+              "text": "A cooking lesson."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "How old was Linda when she took up singing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "8."
+            },
+            {
+              "key": "B",
+              "text": "14."
+            },
+            {
+              "key": "C",
+              "text": "15."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "How did Linda feel when she sang?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nervous."
+            },
+            {
+              "key": "B",
+              "text": "Glad."
+            },
+            {
+              "key": "C",
+              "text": "Tired."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "What made Linda want to be a singer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her love of singing."
+            },
+            {
+              "key": "B",
+              "text": "Her living habits."
+            },
+            {
+              "key": "C",
+              "text": "Her beautiful voice."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "What is Linda going to do in the future?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Study in foreign countries."
+            },
+            {
+              "key": "B",
+              "text": "Help poor children."
+            },
+            {
+              "key": "C",
+              "text": "Learn to play instruments."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "What will Linda do if her dream fails?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Attend concerts."
+            },
+            {
+              "key": "B",
+              "text": "Join a dance club."
+            },
+            {
+              "key": "C",
+              "text": "Keep singing."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 A篇",

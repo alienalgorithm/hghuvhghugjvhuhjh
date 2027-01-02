@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市天桥区教研室",
   "examDate": "2026年1月",
   "examType": "七年级上册期末真题",
-  "totalScore": 120,
-  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026真题",
     "天桥区",
@@ -26,6 +27,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市天桥区七年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "My birthday is in August."
+            },
+            {
+              "key": "B",
+              "text": "Teng Fei loves sports."
+            },
+            {
+              "key": "C",
+              "text": "I can run fast."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ella doesn't like math."
+            },
+            {
+              "key": "B",
+              "text": "He isn't from the US."
+            },
+            {
+              "key": "C",
+              "text": "Peter can't swim."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are you Yaming?"
+            },
+            {
+              "key": "B",
+              "text": "Is there a music hall?"
+            },
+            {
+              "key": "C",
+              "text": "Can you play the piano?"
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Let's go to class."
+            },
+            {
+              "key": "B",
+              "text": "Please sit down."
+            },
+            {
+              "key": "C",
+              "text": "Have fun, boys."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "When is your birthday?"
+            },
+            {
+              "key": "B",
+              "text": "Whose erhu is this?"
+            },
+            {
+              "key": "C",
+              "text": "Where is the library?"
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "When does Bob usually get to school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 7:30."
+            },
+            {
+              "key": "B",
+              "text": "At 8:00."
+            },
+            {
+              "key": "C",
+              "text": "At 8:30."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "What does John's father like doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Riding."
+            },
+            {
+              "key": "B",
+              "text": "Swimming."
+            },
+            {
+              "key": "C",
+              "text": "Fishing."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "Where is Ms Gao's office?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In teachers' building."
+            },
+            {
+              "key": "B",
+              "text": "On sports field."
+            },
+            {
+              "key": "C",
+              "text": "Behind student center."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "What is Binbin's favourite subject?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Biology."
+            },
+            {
+              "key": "B",
+              "text": "English."
+            },
+            {
+              "key": "C",
+              "text": "Geography."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "How much does the boy spend on the birthday cake?",
+          "options": [
+            {
+              "key": "A",
+              "text": "105 yuan."
+            },
+            {
+              "key": "B",
+              "text": "85 yuan."
+            },
+            {
+              "key": "C",
+              "text": "60 yuan."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What time does Lucy get up today?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 6:00."
+            },
+            {
+              "key": "B",
+              "text": "At 6:30."
+            },
+            {
+              "key": "C",
+              "text": "At 7:00."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "How does Lucy go to school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By car."
+            },
+            {
+              "key": "B",
+              "text": "By bus."
+            },
+            {
+              "key": "C",
+              "text": "By bike."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "What does Lucy do on the bus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Study English."
+            },
+            {
+              "key": "B",
+              "text": "Eat breakfast."
+            },
+            {
+              "key": "C",
+              "text": "Listen to music."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "How long does Lucy exercise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "For two hours."
+            },
+            {
+              "key": "B",
+              "text": "For one hour."
+            },
+            {
+              "key": "C",
+              "text": "For half an hour."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "How is Lucy's day now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nice."
+            },
+            {
+              "key": "B",
+              "text": "Hard."
+            },
+            {
+              "key": "C",
+              "text": "Boring."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "Where is Leo from?",
+          "options": [
+            {
+              "key": "A",
+              "text": "China."
+            },
+            {
+              "key": "B",
+              "text": "Canada."
+            },
+            {
+              "key": "C",
+              "text": "France."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "What does Leo's father look like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tall with brown glasses."
+            },
+            {
+              "key": "B",
+              "text": "Tall with black hair."
+            },
+            {
+              "key": "C",
+              "text": "Short with blue hat."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "What does Leo's mother like doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reading."
+            },
+            {
+              "key": "B",
+              "text": "Gardening."
+            },
+            {
+              "key": "C",
+              "text": "Drawing."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "How old is Leo's sister?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eight."
+            },
+            {
+              "key": "B",
+              "text": "Nine."
+            },
+            {
+              "key": "C",
+              "text": "Ten."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "What do you think of Leo's family?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Small and funny."
+            },
+            {
+              "key": "B",
+              "text": "Big and helpful."
+            },
+            {
+              "key": "C",
+              "text": "Small but warm."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 · A篇",

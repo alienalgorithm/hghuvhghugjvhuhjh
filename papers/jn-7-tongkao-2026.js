@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市高新区教研室",
   "examDate": "2026年1月",
   "examType": "七年级上册期末真题",
-  "totalScore": 120,
-  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026真题",
     "高新区",
@@ -26,6 +27,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市高新区七年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "This is my uncle's farm."
+            },
+            {
+              "key": "B",
+              "text": "I like history."
+            },
+            {
+              "key": "C",
+              "text": "She can play the violin."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Is this your brother?"
+            },
+            {
+              "key": "B",
+              "text": "Do you play the piano?"
+            },
+            {
+              "key": "C",
+              "text": "Can you read with feeling?"
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I can't find my cap."
+            },
+            {
+              "key": "B",
+              "text": "It isn't in the box."
+            },
+            {
+              "key": "C",
+              "text": "There aren't any flowers."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Come in."
+            },
+            {
+              "key": "B",
+              "text": "Let's go to class!"
+            },
+            {
+              "key": "C",
+              "text": "Sit down, please."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where are you from?"
+            },
+            {
+              "key": "B",
+              "text": "When is your birthday?"
+            },
+            {
+              "key": "C",
+              "text": "How many trees are there?"
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "Who are the speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Classmates."
+            },
+            {
+              "key": "B",
+              "text": "Teacher and student."
+            },
+            {
+              "key": "C",
+              "text": "Brother and sister."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "What can the girl do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Play the violin."
+            },
+            {
+              "key": "B",
+              "text": "Play the guitar."
+            },
+            {
+              "key": "C",
+              "text": "Sing and dance."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "When is the girl's birthday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "January 8th."
+            },
+            {
+              "key": "B",
+              "text": "January 10th."
+            },
+            {
+              "key": "C",
+              "text": "January 12th."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "Where are the speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the library."
+            },
+            {
+              "key": "B",
+              "text": "In the computer room."
+            },
+            {
+              "key": "C",
+              "text": "At school."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "What time does Tom have breakfast?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 6:30."
+            },
+            {
+              "key": "B",
+              "text": "At 6:50."
+            },
+            {
+              "key": "C",
+              "text": "At 7:40."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What class is David in?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Class 2."
+            },
+            {
+              "key": "B",
+              "text": "Class 3."
+            },
+            {
+              "key": "C",
+              "text": "Class 4."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "Where is the library?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Between the gym and the dining hall."
+            },
+            {
+              "key": "B",
+              "text": "Between the dining hall and the art building."
+            },
+            {
+              "key": "C",
+              "text": "Between the art building and the gym."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "What does Wang Hui want to be?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A scientist."
+            },
+            {
+              "key": "B",
+              "text": "An English teacher."
+            },
+            {
+              "key": "C",
+              "text": "A music teacher."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "When does the science club meet?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On Fridays."
+            },
+            {
+              "key": "B",
+              "text": "On Wednesdays."
+            },
+            {
+              "key": "C",
+              "text": "On Thursdays."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "What are the speakers talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their school life."
+            },
+            {
+              "key": "B",
+              "text": "Their families."
+            },
+            {
+              "key": "C",
+              "text": "Their favourite sports."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "How many people are there in Zhao Min's family?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Four."
+            },
+            {
+              "key": "B",
+              "text": "Five."
+            },
+            {
+              "key": "C",
+              "text": "Six."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "What does Zhao Min's grandmother like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cooking."
+            },
+            {
+              "key": "B",
+              "text": "Drawing."
+            },
+            {
+              "key": "C",
+              "text": "Reading newspapers."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "When does the chess club finish?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 4:15."
+            },
+            {
+              "key": "B",
+              "text": "At 5:00."
+            },
+            {
+              "key": "C",
+              "text": "At 5:30."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "How much is the birthday cake?",
+          "options": [
+            {
+              "key": "A",
+              "text": "85 yuan."
+            },
+            {
+              "key": "B",
+              "text": "90 yuan."
+            },
+            {
+              "key": "C",
+              "text": "95 yuan."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "What do you think of Zhao Min's family?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Warm and happy."
+            },
+            {
+              "key": "B",
+              "text": "Small and quiet."
+            },
+            {
+              "key": "C",
+              "text": "Funny and busy."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 · A篇",
