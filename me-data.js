@@ -74,7 +74,7 @@
   const memo = new Map();
   let bank = null;
   let gram = [];                                                                                   // 英语里能归到某个语法点的填空题
-  const ready = async (sub) => { bank = bank || (await D.bank()); const d = await window.QCKnowledge.need(sub); if (sub === "英语" && !gram.length) { gram = d.list.filter((o) => o.gram).flatMap((o) => o.rows.map((r) => [r.paperId, r.secId, o.key, r.pts || 0])); [...memo.keys()].filter((k) => k.startsWith("w|英语")).forEach((k) => memo.delete(k)); } return d; };
+  const ready = async (sub) => { bank = bank || (await D.bank()); if (sub === "英语") await needParts().catch(() => 0); const d = await window.QCKnowledge.need(sub); if (sub === "英语" && !gram.length) { gram = d.list.filter((o) => o.gram).flatMap((o) => o.rows.map((r) => [r.paperId, r.secId, o.key, r.pts || 0])); [...memo.keys()].filter((k) => k.startsWith("w|英语")).forEach((k) => memo.delete(k)); } return d; };
   const { isZk } = window.QCFind;
   // 和要考的那场一样的卷子：同年级、同学期、同一种考试；太少就放宽
   function scope(sub, grade, key) {
@@ -89,6 +89,8 @@
     const ps = new Map(scope(sub, grade, key).map((p) => [p.id, { full: +p.totalScore || FULL[sub], sum: 0, by: {} }]));
     const put1 = (pid, t, n) => { const x = ps.get(pid); if (x) { x.sum += n; x.by[t] = (x.by[t] || 0) + n; } };
     bank.r.forEach((r) => put1(bank.p[r[0]], bank.t[r[3]], r[5] || 0)); (bank.w || []).forEach((r) => put1(bank.p[r[0]], r[2], r[3] || 0));
+    // 英语有的卷子文件里没有听力题，按题型表算（听力的分在里面），不然别的题型会偏多
+    if (sub === "英语" && parts) ps.forEach((x, id) => { const l = parts.x.includes(id) ? null : partsFor(id); if (!l) return; x.by = {}; x.sum = 0; l.forEach((y) => { const t = SAME.英语[y.k] || y.k; x.by[t] = (x.by[t] || 0) + y.n; x.sum += y.n; }); x.full = x.sum; });
     if (sub === "英语") { const of = new Map(bank.r.map((r) => [`${bank.p[r[0]]}|${r[1]}`, bank.t[r[3]]])); gram.forEach(([pid, sec, key, n]) => { const x = ps.get(pid), t = of.get(`${pid}|${sec}`); if (!x || !n || !t || (x.by[t] || 0) < n) return; x.by[t] -= n; x.by[key] = (x.by[key] || 0) + n; }); }   // 填空题的分，归到它考的语法点
     const ok = [...ps.values()].filter((x) => x.sum > x.full * 0.7 && x.sum < x.full * 1.06), by = {};
     ok.forEach((x) => Object.entries(x.by).forEach(([t, n]) => { by[t] = (by[t] || 0) + (n / x.sum) * FULL[sub]; }));
