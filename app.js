@@ -570,9 +570,15 @@
   let cur = null, internal = 0, pendingVocabReturn = null, vocabAt = "#/vocab";
   function route() {
     const h = location.hash || "#/", parts = h.slice(2).split("?")[0].split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
-    if (cur && !cur.startsWith("#/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
+    if (cur && !cur.startsWith("#/p/") && !cur.startsWith("#/zongping/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
     const from = cur; cur = h;
     if (parts[0] === "p" && parts[1]) { E.openPaper(parts[1], parts[2] || "", parts[3]); return; }
+    if (parts[0] === "zongping" && parts[1] === "p" && parts[2]) {
+      base = "#/zongping";
+      drawNav();
+      if (window.QCZongping && window.QCZongping.openPaper) window.QCZongping.openPaper(parts[2], parts[3] || "", parts[4]);
+      return;
+    }
     if (parts[0] === "share" && parts[1]) {
       if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
       view.classList.remove("hidden"); vocabView.classList.add("hidden");
@@ -589,7 +595,7 @@
     const voc = base === "#/vocab"; if (voc) vocabAt = h;
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": () => window.QCMeView.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/countdown": () => window.QCCountdown.render(view), "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": () => window.QCMeView.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/vocab": () => window.QCWords.render(vocabView, parts.slice(1)) })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 济南本地题库" : navHit ? `${navHit[1]} - 济南本地题库` : "备考冲刺与诊断 - 济南本地题库";
     if (base === "#/vocab" && pendingVocabReturn) {
@@ -598,7 +604,7 @@
       requestAnimationFrame(() => { if (window.QuanchengVocab && window.QuanchengVocab.returnFromTrace) window.QuanchengVocab.returnFromTrace(vr); });
       return;
     }
-    const y = from && (from.startsWith("#/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
+    const y = from && (from.startsWith("#/p/") || from.startsWith("#/zongping/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
     requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
   }
   const TITLE = document.title;
@@ -609,7 +615,7 @@
     toggleFavPaper: (id) => { id = String(id); const on = !favs.has(id); on ? favs.add(id) : favs.delete(id); save(KEY.fav, [...favs]); drawNav(); UI.toast(on ? "收藏好了" : "取消收藏了"); return on; },
     showToast: UI.toast,
     setView: (v) => go(v === "vocab" ? "#/vocab" : "#/"),
-    onExamOpened: (p) => { document.title = `${C.typo(E.cleanPaperTitle(p.title))} - 济南本地题库`; const h = `#/p/${p.id}`; if (!p.virtual && location.hash !== h && !location.hash.startsWith(h + "/")) { history.pushState(null, "", h); cur = h; internal++; } },
+    onExamOpened: (p) => { document.title = `${C.typo(E.cleanPaperTitle(p.title))} - 济南本地题库`; const h = p._zongping ? `#/zongping/p/${p.id}` : `#/p/${p.id}`; if (!p.virtual && location.hash !== h && !location.hash.startsWith(h + "/")) { history.pushState(null, "", h); cur = h; internal++; } },
     onExamClosed: () => {}, onProgressChanged: () => {}, onWrongBookChanged: () => drawNav(),
     returnToVocab: (ctx) => {
       internal = 0;
@@ -618,7 +624,15 @@
       if (location.hash === vocabAt) route();
       else location.hash = vocabAt;
     },
-    leaveExam: () => { if (internal > 0) { internal = 0; const back = base; history.back(); setTimeout(() => { if (/^#\/(p\/|do)/.test(location.hash)) go(back); }, 250); } else go("#/"); }
+    leaveExam: () => {
+      const curP = E.getCurrentPaper();
+      if (curP && curP._zongping) {
+        const backZp = (window.QCZongping && window.QCZongping.backHash && window.QCZongping.backHash()) || "#/zongping/bank";
+        go(backZp);
+        return;
+      }
+      if (internal > 0) { internal = 0; const back = base; history.back(); setTimeout(() => { if (/^#\/(p\/|do)/.test(location.hash)) go(back); }, 250); } else go("#/");
+    }
   };
 
   // ==================== 操作 ====================

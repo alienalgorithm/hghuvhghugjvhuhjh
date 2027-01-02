@@ -1644,3 +1644,44 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 }
 :root[data-theme="dark"] .kg-tree .lf { fill: #3f6b52; } :root[data-theme="dark"] .kg-tree .tk, :root[data-theme="dark"] .kg-tree .br { fill: #8a6a49; }
 .kg-mk .to:empty::before { content: "点下面的词块，排成这句话"; font-size: 16px; color: var(--ink3); }
+
+/* ==================== 推荐生专属题库与面试备考（zongping-view.js） ==================== */
+.zp-nav { margin-bottom: 22px; }
+.zp-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px 32px; flex-wrap: wrap; }
+.zp-head > div:first-child { flex: 1 1 460px; min-width: 0; }
+.zp-head-act { display: flex; flex-wrap: wrap; gap: 10px; flex: none; }
+.zp-stat-strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; font-size: 15px; color: var(--ink2); flex: none; }
+.zp-stat-strip b { font-size: 20px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.zp-filter { margin-top: 14px; }
+.zp-tools { margin-bottom: 12px; }
+.zp-fp { margin-top: 0; }
+.zp-fp .xf-fr { grid-template-columns: 6.2em minmax(0, 1fr); }
+.zp-iso-note { font-size: 13.5px; color: var(--ink3); }
+.zp-row { align-items: center; }
+.zp-row-r { position: relative; z-index: 1; flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.zp-row-act { display: flex; align-items: center; gap: 8px; }
+.zp-st { font-size: 13.5px; color: var(--ink3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.zp-st.is-doing { color: var(--brand); font-weight: 500; }
+.zp-st.is-done { color: var(--ok); font-weight: 600; }
+.zp-iv-sub { display: block; margin-top: 4px; font-size: 14px; font-weight: 400; color: var(--ink3); }
+.zp-iv-fmt { margin-bottom: 14px; }
+.zp-iv-list { border-top: 1px solid var(--line); }
+.zp-iv-item { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.zp-iv-q { font-size: 16.5px; line-height: 1.85; color: var(--ink); text-wrap: pretty; }
+.zp-iv-q b { margin-right: 10px; font-size: 14.5px; font-weight: 600; color: var(--ink3); white-space: nowrap; }
+.zp-iv-q em { margin-left: 10px; padding: 1px 8px; border-radius: 99px; background: var(--soft); font-size: 13px; font-style: normal; color: var(--ink2); white-space: nowrap; }
+.zp-iv-ans { margin-top: 6px; }
+.zp-iv-abox { margin-top: 6px; padding: 14px 18px; border-radius: 12px; background: var(--soft); font-size: 15.5px; line-height: 1.9; color: var(--ink); text-wrap: pretty; }
+.zp-iv-ul { margin-top: 12px; padding-left: 1.25em; list-style: disc; font-size: 16px; line-height: 1.9; color: var(--ink); }
+.zp-iv-ul li + li { margin-top: 8px; }
+.zp-iv-quotes { margin-top: 18px; padding: 14px 18px; border-radius: 12px; background: var(--soft); }
+.zp-iv-quotes h4 { margin: 0 0 8px; font-size: 14.5px; font-weight: 600; color: var(--ink2); }
+.zp-iv-quotes ul { padding-left: 1.2em; list-style: disc; font-size: 15.5px; line-height: 1.85; color: var(--ink); }
+.zp-iv-quotes li + li { margin-top: 6px; }
+@media (max-width: 760px) {
+  .zp-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .zp-head-act { width: 100%; } .zp-head-act .btn { flex: 1; text-align: center; }
+  .zp-fp .xf-fr { grid-template-columns: 1fr; padding: 6px 0; } .zp-fp .xf-fr > span { margin-bottom: 4px; }
+  .zp-iso-note { display: none; }
+  .zp-row-r { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; margin-top: 10px; }
+}
