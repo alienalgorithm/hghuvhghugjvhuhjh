@@ -16,8 +16,8 @@
 
   function compute(c) {
     c = c || cfg();
-    const now = new Date(), y0 = now.getMonth() >= 7 ? now.getFullYear() : now.getFullYear() - 1, y = y0 + 1;
-    const g = GRADES.includes(c.cdGrade) ? c.cdGrade : "九年级", n = GRADES.indexOf(g), zk = y + 2 - n, gs = ["七", "八", "九"][n];
+    // 8 月起算新学年。九年级考完中考（6 月 16 日起）就算下一届的
+    const now = new Date(), g = GRADES.includes(c.cdGrade) ? c.cdGrade : "九年级", n = GRADES.indexOf(g), mo = now.getMonth(), y0 = now.getFullYear() - (mo >= 7 || (n === 2 && (mo === 6 || (mo === 5 && now.getDate() > 15))) ? 0 : 1), y = y0 + 1, zk = y + 2 - n, gs = ["七", "八", "九"][n];
     const pap = (t) => `#/?g=${g}&t=${t}`, X = (key, name, Y, m, d, when, line, href, sure) => ({ key, name, date: new Date(Y, m - 1, d, 8, 30), dateText: when, line: line || "", href, sure: Boolean(sure) });
     const l = [
       X("mid1", `${gs}年级上册期中考试`, y0, 11, 12, `${y0} 年 11 月中旬`, "", pap("mid")),
@@ -27,7 +27,7 @@
     if (n === 2) l.push(X("m1", "一模", y, 4, 20, `${y} 年 4 月中下旬`, "全区一起考，题型和中考一样", pap("ym1")), X("zp", "综合评价招生（以前叫推荐生）", y, 5, 16, `${y} 年 5 月中旬`, "有几所高中先考一次，录上了就不用参加中考", "#/zongping"), X("m2", "二模", y, 5, 26, `${y} 年 5 月下旬`, "中考前最后一次全区考试", pap("ym2")));
     if (n < 2) l.push(X("bg", "生物、地理中考", y + 1 - n, 6, 13, `${y + 1 - n} 年 6 月中旬`, "八年级就考完，算中考的一部分，只给等级", "#/?g=八年级&s=生物"), X("fin2", `${gs}年级下册期末考试`, y, 7, 4, `${y} 年 7 月上旬`, "", pap("final")));
     l.push(X("zk", `${zk} 年中考`, zk, 6, 13, `${zk} 年 6 月中旬`, "", "#/?t=zk"));
-    l.forEach((e) => { e.daysLeft = left(e.date); e.isPast = e.daysLeft < 0; });
+    l.forEach((e) => { e.daysLeft = left(e.date); if (/^(zk|bg)$/.test(e.key) && e.daysLeft < 0 && e.daysLeft > -3) e.daysLeft = 0; e.isPast = e.daysLeft < 0; });
     if (/^\d{4}-\d{2}-\d{2}$/.test(c.customDate)) { const [a, b, d] = c.customDate.split("-").map(Number), e = X("my", c.customName || "我定的考试", a, b, d, `${a} 年 ${b} 月 ${d} 日`, "", "", 1); e.daysLeft = left(e.date); e.isPast = e.daysLeft < 0; if (!e.isPast) l.push(e); }
     const next = l.filter((e) => !e.isPast).sort((a, b) => a.daysLeft - b.daysLeft), past = l.filter((e) => e.isPast).sort((a, b) => b.daysLeft - a.daysLeft), zkE = l.find((e) => e.key === "zk");
     const pin = next.find((e) => e.key === String(c.pinnedExamKey).replace(/^g\d_/, ""));
