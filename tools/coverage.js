@@ -2,10 +2,11 @@
    英语：每道题在 data/en/<id>.js、试卷的 sit 或 analysis 里有讲解算做完（听力、作文不算）；其他科：每道题都有 solution 或 analysis/<id>.js 里的精讲算做完 */
 const fs = require("fs"), path = require("path"), vm = require("vm"), ROOT = path.join(__dirname, ".."), rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8"), has = (f) => fs.existsSync(path.join(ROOT, f));
 const run = (...fs_) => { const w = {}; w.window = w; vm.createContext(w); fs_.forEach((f) => vm.runInContext(rd(f), w)); return w; };
+const C = run("paper-core.js").QCCore;
 const audio = new Set(has("audio/s") ? fs.readdirSync(path.join(ROOT, "audio/s")) : []), T = {}, todo = [], look = [];
 for (const m of run("data/index.js").QC_INDEX.papers) {
   const p = run(m.src).JINAN_PAPERS.find((x) => x.id === m.id), A = has(`analysis/${m.id}.js`) ? run(`analysis/${m.id}.js`).QC_ANA[m.id] : null, E = has(`data/en/${m.id}.js`) ? run(`data/en/${m.id}.js`).QC_EN[m.id] : null, en = m.subject === "英语";
-  let n = 0, ok = 0, keys = 0; const S = p.sections || [], heard = (s) => /听力/.test(s.title || "") || /listen/i.test(s.id || "");
+  let n = 0, ok = 0, keys = 0; const S = p.sections || [], heard = C.isListening;
   for (const s of S) for (const q of s.questions || []) { if (heard(s) || (en && s.type === "writing")) continue; n++; const a = (A && A.q && (A.q[`${s.id}|${q.num}`] || A.q[q.num])) || q.solution; if ((E && E[q.num]) || q.sit || (en && String(q.analysis || "").length > 12) || (a && (a.steps || a.options || a.idea))) ok++; if (a && a.keys) keys++; }
   const done = en ? ok >= n : ok / n > 0.95, text = S.filter((s) => (s.passage || []).length), tr = text.filter((s) => (s.translation || []).length).length;
   const t = (T[m.subject] = T[m.subject] || { all: 0, done: 0 }); t.all++; if (done) t.done++;

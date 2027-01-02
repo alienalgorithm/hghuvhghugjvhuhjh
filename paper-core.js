@@ -265,8 +265,26 @@
     return String(optStr || "").trim().replace(/^[A-Za-z]\s*[.、:：]\s*/, "");
   }
 
+  // 听力大题：看大题名字本身，括号里的内容说明不算（有的补全对话写着“提升英语听力”，那不是听力题）
+  function isListening(sec) {
+    return Boolean(sec) && (/listen/i.test(String(sec.id || "")) || /听力/.test(String(sec.title || "").replace(/[（(][^（）()]*[）)]/g, "")));
+  }
+  // 听力没有录音：题目一直留在试卷文件里，页面上默认折叠，题数、答题卡、分数、报告都不算它。
+  // 以后找到录音，只要给试卷填上 listeningAudio（或者给大题填 audio），这里就变成 false，听力自动恢复正常
+  function listenOff(paper, sec) {
+    return Boolean(paper) && !paper.virtual && isListening(sec) && !sec.audio && !paper.listeningAudio;
+  }
+  // 页面上写的题数、时间、满分。折叠的听力不算：满分减掉听力的分，时间减掉放录音的 20 分钟。首页只有索引，用索引里的 off
+  function shownSize(paper) {
+    const T = root.QCTopics, off = (paper.sections || []).filter((s) => listenOff(paper, s)), n = off.reduce((a, s) => a + (s.questions || []).length, 0);
+    const pts = n && T ? Math.round((off.reduce((a, s) => a + (s.questions || []).reduce((b, q) => b + T.ptsOf(s, q), 0), 0) / n) * 20) : 0, [on, op] = paper.sections ? [n, pts] : paper.off || [0, 0];
+    const mins = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0, full = Number(paper.totalScore) || 0;
+    return { off: on, pts: op, mins: on && mins >= 120 ? mins - 20 : mins, full: full > op ? full - op : full };
+  }
+
   function getPaperMetaCounts(paper) {
     let qCount = 0;
+    let listenCount = 0;
     let writingCount = 0;
     let handoutCount = 0;
     const visualIds = new Set();
@@ -277,8 +295,9 @@
       if (sec.type === "writing") {
         writingCount += 1;
       } else {
+        const off = listenOff(paper, sec);
         (sec.questions || []).forEach((q) => {
-          qCount += 1;
+          if (off) listenCount += 1; else qCount += 1;
           const qv = getQuestionVisualId(paper, sec, q);
           if (qv && getIllustrationSVG(qv)) visualIds.add(qv);
           const av = getAnswerVisualId(paper, sec, q);
@@ -293,6 +312,7 @@
     return {
       sectionCount: (paper.sections || []).length,
       qCount,
+      listenCount,
       writingCount,
       handoutCount,
       visualCount: visualIds.size
@@ -397,5 +417,5 @@
     }).join("").replace(/[A-Za-z]’(?=[A-Za-z])/g, (m) => m[0] + "ʼ"); // 英文单词里的撇号用窄的那种，不然会被中文标点字体撑宽
   }
 
-  root.QCCore = { plainPassage, typo, normalizePaper, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle };
+  root.QCCore = { plainPassage, typo, normalizePaper, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle, isListening, listenOff, shownSize };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -96,7 +96,8 @@
   // 模拟考试交卷前：不显示任何解析、翻译和答案
   const locked = () => Boolean(engineState.mock && !engineState.submitted);
 
-  const { typo: typoRaw, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle } = window.QCCore;
+  const { typo: typoRaw, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle, isListening, listenOff, shownSize } = window.QCCore;
+  const isOff = (sec) => listenOff(engineState.paper, sec);   // 没有录音的听力：默认折叠，不算分
 
   let _subOverride = "";
   const subjectNow = () => _subOverride || (engineState.paper && engineState.paper.subject) || "";
@@ -844,7 +845,7 @@
     const now = Date.now();
     const graded = [];
     (paper.sections || []).forEach((sec) => {
-      if (sec.type === "writing" || (onlySecId && sec.id !== onlySecId)) return;
+      if (sec.type === "writing" || listenOff(paper, sec) || (onlySecId && sec.id !== onlySecId)) return;
       (sec.questions || []).forEach((q) => {
         if (onlyNum !== undefined && q.num !== onlyNum) return;
         const userVal = String(engineState.answers[qKey(sec.id, q.num)] || "").trim();
@@ -1020,7 +1021,7 @@
     let wrong = 0;
     let pending = 0;
     (paper.sections || []).forEach((sec) => {
-      if (sec.type === "writing" || !sec.questions) return;
+      if (sec.type === "writing" || !sec.questions || listenOff(paper, sec)) return;
       sec.questions.forEach((q) => {
         total += 1;
         const val = answersMap[qKey(sec.id, q.num)];
@@ -1120,7 +1121,7 @@
     if (!sec) return "";
     if (sec.audio) return String(sec.audio);
     const p = engineState.paper;
-    if (p && p.listeningAudio && (/听力/.test(String(sec.title || "")) || /listen/i.test(String(sec.id || "")))) {
+    if (p && p.listeningAudio && isListening(sec)) {
       return String(p.listeningAudio);
     }
     return "";
@@ -1700,8 +1701,7 @@
   // 无录音原文的听力题：只给原卷答案，不展示解析与讲义
   function isListeningNoScript(sec) {
     if (!sec) return false;
-    const isListening = /听力/.test(String(sec.title || "")) || /listen/i.test(String(sec.id || ""));
-    return isListening && !String(sec.passage || "").trim() && !sec.transcript;
+    return isListening(sec) && !String(sec.passage || "").trim() && !sec.transcript;
   }
 
   function renderOptionZh(zhMap, letter) {
@@ -2324,7 +2324,7 @@
     return `
       <section class="exam-section-card ${split || host ? "is-split" : ""} ${host ? "is-share" : ""}" id="sec_${escapeHTML(sec.id)}" data-sec-id="${escapeHTML(sec.id)}">
         <header class="x-sec-h">
-          <div><h2>${escapeHTML(typo(t.title))}</h2>${t.note || t.ins ? `<p>${t.note ? escapeHTML(typo(t.note)) : ""}${t.note && t.ins ? "<br>" : ""}${t.ins ? renderRichText(t.ins) : ""}</p>` : ""}</div>
+          <div><h2>${escapeHTML(typo(t.title))}</h2>${(t.note = isOff(sec) ? "" : t.note) || t.ins ? `<p>${t.note ? escapeHTML(typo(t.note)) : ""}${t.note && t.ins ? "<br>" : ""}${t.ins ? renderRichText(t.ins) : ""}</p>` : ""}</div>
           <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
         </header>
         ${renderListeningPlayerHTML(sec)}
@@ -2334,11 +2334,18 @@
       </section>`;
   }
 
+  // 没有录音的听力：收成最上面的一行，点开才看到题目
+  function renderListenFold(offs, cards) {
+    const ns = offs.flatMap(({ sec }) => (sec.questions || []).map((q) => q.num)), open = Boolean(cards);
+    return `<div class="x-lis ${open ? "on" : ""} ${offs.length > 1 ? "" : "is-one"}"><button type="button" class="x-lis-b" data-toggle-listen="1" aria-expanded="${open}"><b>听力</b><span>第 ${escapeHTML(ns[0])}～${escapeHTML(ns[ns.length - 1])} 题。没有录音，不算分。</span><em>${open ? "收起" : "打开"}${ICO.chev}</em></button>${open ? `<div class="x-lis-c">${cards}</div>` : ""}</div>`;
+  }
+
   // ==================== 答题卡 ====================
   function renderAnswerSheetInnerHTML(paper, stats) {
     const sub = { 1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥", 7: "⑦", 8: "⑧", 9: "⑨", 10: "⑩" };
     const groups = paper.sections.map((sec) => {
-      const name = escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title));
+      const off = isOff(sec), name = escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title)) + (off ? "<small>不算分</small>" : "");
+      if (off && !engineState.openListen) return "";
       if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w" data-sheet-sec="${escapeHTML(sec.id)}">看作文题</button></div>`;
       const graded = isSectionGraded(sec.id);
       return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => /[(（]/.test(q.num) || String(q.num).length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
@@ -2386,7 +2393,7 @@
     const rows = new Map();
     let self = 0, blank = 0;
     paper.sections.forEach((sec) => {
-      if (sec.type === "writing") return;
+      if (sec.type === "writing" || isOff(sec)) return;
       (sec.questions || []).forEach((q) => {
         const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
         if (r.self && r.pending) self++;
@@ -2399,7 +2406,7 @@
     });
     const [list, weak] = byWeak(rows);
     const wrong = stats.gradable - stats.correct;
-    const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
+    const dur = paperMinutes(paper);
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
     const canDrill = (t) => !["听力", "作文"].includes(t);
     if (!stats.gradable) return `<section class="x-report"><h2>交卷了</h2><p class="x-rep-s">${self ? `${self} 道题写在纸上，对照解析自己判：做对点 ✓，做错点 ✕，点了 ✕ 的题会放进错题本。` : "这套卷子暂时没有答案，不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">重做一遍</button></div></section>`;
@@ -2421,7 +2428,7 @@
   }
 
   // ==================== 整页 ====================
-  const paperMinutes = (paper) => Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
+  const paperMinutes = (paper) => shownSize(paper).mins;
 
   // 正文字号 = 自己选的字号 + 屏幕越宽加得越多（--fs-up 在 site.css 里），铺满以后一行不会太长
   const fsValue = () => `calc(${Math.min(22, Math.max(15, Number(engineState.prefs.fontSize) || 17))}px + var(--fs-up, 0px))`;
@@ -2455,12 +2462,14 @@
     const S = engineState;
     applyRootPrefs(root, paper);
     const shown = paper.sections.map((sec, idx) => ({ sec, idx })).filter(({ sec }) => S.activeSectionId === "all" || sec.id === S.activeSectionId);
-    const secHTML = shown.map(({ sec, idx }) => renderSectionCardHTML(sec, idx)).filter(Boolean).join("");
+    const cardsOf = (l) => l.map(({ sec, idx }) => renderSectionCardHTML(sec, idx)).filter(Boolean).join("");
+    const offs = S.activeSectionId === "all" ? shown.filter(({ sec }) => isOff(sec)) : [], inHTML = cardsOf(shown.filter((x) => !offs.includes(x)));
+    const secHTML = offs.length && !(S.submitted && S.wrongOnly) ? renderListenFold(offs, S.openListen ? cardsOf(offs) : "") + inHTML : inHTML;
     const sheet = renderAnswerSheetInnerHTML(paper, stats);
     const disp = renderDisplayPanel(paper);
-    const tabs = `<button type="button" class="${S.activeSectionId === "all" ? "on" : ""}" data-sec-tab="all">全卷</button>${paper.sections.map((sec) => `<button type="button" class="${S.activeSectionId === sec.id ? "on" : ""}" data-sec-tab="${escapeHTML(sec.id)}">${escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title))}<i data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</i></button>`).join("")}`;
+    const tabs = `<button type="button" class="${S.activeSectionId === "all" ? "on" : ""}" data-sec-tab="all">全卷</button>${paper.sections.map((sec) => `<button type="button" class="${S.activeSectionId === sec.id ? "on" : ""}" data-sec-tab="${escapeHTML(sec.id)}">${escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title))}${isOff(sec) ? "" : `<i data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</i>`}</button>`).join("")}`;
     const time = `<button type="button" class="x-time" data-timer-toggle title="${S.mock && !S.submitted ? "模拟考试剩余时间" : "点击暂停或继续计时"}"${S.mock || S.submitted ? " disabled" : ""}>${ICO.clock}<span data-timer-text>${timerText()}</span></button>`;
-    const metaBits = [paper.virtual ? "" : dateOf(paper) || prov.examDate || `${prov.year} 年`, mins ? `${mins} 分钟` : "", paper.totalScore && !paper.virtual ? `满分 ${paper.totalScore} 分` : "", `${counts.qCount} 题${counts.writingCount ? `，${counts.writingCount} 篇作文` : ""}`].filter(Boolean);
+    const metaBits = [paper.virtual ? "" : dateOf(paper) || prov.examDate || `${prov.year} 年`, mins ? `${mins} 分钟` : "", paper.totalScore && !paper.virtual ? `满分 ${shownSize(paper).full} 分` : "", `${counts.qCount} 题${counts.writingCount ? `，${counts.writingCount} 篇作文` : ""}`].filter(Boolean);
 
     root.innerHTML = `
       <div class="x-bar"><div class="x-wrap">
@@ -2625,6 +2634,7 @@
     closeOverlays();
     let need = engineState.activeSectionId !== "all" && engineState.activeSectionId !== secId;
     if (need) engineState.activeSectionId = secId;
+    if (!engineState.openListen && engineState.paper.sections.some((x) => x.id === secId && isOff(x))) { engineState.openListen = true; need = true; }
     if (engineState.wrongOnly && key && !document.getElementById(`qcard_${key}`)) { engineState.wrongOnly = false; need = true; }
     if (need) renderExamWorkspace();
     requestAnimationFrame(() => {
@@ -2639,7 +2649,7 @@
     const paper = engineState.paper;
     const before = computePaperStats(paper, engineState.answers);
     let left = 0;                                             // 写在纸上的题不算“没有作答”
-    paper.sections.forEach((sec) => { if (sec.type !== "writing") (sec.questions || []).forEach((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); if (!r.answered && !r.self) left++; }); });
+    paper.sections.forEach((sec) => { if (sec.type !== "writing" && !isOff(sec)) (sec.questions || []).forEach((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); if (!r.answered && !r.self) left++; }); });
     if (!auto && left > 0) {
       const ok = await UI.confirm({ title: `还有 ${left} 题没做`, body: "交卷以后就能对答案、看解析。", ok: "交卷", cancel: "接着做" });
       if (!ok) return;
@@ -2780,7 +2790,8 @@
       },
       sheetJump: (v) => { const [s, k] = v.split("::"); jumpToQuestion(s, k); },
       sheetSec: (v) => jumpToQuestion(v, ""),
-      secTab: (v) => { closeOverlays(); set.activeSectionId = v; renderExamWorkspace(); const t = root.querySelector(".x-tabs"); const on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - 40; if (window.scrollY > t.offsetTop - 60) scrollToEl(t); },
+      toggleListen: () => { set.openListen = !set.openListen; renderExamWorkspace(); const b = root.querySelector(".x-lis-b"); if (b) b.focus({ preventScroll: true }); },
+      secTab: (v) => { closeOverlays(); set.activeSectionId = v; if (set.paper.sections.some((x) => x.id === v && isOff(x))) set.openListen = true; renderExamWorkspace(); const t = root.querySelector(".x-tabs"); const on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - 40; if (window.scrollY > t.offsetTop - 60) scrollToEl(t); },
       flagQ: (v) => { set.flags.has(v) ? set.flags.delete(v) : set.flags.add(v); savePaperProgress(); patchQuestion(v, { passage: false }); },
       judgeOk: (v) => {
         const hit = findQ(v);
@@ -3049,7 +3060,7 @@
     const T = window.QCTopics;
     const rows = new Map();
     paper.sections.forEach((sec) => {
-      if (sec.type === "writing") return;
+      if (sec.type === "writing" || isOff(sec)) return;
       (sec.questions || []).forEach((q) => {
         const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
         if (r.pending) return;
@@ -3088,7 +3099,7 @@
     S.elapsedSec = saved && typeof saved.elapsedSec === "number" ? saved.elapsedSec : 0;
     S.submitted = Boolean(saved && saved.submitted);
     S.mock = saved && saved.mock && !S.submitted ? saved.mock : null;
-    Object.assign(S, { wrongOnly: false, showAllHandouts: false, openQuestionKeys: new Set(), closedKeys: new Set(), transMode: {}, openEssaySections: new Set(), collapsedHandouts: new Set(), peekedHandouts: new Set() });
+    Object.assign(S, { openListen: false, wrongOnly: false, showAllHandouts: false, openQuestionKeys: new Set(), closedKeys: new Set(), transMode: {}, openEssaySections: new Set(), collapsedHandouts: new Set(), peekedHandouts: new Set() });
     document.body.classList.add("exam-mode-active");
     document.getElementById("examWorkspace").classList.remove("hidden");
     renderExamWorkspace();
@@ -3234,6 +3245,7 @@
     const secIdx = (paper.sections || []).findIndex((x) => x.id === secId);
     const sec = secIdx >= 0 ? paper.sections[secIdx] : null;
     if (sec) {
+      if (isOff(sec)) engineState.openListen = true;
       if (sec.type === "writing") engineState.openEssaySections.add(sec.id);
       else if (hasTranslation(sec) && !o.plain) engineState.transMode[sec.id] = "on";
       else if (sec.handout && !o.plain) engineState.peekedHandouts.add(sec.id);
@@ -3389,12 +3401,12 @@
     const isFull = mode === "full", isWrong = mode === "wrong", blank = mode === "blank";
     let qs = sec.questions || [];
     if (isWrong) {
-      if (sec.type === "writing") return "";
+      if (sec.type === "writing" || listenOff(paper, sec)) return "";
       qs = qs.filter((q) => { const r = evaluateQuestion(sec, q, (answersMap || {})[qKey(sec.id, q.num)], ctx); return !r.pending && !r.correct; });
       if (!qs.length) return "";
     }
     const cn = paper.subject === "语文", sv = getSectionVisualId(paper, sec);
-    let h = `<h2>${escapeHTML((!isFull && sec.plainTitle) || sec.title)}</h2>${sec.instruction ? `<p class="inst">${renderRichText(sec.instruction)}</p>` : ""}${docPicP(sv, 600)}`;
+    let h = `<h2>${escapeHTML((!isFull && sec.plainTitle) || sec.title)}</h2>${listenOff(paper, sec) ? '<p class="inst">这套卷子没有录音，听力不算分。</p>' : ""}${sec.instruction ? `<p class="inst">${renderRichText(sec.instruction)}</p>` : ""}${docPicP(sv, 600)}`;
     if (sec.passage) h += `<div class="passage ${cn ? "kai" : ""}">${renderRichText(isFull ? sec.passage : window.QCCore.plainPassage(sec)).replace(/_{2,}(\d+)_{2,}/g, " <u>　$1　</u> ").replace(/(^|[\s>])(\d+)\.\s*_{3,}/g, "$1 <u>　$2　</u> ").replace(/\((\d+)\)\s*_{3,}/g, " <u>　$1　</u> ")}</div>`;
     if (sec.optionBank && sec.optionBank.length) h += `<div class="opt-bank">${sec.optionBank.map((o) => `<p>${renderRichText(o)}</p>`).join("")}</div>`;
     if (sec.type === "writing") {
@@ -3506,7 +3518,7 @@
     const out = [], keep = engineState.paper, all = g.submitted, ck = new Set(g.checkedSections || []);
     engineState.paper = paper;
     try {
-      (paper.sections || []).forEach((sec) => { if (sec.type === "writing") return; (sec.questions || []).forEach((q) => { const k = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, (g.answers || {})[k], { paper, marks: g.selfMarks || {} }); if (r.answered && !r.pending && (r.manual || all || ck.has(sec.id))) out.push([sec.id, String(q.num), r.correct ? 100 : r.partial ? 50 : 0]); }); });
+      (paper.sections || []).forEach((sec) => { if (sec.type === "writing" || listenOff(paper, sec)) return; (sec.questions || []).forEach((q) => { const k = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, (g.answers || {})[k], { paper, marks: g.selfMarks || {} }); if (r.answered && !r.pending && (r.manual || all || ck.has(sec.id))) out.push([sec.id, String(q.num), r.correct ? 100 : r.partial ? 50 : 0]); }); });
     } finally { engineState.paper = keep; }
     return out;
   }

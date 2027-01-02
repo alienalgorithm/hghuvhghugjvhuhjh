@@ -27,7 +27,7 @@ P.forEach((p) => {
   let full = null;
   try { vm.runInContext(fs.readFileSync(path.join(ROOT, p.src), "utf8"), c2); full = [...(c2.JINAN_PAPERS || []), ...(c2.JINAN_EXAMS || [])].find((x) => x.id === p.id); } catch { /* 只列基本信息 */ }
   if (full) try { C.normalizePaper(full); } catch { /* 忽略 */ }
-  const t = title(p), m = Q.info(p), when = `${m.y} 年 ${m.mo} 月`, info = [when, p.duration ? `${p.duration} 分钟` : "", p.totalScore ? `满分 ${p.totalScore} 分` : "", `${p.n[0]} 题`].filter(Boolean).join("，");
+  const t = title(p), m = Q.info(p), when = `${m.y} 年 ${m.mo} 月`, z = C.shownSize(p), info = [when, p.duration ? `${z.mins} 分钟` : "", p.totalScore ? `满分 ${z.full} 分` : "", `${p.n[0]} 题`].filter(Boolean).join("，");
   const secs = ((full && full.sections) || []).map((s) => `<h2>${esc(C.typo(s.title))}</h2><ol class="sp-q">${(s.questions || []).filter((q) => plain(q.stem)).slice(0, 40).map((q) => `<li value="${parseInt(q.num, 10) || 1}">${sub(esc(C.typo(plain(q.stem).slice(0, 160), p.subject)), p.subject)}</li>`).join("")}</ol>`).join("");
   fs.writeFileSync(path.join(out, `${p.id}.html`), `${head(`${when}${t} - 济南本地题库`, `${t}，${info}。在线作答、对答案、看解析。`, `${BASE}p/${p.id}.html`, "../")}<div class="page-t"><div><h1>${esc(t)}</h1><p>${esc(info)}</p></div><div class="acts"><a class="btn btn-primary" href="../index.html#/p/${p.id}">在线作答，看答案解析</a></div></div>${secs ? `<section class="is-q">${secs}</section>` : ""}${foot}`);
 });
