@@ -1764,7 +1764,7 @@
           at: [[2, "This 指代晨起游泳"]]
         }
       ],
-      idea: "空前句说靠近流水可以解决喝水、洗碗、洗衣，空后句说“This is a fantastic way to begin your day.”（这是开启一天极棒的方式）。显然洗碗洗衣称不上开启一天的绝佳方式，只有 C 项“靠近一片水域就可以去游泳”既呼应 water，又能充当 This 的指代对象。",
+      idea: "空前句说靠近流水可以解决喝水、洗碗、洗衣，空后句说“This is a fantastic way to begin your day.”（这是开启一天极棒的方式）。从语义和语法看，前句并列的几项家务杂事既无法与单数指示代词 This 一一对应，也不符合“开启一天的绝佳体验”这一愉悦语境；只有 C 项“靠近一片水域就可以去游泳”既呼应本段 water 主题，又能准确充当 This 的指代对象。",
       steps: [
         {
           title: "锁定本段主题词与代词指代线索",
@@ -2303,7 +2303,7 @@
           m: "后文定语从句讲述这段经历给他带来的深刻人生启迪，决定空格形容词必具高度褒义色彩。"
         }
       ],
-      idea: "阿玛尼打破学生运动员很少留学的惯例走出国门，并且由衷感叹这段经历教会了他“即便身处世界不同角落，人们的相似之处也远多于不同之处”。这份开阔眼界的收获显然是一段极好的经历（fantastic experience）。",
+      idea: "阿玛尼打破学生运动员很少留学的惯例走出国门，并且由衷感叹这段经历教会了他“即便身处世界不同角落，人们的相似之处也远多于不同之处”。空后定语从句传达出开阔眼界、打破隔阂的积极收获，由此决定了空格处应填入高度褒义的评价词，即一段极好的经历（fantastic experience）。",
       steps: [
         {
           title: "从后文定语从句判断情感色彩",
@@ -2601,7 +2601,7 @@
           m: "后文具体解释他如何帮助个人成长，直接锁定语义对应的动词 guiding。"
         }
       ],
-      idea: "读完本句后半段“helping develop their leadership skills and financial literacy”（帮助培养他们的领导技能和金融素养），显然他所致力于的是“指导、引领（guiding）”个人成长，而非仅仅欣赏、说服或提醒。",
+      idea: "本句逗号后的现在分词短语“helping develop their leadership skills and financial literacy”（帮助培养他们的领导技能和金融素养）具体解释了前面动名词的动作内涵，而系统培养他人能力正是导师式的“指导、引领（guiding）”，而非仅仅欣赏、说服或提醒。",
       steps: [
         {
           title: "借后文伴随状语反推核心动词",
@@ -3418,6 +3418,1211 @@
             { w: "沧洲", zh: "滨水之地，指隐士居处" },
             { w: "徒伤", zh: "白白哀叹悲伤" },
             { w: "拂衣", zh: "振衣而去，指辞官归隐" }
+          ]
+        }
+      ]
+    },
+
+    "sec-en-read-a": {
+      translation: [
+        {
+          para: 1,
+          en: "During my PhD, I started a journey that measured the ice flow of large and remote glaciers.",
+          zh: "在攻读博士学位期间，我开启了一段测量大型偏远冰川冰流的科考之旅。",
+          words: [
+            { w: "PhD", pos: "n.", zh: "博士学位" },
+            { w: "remote", pos: "adj.", zh: "偏远的；遥远的" },
+            { w: "glacier", pos: "n.", zh: "冰川" }
+          ],
+          grammar: [
+            { g: "定语从句·that", part: "that measured the ice flow of large and remote glaciers", note: "that 引导限制性定语从句修饰先行词 a journey，并在从句中作主语。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "The subject fascinated me, pushing me to a career that involves firsthand research and exploration of glaciers for the oldest areas of ice for more than 20 years, rather than spending my days in front of a computer screen.",
+          zh: "这一课题深深吸引了我，促使我走上了一条持续二十余年、深入冰川开展第一手研究与探索以寻找最古老冰区的职业道路，而不是整天坐在电脑屏幕前。",
+          words: [
+            { w: "fascinate", pos: "v.", zh: "深深吸引；使着迷" },
+            { w: "firsthand", pos: "adj.", zh: "第一手的；亲身实践的" },
+            { w: "exploration", pos: "n.", zh: "探索；考察" },
+            { w: "rather than", pos: "phr.", zh: "而不是" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作结果状语", part: "pushing me to a career ...", note: "现在分词短语作自然结果状语，说明这门学科的吸引力顺理成章促使作者投身冰川科考。" },
+            { g: "定语从句·that", part: "that involves firsthand research and exploration of glaciers", note: "that 引导定语从句修饰先行词 a career，在从句中作主语。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "In October 2021, on a fieldwork trip to the Jamtalferner glacier near Austria, my colleagues and I made an astonishing discovery—a big, beautiful cave deep within the heart of the glacier.",
+          zh: "2021 年 10 月，在前往奥地利附近亚姆塔尔费纳冰川的一次野外考察中，我和同事们有了一个惊人的发现——冰川核心深处藏着一座庞大而美丽的洞穴。",
+          words: [
+            { w: "fieldwork", pos: "n.", zh: "实地考察；野外作业" },
+            { w: "colleague", pos: "n.", zh: "同事；同行" },
+            { w: "astonishing", pos: "adj.", zh: "令人震惊的；惊人的" }
+          ],
+          grammar: [
+            { g: "同位语·破折号解释", part: "a big, beautiful cave deep within the heart of the glacier", note: "破折号后的名词短语作 an astonishing discovery 的同位语，具体揭示这一惊人发现的内容。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Trapped within the ice were air bubbles dating back 300 years.",
+          zh: "冰层之中封存着可追溯至 300 年前的气泡。",
+          words: [
+            { w: "trap", pos: "v.", zh: "封存；困住" },
+            { w: "air bubble", pos: "n.", zh: "气泡" },
+            { w: "date back", pos: "phr.", zh: "追溯到" }
+          ],
+          grammar: [
+            { g: "倒装句·表语前置完全倒装", part: "Trapped within the ice were air bubbles", note: "过去分词短语 Trapped within the ice 置于句首引起完全倒装，正常语序为 Air bubbles dating back 300 years were trapped within the ice，以突出气泡被冰封的状态。" },
+            { g: "非谓语动词·现在分词作后置定语", part: "dating back 300 years", note: "date back（追溯到）无被动语态，作后置定语修饰 air bubbles 时固定用现在分词形式。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Such caves within glaciers are quite uncommon, making me curious about how the cave formed.",
+          zh: "冰川内部的这类洞穴十分罕见，这让我对洞穴是如何形成的充满了好奇。",
+          words: [
+            { w: "uncommon", pos: "adj.", zh: "罕见的；不寻常的" },
+            { w: "curious", pos: "adj.", zh: "好奇的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作结果状语", part: "making me curious about how the cave formed", note: "现在分词短语作结果状语，其中 how the cave formed 为介词 about 的宾语从句，采用陈述语序，直接对应第 21 题线索。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "As our journey progressed, we discovered that the cave was much larger than we expected, particularly when compared to those previously recorded.",
+          zh: "随着考察的推进，我们发现这座洞穴比预想的要大得多，尤其是与此前有记录的那些洞穴相比。",
+          words: [
+            { w: "progress", pos: "v.", zh: "推进；进展" },
+            { w: "particularly", pos: "adv.", zh: "尤其；特别" },
+            { w: "previously", pos: "adv.", zh: "先前；此前" }
+          ],
+          grammar: [
+            { g: "状语从句·时间状语从句省略", part: "when compared to those previously recorded", note: "完整形式为 when it was compared to those (caves) previously recorded，主语一致且含 be 动词时可省略主语与 be；指示代词 those 代指前文同类复数名词 caves。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "For scientists looking to reconstruct the Earth’s climate in the distant past, such ice formations are a unique time capsule (时间胶囊) stretching back thousands of years—as they grew, the ice encapsulated branches and leaves, which can now be dated.",
+          zh: "对于试图还原地球远古气候的科学家而言，这类冰层构造就像一个可追溯数千年的独特时间胶囊——在冰川生长的过程中，冰层封存了树枝与树叶，如今可以对它们进行年代测定。",
+          words: [
+            { w: "reconstruct", pos: "v.", zh: "还原；重建" },
+            { w: "time capsule", pos: "n.", zh: "时间胶囊" },
+            { w: "stretch back", pos: "phr.", zh: "追溯到；延伸回" },
+            { w: "encapsulate", pos: "v.", zh: "封存；包裹" },
+            { w: "date", pos: "v.", zh: "测定……的年代" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作后置定语", part: "looking to reconstruct ... / stretching back thousands of years", note: "两处现在分词短语分别作后置定语修饰 scientists 与 a unique time capsule。" },
+            { g: "定语从句·非限制性定语从句", part: "which can now be dated", note: "which 指代先行词 branches and leaves；动词 date 熟词生义指“测定年代”，用被动语态 can be dated，直接支撑第 22 题答案。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "About every three weeks, my colleagues and I visited the glacier to personally carry out measurements, bearing witness to its rapid melting.",
+          zh: "大约每隔三周，我和同事们便前往这座冰川亲自开展测量工作，亲眼见证着它的迅速消融。",
+          words: [
+            { w: "carry out", pos: "phr.", zh: "开展；执行" },
+            { w: "measurement", pos: "n.", zh: "测量；测定" },
+            { w: "bear witness to", pos: "phr.", zh: "见证；目睹" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作伴随状语", part: "bearing witness to its rapid melting", note: "现在分词短语作伴随状语，与主语 my colleagues and I 构成主动关系，生动刻画定期科考时目睹冰川消融的景象。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "We were also seeing certain plants begin to appear in regions that had previously been covered by glacial ice.",
+          zh: "我们还陆续看到某些植物开始出现在此前一直被冰川覆盖的区域。",
+          words: [
+            { w: "region", pos: "n.", zh: "区域；地区" },
+            { w: "glacial", pos: "adj.", zh: "冰川的；冰河的" }
+          ],
+          grammar: [
+            { g: "定语从句·过去完成时被动语态", part: "that had previously been covered by glacial ice", note: "that 引导定语从句修饰 regions；had been covered 表示“此前一直被覆盖”，发生在“看到植物出现”之前，故用过去完成时被动语态。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Regrettably, even during our initial encounter, the cave showed signs of collapsing, and by June 2022, it was completely gone, leaving no trace of its existence.",
+          zh: "令人遗憾的是，甚至在我们初次相遇时，这座洞穴就已显露出坍塌的迹象；而到了 2022 年 6 月，它已彻底消失，没有留下任何曾经存在过的痕迹。",
+          words: [
+            { w: "regrettably", pos: "adv.", zh: "令人遗憾地" },
+            { w: "initial", pos: "adj.", zh: "最初的；开始的" },
+            { w: "encounter", pos: "n.", zh: "相遇；邂逅" },
+            { w: "collapse", pos: "v.", zh: "坍塌；倒塌" },
+            { w: "trace", pos: "n.", zh: "痕迹；踪迹" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作结果状语", part: "leaving no trace of its existence", note: "现在分词短语作自然结果状语，呼应前文 completely gone，凸显洞穴消逝得无影无踪。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Such is the nature of glaciers—permanently in change.",
+          zh: "这就是冰川的本质——永远处于变化之中。",
+          words: [
+            { w: "nature", pos: "n.", zh: "本质；本性" },
+            { w: "permanently", pos: "adv.", zh: "永远地；持续地" }
+          ],
+          grammar: [
+            { g: "倒装句·表语前置完全倒装", part: "Such is the nature of glaciers", note: "代词 Such 置于句首作表语引起全部倒装，强调“这正是冰川的本质”，承上启下引出尾段哲思。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "A glacier might look the same from the outside, but it changes constantly inside: ice flows down and melts; snow cover grows and disappears.",
+          zh: "一座冰川从外表看或许一成不变，但内部却时刻在变化：冰体向下流动并融化，积雪层时而增厚、时而消退。",
+          words: [
+            { w: "constantly", pos: "adv.", zh: "不断地；时刻" },
+            { w: "melt", pos: "v.", zh: "融化；消融" }
+          ],
+          grammar: [
+            { g: "情态动词·might 表让步", part: "might look the same from the outside, but ...", note: "情态动词 might 与后文 but 搭配表示让步转折，意为“外表或许看似不变，但实际上……”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "You can never come back to the exact same glacier; we can only observe the now.",
+          zh: "你永远不可能回到完全相同的那座冰川；我们所能观察的，唯有当下。",
+          words: [
+            { w: "exact", pos: "adj.", zh: "完全相同的；确切的" },
+            { w: "observe", pos: "v.", zh: "观察；观测" }
+          ],
+          grammar: [
+            { g: "词类活用·定冠词名词化", part: "the now", note: "定冠词 the 将副词 now 名词化，意为“此刻、当下”，表达简洁而富有哲理。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Life is like walking on a glacier—every block of ice that you step on will eventually melt away.",
+          zh: "人生就像在冰川上行走——你脚下踏过的每一块冰最终都会融化消逝。",
+          words: [
+            { w: "block", pos: "n.", zh: "块；大块" },
+            { w: "eventually", pos: "adv.", zh: "最终；终究" },
+            { w: "melt away", pos: "phr.", zh: "融化消逝" }
+          ],
+          grammar: [
+            { g: "定语从句·that", part: "that you step on", note: "that 引导定语从句修饰先行词 every block of ice，在从句中作介词 on 的宾语；全句借冰川类比人生，点出第 23 题核心主旨。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Mountain ranges and oceans will also develop over time, and life is no exception.",
+          zh: "山脉与海洋也会随着时间推移而演变，人生亦不例外。",
+          words: [
+            { w: "mountain range", pos: "n.", zh: "山脉" },
+            { w: "over time", pos: "phr.", zh: "随着时间推移" },
+            { w: "no exception", pos: "phr.", zh: "也不例外" }
+          ],
+          grammar: [
+            { g: "固定表达·be no exception", part: "and life is no exception", note: "be no exception 意为“也不例外”，以山海演变收束全文，升华人生恒变之理。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-en-read-b": {
+      translation: [
+        {
+          para: 1,
+          en: "Nearly half of parents admit to being “piggy bank raiders” who occasionally dip into their children’s cash to cover costs such as parking, takeaways, taxis, school trips and paying the window cleaner.",
+          zh: "近半数家长承认自己是“存钱罐搜刮者”，偶尔会动用孩子的现金来支付停车费、外卖、出租车、学校郊游以及给擦窗工付账等开销。",
+          words: [
+            { w: "admit to", pos: "phr.", zh: "承认" },
+            { w: "piggy bank", pos: "n.", zh: "存钱罐" },
+            { w: "raider", pos: "n.", zh: "搜刮者；掠夺者" },
+            { w: "dip into", pos: "phr.", zh: "动用；取用" },
+            { w: "cover costs", pos: "phr.", zh: "支付开销" },
+            { w: "takeaway", pos: "n.", zh: "外卖食物" }
+          ],
+          grammar: [
+            { g: "固定搭配·admit to doing", part: "admit to being “piggy bank raiders”", note: "admit to 中的 to 是介词，后接动名词 being，意为“承认自己是……”。" },
+            { g: "定语从句·who", part: "who occasionally dip into their children’s cash", note: "who 引导定语从句修饰先行词 “piggy bank raiders”，其中 dip into 为第 25 题猜词提供同义语境。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Some 46% of parents of children aged 4-16 said they had taken money from their children’s savings, a survey by Nationwide Building Society has found.",
+          zh: "全英房屋抵押贷款协会的一项调查发现，约 46% 家有 4 至 16 岁孩子的父母表示曾从孩子的储蓄中拿过钱。",
+          words: [
+            { w: "some", pos: "adv.", zh: "大约；将近" },
+            { w: "savings", pos: "n.", zh: "储蓄；存款" },
+            { w: "survey", pos: "n.", zh: "调查" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "children aged 4-16", note: "过去分词短语 aged 4-16 作后置定语修饰 children，意为“年龄在 4 至 16 岁之间的孩子”。" },
+            { g: "时态·过去完成时", part: "said they had taken money", note: "“拿钱”动作发生在受访时“说明（said）”之前，故宾语从句用过去完成时 had taken。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "The average amount taken over the past year was £21.41, while one in 10 parents had taken £50 or more during that period.",
+          zh: "过去一年中家长拿走的平均金额为 21.41 英镑，而十分之一的家长在此期间拿走了 50 英镑甚至更多。",
+          words: [
+            { w: "average", pos: "adj.", zh: "平均的" },
+            { w: "amount", pos: "n.", zh: "金额；数额" },
+            { w: "one in 10", pos: "phr.", zh: "十分之一" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "The average amount taken over the past year", note: "taken 与 amount 构成被动关系，作后置定语修饰 amount。" },
+            { g: "并列连词·while 表对比", part: "while one in 10 parents had taken £50 or more", note: "while 连接前后分句进行数据对比，意为“而，然而”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Mums are more likely to <u>raid</u> their children’s savings than dads, but dads tend to take larger amounts the survey found.",
+          zh: "调查发现，妈妈比爸爸更有可能动用孩子的存款，但爸爸往往每次拿走的数额更大。",
+          words: [
+            { w: "be likely to", pos: "phr.", zh: "有可能做某事" },
+            { w: "raid", pos: "v.", zh: "动用；拿走；搜刮" },
+            { w: "tend to", pos: "phr.", zh: "倾向于；往往会" }
+          ],
+          grammar: [
+            { g: "比较结构·more ... than ...", part: "more likely to raid their children’s savings than dads", note: "比较级结构对比父母行为倾向；划线词 raid 与前文 dip into、take money from 语义复现，直接锁定第 25 题答案。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "The survey also found that of all the 2,000 parents, those in Yorkshire and the Humber, north-east England and south-west England were the most likely to use children’s savings, with those in London, Wales and north-west England the least likely.",
+          zh: "调查还发现，在全部 2000 名受访家长中，约克郡与亨伯地区、英格兰东北部和英格兰西南部的家长最有可能动用孩子的储蓄，而伦敦、威尔士和英格兰西北部的家长最不可能这样做。",
+          words: [
+            { w: "the most likely", pos: "phr.", zh: "最有可能的" },
+            { w: "the least likely", pos: "phr.", zh: "最不可能的" }
+          ],
+          grammar: [
+            { g: "with 复合结构", part: "with those in London, Wales and north-west England the least likely", note: "“with + 宾语 + 形容词短语”作伴随状语，与主句地区形成对比；代词 those 指代前文 parents。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "About 15% of piggy bank raiding parents said they used the cash to pay school lunch money, while the same proportion used it to pay a bill; 11% used the money for school trips and 11% used it as loose change for parking.",
+          zh: "约 15% 动用过存钱罐的家长表示用这笔现金付了学校午餐费，同样比例的家长用来付账单；11% 将钱用于学校郊游，还有 11% 当作停车零钱使用。",
+          words: [
+            { w: "proportion", pos: "n.", zh: "比例；份额" },
+            { w: "bill", pos: "n.", zh: "账单" },
+            { w: "loose change", pos: "n.", zh: "零钱" }
+          ],
+          grammar: [
+            { g: "并列连词·while 表对比", part: "while the same proportion used it to pay a bill", note: "while 连接并列分句对比各项用途占比；the same proportion 回指前文的 15%。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "One in 12 took the money to tide themselves over as they were broke.",
+          zh: "十二分之一的家长因为手头拮据、身无分文，拿这笔钱来帮自己渡过难关。",
+          words: [
+            { w: "tide sb. over", pos: "phr.", zh: "帮某人渡过难关" },
+            { w: "broke", pos: "adj.", zh: "身无分文的；拮据的" }
+          ],
+          grammar: [
+            { g: "状语从句·原因状语从句", part: "as they were broke", note: "as 引导原因状语从句，说明家长动用孩子储蓄的窘迫处境；不定式 to tide themselves over 作目的状语。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "The vast majority of parents (93%) said they put the money back afterwards—and only 39% of children noticed the money had disappeared.",
+          zh: "绝大多数家长（93%）表示事后把钱放了回去——而且只有 39% 的孩子察觉到钱不见了。",
+          words: [
+            { w: "the vast majority of", pos: "phr.", zh: "绝大多数" },
+            { w: "afterwards", pos: "adv.", zh: "事后；后来" },
+            { w: "disappear", pos: "v.", zh: "消失；不见" }
+          ],
+          grammar: [
+            { g: "宾语从句·过去完成时", part: "noticed the money had disappeared", note: "省略引导词 that 的宾语从句；“钱不见了”发生在“察觉（noticed）”之前，故用过去完成时。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Nearly a third of parents who took money said they had told their children, while 23% sneaked (偷偷放回) the money back into their children’s piggy banks.",
+          zh: "拿过钱的家长中近三分之一表示告知了孩子，而 23% 的家长则是把钱偷偷放回了孩子的存钱罐里。",
+          words: [
+            { w: "nearly a third", pos: "phr.", zh: "将近三分之一" },
+            { w: "sneak", pos: "v.", zh: "偷偷放回；悄悄溜进" }
+          ],
+          grammar: [
+            { g: "定语从句·who", part: "who took money", note: "who 引导定语从句修饰先行词 parents，限定范围为“拿过孩子钱的家长”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "One in seven added interest to the amount they had borrowed.",
+          zh: "七分之一的家长还给所借金额额外加上了利息。",
+          words: [
+            { w: "add interest to", pos: "phr.", zh: "给……加上利息" },
+            { w: "borrow", pos: "v.", zh: "借用；借入" }
+          ],
+          grammar: [
+            { g: "定语从句·省略关系代词", part: "the amount they had borrowed", note: "定语从句修饰先行词 the amount，关系代词 that/which 在从句中作 borrowed 的宾语而省略。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "Although more than half of kids don’t even notice the money has gone, the vast majority of parents, including me, pay the cash back to get relieved, with one in seven paying back even more than they borrowed to ease their guilt.",
+          zh: "尽管超过一半的孩子甚至没发现钱少过，包括我在内的绝大多数家长还是会把现金还回去以求心里踏实，其中七分之一的人还多还了钱以减轻内疚感。",
+          words: [
+            { w: "relieved", pos: "adj.", zh: "心里踏实的；如释重负的" },
+            { w: "ease", pos: "v.", zh: "减轻；缓解" },
+            { w: "guilt", pos: "n.", zh: "内疚感；愧疚" }
+          ],
+          grammar: [
+            { g: "状语从句·让步状语从句", part: "Although more than half of kids don’t even notice the money has gone", note: "Although 引导让步状语从句，反衬出父母仍主动还钱的心理动因。" },
+            { g: "with 复合结构", part: "with one in seven paying back even more than they borrowed to ease their guilt", note: "“with + 宾语 + 现在分词短语”作伴随状语，不定式 to ease their guilt 作目的状语，直接点明第 26 题答案。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "Based on these findings, perhaps there are even more reasons for parents to encourage their kids to start the savings habit.",
+          zh: "基于这些调查发现，父母们或许更有理由鼓励孩子养成存钱的好习惯了。",
+          words: [
+            { w: "based on", pos: "phr.", zh: "基于；根据" },
+            { w: "finding", pos: "n.", zh: "调查发现；研究结果" },
+            { w: "encourage", pos: "v.", zh: "鼓励" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作状语", part: "Based on these findings", note: "过去分词短语置于句首作依据状语，意为“基于这些调查结果”。" },
+            { g: "不定式复合结构·for sb. to do", part: "reasons for parents to encourage their kids to start the savings habit", note: "for parents 引出不定式 to encourage 的逻辑主语，整体作 reasons 的后置定语，风趣收尾。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-en-read-c": {
+      translation: [
+        {
+          para: 1,
+          en: "Do you ever wonder how much of the plastic waste you put in your recycling bin is actually recycled?",
+          zh: "你是否曾好奇，自己扔进回收箱的塑料垃圾究竟有多少真正得到了回收？",
+          words: [
+            { w: "wonder", pos: "v.", zh: "好奇；想知道" },
+            { w: "recycling bin", pos: "n.", zh: "回收箱" },
+            { w: "actually", pos: "adv.", zh: "真正地；实际上" }
+          ],
+          grammar: [
+            { g: "宾语从句·how much", part: "how much of the plastic waste you put in your recycling bin is actually recycled", note: "how much 引导宾语从句作 wonder 的宾语，其中嵌套省略关系代词 that 的定语从句 you put in your recycling bin 修饰 plastic waste。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "The garbage truck transports it to a waste management facility for sorting and recycling.",
+          zh: "垃圾车会将其运送至废弃物处理设施进行分拣和回收。",
+          words: [
+            { w: "transport", pos: "v.", zh: "运送；运输" },
+            { w: "facility", pos: "n.", zh: "设施；工厂" },
+            { w: "sort", pos: "v.", zh: "分拣；分类" }
+          ],
+          grammar: [
+            { g: "介词短语·for 表目的", part: "for sorting and recycling", note: "介词 for 后接并列动名词 sorting and recycling，交代运送塑料垃圾的目的。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "The “good” plastic is recycled and the rest which is either too dirty, mixed, or damaged for recycling is incinerated (焚化).",
+          zh: "“品质良好”的塑料会被回收利用，而其余因过脏、混杂或破损而无法回收的塑料则会被焚化处理。",
+          words: [
+            { w: "mixed", pos: "adj.", zh: "混杂的；混合的" },
+            { w: "damaged", pos: "adj.", zh: "破损的；受损的" },
+            { w: "incinerate", pos: "v.", zh: "焚化；焚烧" }
+          ],
+          grammar: [
+            { g: "定语从句·which", part: "which is either too dirty, mixed, or damaged for recycling", note: "which 引导定语从句修饰主语 the rest，主句谓语为一般现在时被动语态 is incinerated。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "According to the Danish Ministry of Environment, plastic waste incineration makes up a significant part of Denmark’s fossil fuel carbon emissions.",
+          zh: "根据丹麦环境部的数据，塑料垃圾焚烧在丹麦的化石燃料碳排放中占了相当大的比重。",
+          words: [
+            { w: "according to", pos: "phr.", zh: "根据；按照" },
+            { w: "make up", pos: "phr.", zh: "占……比重；构成" },
+            { w: "significant", pos: "adj.", zh: "相当大的；显著的" },
+            { w: "carbon emissions", pos: "n.", zh: "碳排放" }
+          ],
+          grammar: [
+            { g: "主谓一致·单数概念作主语", part: "plastic waste incineration makes up", note: "主语 plastic waste incineration（塑料垃圾焚烧）为不可数单数概念，谓语用三单 makes up；引用丹麦数据旨在强调焚烧的危害（第 27 题）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "If we can reduce the amount of non-renewable plastic waste, we can also reduce the need for the non-renewable raw materials needed for plastic production—oil and natural gas.",
+          zh: "如果我们能够减少不可再生塑料垃圾的数量，也就能够减少生产塑料所需的不可再生原材料——石油和天然气的需求。",
+          words: [
+            { w: "non-renewable", pos: "adj.", zh: "不可再生的" },
+            { w: "raw material", pos: "n.", zh: "原材料" },
+            { w: "natural gas", pos: "n.", zh: "天然气" }
+          ],
+          grammar: [
+            { g: "状语从句·条件状语从句", part: "If we can reduce ..., we can also reduce ...", note: "If 引导条件状语从句，揭示减少废塑料与节约化石原料之间的连锁关系。" },
+            { g: "非谓语动词·过去分词作后置定语", part: "needed for plastic production", note: "过去分词短语作后置定语修饰 raw materials，破折号后的 oil and natural gas 作同位语具体列举原材料。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "A group of researchers have therefore investigated new possibilities for recycling our plastic waste by their RePlastic project which has shown that a kind of valuable oil can be produced from otherwise useless plastic waste through pyrolysis.",
+          zh: "因此，一组研究人员通过其“RePlastic”项目探索了回收塑料垃圾的新途径，该项目表明，通过热解技术可以从原本无用的塑料垃圾中提炼出一种极具价值的油。",
+          words: [
+            { w: "investigate", pos: "v.", zh: "探索；研究" },
+            { w: "otherwise", pos: "adv.", zh: "原本；否则" },
+            { w: "pyrolysis", pos: "n.", zh: "热解；高温分解" }
+          ],
+          grammar: [
+            { g: "定语从句与宾语从句嵌套", part: "which has shown that a kind of valuable oil can be produced ...", note: "which 引导定语从句修饰 RePlastic project，内部嵌套 that 宾语从句，且含情态动词被动语态 can be produced，直接对应第 28 题“变废为宝”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "The current number of different plastic types with different properties is incredibly great.",
+          zh: "目前具有不同特性的各类塑料品种数量庞大得惊人。",
+          words: [
+            { w: "current", pos: "adj.", zh: "目前的；当前的" },
+            { w: "property", pos: "n.", zh: "特性；性质" },
+            { w: "incredibly", pos: "adv.", zh: "惊人地；极其" }
+          ],
+          grammar: [
+            { g: "主谓一致·the number of", part: "The current number of different plastic types ... is", note: "“the number of + 复数名词”意为“……的数量”，作主语时谓语动词必须用单数 is。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "However, because the chemical additives vary according to the properties of each plastic product, our plastic waste needs to be sorted before it can be recycled in a mechanical process.",
+          zh: "然而，由于化学添加剂会随每种塑料制品的特性而各不相同，我们的塑料垃圾在进入机械回收流程之前必须先经过分拣。",
+          words: [
+            { w: "chemical additive", pos: "n.", zh: "化学添加剂" },
+            { w: "vary", pos: "v.", zh: "各不相同；变化" },
+            { w: "mechanical", pos: "adj.", zh: "机械的；物理的" }
+          ],
+          grammar: [
+            { g: "状语从句·原因与时间状语从句", part: "because the chemical additives vary ... before it can be recycled", note: "because 引导原因状语从句，before 引导时间状语从句；主句 needs to be sorted 用不定式被动式点出传统回收之难（第 29 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "And you cannot make new quality plastic from mixed plastic types because the melting point and additives differ.",
+          zh: "而且，由于熔点和添加剂存在差异，人们无法用混杂在一起的多种塑料制成优质的新塑料。",
+          words: [
+            { w: "quality", pos: "adj.", zh: "优质的；高质量的" },
+            { w: "melting point", pos: "n.", zh: "熔点" },
+            { w: "differ", pos: "v.", zh: "存在差异；不同" }
+          ],
+          grammar: [
+            { g: "状语从句·原因状语从句", part: "because the melting point and additives differ", note: "because 引导原因状语从句，进一步阐明混合塑料难以机械再生的物理化学障碍。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "The RePlastic project focuses on using pyrolysis for chemical recycling.",
+          zh: "RePlastic 项目专注于利用热解技术实现塑料的化学回收。",
+          words: [
+            { w: "focus on", pos: "phr.", zh: "专注于；聚焦于" },
+            { w: "chemical recycling", pos: "n.", zh: "化学回收" }
+          ],
+          grammar: [
+            { g: "非谓语动词·动名词作宾语", part: "focuses on using pyrolysis for chemical recycling", note: "介词 on 后接动名词短语 using pyrolysis 作宾语，本句为第 4 段主题句。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "During the process, plastic waste is heated to high temperatures in a N₂-filled container, causing the separating of the chemical components of the plastic materials.",
+          zh: "在这一过程中，塑料垃圾会在充满氮气的容器中被加热至高温，从而使塑料材料的化学成分发生分离。",
+          words: [
+            { w: "container", pos: "n.", zh: "容器" },
+            { w: "separate", pos: "v.", zh: "分离；分解" },
+            { w: "component", pos: "n.", zh: "成分；组分" }
+          ],
+          grammar: [
+            { g: "被动语态·一般现在时", part: "plastic waste is heated to high temperatures", note: "科普说明文用一般现在时被动语态客观陈述工艺步骤。" },
+            { g: "非谓语动词·现在分词作结果状语", part: "causing the separating of the chemical components", note: "现在分词短语作自然结果状语，清晰阐释热解核心机制，直接对应第 30 题答案。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Since there is no oxygen in the container, the plastic does not burn, but gasification (气化) occurs.",
+          zh: "由于容器内没有氧气，塑料不会发生燃烧，而是会产生气化反应。",
+          words: [
+            { w: "oxygen", pos: "n.", zh: "氧气" },
+            { w: "gasification", pos: "n.", zh: "气化" },
+            { w: "occur", pos: "v.", zh: "发生；产生" }
+          ],
+          grammar: [
+            { g: "状语从句·原因状语从句", part: "Since there is no oxygen in the container", note: "Since 引导原因状语从句，搭配 not ... but ...（不是……而是……）精准辨明无氧加热的化学反应方向。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "The gas is then pressed into so-called pyrolysis oil, which can be used as an additive in fuel or new plastic products.",
+          zh: "随后这些气体被加压制成所谓的热解油，它可用作燃料或新型塑料制品中的添加剂。",
+          words: [
+            { w: "press", pos: "v.", zh: "加压；压缩" },
+            { w: "so-called", pos: "adj.", zh: "所谓的" },
+            { w: "fuel", pos: "n.", zh: "燃料" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句", part: "which can be used as an additive in fuel or new plastic products", note: "which 指代先行词 pyrolysis oil，引导非限制性定语从句说明热解油的实际再生用途。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "The RePlastic project shows that the pyrolysis technology can handle the impurities (杂质) in our mixed and dirty plastic waste.",
+          zh: "RePlastic 项目表明，热解技术能够有效应对混杂且肮脏的塑料垃圾中的各类杂质。",
+          words: [
+            { w: "handle", pos: "v.", zh: "应对；处理" },
+            { w: "impurity", pos: "n.", zh: "杂质" }
+          ],
+          grammar: [
+            { g: "宾语从句·that", part: "that the pyrolysis technology can handle the impurities", note: "that 引导宾语从句作 shows 的宾语，总结热解化学回收克服传统机械回收短板的关键优势。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-en-gap75": {
+      sharedOptions: [
+        { key: "A", text: "But nature isn’t just there for us to exploit.", zh: "但大自然并不只是供我们开发索取的。" },
+        { key: "B", text: "Set up a place where you can stay comfortably.", zh: "搭建一个可以舒适栖身的地方。" },
+        { key: "C", text: "If you’re near a body of water, you can go swimming.", zh: "如果你靠近一片水域，还可以去游泳。" },
+        { key: "D", text: "Become familiar with different trees and what they offer.", zh: "熟悉不同的树木以及它们能提供的馈赠。" },
+        { key: "E", text: "If you can accept nature as it is, it can work in your favor.", zh: "如果你能接纳大自然本来的样子，它便能为你所用。" },
+        { key: "F", text: "The river stays cool pretty much year-round and is refreshing in summer.", zh: "这条河几乎全年都保持清凉，在夏天格外令人神清气爽。" },
+        { key: "G", text: "But I prefer simply sitting on a sand bar at dawn, watching the mist rise from the water.", zh: "但我更喜欢黎明时分静静坐在沙洲上，看着薄雾从水面袅袅升起。" }
+      ],
+      translation: [
+        {
+          para: 1,
+          en: "Nature supports us in a wide variety of ways, whether we are conscious of these gifts or not.",
+          zh: "无论我们是否意识到这些馈赠，大自然都在以多种多样的方式滋养着我们。",
+          words: [
+            { w: "a wide variety of", pos: "phr.", zh: "多种多样的" },
+            { w: "be conscious of", pos: "phr.", zh: "意识到；察觉到" }
+          ],
+          grammar: [
+            { g: "状语从句·让步状语从句", part: "whether we are conscious of these gifts or not", note: "whether ... or not 引导让步状语从句，意为“无论是否……”。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "[[31|But nature isn’t just there for us to exploit.]]",
+          zh: "但大自然并不只是供我们开发索取的。",
+          words: [
+            { w: "exploit", pos: "v.", zh: "开发利用；索取" }
+          ],
+          grammar: [
+            { g: "不定式复合结构·for sb. to do", part: "for us to exploit", note: "“for sb. + to do”构成不定式复合结构；句首 But 转折承接前句 gifts，引出后句“以更感恩的方式相处”（第 31 题）。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "By following these tricks for first-time campers, anyone can engage with nature in a more grateful way.",
+          zh: "只要遵循这些面向新手露营者的技巧，每个人都能以更加感恩的方式与大自然互动相处。",
+          words: [
+            { w: "trick", pos: "n.", zh: "技巧；诀窍" },
+            { w: "engage with", pos: "phr.", zh: "与……互动相处" },
+            { w: "grateful", pos: "adj.", zh: "感恩的；感激的" }
+          ],
+          grammar: [
+            { g: "介词短语·by doing 作方式状语", part: "By following these tricks for first-time campers", note: "“by + 动名词短语”作方式状语，说明实现后文目标的具体做法。" }
+          ]
+        },
+        {
+          para: 2,
+          heading: true,
+          en: "Take full advantage of Nature",
+          zh: "充分利用大自然",
+          words: [
+            { w: "take full advantage of", pos: "phr.", zh: "充分利用" }
+          ]
+        },
+        {
+          para: 3,
+          en: "If you’re close to flowing water, you can choose from various approaches to stay hydrated, as well as wash dishes and do laundry, without taking much trouble to bring all your water with you.",
+          zh: "如果你靠近流动的水源，可以选择多种方式来补充水分，还能洗碗、洗衣服，而不必费劲把所有用水都随身带上。",
+          words: [
+            { w: "approach", pos: "n.", zh: "方式；途径" },
+            { w: "hydrated", pos: "adj.", zh: "水分充足的" },
+            { w: "do laundry", pos: "phr.", zh: "洗衣服" }
+          ],
+          grammar: [
+            { g: "状语从句·条件状语从句", part: "If you’re close to flowing water", note: "If 引导条件状语从句，与第 32 空的 If you’re near a body of water 构成工整平行句式。" },
+            { g: "介词短语·without doing", part: "without taking much trouble to bring all your water with you", note: "without 后接动名词短语作伴随状语，take trouble to do sth. 意为“费力去做某事”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "[[32|If you’re near a body of water, you can go swimming.]]",
+          zh: "如果你靠近一片水域，还可以去游泳。",
+          words: [
+            { w: "a body of water", pos: "phr.", zh: "一片水域" }
+          ],
+          grammar: [
+            { g: "语篇衔接·平行条件句", part: "If you’re near a body of water, you can go swimming.", note: "与上句条件从句平行衔接，且 go swimming 恰好作为下句单数指示代词 This 的指代对象（第 32 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "This is a fantastic way to begin your day.",
+          zh: "这是开启一天极棒的方式。",
+          words: [
+            { w: "fantastic", pos: "adj.", zh: "极好的；绝妙的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作后置定语", part: "a fantastic way to begin your day", note: "名词 way 后接不定式 to begin 作后置定语，说明开启一天的方式。" }
+          ]
+        },
+        {
+          para: 4,
+          heading: true,
+          en: "Do your Research",
+          zh: "做好行前功课",
+          words: [
+            { w: "research", pos: "n.", zh: "调研；功课" }
+          ]
+        },
+        {
+          para: 5,
+          en: "[[33|Become familiar with different trees and what they offer.]]",
+          zh: "熟悉不同的树木以及它们能提供的馈赠。",
+          words: [
+            { w: "become familiar with", pos: "phr.", zh: "熟悉；了解" }
+          ],
+          grammar: [
+            { g: "宾语从句·what", part: "what they offer", note: "what 引导宾语从句作介词 with 的并列宾语，祈使句紧扣小标题 Do your Research 并总领下文树木用途（第 33 题）。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Some trees supply wood that’s appropriate for making walking sticks.",
+          zh: "有些树木提供的木材很适合制作手杖。",
+          words: [
+            { w: "supply", pos: "v.", zh: "提供；供应" },
+            { w: "appropriate", pos: "adj.", zh: "适合的；恰当的" },
+            { w: "walking stick", pos: "n.", zh: "手杖；登山杖" }
+          ],
+          grammar: [
+            { g: "定语从句·that", part: "that’s appropriate for making walking sticks", note: "that 引导定语从句修饰先行词 wood，固定搭配 be appropriate for doing sth. 意为“适合做某事”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Some wood is suitable for starting fires, while other wood is fit for keeping them going.",
+          zh: "有些木材适合引火生火，而另一些木材则适合维持火势燃烧。",
+          words: [
+            { w: "suitable", pos: "adj.", zh: "适合的" },
+            { w: "fit", pos: "adj.", zh: "适宜的；适合的" },
+            { w: "keep ... going", pos: "phr.", zh: "维持……继续燃烧/运转" }
+          ],
+          grammar: [
+            { g: "并列连词·while 表对比", part: "while other wood is fit for keeping them going", note: "while 连接前后分句对比木材的不同火候用途；代词 them 指代前文的 fires。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Other trees may provide nuts and fruits.",
+          zh: "还有些树木可能会提供坚果和水果。",
+          words: [
+            { w: "provide", pos: "v.", zh: "提供；供给" },
+            { w: "nut", pos: "n.", zh: "坚果" }
+          ],
+          grammar: [
+            { g: "情态动词·may 表可能性", part: "may provide nuts and fruits", note: "情态动词 may 表客观可能性，与前两句 Some trees / Some wood 构成并列分述结构。" }
+          ]
+        },
+        {
+          para: 6,
+          heading: true,
+          en: "Fully Enjoy Nature",
+          zh: "尽情享受自然",
+          words: [
+            { w: "fully", pos: "adv.", zh: "尽情地；充分地" }
+          ]
+        },
+        {
+          para: 7,
+          en: "My hope is that the strategies for first-time campers will help you appreciate the great outdoors.",
+          zh: "我希望这些面向新手露营者的策略能帮助你领略辽阔大自然的魅力。",
+          words: [
+            { w: "strategy", pos: "n.", zh: "策略；方法" },
+            { w: "appreciate", pos: "v.", zh: "领略；欣赏" },
+            { w: "the great outdoors", pos: "phr.", zh: "辽阔的大自然；户外天地" }
+          ],
+          grammar: [
+            { g: "表语从句·that", part: "that the strategies for first-time campers will help you appreciate the great outdoors", note: "that 引导表语从句，具体阐释主语 My hope 的内容。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "Whether you’re hiking, fishing, swimming, or cooking by a warm fire, each of them is fun.",
+          zh: "无论你是在徒步、钓鱼、游泳，还是在温暖的篝火旁做饭，每一样活动都乐趣无穷。",
+          words: [
+            { w: "hike", pos: "v.", zh: "徒步旅行" }
+          ],
+          grammar: [
+            { g: "状语从句·让步状语从句", part: "Whether you’re hiking, fishing, swimming, or cooking by a warm fire", note: "Whether 引导让步状语从句；主句主语 each of them 表单数概念，谓语动词用 is。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "I live approximately 2 miles from fabulous Current River, which is fed by cold springs some 40 miles upstream.",
+          zh: "我住在离迷人的卡伦特河大约两英里的地方，这条河由上游约 40 英里处的冷泉补给水源。",
+          words: [
+            { w: "approximately", pos: "adv.", zh: "大约；近似地" },
+            { w: "fabulous", pos: "adj.", zh: "迷人的；极好的" },
+            { w: "spring", pos: "n.", zh: "泉；泉水" },
+            { w: "upstream", pos: "adv.", zh: "在上游；向上游" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句", part: "which is fed by cold springs some 40 miles upstream", note: "which 指代专有名词 Current River，be fed by 意为“由……补给水源”，为下句 stays cool 提供直接因果依据。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "[[34|The river stays cool pretty much year-round and is refreshing in summer.]]",
+          zh: "这条河几乎全年都保持清凉，在夏天格外令人神清气爽。",
+          words: [
+            { w: "pretty much", pos: "phr.", zh: "几乎；差不多" },
+            { w: "year-round", pos: "adv.", zh: "全年地" },
+            { w: "refreshing", pos: "adj.", zh: "令人神清气爽的" }
+          ],
+          grammar: [
+            { g: "语篇衔接·定冠词回指", part: "The river stays cool pretty much year-round", note: "定冠词 The river 回指上句的 Current River，系动词 stays 后接形容词 cool，与上句 cold springs 因果呼应（第 34 题）。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "I have no interest in hunting or party.",
+          zh: "我对打猎或喧闹的聚会毫无兴趣。",
+          words: [
+            { w: "have no interest in", pos: "phr.", zh: "对……毫无兴趣" },
+            { w: "hunting", pos: "n.", zh: "打猎；狩猎" }
+          ],
+          grammar: [
+            { g: "固定短语·have no interest in", part: "have no interest in hunting or party", note: "否定句明示作者不爱喧闹活动，为第 35 空 But I prefer ... 的偏好对比做好铺垫。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "[[35|But I prefer simply sitting on a sand bar at dawn, watching the mist rise from the water.]]",
+          zh: "但我更喜欢黎明时分静静坐在沙洲上，看着薄雾从水面袅袅升起。",
+          words: [
+            { w: "prefer", pos: "v.", zh: "更喜欢" },
+            { w: "sand bar", pos: "n.", zh: "沙洲" },
+            { w: "at dawn", pos: "phr.", zh: "黎明时分" },
+            { w: "mist", pos: "n.", zh: "薄雾；水汽" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作伴随状语", part: "watching the mist rise from the water", note: "现在分词短语作伴随状语，与 sitting 同步发生；感官动词 watch 后接省 to 不定式 rise 作宾补，自然衔接后文宁静画面（第 35 题）。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "I see and hear all kinds of wildlife.",
+          zh: "我能看到并听到各种各样的野生动物。",
+          words: [
+            { w: "wildlife", pos: "n.", zh: "野生动物" }
+          ],
+          grammar: [
+            { g: "并列谓语·感官动词", part: "see and hear all kinds of wildlife", note: "两个感官动词并列作谓语，总领后三句视觉与听觉交织的林间细节。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "I listen for the beavers making splashes at night with their wide, flat tails.",
+          zh: "我侧耳倾听夜晚河狸用宽大扁平的尾巴拍打水面溅起的水花声。",
+          words: [
+            { w: "listen for", pos: "phr.", zh: "侧耳倾听；留神听" },
+            { w: "beaver", pos: "n.", zh: "河狸" },
+            { w: "splash", pos: "n.", zh: "水花；溅水声" },
+            { w: "flat", pos: "adj.", zh: "扁平的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作宾补", part: "the beavers making splashes at night", note: "现在分词短语 making splashes 作宾语补足语，生动呈现河狸正在拍水溅花的情景。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "I hear coyotes howling at night too.",
+          zh: "我也会在夜里听到郊狼的嚎叫声。",
+          words: [
+            { w: "coyote", pos: "n.", zh: "郊狼；北美土狼" },
+            { w: "howl", pos: "v.", zh: "嚎叫；长嗥" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作宾补", part: "hear coyotes howling at night", note: "“hear + 宾语 + 现在分词”强调听到郊狼正在夜色中持续嚎叫的声音画面。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "I’ve seen cottonmouth snakes and even panther tracks!",
+          zh: "我见过水腹蛇，甚至还见过美洲豹的足迹！",
+          words: [
+            { w: "cottonmouth snake", pos: "n.", zh: "水腹蛇" },
+            { w: "panther", pos: "n.", zh: "美洲豹；黑豹" },
+            { w: "track", pos: "n.", zh: "足迹；踪迹" }
+          ],
+          grammar: [
+            { g: "时态·现在完成时", part: "I’ve seen cottonmouth snakes and even panther tracks", note: "现在完成时表示迄今为止积累的亲身见闻，副词 even 递进凸显惊喜感。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "I love the serenity and the small thrills, the kinds of experiences I wouldn’t trade for anything in the world.",
+          zh: "我热爱这份宁静与小小的惊喜，这种体验是我拿世间任何东西都不愿交换的。",
+          words: [
+            { w: "serenity", pos: "n.", zh: "宁静；祥和" },
+            { w: "thrill", pos: "n.", zh: "惊喜；激动" },
+            { w: "trade ... for ...", pos: "phr.", zh: "用……交换……" }
+          ],
+          grammar: [
+            { g: "同位语与定语从句", part: "the kinds of experiences I wouldn’t trade for anything in the world", note: "the kinds of experiences 作前文 the serenity and the small thrills 的同位语，其后接省略关系代词 that 的定语从句，wouldn’t trade ... for anything 意为“拿什么都不换”。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-en-cloze": {
+      translation: [
+        {
+          para: 1,
+          en: "Changing the world may be impossible, but changing a world is realistic—that’s how Lorenzo Amani looks on the life.",
+          zh: "改变整个世界或许遥不可及，但改变一个人的世界却是切实可行的——这就是洛伦佐·阿玛尼看待人生的方式。",
+          words: [
+            { w: "realistic", pos: "adj.", zh: "切实可行的；现实的" },
+            { w: "look on", pos: "phr.", zh: "看待；视作" }
+          ],
+          grammar: [
+            { g: "非谓语动词·动名词作主语", part: "Changing the world may be impossible, but changing a world is realistic", note: "两处动名词短语分别作分句主语，谓语用单数；定冠词 the world（整个世界）与不定冠词 a world（一方小世界）形成精妙对比。" },
+            { g: "表语从句·how", part: "that’s how Lorenzo Amani looks on the life", note: "how 引导表语从句，说明阿玛尼看待人生的态度。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Amani’s journey from the football team to the [[36|business]] world is a story of perseverance and personal growth.",
+          zh: "阿玛尼从橄榄球队跨入商界的人生历程，是一段关于毅力与个人成长的故事。",
+          words: [
+            { w: "business", pos: "n.", zh: "商业；商界" },
+            { w: "perseverance", pos: "n.", zh: "毅力；坚持不懈" },
+            { w: "personal growth", pos: "n.", zh: "个人成长" }
+          ],
+          grammar: [
+            { g: "介词短语·from ... to ...", part: "from the football team to the business world", note: "介词短语作后置定语修饰 journey，总领全篇阿玛尼由体育转向创业经商的蜕变历程（第 36 题）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Growing up in a military family, Amani experienced frequent moves and [[37|strict]] requirements, which influenced his character and [[38|enhanced]] his capacity to handle stress, particularly in sports.",
+          zh: "成长于军人家庭，阿玛尼经历了频繁搬家和严格要求，这塑造了他的品格，并提升了他在压力下的应对能力，在体育运动中尤为如此。",
+          words: [
+            { w: "military", pos: "adj.", zh: "军人的；军事的" },
+            { w: "strict", pos: "adj.", zh: "严格的" },
+            { w: "enhance", pos: "v.", zh: "提升；增强" },
+            { w: "capacity", pos: "n.", zh: "能力；容量" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作状语", part: "Growing up in a military family", note: "现在分词短语作时间与背景状语，与主语 Amani 为主动关系。" },
+            { g: "定语从句·非限制性定语从句", part: "which influenced his character and enhanced his capacity to handle stress", note: "which 指代前文整个主句所述磨砺经历，并列谓语动词 influenced 与 enhanced 体现严苛家风的积极作用（第 37、38 题）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "[[39|Nevertheless]], a career-ending foot injury in his junior year stopped his dream of football.",
+          zh: "然而，大三时一场终结职业生涯的脚伤击碎了他的橄榄球梦想。",
+          words: [
+            { w: "nevertheless", pos: "adv.", zh: "然而；不过" },
+            { w: "career-ending", pos: "adj.", zh: "终结职业生涯的" },
+            { w: "junior year", pos: "n.", zh: "大学三年级" }
+          ],
+          grammar: [
+            { g: "逻辑衔接·转折副词", part: "Nevertheless, a career-ending foot injury ...", note: "句首转折副词 Nevertheless 加逗号衔接前文体坛顺境与本句突遭重伤（第 39 题）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "With the [[40|encouragement]] and assistance of coaches and the staff, Amani [[41|refocused]] his attention on other off-field interests—studying at Virginia Tech.",
+          zh: "在教练和工作人员的鼓励与帮助下，阿玛尼将注意力重新聚焦到了球场外的其他兴趣上——在弗吉尼亚理工学院潜心求学。",
+          words: [
+            { w: "encouragement", pos: "n.", zh: "鼓励" },
+            { w: "assistance", pos: "n.", zh: "帮助；协助" },
+            { w: "refocus", pos: "v.", zh: "重新聚焦" },
+            { w: "off-field", pos: "adj.", zh: "球场外的" }
+          ],
+          grammar: [
+            { g: "固定搭配·refocus ... on ...", part: "refocused his attention on other off-field interests", note: "前缀 re- 表示“重新”，refocus one’s attention on sth. 意为“把注意力重新集中到某事上”（第 41 题）；破折号后的动名词短语作同位语解释具体兴趣。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "“Student athletes at the time didn’t really study abroad,” he said.",
+          zh: "“那时候学生运动员几乎并不怎么出国留学，”他说道。",
+          words: [
+            { w: "student athlete", pos: "n.", zh: "学生运动员" },
+            { w: "study abroad", pos: "phr.", zh: "出国留学" }
+          ],
+          grammar: [
+            { g: "副词用法·not really", part: "didn’t really study abroad", note: "not really 意为“并不怎么、几乎没有”，客观陈述当时大学运动员鲜少出国的常态。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "“We were generally too busy [[42|competing in]] our sport.",
+          zh: "“我们通常都太忙于参加各自的体育比赛了。",
+          words: [
+            { w: "generally", pos: "adv.", zh: "通常；一般地" },
+            { w: "compete in", pos: "phr.", zh: "参加……比赛" }
+          ],
+          grammar: [
+            { g: "固定句型·be busy doing", part: "too busy competing in our sport", note: "be busy (in) doing sth. 表示“忙于做某事”，不及物动词 compete 与介词 in 搭配接体育赛事（第 42 题）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "This was a [[43|fantastic]] experience that taught me that we’re all a lot more alike than we are [[44|different]], even in various corners of the world.”",
+          zh: "这是一段极好的经历，它教会了我，即便身处世界的不同角落，我们彼此的相似之处也远远多于不同之处。”",
+          words: [
+            { w: "fantastic", pos: "adj.", zh: "极好的；精彩的" },
+            { w: "alike", pos: "adj.", zh: "相似的；相像的" },
+            { w: "different", pos: "adj.", zh: "不同的" }
+          ],
+          grammar: [
+            { g: "定语从句与宾语从句嵌套", part: "that taught me that we’re all a lot more alike than we are different", note: "第一个 that 引导定语从句修饰 experience（决定第 43 题褒义评价词 fantastic），第二个 that 引导宾语从句作 taught 的直接宾语。" },
+            { g: "比较结构·more ... than ...", part: "a lot more alike than we are different", note: "a lot 修饰比较级 more alike，与反义形容词 different 构成对称对比（第 44 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Following his graduation, Amani served as an academic coach to [[45|assist]] others facing the same career [[46|transformation]] from sports to others post-college.",
+          zh: "毕业后，阿玛尼担任了学业辅导员，帮助其他同样在大学毕业后面临从体育转向其他领域的职业转型者。",
+          words: [
+            { w: "serve as", pos: "phr.", zh: "担任；充当" },
+            { w: "assist", pos: "v.", zh: "帮助；协助" },
+            { w: "transformation", pos: "n.", zh: "转型；转变" },
+            { w: "post-college", pos: "adv.", zh: "大学毕业后" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作后置定语", part: "others facing the same career transformation from sports to others", note: "现在分词短语 facing ... 作后置定语修饰 others；前面不定式 to assist 表目的，且 assist 呼应第 2 段同根词 assistance（第 45、46 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "It’s a [[47|challenge]] many athletes struggle with—fewer than 2 percent of student athletes go on to be professional athletes.",
+          zh: "这是许多运动员都在艰难应对的一大挑战——只有不到 2% 的学生运动员能够继续成为职业运动员。",
+          words: [
+            { w: "challenge", pos: "n.", zh: "挑战；难题" },
+            { w: "struggle with", pos: "phr.", zh: "艰难应对；与……搏斗" },
+            { w: "professional", pos: "adj.", zh: "职业的；专业的" }
+          ],
+          grammar: [
+            { g: "定语从句·省略关系代词", part: "a challenge many athletes struggle with", note: "定语从句修饰先行词 challenge，关系代词 that/which 在从句中作介词 with 的宾语而省略（第 47 题）。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Today, Amani has founded an athleisure apparel company, with a [[48|commitment]] to contributing a portion of its profits to organizations that offer education training to minorities.",
+          zh: "如今，阿玛尼创办了一家运动休闲服饰公司，并承诺将公司一部分利润捐赠给为少数群体提供教育培训的机构。",
+          words: [
+            { w: "found", pos: "v.", zh: "创办；创立" },
+            { w: "athleisure", pos: "n.", zh: "运动休闲风" },
+            { w: "apparel", pos: "n.", zh: "服饰；服装" },
+            { w: "commitment", pos: "n.", zh: "承诺；奉献" },
+            { w: "profit", pos: "n.", zh: "利润" },
+            { w: "minority", pos: "n.", zh: "少数群体；少数族裔" }
+          ],
+          grammar: [
+            { g: "固定搭配·with a commitment to doing", part: "with a commitment to contributing a portion of its profits", note: "commitment 后接介词 to 加动名词 contributing，整体作伴随状语说明企业的公益承诺（第 48 题）。" },
+            { g: "定语从句·that", part: "that offer education training to minorities", note: "that 引导定语从句修饰复数先行词 organizations，在从句中作主语。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Additionally, he remains devoted to [[49|guiding]] individuals, helping develop their leadership skills and financial literacy.",
+          zh: "此外，他依然致力于指导个人成长，帮助培养他们的领导技能和金融素养。",
+          words: [
+            { w: "additionally", pos: "adv.", zh: "此外；另外" },
+            { w: "be devoted to", pos: "phr.", zh: "致力于；献身于" },
+            { w: "guide", pos: "v.", zh: "指导；引领" },
+            { w: "financial literacy", pos: "n.", zh: "金融素养；理财知识" }
+          ],
+          grammar: [
+            { g: "固定搭配·be devoted to doing", part: "remains devoted to guiding individuals", note: "remain 作系动词意为“依然保持”，devoted to 后接动名词 guiding（第 49 题）。" },
+            { g: "非谓语动词·现在分词作伴随状语", part: "helping develop their leadership skills and financial literacy", note: "现在分词短语对前文 guiding individuals 的具体帮扶内容作补充解释。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Amani’s experience proves that as long as we [[50|hug]] setbacks (挫折) bravely, we can change not just our own world, but the world of others as well.",
+          zh: "阿玛尼的经历证明，只要我们勇敢地拥抱挫折，我们不仅能够改变自己的世界，也能够改变他人的世界。",
+          words: [
+            { w: "hug", pos: "v.", zh: "拥抱；欣然接纳" },
+            { w: "setback", pos: "n.", zh: "挫折；阻碍" },
+            { w: "not just ... but ... as well", pos: "phr.", zh: "不仅……而且也……" }
+          ],
+          grammar: [
+            { g: "状语从句·条件状语从句", part: "as long as we hug setbacks bravely", note: "as long as 引导条件状语从句，意为“只要……”；hug 在此处取比喻义，相当于 embrace（第 50 题）。" },
+            { g: "并列结构·not just ... but ... as well", part: "not just our own world, but the world of others as well", note: "表示递进并列关系，首尾呼应首段“changing a world”的主旨。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-en-wordbank": {
+      sharedOptions: [
+        { key: "A", text: "filled", zh: "装满的；以……为馅的（过去分词）" },
+        { key: "B", text: "versions", zh: "版本；样式（复数名词）" },
+        { key: "C", text: "gather", zh: "团聚；聚集（动词原形）" },
+        { key: "D", text: "originating", zh: "起源；发源（现在分词，多余干扰项）" },
+        { key: "E", text: "honors", zh: "缅怀；纪念；向……致敬（动词三单）" },
+        { key: "F", text: "means", zh: "方式；手段（单复数同形名词）" },
+        { key: "G", text: "public", zh: "法定的；公共的（形容词）" },
+        { key: "H", text: "typically", zh: "通常；典型地（副词）" },
+        { key: "I", text: "dates", zh: "追溯（date back to，动词三单）" },
+        { key: "J", text: "known", zh: "知名的；熟知的（形容词/过去分词）" },
+        { key: "K", text: "including", zh: "包括……在内（介词）" }
+      ],
+      translation: [
+        {
+          para: 1,
+          en: "From baking pumpkin pie to celebrating the moon, here’s how autumn is celebrated across the globe.",
+          zh: "从烤南瓜派到赏月庆团圆，下面让我们看看世界各地是如何庆祝秋天的。",
+          words: [
+            { w: "pumpkin pie", pos: "n.", zh: "南瓜派" },
+            { w: "across the globe", pos: "phr.", zh: "在全球各地；世界各地" }
+          ],
+          grammar: [
+            { g: "表语从句与被动语态", part: "here’s how autumn is celebrated across the globe", note: "how 引导表语从句，内部含一般现在时被动语态 is celebrated，开篇总起全球秋日庆典主题。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Here in the U.K., we’re familiar with Harvest Festival, which celebrates a successful harvest and [[51|dates]] back to the 5th century.",
+          zh: "在英国，我们对丰收节耳熟能详，它用来庆祝喜获丰收，历史可追溯至公元 5 世纪。",
+          words: [
+            { w: "be familiar with", pos: "phr.", zh: "对……熟悉；耳熟能详" },
+            { w: "Harvest Festival", pos: "n.", zh: "丰收节" },
+            { w: "date back to", pos: "phr.", zh: "追溯至" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句", part: "which celebrates a successful harvest and dates back to the 5th century", note: "which 指代 Harvest Festival，引导非限制性定语从句；and 连接两个并列三单谓语 celebrates 与 dates（第 51 题）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "The festivities [[52|typically]] involve seasonal decorations, singing, and more, but there are different [[53|versions]] around the world.",
+          zh: "这些欢庆活动通常包括应季装饰、唱歌等内容，但在世界各地却有不同的样式。",
+          words: [
+            { w: "festivity", pos: "n.", zh: "欢庆活动；节庆" },
+            { w: "typically", pos: "adv.", zh: "通常；典型地" },
+            { w: "involve", pos: "v.", zh: "包括；涉及" },
+            { w: "seasonal", pos: "adj.", zh: "应季的；季节性的" },
+            { w: "version", pos: "n.", zh: "样式；版本" }
+          ],
+          grammar: [
+            { g: "副词修饰动词", part: "typically involve", note: "副词 typically 修饰实义动词 involve（第 52 题）；后半句形容词 different 后接复数名词 versions（第 53 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "The Mid-Autumn Festival, also known as the Moon Festival, is one of the biggest and most widely [[54|known]] harvest festivals in the world.",
+          zh: "中秋节又称月亮节，是世界上规模最大、最广为人知的丰收节日之一。",
+          words: [
+            { w: "Mid-Autumn Festival", pos: "n.", zh: "中秋节" },
+            { w: "widely known", pos: "phr.", zh: "广为人知的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作插入定语", part: "also known as the Moon Festival", note: "过去分词短语作非限制性后置定语，补充说明中秋节的别称。" },
+            { g: "最高级结构·one of the + 最高级", part: "one of the biggest and most widely known harvest festivals", note: "“one of the + 最高级 + 复数名词”意为“最……之一”；副词 widely 修饰形容词化过去分词 known（第 54 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "People from many Asian countries [[55|including]] China, Malaysia, and the Philippines, amongst others, mark the day with festive celebrations.",
+          zh: "来自包括中国、马来西亚和菲律宾等在内众多亚洲国家的人们，都会举行喜庆的活动来庆祝这一天。",
+          words: [
+            { w: "including", pos: "prep.", zh: "包括……在内" },
+            { w: "amongst others", pos: "phr.", zh: "等；除此之外还有其他" },
+            { w: "mark", pos: "v.", zh: "庆祝；纪念" },
+            { w: "festive", pos: "adj.", zh: "喜庆的；节日的" }
+          ],
+          grammar: [
+            { g: "介词短语·举例列举", part: "including China, Malaysia, and the Philippines", note: "介词 including 后接并列国家名称，对 many Asian countries 进行举例说明（第 55 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "It is held on the 15th day of the eighth month in the Chinese lunar calendar, which typically lands in September.",
+          zh: "中秋节定在中国农历八月十五，通常落在公历九月。",
+          words: [
+            { w: "lunar calendar", pos: "n.", zh: "农历；阴历" },
+            { w: "land in", pos: "phr.", zh: "落在（某个月份/时段）" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句", part: "which typically lands in September", note: "which 指代前文农历八月十五这一日期，在从句中作主语，谓语用单数 lands。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "The festival is celebrated as a [[56|public]] holiday, with schools and offices closing their doors so that families can [[57|gather]] and give thanks for the harvest and full moon.",
+          zh: "这一节日被设为法定公共假日，学校和办公场所都会放假闭门，以便家人们团聚一堂，感恩丰收并共赏满月。",
+          words: [
+            { w: "public holiday", pos: "n.", zh: "法定公共假日" },
+            { w: "gather", pos: "v.", zh: "团聚；聚集" },
+            { w: "give thanks for", pos: "phr.", zh: "感恩；为……表示感谢" }
+          ],
+          grammar: [
+            { g: "with 复合结构", part: "with schools and offices closing their doors", note: "“with + 宾语 + 现在分词短语”作伴随状语，具体说明公共假日（public holiday，第 56 题）期间停课停工的情形。" },
+            { g: "状语从句·目的状语从句", part: "so that families can gather and give thanks", note: "so that 引导目的状语从句，情态动词 can 后接并列动词原形 gather 与 give（第 57 题）。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "In China, food is used as another [[58|means]] to celebrate the moon.",
+          zh: "在中国，美食被用作庆祝满月的另一种方式。",
+          words: [
+            { w: "means", pos: "n.", zh: "方式；手段" }
+          ],
+          grammar: [
+            { g: "名词数与不定式定语", part: "another means to celebrate the moon", note: "means 为单复数同形名词，与 another 搭配意为“另一种方式”（第 58 题），后接不定式 to celebrate 作后置定语。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Mooncakes, Chinese pastries traditionally [[59|filled]] with seed paste and egg yolk, are a key part of China’s Mid-Autumn Festival.",
+          zh: "月饼——一种传统上以莲蓉等籽蓉馅料和蛋黄为馅的中式糕点，是中国中秋节不可或缺的重要组成部分。",
+          words: [
+            { w: "pastry", pos: "n.", zh: "糕点；酥皮点心" },
+            { w: "filled with", pos: "phr.", zh: "以……为馅的；装满……的" },
+            { w: "seed paste", pos: "n.", zh: "籽蓉馅（如莲蓉）" },
+            { w: "egg yolk", pos: "n.", zh: "蛋黄" }
+          ],
+          grammar: [
+            { g: "同位语与过去分词后置定语", part: "Chinese pastries traditionally filled with seed paste and egg yolk", note: "名词短语作 Mooncakes 的同位语，其中过去分词短语 filled with ... 作后置定语修饰 pastries，表被动关系（第 59 题）。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "There are also several cultural and religious events that occur throughout October and November.",
+          zh: "在整个十月和十一月期间，还有好几项文化与宗教庆典活动举行。",
+          words: [
+            { w: "religious", pos: "adj.", zh: "宗教的" },
+            { w: "occur", pos: "v.", zh: "举行；发生" },
+            { w: "throughout", pos: "prep.", zh: "在整个……期间；贯穿" }
+          ],
+          grammar: [
+            { g: "定语从句·that", part: "that occur throughout October and November", note: "that 引导定语从句修饰复数先行词 events，从句谓语动词用原形 occur。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "To experience multicultural autumn, try celebrating Dia de Los Muertos on November 1 and 2—a Mexican celebration that [[60|honors]] the lives of those who have passed away with the food, drinks and activities that those loved ones enjoyed when they were alive.",
+          zh: "想要体验多元文化的秋天，不妨在 11 月 1 日和 2 日体验墨西哥亡灵节——这是一项以已故亲人生前喜爱的食物、饮品和活动来缅怀逝者生命的墨西哥庆典。",
+          words: [
+            { w: "multicultural", pos: "adj.", zh: "多元文化的" },
+            { w: "honor", pos: "v.", zh: "缅怀；纪念；向……致敬" },
+            { w: "pass away", pos: "phr.", zh: "逝世；去世" },
+            { w: "loved one", pos: "n.", zh: "亲人；挚爱之人" }
+          ],
+          grammar: [
+            { g: "定语从句·多层嵌套", part: "that honors the lives of those who have passed away ... that those loved ones enjoyed", note: "句中连嵌三层定语从句：第一层 that 修饰单数 celebration，谓语用三单 honors（第 60 题）；第二层 who 修饰 those；第三层 that 修饰 food, drinks and activities，末尾再嵌时间状语从句 when they were alive。" }
           ]
         }
       ]

@@ -480,7 +480,7 @@
         },
         {
           title: "结合答句锁定语境",
-          work: ["答句建议“课上认真听、多开口说”，显然是在回答“如何提高我的英语”，而不是找商店，故选 B。"],
+          work: ["答句建议“课上认真听、多开口说”，其中 listen（听）和 speak（说）是英语课堂听说训练的核心方法，精准对应“如何提高我的英语”，而非问路找商店（A 项），故选 B。"],
           why: "听（listen）和说（speak）是语言学习的核心方法。"
         }
       ],
@@ -851,7 +851,7 @@
       steps: [
         {
           title: "由数字线索锁定学科",
-          work: ["因为人有十根手指，只有答案小于 10 时伸手指比划数字才行得通，以具体数值作为问题答案的课程显然是数学课（math），故选 D。"],
+          work: ["因为人一共有十根手指，只有答案小于 10 时伸手指比划数字才行得通；四个学科中唯有数学课（math）需要直接给出 10 以内的数值答案，历史、音乐和体育课都无法用手指个数表示，故选 D。"],
           why: "历史、音乐、体育课的问题答案一般不是 10 以内的数字。"
         }
       ],
@@ -2093,7 +2093,7 @@
         { key: "B", correct: false, reason: "问句且谈嗅觉，标点和语义均不匹配。" },
         { key: "C", correct: false, reason: "句末为句号且谈味觉触觉，与视觉百分比并列无关。" },
         { key: "D", correct: true, reason: "It 指代 visual experience，85 percent 印证“主导梦境”，且句末逗号精准衔接后文小写 while。" },
-        { key: "E", correct: false, reason: "句末为句号，话题偏离。" },
+        { key: "E", correct: false, reason: "E 项意为“梦能给你带来关于童年的甜蜜回忆”，不仅句末是句号、语法上无法衔接空后小写开头的 while，而且内容大谈童年美梦，与本段列举梦中视听嗅感官占比的研究数据完全断层。" },
         { key: "F", correct: false, reason: "句末为句号，且此处尚未讲到大脑皮层和记忆系统。" },
         { key: "G", correct: false, reason: "句末为句号，与研究数据无关。" }
       ],
@@ -2128,7 +2128,7 @@
         { key: "D", correct: false, reason: "D 已用于第 67 空，且末尾为逗号，不能接大写开头的 Auditory。" },
         { key: "E", correct: false, reason: "谈论童年美梦，偏离脑科学解释。" },
         { key: "F", correct: false, reason: "大脑皮层和记忆情感系统的直接连接属于下一段“嗅觉”的特征，而非视觉。" },
-        { key: "G", correct: false, reason: "谈论噩梦，与语境无关。" }
+        { key: "G", correct: false, reason: "G 项意为“我们晚上有时可能会做噩梦”，讨论的是梦境内容好坏，与前句“大脑皮层三分之二负责视觉”的脑科学因果推理及后句切换解释听觉均形成语义断层。" }
       ],
       pitfalls: ["注意区分第 4 段讨论的是“与大脑皮层密切相关的视觉和听觉”，第 5 段才讨论“与大脑皮层关系不大的嗅觉”，别把 F 提前填错到这里。"],
       summary: "段落内按“感官分类”并列说明时，用“话题词原词复现 + 因果连接词 So”精准定位。"
@@ -2200,7 +2200,7 @@
         { key: "D", correct: false, reason: "D 已用于第 67 空，标点与语义不符。" },
         { key: "E", correct: false, reason: "讲童年美梦，无法衔接后文味觉和触觉。" },
         { key: "F", correct: false, reason: "F 已用于第 69 空，讲记忆与情感，与味觉触觉无关。" },
-        { key: "G", correct: false, reason: "讲噩梦，偏离全文主线。" }
+        { key: "G", correct: false, reason: "G 项意为“我们晚上有时可能会做噩梦”，既不能承接前句“嗅觉较少受梦境大脑活动影响”的科学总结，也与末段新出现的味觉和触觉（taste and touch）毫无逻辑衔接。" }
       ],
       pitfalls: ["遇到第 70 空在倒数第 2 段末尾、紧接着还有最后一段时，千万别只看本段前面，一定要往后看最后一段开头！"],
       summary: "段末空必看下一段首句，抓住下一段新出现的核心名词（taste and touch），就能一击命中桥梁句。"
@@ -2356,6 +2356,1808 @@
     }
   },
   s: {
+    "sec-2": {
+      translation: [
+        {
+          para: 1,
+          en: "\"Are you listening, Jake?\" Jake's teacher asked. It was a pretty usual question.",
+          zh: "“你在听讲吗，杰克？”杰克的老师问道。这是一个相当寻常的问题。",
+          words: [
+            { w: "pretty", pos: "adv.", zh: "相当；颇为" },
+            { w: "usual", pos: "adj.", zh: "寻常的；平常的" }
+          ],
+          grammar: [
+            { g: "动词时态·现在进行时", part: "Are you listening, Jake?", note: "用“be + 现在分词”询问此时此刻正在进行的动作，体现老师当场确认杰克是否在听课。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Jake smiled and [[16|shook]] his head.",
+          zh: "杰克笑了笑，摇了摇头。",
+          words: [
+            { w: "shake one's head", pos: "phr.", zh: "摇头" }
+          ],
+          grammar: [
+            { g: "固定搭配·动词过去式", part: "shook his head", note: "第 16 空考查 shake 的不规则过去式 shook；shake one's head 意为“摇头”，与后文他很少听课的事实一致。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "He seldom listened or tried hard in class. He always had something to say!",
+          zh: "他在课堂上很少听讲，也很少努力学习。他总是有说不完的话！",
+          words: [
+            { w: "seldom", pos: "adv.", zh: "很少；不常" },
+            { w: "try hard", pos: "phr.", zh: "努力；尽力" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作后置定语", part: "something to say", note: "动词不定式 to say 修饰复合不定代词 something，置于其后，意为“要说的话”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "\"One of these days, you'll actually listen, and you'll learn [[17|something]].\" Mrs. Smith said angrily.",
+          zh: "“总有一天，你会真正听讲，并且学到点东西的。”史密斯老师生气地说道。",
+          words: [
+            { w: "one of these days", pos: "phr.", zh: "总有一天；不久之后" },
+            { w: "actually", pos: "adv.", zh: "真正地；实际上" },
+            { w: "angrily", pos: "adv.", zh: "生气地" }
+          ],
+          grammar: [
+            { g: "不定代词·肯定句用法", part: "you'll learn something", note: "第 17 空位于肯定句中，表达“学到一些东西”，应用 something 而非 anything。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "She tried every day, but he never paid attention.",
+          zh: "她每天都在努力引导他，但他从来不专心听讲。",
+          words: [
+            { w: "pay attention", pos: "phr.", zh: "专心；注意" }
+          ],
+          grammar: [
+            { g: "并列连词·转折关系", part: "She tried every day, but he never paid attention.", note: "but 连接前后鲜明反差，突出老师每日坚持与杰克始终走神的对立。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "That evening, Jake started to feel a little bit [[18|sick]].",
+          zh: "那天晚上，杰克开始觉得有点儿不舒服。",
+          words: [
+            { w: "a little bit", pos: "phr.", zh: "有点儿；稍微" },
+            { w: "sick", pos: "adj.", zh: "生病的；不舒服的" }
+          ],
+          grammar: [
+            { g: "系表结构·感官系动词", part: "feel a little bit sick", note: "第 18 空感官系动词 feel 后接形容词 sick 作表语，a little bit 修饰形容词表示轻微程度。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "By his bedtime snack, his throat really hurt.",
+          zh: "到了吃睡前点心的时候，他的喉咙疼得厉害。",
+          words: [
+            { w: "bedtime snack", pos: "n.", zh: "睡前点心" },
+            { w: "throat", pos: "n.", zh: "喉咙；咽喉" },
+            { w: "hurt", pos: "v.", zh: "疼痛" }
+          ],
+          grammar: [
+            { g: "动词时态·不规则过去式", part: "his throat really hurt", note: "hurt 的原形、过去式与过去分词同形，此处为不及物动词的过去式，意为“疼痛”。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "He had ice cream to make his throat feel better, but he wasn't sure it'd [[19|work]].",
+          zh: "他吃了冰淇淋想让喉咙好受些，但他不确定这招会不会管用。",
+          words: [
+            { w: "make ... feel better", pos: "phr.", zh: "让……好受些" },
+            { w: "work", pos: "v.", zh: "起作用；管用（熟词生义）" }
+          ],
+          grammar: [
+            { g: "非谓语动词·使役动词", part: "make his throat feel better", note: "make sb./sth. do sth. 主动语态接省略 to 的动词原形 feel 作宾语补足语。" },
+            { g: "宾语从句·省略 that", part: "wasn't sure it'd work", note: "第 19 空 it'd = it would，引导省略 that 的宾语从句，动词 work 在此作不及物动词表示“奏效、管用”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "The next morning, when he opened his [[20|mouth]] to say, \"Good morning,\" nothing came out.",
+          zh: "第二天早上，当他张开嘴想说“早上好”时，却一点儿声音也没发出来。",
+          words: [
+            { w: "come out", pos: "phr.", zh: "发出（声音）；出来" }
+          ],
+          grammar: [
+            { g: "状语从句·时间状语从句", part: "when he opened his mouth to say", note: "第 20 空 when 引导时间状语从句，不定式 to say 作目的状语，说明张嘴的意图是说话。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "Jake's mother looked at him. \"Honey, you've lost your [[21|voice]].\"",
+          zh: "杰克的妈妈看着他说：“宝贝，你失声了。”",
+          words: [
+            { w: "lose one's voice", pos: "phr.", zh: "失声；嗓子哑了" }
+          ],
+          grammar: [
+            { g: "动词时态·现在完成时", part: "you've lost your voice", note: "第 21 空 you've = you have，现在完成时强调失声状态已造成此刻说不出话的结果，lose one's voice 为固定表达。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "\"Can I stay home?\" He tried to ask, but words didn't come out.",
+          zh: "“我能待在家里吗？”他试图开口问，但话根本说不出来。",
+          words: [
+            { w: "stay home", pos: "phr.", zh: "待在家里" },
+            { w: "try to do", pos: "phr.", zh: "试图做某事" }
+          ]
+        },
+        {
+          para: 7,
+          en: "Instead, his mother [[22|checked]] him for a fever and pronounced him good to go to school, even if he couldn't talk. How [[23|awful]]!",
+          zh: "相反，他妈妈检查了他有没有发烧，随后宣布他可以去上学，哪怕他说不了话。真是太糟糕了！",
+          words: [
+            { w: "instead", pos: "adv.", zh: "相反；反而" },
+            { w: "check ... for", pos: "phr.", zh: "检查……是否有" },
+            { w: "fever", pos: "n.", zh: "发烧" },
+            { w: "pronounce", pos: "v.", zh: "宣布；断定" },
+            { w: "awful", pos: "adj.", zh: "糟糕的；讨厌的" }
+          ],
+          grammar: [
+            { g: "状语从句·让步状语从句", part: "even if he couldn't talk", note: "even if 意为“即使、哪怕”，引导让步状语从句。" },
+            { g: "感叹句·How 引导", part: "How awful!", note: "第 23 空省略了主谓 it was，感叹的中心词是形容词 awful，故用 How 构成感叹句。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "When he got to school, Mrs. Smith said \"Hello\" to him, and he just nodded.",
+          zh: "到了学校，史密斯老师向他打招呼说“你好”，他只是点了点头。",
+          words: [
+            { w: "get to", pos: "phr.", zh: "到达" },
+            { w: "nod", pos: "v.", zh: "点头" }
+          ]
+        },
+        {
+          para: 8,
+          en: "When his friends started to ask him what TV shows he watched last night, he just remained [[24|silent]].",
+          zh: "当朋友们开始问他昨晚看了什么电视节目时，他只是保持沉默。",
+          words: [
+            { w: "remain", pos: "v.", zh: "保持；仍然是" },
+            { w: "silent", pos: "adj.", zh: "沉默的；安静的" }
+          ],
+          grammar: [
+            { g: "宾语从句·陈述语序", part: "what TV shows he watched last night", note: "what TV shows 引导宾语从句作 ask 的直接宾语，内部保持“主语 he + 谓语 watched”的陈述语序。" },
+            { g: "系表结构·持续系动词", part: "remained silent", note: "第 24 空 remain 作持续系动词，后接形容词 silent 作表语，意为“保持沉默”。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "Almost everyone was looking at him as if he'd grown a third eye or an extra nose.",
+          zh: "几乎每个人都在盯着他看，仿佛他长出了第三只眼睛或多长了一个鼻子似的。",
+          words: [
+            { w: "as if", pos: "conj.", zh: "仿佛；好像" },
+            { w: "extra", pos: "adj.", zh: "额外的；多出来的" }
+          ],
+          grammar: [
+            { g: "虚拟语气·as if 引导", part: "as if he'd grown a third eye", note: "he'd = he had；as if 引导方式状语从句，用过去完成时表示与客观事实相反的夸张想象。" }
+          ]
+        },
+        {
+          para: 9,
+          en: "Annie [[25|raised]] her hand, \"Mrs. Smith, why isn't Jake talking?\"",
+          zh: "安妮举起手问道：“史密斯老师，杰克为什么不说话呀？”",
+          words: [
+            { w: "raise one's hand", pos: "phr.", zh: "举手" }
+          ],
+          grammar: [
+            { g: "固定搭配·及物动词", part: "raised her hand", note: "第 25 空 raise 为及物动词“举起”，可直接接宾语 her hand，区别于不及物动词 rise。" }
+          ]
+        },
+        {
+          para: 10,
+          en: "\"I'm sick. I can't talk.\" Jake tried to [[26|explain]], but no one could understand. He wrote it down instead.",
+          zh: "“我生病了，说不出话。”杰克试图解释，但没人能听懂。他只好把它写了下来。",
+          words: [
+            { w: "explain", pos: "v.", zh: "解释；说明" },
+            { w: "write down", pos: "phr.", zh: "写下；记下" }
+          ],
+          grammar: [
+            { g: "固定搭配·动副短语代词中置", part: "wrote it down", note: "write down 是“动词 + 副词”短语，代词 it 作宾语时必须放在 write 与 down 之间。" }
+          ]
+        },
+        {
+          para: 11,
+          en: "Everyone started talking at once. They were excited, worried, and surprised.",
+          zh: "大家一下子七嘴八舌地议论起来。他们既兴奋、担心，又感到惊讶。",
+          words: [
+            { w: "at once", pos: "phr.", zh: "立刻；同时" },
+            { w: "surprised", pos: "adj.", zh: "惊讶的" }
+          ]
+        },
+        {
+          para: 11,
+          en: "Mrs. Smith was actually happy it seemed! What a cruel woman!",
+          zh: "史密斯老师看起来竟然还挺高兴！真是个狠心的女人！",
+          words: [
+            { w: "cruel", pos: "adj.", zh: "狠心的；残忍的" }
+          ],
+          grammar: [
+            { g: "感叹句·What 引导", part: "What a cruel woman!", note: "中心词为单数可数名词 woman，使用“What + a/an + 形容词 + 单数可数名词”感叹句式。" }
+          ]
+        },
+        {
+          para: 12,
+          en: "Jake sat in class, bored because he couldn't talk to his neighbors.",
+          zh: "杰克坐在教室里，因为没法和邻座聊天而感到无聊。",
+          words: [
+            { w: "bored", pos: "adj.", zh: "感到无聊的" },
+            { w: "neighbor", pos: "n.", zh: "邻座；邻居" }
+          ],
+          grammar: [
+            { g: "非谓语动词·形容词作伴随状语", part: "sat in class, bored", note: "形容词 bored 置于逗号后作状语，补充说明主语 Jake 坐在教室时的情绪状态。" }
+          ]
+        },
+        {
+          para: 12,
+          en: "In [[27|math]] class he could hold up fingers if the answer was less than 10, but that wasn't fun.",
+          zh: "在数学课上，如果答案小于 10，他可以竖起手指来比划，但那一点儿也不好玩。",
+          words: [
+            { w: "hold up", pos: "phr.", zh: "举起；竖起" },
+            { w: "less than", pos: "phr.", zh: "小于；少于" }
+          ],
+          grammar: [
+            { g: "状语从句·条件状语从句", part: "if the answer was less than 10", note: "第 27 空由“答案小于 10 时伸手指比划”锁定数学课 math，if 引导过去语境中的条件状语从句。" }
+          ]
+        },
+        {
+          para: 12,
+          en: "He felt too bored and decided to try to pay attention.",
+          zh: "他觉得实在太无聊了，于是决定试着专心听课。",
+          words: [
+            { w: "decide to do", pos: "phr.", zh: "决定做某事" }
+          ]
+        },
+        {
+          para: 13,
+          en: "You know what? It wasn't that bad. He could [[28|actually]] do his homework that night.",
+          zh: "你猜怎么着？听课并没那么糟糕。那天晚上他居然真的会做家庭作业了。",
+          words: [
+            { w: "You know what?", pos: "phr.", zh: "你猜怎么着？" },
+            { w: "that bad", pos: "phr.", zh: "那么糟糕" }
+          ],
+          grammar: [
+            { g: "副词用法·语气强调", part: "He could actually do his homework", note: "第 28 空副词 actually 修饰动词短语，表达出乎意料的“居然、实际上”，与前文老师的预言前后呼应。" }
+          ]
+        },
+        {
+          para: 13,
+          en: "It gave him extra TV time and game time [[29|because]] his work was all done.",
+          zh: "这给了他额外的看电视和玩游戏时间，因为他的作业全部做完了。",
+          words: [
+            { w: "be done", pos: "phr.", zh: "完成；做完" }
+          ],
+          grammar: [
+            { g: "状语从句·原因状语从句", part: "because his work was all done", note: "第 29 空 because 引导原因状语从句，解释获得额外娱乐时间的直接原因。" },
+            { g: "被动语态·一般过去时", part: "his work was all done", note: "主语 his work 与 do 构成被动关系，was done 表示作业“已经做完”。" }
+          ]
+        },
+        {
+          para: 13,
+          en: "All along, all he'd had to do was listen.",
+          zh: "一直以来，他所需要做的不过是认真听讲而已。",
+          words: [
+            { w: "all along", pos: "phr.", zh: "一直以来；从始至终" }
+          ],
+          grammar: [
+            { g: "定语从句·省略关系代词", part: "all he'd had to do was listen", note: "he'd = he had；先行词为 all 时省略关系代词 that；主语部分含实义动词 do 时，作表语的不定式 to listen 常省略 to。" }
+          ]
+        },
+        {
+          para: 14,
+          en: "The next day, even though his voice was coming back, he stayed quiet again.",
+          zh: "第二天，尽管他的声音正在慢慢恢复，他依然保持安静。",
+          words: [
+            { w: "even though", pos: "conj.", zh: "尽管；虽然" },
+            { w: "come back", pos: "phr.", zh: "恢复；回来" },
+            { w: "stay quiet", pos: "phr.", zh: "保持安静" }
+          ],
+          grammar: [
+            { g: "状语从句·让步状语从句", part: "even though his voice was coming back", note: "even though 引导让步状语从句，was coming back 用过去进行时生动描绘嗓音正在逐渐恢复的过程。" }
+          ]
+        },
+        {
+          para: 14,
+          en: "The third day, he could talk fine, [[30|but]] he didn't waste time. He listened and raised his hand to speak.",
+          zh: "第三天，他已经能正常说话了，但他没有浪费时间。他认真听讲，并先举手再发言。",
+          words: [
+            { w: "waste time", pos: "phr.", zh: "浪费时间" }
+          ],
+          grammar: [
+            { g: "并列连词·转折关系", part: "he could talk fine, but he didn't waste time", note: "第 30 空用 but 连接“恢复说话能力”与“不再闲聊浪费时间”，凸显杰克彻底改掉坏习惯的成长转变。" }
+          ]
+        },
+        {
+          para: 15,
+          en: "What a difference that one day made.",
+          zh: "仅仅那一天，就带来了多么大的改变啊。",
+          words: [
+            { w: "make a difference", pos: "phr.", zh: "产生影响；带来改变" }
+          ],
+          grammar: [
+            { g: "感叹句·What 引导", part: "What a difference that one day made.", note: "还原陈述句为 That one day made a difference，用 What 感叹单数可数名词 difference，简洁有力地升华主题。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-3": {
+      translation: [
+        {
+          para: 1,
+          en: "Linda: Hi, Lucy! I haven't seen you for many years. [[31|Where did you go?]]",
+          zh: "琳达：嗨，露西！我好多年没见到你了。你去哪儿了？",
+          words: [
+            { w: "for many years", pos: "phr.", zh: "很多年了" }
+          ],
+          grammar: [
+            { g: "动词时态·现在完成时", part: "haven't seen you for many years", note: "“for + 时间段”与现在完成时连用，表示从过去一直持续到现在“多年未见”。" },
+            { g: "疑问句·特殊疑问句", part: "Where did you go?", note: "第 31 空由下句地点 went to London 反推询问过去去向的特殊疑问句。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Lucy: Oh, I went to London. And I lived there with my parents.",
+          zh: "露西：哦，我去了伦敦，而且我和父母一起住在那里。",
+          words: [
+            { w: "live with", pos: "phr.", zh: "和……住在一起" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Linda: [[32|Did your parents work there?]]",
+          zh: "琳达：你父母在那里工作吗？",
+          grammar: [
+            { g: "疑问句·一般疑问句", part: "Did your parents work there?", note: "第 32 空呼应答句 Yes 与一般过去时 got good jobs，用助动词 Did 提问。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Lucy: Yes, they got good jobs there.",
+          zh: "露西：是的，他们在那里找到了好工作。",
+          words: [
+            { w: "get a good job", pos: "phr.", zh: "找到好工作" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Linda: I'm very glad to see you again. You have changed a lot. [[33|You used to have short hair.]]",
+          zh: "琳达：很高兴再次见到你。你变化真大呀。你以前留着短发呢。",
+          words: [
+            { w: "be glad to do", pos: "phr.", zh: "很高兴做某事" },
+            { w: "change a lot", pos: "phr.", zh: "变化很大" },
+            { w: "used to", pos: "phr.", zh: "过去常常；曾经" }
+          ],
+          grammar: [
+            { g: "固定句型·used to do", part: "You used to have short hair.", note: "第 33 空用 used to + 动词原形描述过去的习惯或外貌，与下句 But now I prefer long hair 形成今昔对比。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "Lucy: That's true. But now I prefer long hair.",
+          zh: "露西：确实如此。不过现在我更喜欢长发。",
+          words: [
+            { w: "prefer", pos: "v.", zh: "更喜欢；偏爱" }
+          ],
+          grammar: [
+            { g: "动词用法·prefer", part: "prefer long hair", note: "prefer 意为“更喜欢、偏爱”，可直接接名词作宾语。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "Linda: You look beautiful with long hair.",
+          zh: "琳达：你留长发看起来真漂亮。",
+          words: [
+            { w: "look beautiful", pos: "phr.", zh: "看起来漂亮" }
+          ],
+          grammar: [
+            { g: "介词短语·with 表外貌特征", part: "with long hair", note: "介词 with 引出伴随的外貌特征，意为“留着长发”。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "Lucy: Thank you.",
+          zh: "露西：谢谢你。"
+        },
+        {
+          para: 9,
+          en: "Linda: Well, the Dragon Boat Festival is coming. Would you like to come to my house on that day?",
+          zh: "琳达：对了，端午节快到了。那天你愿意来我家做客吗？",
+          words: [
+            { w: "the Dragon Boat Festival", pos: "n.", zh: "端午节" },
+            { w: "would like to do", pos: "phr.", zh: "愿意做某事" }
+          ],
+          grammar: [
+            { g: "动词时态·进行时表将来", part: "the Dragon Boat Festival is coming", note: "位移动词 come 的现在进行时可表示“即将到来”。" },
+            { g: "交际句型·礼貌邀请", part: "Would you like to come to my house on that day?", note: "Would you like to do sth.? 用于委婉礼貌地发出邀请；具体某一天前用介词 on。" }
+          ]
+        },
+        {
+          para: 10,
+          en: "Lucy: [[34|Sure, I'd love to.]] What will we do?",
+          zh: "露西：当然，我很乐意。我们要做什么呀？",
+          words: [
+            { w: "I'd love to", pos: "phr.", zh: "我很乐意" }
+          ],
+          grammar: [
+            { g: "交际句型·接受邀请", part: "Sure, I'd love to.", note: "第 34 空回应 Would you like to...? 邀请的标准接受表达，不定式符号 to 不可省略。" }
+          ]
+        },
+        {
+          para: 11,
+          en: "Linda: We will eat zongzi and watch the boat races on TV.",
+          zh: "琳达：我们会吃粽子，还会在电视上看赛龙舟。",
+          words: [
+            { w: "boat race", pos: "n.", zh: "赛龙舟；划船比赛" },
+            { w: "on TV", pos: "phr.", zh: "在电视上" }
+          ]
+        },
+        {
+          para: 12,
+          en: "Lucy: Sounds interesting. What time shall we meet?",
+          zh: "露西：听起来很有趣。我们几点见面呢？",
+          words: [
+            { w: "sound interesting", pos: "phr.", zh: "听起来很有趣" }
+          ],
+          grammar: [
+            { g: "疑问句·shall 征求意见", part: "What time shall we meet?", note: "情态动词 shall 用于第一人称疑问句，表示征询对方意见，意为“我们几点见面好呢？”。" }
+          ]
+        },
+        {
+          para: 13,
+          en: "Linda: [[35|About ten in the morning.]]",
+          zh: "琳达：大约上午十点吧。",
+          words: [
+            { w: "in the morning", pos: "phr.", zh: "在上午" }
+          ],
+          grammar: [
+            { g: "时间表达·具体时刻", part: "About ten in the morning.", note: "第 35 空精准回应上句 What time 对具体钟点的提问。" }
+          ]
+        },
+        {
+          para: 14,
+          en: "Lucy: OK! See you then.",
+          zh: "露西：好的！到时候见。",
+          words: [
+            { w: "See you then.", pos: "phr.", zh: "到时候见。" }
+          ]
+        },
+        {
+          para: 15,
+          en: "Linda: See you.",
+          zh: "琳达：再见。"
+        }
+      ]
+    },
+
+    "sec-4a": {
+      translation: [
+        {
+          para: 1,
+          en: "A group of boys stood around a tree.",
+          zh: "一群男孩站在一棵树周围。",
+          words: [
+            { w: "a group of", pos: "phr.", zh: "一群" },
+            { w: "stand around", pos: "phr.", zh: "围站着" }
+          ]
+        },
+        {
+          para: 1,
+          en: "\"What a tall tree!\" they said to each other. \"It would be exciting to climb to the top!\"",
+          zh: "“好高的一棵树啊！”他们互相说道，“要是能爬到树顶肯定太刺激了！”",
+          words: [
+            { w: "each other", pos: "pron.", zh: "彼此；互相" },
+            { w: "exciting", pos: "adj.", zh: "令人兴奋的；刺激的" },
+            { w: "climb to the top", pos: "phr.", zh: "爬到树顶" }
+          ],
+          grammar: [
+            { g: "感叹句·What 引导", part: "What a tall tree!", note: "中心词是单数可数名词 tree，采用“What + a/an + 形容词 + 单数名词”结构。" },
+            { g: "固定句型·It 作形式主语", part: "It would be exciting to climb to the top!", note: "It 作形式主语，真正的主语是不定式短语 to climb to the top，避免头重脚轻。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "The group of boys then decided to play a game to see who would climb to the top of the tree first.",
+          zh: "随后，这群男孩决定玩个游戏，看看谁能最先爬到树顶。",
+          words: [
+            { w: "decide to do", pos: "phr.", zh: "决定做某事" }
+          ],
+          grammar: [
+            { g: "宾语从句·过去将来时", part: "who would climb to the top of the tree first", note: "who 引导宾语从句作 see 的宾语；主句动词 decided 为一般过去时，从句表示当时尚未发生的动作，故用过去将来时 would climb。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Their mothers were sitting not far away, looking on at their children as they played.",
+          zh: "他们的妈妈坐在不远处，看着孩子们玩耍。",
+          words: [
+            { w: "not far away", pos: "phr.", zh: "在不远处" },
+            { w: "look on", pos: "phr.", zh: "旁观；看着" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作伴随状语", part: "looking on at their children", note: "主语 Their mothers 与 look on 为主动关系，用现在分词短语作伴随状语。" },
+            { g: "状语从句·时间状语从句", part: "as they played", note: "连词 as 意为“当……的时候”，强调“妈妈们坐着看”和“孩子们玩耍”同时发生。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "One of the climbers was an 8-year-old boy named David.",
+          zh: "其中一名爬树者是一个名叫大卫的 8 岁男孩。",
+          words: [
+            { w: "climber", pos: "n.", zh: "攀爬者；爬树者" },
+            { w: "8-year-old", pos: "adj.", zh: "8 岁的" },
+            { w: "named", pos: "adj.", zh: "名叫……的" }
+          ],
+          grammar: [
+            { g: "主谓一致·one of 结构", part: "One of the climbers was", note: "“one of + 复数名词”作主语时，中心词是单数 one，谓语动词用单数 was。" },
+            { g: "非谓语动词·过去分词作后置定语", part: "an 8-year-old boy named David", note: "过去分词短语 named David 修饰 boy，表被动“名叫大卫的”，相当于定语从句 who was named David。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "He was the shortest child in the group. Nobody thought he would win.",
+          zh: "他是这群孩子中个子最矮的。没有人认为他会赢。",
+          words: [
+            { w: "the shortest", pos: "adj.", zh: "最矮的" },
+            { w: "nobody", pos: "pron.", zh: "没有人" }
+          ],
+          grammar: [
+            { g: "比较结构·形容词最高级", part: "the shortest child in the group", note: "“the + 形容词最高级 + 比较范围 in the group”用于三者及以上的最高程度比较。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Then the game started. All of the boys tried their best to climb as high as they could.",
+          zh: "接着比赛开始了。所有男孩都竭尽全力尽可能往高处爬。",
+          words: [
+            { w: "try one's best to do", pos: "phr.", zh: "竭尽全力做某事" },
+            { w: "as ... as sb. can", pos: "phr.", zh: "尽可能……地" }
+          ],
+          grammar: [
+            { g: "比较结构·同级比较", part: "as high as they could", note: "“as + 形容词/副词原级 + as sb. can/could”表示“尽可能……地”，相当于 as high as possible。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Although the other boys climbed faster than David in the beginning, he got to the top of the tree fastest in the end.",
+          zh: "虽然其他男孩一开始爬得比大卫快，但最终他最快到达了树顶。",
+          words: [
+            { w: "in the beginning", pos: "phr.", zh: "一开始；起初" },
+            { w: "in the end", pos: "phr.", zh: "最终；最后" }
+          ],
+          grammar: [
+            { g: "状语从句·让步状语从句", part: "Although the other boys climbed faster than David", note: "Although 引导让步状语从句，英语中不可与并列连词 but 同时使用。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "His mother was proud. She asked him, \"David, how did you reach the top of the tree so quickly?\"",
+          zh: "他的妈妈非常自豪。她问他：“大卫，你怎么这么快就爬到树顶了？”",
+          words: [
+            { w: "proud", pos: "adj.", zh: "自豪的；骄傲的" },
+            { w: "reach", pos: "v.", zh: "到达；抵达" }
+          ],
+          grammar: [
+            { g: "动词用法·及物动词 reach", part: "reach the top of the tree", note: "reach 作“到达”讲时是及物动词，后直接接地点名词，不加介词 to 或 at。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "\"It was easy,\" David said, \"The other children kept looking down as they climbed.",
+          zh: "“这很简单，”大卫说，“其他孩子爬的时候不停地往下看。",
+          words: [
+            { w: "keep doing", pos: "phr.", zh: "不停地做某事" },
+            { w: "look down", pos: "phr.", zh: "往下看" }
+          ],
+          grammar: [
+            { g: "非谓语动词·keep doing", part: "kept looking down", note: "keep doing sth. 表示“持续不断地做某事”，突出其他孩子频繁低头的状态。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "When they realized how high they were, they were afraid of falling down.",
+          zh: "当他们意识到自己爬得有多高时，就害怕掉下来。",
+          words: [
+            { w: "realize", pos: "v.", zh: "意识到" },
+            { w: "be afraid of", pos: "phr.", zh: "害怕；担心" },
+            { w: "fall down", pos: "phr.", zh: "掉下来；跌落" }
+          ],
+          grammar: [
+            { g: "宾语从句·陈述语序", part: "how high they were", note: "how high 引导宾语从句作 realized 的宾语，保持“主语 they + 谓语 were”的陈述语序。" },
+            { g: "非谓语动词·介词后接动名词", part: "afraid of falling down", note: "介词 of 后须接动名词 falling 作宾语。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "I, however, looked only up.",
+          zh: "然而，我只往上看。",
+          words: [
+            { w: "however", pos: "adv.", zh: "然而；不过" },
+            { w: "look up", pos: "phr.", zh: "往上看" }
+          ],
+          grammar: [
+            { g: "副词用法·插入语转折", part: "I, however, looked only up.", note: "however 置于主语与谓语之间作插入语，与前文其他孩子低头害怕形成强烈对比。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "When I saw how close I was, I kept going higher and higher until I reached the top.\"",
+          zh: "当我看到自己离树顶有多近时，我就一直越爬越高，直到到达顶端。”",
+          words: [
+            { w: "close", pos: "adj.", zh: "接近的；靠近的" },
+            { w: "higher and higher", pos: "phr.", zh: "越来越高" },
+            { w: "until", pos: "conj.", zh: "直到……为止" }
+          ],
+          grammar: [
+            { g: "比较结构·比较级叠加", part: "higher and higher", note: "“比较级 + and + 比较级”表示程度不断递增，意为“越来越高”。" },
+            { g: "状语从句·时间状语从句", part: "until I reached the top", note: "until 引导时间状语从句，搭配主句延续性动作 kept going，意为“一直持续到登顶为止”。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "It is true in life that if we just keep going forward without looking back, we are more likely to reach our goals.",
+          zh: "人生亦是如此：如果我们只管勇往直前而不频频回头，我们就更有可能实现目标。",
+          words: [
+            { w: "go forward", pos: "phr.", zh: "勇往直前；向前走" },
+            { w: "look back", pos: "phr.", zh: "回头看" },
+            { w: "be likely to do", pos: "phr.", zh: "有可能做某事" },
+            { w: "reach one's goals", pos: "phr.", zh: "实现目标" }
+          ],
+          grammar: [
+            { g: "主语从句·It 作形式主语", part: "It is true in life that ...", note: "It 作形式主语，that 引导真正的主语从句，点明全篇故事的人生哲理。" },
+            { g: "状语从句·条件状语从句", part: "if we just keep going forward without looking back", note: "if 引导条件状语从句，介词 without 后接动名词 looking back 作方式状语。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-4b": {
+      translation: [
+        {
+          para: 1,
+          en: "Are you looking for something that can add color to your summer holiday?",
+          zh: "你正在寻找能为暑假增添色彩的活动吗？",
+          words: [
+            { w: "look for", pos: "phr.", zh: "寻找" },
+            { w: "add color to", pos: "phr.", zh: "为……增添色彩" }
+          ],
+          grammar: [
+            { g: "定语从句·关系代词 that", part: "something that can add color to your summer holiday", note: "先行词为不定代词 something 时，定语从句的关系代词须用 that（不用 which），在从句中作主语。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "If yes, here are the summer courses that you cannot miss!",
+          zh: "如果是的话，下面这些就是你不容错过的暑期课程！",
+          words: [
+            { w: "course", pos: "n.", zh: "课程" },
+            { w: "miss", pos: "v.", zh: "错过" }
+          ],
+          grammar: [
+            { g: "倒装与强调·here 全部倒装", part: "here are the summer courses", note: "副词 here 置于句首且主语为名词短语 the summer courses 时使用全部倒装，谓语 are 与复数主语保持一致。" },
+            { g: "定语从句·关系代词 that", part: "the summer courses that you cannot miss", note: "that 引导定语从句修饰 summer courses，在从句中作动词 miss 的宾语。" }
+          ]
+        },
+        {
+          para: 2,
+          heading: true,
+          en: "Children Can Cook",
+          zh: "小小厨师烹饪课（Children Can Cook）"
+        },
+        {
+          para: 2,
+          en: "The course is to improve children's knowledge in the kitchen.",
+          zh: "这门课程旨在增进孩子们的厨房知识。",
+          words: [
+            { w: "improve", pos: "v.", zh: "增进；提高" },
+            { w: "knowledge", pos: "n.", zh: "知识" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作表语", part: "is to improve children's knowledge", note: "“be + 动词不定式”作表语，用于说明课程的培养目标，意为“旨在提升……”。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "They will learn basic cooking skills, kitchen safety, and how to buy proper ingredients (原料) and follow steps in recipes (食谱).",
+          zh: "他们将学习基础烹饪技巧、厨房安全知识，以及如何选购合适的原料并按照食谱步骤操作。",
+          words: [
+            { w: "basic", pos: "adj.", zh: "基础的；基本的" },
+            { w: "proper", pos: "adj.", zh: "合适的；恰当的" },
+            { w: "ingredient", pos: "n.", zh: "原料；食材" },
+            { w: "recipe", pos: "n.", zh: "食谱" }
+          ],
+          grammar: [
+            { g: "非谓语动词·疑问词+不定式", part: "how to buy proper ingredients and follow steps", note: "“how + 动词不定式”作动词 learn 的并列宾语，follow 与 buy 并列共用不定式符号 to。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Children can sit comfortably and eat what they have cooked at the end of each lesson.",
+          zh: "每节课结束时，孩子们都可以舒舒服服地坐下来品尝自己亲手烹饪的食物。",
+          words: [
+            { w: "comfortably", pos: "adv.", zh: "舒适地" },
+            { w: "at the end of", pos: "phr.", zh: "在……结束时" }
+          ],
+          grammar: [
+            { g: "宾语从句·what 引导", part: "eat what they have cooked", note: "what 引导宾语从句作 eat 的宾语，意为“他们已经做好的食物”，现在完成时 have cooked 强调已烹饪完成。" }
+          ]
+        },
+        {
+          para: 3,
+          heading: true,
+          en: "Little Writers",
+          zh: "小小作家写作课（Little Writers）"
+        },
+        {
+          para: 3,
+          en: "The course is divided into two parts.",
+          zh: "这门课程分为两个部分。",
+          words: [
+            { w: "be divided into", pos: "phr.", zh: "被分成；分为" }
+          ],
+          grammar: [
+            { g: "被动语态·一般现在时", part: "is divided into two parts", note: "主语 The course 与 divide 构成被动关系，be divided into 意为“被划分为……”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "In the first part, children are introduced to famous stories and their writers.",
+          zh: "在第一部分，孩子们会接触到著名故事及其作家。",
+          words: [
+            { w: "be introduced to", pos: "phr.", zh: "接触；被介绍认识" }
+          ],
+          grammar: [
+            { g: "被动语态·一般现在时", part: "children are introduced to famous stories", note: "be introduced to sth. 在教学场景中表示“被引导接触、了解某事物”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "In the second part, they are taught to write their own stories.",
+          zh: "在第二部分，他们将学习如何创作自己的故事。",
+          words: [
+            { w: "be taught to do", pos: "phr.", zh: "被教导做某事" },
+            { w: "own", pos: "adj.", zh: "自己的" }
+          ],
+          grammar: [
+            { g: "被动语态·含不定式补语", part: "they are taught to write", note: "对应主动句型 teach sb. to do sth.，转为被动语态后保留动词不定式 to write。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Children also get the chance to write other text types, such as poems and plays.",
+          zh: "孩子们还有机会尝试写作其他体裁的文本，例如诗歌和戏剧。",
+          words: [
+            { w: "get the chance to do", pos: "phr.", zh: "有机会做某事" },
+            { w: "text type", pos: "n.", zh: "文本体裁" },
+            { w: "such as", pos: "phr.", zh: "例如" },
+            { w: "play", pos: "n.", zh: "戏剧；剧本（熟词生义）" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作后置定语", part: "the chance to write other text types", note: "不定式短语修饰名词 chance，具体说明“去写其他体裁的机会”。" }
+          ]
+        },
+        {
+          para: 4,
+          heading: true,
+          en: "Acting for Fun",
+          zh: "趣味表演课（Acting for Fun）"
+        },
+        {
+          para: 4,
+          en: "This is a course that lets children enjoy the fun of acting.",
+          zh: "这是一门让孩子们尽享表演乐趣的课程。",
+          words: [
+            { w: "acting", pos: "n.", zh: "表演" },
+            { w: "enjoy the fun of", pos: "phr.", zh: "享受……的乐趣" }
+          ],
+          grammar: [
+            { g: "定语从句·关系代词 that", part: "a course that lets children enjoy", note: "that 指代单数名词 a course 并在从句中作主语，谓语用第三人称单数 lets。" },
+            { g: "非谓语动词·使役动词", part: "lets children enjoy", note: "let sb. do sth. 主动语态接省略 to 的动词原形 enjoy 作宾补。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Through acting and speaking in front of people, children will be more confident (自信的).",
+          zh: "通过在众人面前表演和发言，孩子们会变得更加自信。",
+          words: [
+            { w: "through", pos: "prep.", zh: "通过；凭借" },
+            { w: "in front of", pos: "phr.", zh: "在……面前" },
+            { w: "confident", pos: "adj.", zh: "自信的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·介词后接动名词", part: "Through acting and speaking", note: "介词 through 后接并列动名词 acting and speaking，共同作方式状语。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Parents are welcome to watch the performance given by the children at the end of the course.",
+          zh: "欢迎家长们在课程结束时前来观看孩子们的汇报演出。",
+          words: [
+            { w: "be welcome to do", pos: "phr.", zh: "欢迎做某事" },
+            { w: "performance", pos: "n.", zh: "演出；表演" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "the performance given by the children", note: "过去分词短语 given by the children 修饰 performance，表示被动“由孩子们呈现的演出”。" }
+          ]
+        },
+        {
+          para: 5,
+          heading: true,
+          en: "Watercolor Painting",
+          zh: "水彩绘画课（Watercolor Painting）"
+        },
+        {
+          para: 5,
+          en: "This course teaches children the basic skills of painting in different ways.",
+          zh: "这门课程通过多种方式教授孩子们基础绘画技巧。",
+          words: [
+            { w: "watercolor", pos: "n.", zh: "水彩画" },
+            { w: "in different ways", pos: "phr.", zh: "以不同方式" }
+          ],
+          grammar: [
+            { g: "双宾语结构·teach sb. sth.", part: "teaches children the basic skills", note: "teach 后接间接宾语 children 与直接宾语 the basic skills。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "We encourage children to watch, imagine and create their own works.",
+          zh: "我们鼓励孩子们去观察、想象并创作属于自己的作品。",
+          words: [
+            { w: "encourage sb. to do", pos: "phr.", zh: "鼓励某人做某事" },
+            { w: "imagine", pos: "v.", zh: "想象" },
+            { w: "create", pos: "v.", zh: "创作；创造" },
+            { w: "work", pos: "n.", zh: "作品（可数，熟词生义）" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作宾补", part: "encourage children to watch, imagine and create", note: "encourage sb. to do sth. 结构中三个动词 watch、imagine、create 并列，共用一个不定式符号 to。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-4c": {
+      translation: [
+        {
+          para: 1,
+          en: "A competition making up Versailles literature (凡尔赛文学) was launched on Sina Weibo.",
+          zh: "新浪微博上发起了一场创作“凡尔赛文学”的比赛。",
+          words: [
+            { w: "make up", pos: "phr.", zh: "创作；编造" },
+            { w: "literature", pos: "n.", zh: "文学" },
+            { w: "launch", pos: "v.", zh: "发起；启动" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作后置定语", part: "making up Versailles literature", note: "现在分词短语修饰主语 competition，说明比赛内容是创作凡尔赛文学。" },
+            { g: "被动语态·一般过去时", part: "was launched", note: "主语 competition 与 launch 构成被动关系，表示比赛“被发起”。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "So what is Versailles literature?",
+          zh: "那么，什么是凡尔赛文学呢？"
+        },
+        {
+          para: 2,
+          en: "Actually the term has nothing to do with the French palace nor with literature.",
+          zh: "实际上，这个词既与法国宫殿无关，也与文学无关。",
+          words: [
+            { w: "term", pos: "n.", zh: "词语；术语" },
+            { w: "have nothing to do with", pos: "phr.", zh: "与……无关" },
+            { w: "palace", pos: "n.", zh: "宫殿" }
+          ],
+          grammar: [
+            { g: "固定搭配·否定并列", part: "has nothing to do with ... nor with ...", note: "have nothing to do with 意为“与……毫无关系”，nor 承接前文否定语气连接另一对象。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "It came from The Rose of Versailles, a Japanese manga series (漫画) about aristocratic (贵族化的) life at the palace of Versailles in France in the late 18th century, and was coined by a Chinese influencer.",
+          zh: "它源于日本系列漫画《凡尔赛玫瑰》——一部讲述 18 世纪末法国凡尔赛宫贵族生活的作品，并由一位中国网红创造出来。",
+          words: [
+            { w: "come from", pos: "phr.", zh: "源于；来自" },
+            { w: "aristocratic", pos: "adj.", zh: "贵族化的；贵族的" },
+            { w: "coin", pos: "v.", zh: "创造（新词）（熟词生义）" },
+            { w: "influencer", pos: "n.", zh: "网红；有影响力的人" }
+          ],
+          grammar: [
+            { g: "同位语·名词短语解释说明", part: "a Japanese manga series about aristocratic life...", note: "作 The Rose of Versailles 的同位语，补充交代作品体裁、题材与历史背景。" },
+            { g: "被动语态·并列谓语", part: "came from ... and was coined by ...", note: "主语 It 统领两个并列谓语，后者 was coined 为一般过去时被动语态，coin 熟词生义意为“创造新词”。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Known as humblebragging (自吹自擂), it is a boast (吹牛) disguised as a complaint.",
+          zh: "这种被称为“自吹自擂”的表达，本质上是伪装成抱怨的吹牛炫耀。",
+          words: [
+            { w: "be known as", pos: "phr.", zh: "被称为；以……著称" },
+            { w: "boast", pos: "n.", zh: "吹牛；自夸" },
+            { w: "disguise ... as", pos: "phr.", zh: "把……伪装成" },
+            { w: "complaint", pos: "n.", zh: "抱怨；不满" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作状语", part: "Known as humblebragging", note: "过去分词短语置于句首作状语，主语 it 与 know 为被动关系，意为“被称为自吹自擂”。" },
+            { g: "非谓语动词·过去分词作后置定语", part: "a boast disguised as a complaint", note: "过去分词短语修饰 boast，一语道破凡尔赛文学“借抱怨行炫耀”的核心特征。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "\"I have too many houses. How can I decide which one to decorate?\" and \"I thought I lost weight this morning. So disappointed when I realized it was because I took off the huge diamond ring my boyfriend gave me last night\" are some examples of Versailles literature.",
+          zh: "“我房子太多了，怎么决定该装修哪一套呀？”以及“今天早上我还以为自己瘦了，结果发现只是因为摘掉了昨晚男朋友送我的大钻戒，太失望了”，这些都是凡尔赛文学的典型例子。",
+          words: [
+            { w: "decorate", pos: "v.", zh: "装修；装饰" },
+            { w: "lose weight", pos: "phr.", zh: "瘦了；减肥" },
+            { w: "disappointed", pos: "adj.", zh: "失望的" },
+            { w: "take off", pos: "phr.", zh: "摘掉；脱下" },
+            { w: "diamond ring", pos: "n.", zh: "钻戒" }
+          ],
+          grammar: [
+            { g: "非谓语动词·疑问词+不定式", part: "which one to decorate", note: "“疑问词 + 不定式”结构作动词 decide 的宾语。" },
+            { g: "定语从句·省略关系代词", part: "the huge diamond ring my boyfriend gave me", note: "关系代词 that/which 在定语从句中作 gave 的直接宾语而被省略，修饰先行词 diamond ring。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "The intention is to show off—usually things of materialistic values, yet one ought to pretend that's not the point.",
+          zh: "其真实意图是炫耀——通常是带有物质价值的东西，但说话者却要假装那并非重点。",
+          words: [
+            { w: "intention", pos: "n.", zh: "意图；目的" },
+            { w: "show off", pos: "phr.", zh: "炫耀；卖弄" },
+            { w: "materialistic", pos: "adj.", zh: "物质主义的；物质的" },
+            { w: "ought to", pos: "phr.", zh: "应该；应当" },
+            { w: "pretend", pos: "v.", zh: "假装" },
+            { w: "the point", pos: "n.", zh: "重点；要旨" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作表语", part: "The intention is to show off", note: "动词不定式 to show off 作表语，具体说明主语 intention 的内容。" },
+            { g: "并列连词·转折关系", part: "yet one ought to pretend that's not the point", note: "yet 表转折“然而”，动词 pretend 后接省略连接词 that 的宾语从句。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "As the 19th century English author Jane Austen famously wrote, \"Nothing is more deceitful (欺诈的) than the appearance of humility (谦逊).\"",
+          zh: "正如 19 世纪英国作家简·奥斯汀留下的名言所说：“没有什么比谦逊的外表更具欺骗性了。”",
+          words: [
+            { w: "deceitful", pos: "adj.", zh: "欺诈的；具欺骗性的" },
+            { w: "appearance", pos: "n.", zh: "外表；表象" },
+            { w: "humility", pos: "n.", zh: "谦逊；谦虚" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句", part: "As the 19th century English author Jane Austen famously wrote", note: "关系代词 as 引导非限制性定语从句置于句首，指代后面的整句引语，意为“正如……所写”。" },
+            { g: "比较结构·否定词+比较级表最高级", part: "Nothing is more deceitful than...", note: "“否定主语 Nothing + 比较级 + than”表达最高级含义，强调“虚伪的谦逊最具欺骗性”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "The psychology (心理学) behind humblebragging is to be recognized for one's successes and be liked by others at the same time, according to scholars.",
+          zh: "据学者们称，自吹自擂背后的心理动机是既想因自己的成功获得认可，同时又想受到他人的喜爱。",
+          words: [
+            { w: "psychology", pos: "n.", zh: "心理学；心理动机" },
+            { w: "recognize", pos: "v.", zh: "认可；赏识" },
+            { w: "at the same time", pos: "phr.", zh: "同时" },
+            { w: "scholar", pos: "n.", zh: "学者" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式被动式作表语", part: "to be recognized ... and be liked", note: "两个并列的不定式被动式（后者省略 to）作表语，精准概括“既要获认可、又要被喜爱”的双重心态。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "In her article titled Why do People Hate Humblebragging? published in Psychology Today, psychologist Dr. Susan Krauss Whitbourne at the University of Massachusetts Amherst noted that humblebragging is a \"strategy in pursuit (追) of respect\" because it draws attention to one's accomplishments in a <u>circuitous</u> way.",
+          zh: "马萨诸塞大学阿默斯特分校的心理学家苏珊·克劳斯·惠特伯恩博士在发表于《今日心理学》题为《人们为何讨厌自吹自擂？》的文章中指出，自吹自擂是一种“追求尊重的策略”，因为它以一种迂回间接的方式吸引人们对自身成就的注意。",
+          words: [
+            { w: "titled", pos: "adj.", zh: "题为……的" },
+            { w: "note", pos: "v.", zh: "指出；提到" },
+            { w: "strategy", pos: "n.", zh: "策略" },
+            { w: "in pursuit of", pos: "phr.", zh: "追求" },
+            { w: "draw attention to", pos: "phr.", zh: "吸引对……的注意" },
+            { w: "accomplishment", pos: "n.", zh: "成就；成绩" },
+            { w: "circuitous", pos: "adj.", zh: "迂回的；间接的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·双重过去分词作后置定语", part: "article titled ... published in Psychology Today", note: "两个过去分词短语连续修饰 article，分别交代文章标题和发表期刊。" },
+            { g: "宾语从句·嵌套原因状语从句", part: "noted that humblebragging is ... because it draws attention...", note: "that 引导宾语从句陈述学者观点，内部嵌套 because 原因状语从句解释其“迂回引人注意”的机制。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "However, studies on social media users show that humblebragging as a self-promotion strategy does not work.",
+          zh: "然而，针对社交媒体用户的研究表明，把自吹自擂作为自我推销策略并不奏效。",
+          words: [
+            { w: "social media", pos: "n.", zh: "社交媒体" },
+            { w: "self-promotion", pos: "n.", zh: "自我推销" },
+            { w: "work", pos: "v.", zh: "奏效；起作用" }
+          ],
+          grammar: [
+            { g: "宾语从句·that 引导", part: "show that humblebragging as a self-promotion strategy does not work", note: "that 引导宾语从句作 show 的宾语，介词短语 as a self-promotion strategy 修饰主语 humblebragging。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "In the essay Humblebragging: A Distinct and Ineffective Self-presentation Strategy, the University of North Carolina researcher Ovul Sezer and Harvard University scholars Francesca Gino and Michael Norton concluded from their research that humblebraggers are perceived more negatively than straight braggers due to the former's insincerity.",
+          zh: "在论文《自吹自擂：一种独特而无效的自我展示策略》中，北卡罗来纳大学研究员奥武尔·塞泽尔与哈佛大学学者弗朗西斯卡·吉诺、迈克尔·诺顿从研究中得出结论：由于缺乏真诚，假谦虚炫耀者比直白炫耀者受到的评价更负面。",
+          words: [
+            { w: "distinct", pos: "adj.", zh: "独特的；明显的" },
+            { w: "ineffective", pos: "adj.", zh: "无效的" },
+            { w: "conclude", pos: "v.", zh: "得出结论" },
+            { w: "perceive", pos: "v.", zh: "看待；评价" },
+            { w: "negatively", pos: "adv.", zh: "负面地；消极地" },
+            { w: "due to", pos: "phr.", zh: "由于；因为" },
+            { w: "the former", pos: "n.", zh: "前者" },
+            { w: "insincerity", pos: "n.", zh: "不真诚；缺乏真诚" }
+          ],
+          grammar: [
+            { g: "宾语从句·conclude that", part: "concluded from their research that ...", note: "that 引导较长宾语从句说明研究结论，介词短语 from their research 插入动词与从句之间作状语。" },
+            { g: "被动语态·比较级", part: "are perceived more negatively than straight braggers", note: "一般现在时被动语态与副词比较级连用，对比两类炫耀者的外界评价，due to 引出核心原因“前者的不真诚”。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "\"The critical factor differentiating the two groups of people is sincerity.",
+          zh: "“区分这两类人的关键因素在于真诚。",
+          words: [
+            { w: "critical", pos: "adj.", zh: "关键的；决定性的" },
+            { w: "factor", pos: "n.", zh: "因素" },
+            { w: "differentiate", pos: "v.", zh: "区分；区别" },
+            { w: "sincerity", pos: "n.", zh: "真诚" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词作后置定语", part: "differentiating the two groups of people", note: "现在分词短语修饰主语 The critical factor，表主动含义“用来区分这两群人的”。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "People don't like braggers, but they at least see them as more sincere than humblebraggers,\" said Francesca Gino.",
+          zh: "人们虽然不喜欢直白吹牛的人，但至少觉得他们比假谦虚炫耀者更真诚，”弗朗西斯卡·吉诺说道。",
+          words: [
+            { w: "at least", pos: "phr.", zh: "至少" },
+            { w: "see ... as", pos: "phr.", zh: "把……视作；觉得……是" },
+            { w: "sincere", pos: "adj.", zh: "真诚的" }
+          ],
+          grammar: [
+            { g: "固定搭配·see sb. as", part: "see them as more sincere than humblebraggers", note: "see A as B 意为“把 A 看作 B”，后接形容词比较级 more sincere 说明人们的直观评价。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "So, how can we annoy humblebraggers back?",
+          zh: "那么，我们该如何反击，让爱“凡尔赛”的人也恼火一把呢？",
+          words: [
+            { w: "annoy", pos: "v.", zh: "使恼火；惹恼" }
+          ]
+        },
+        {
+          para: 5,
+          en: "\"Just pretend you don't understand whatever it is they try to show off,\" a netizen advised.",
+          zh: "“就假装你根本没听懂他们到底想炫耀什么，”一位网友建议道。",
+          words: [
+            { w: "netizen", pos: "n.", zh: "网友；网民" },
+            { w: "advise", pos: "v.", zh: "建议" }
+          ],
+          grammar: [
+            { g: "祈使句·提出建议", part: "Just pretend you don't understand...", note: "动词原形 pretend 开头构成祈使句，后接省略 that 的宾语从句。" },
+            { g: "宾语从句·whatever 引导", part: "whatever it is they try to show off", note: "whatever 引导宾语从句作 understand 的宾语，意为“无论他们试图炫耀的任何东西”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "\"And respond with genuine sympathy for their complaints.\"",
+          zh: "“并且对他们的抱怨报以发自内心的同情。”",
+          words: [
+            { w: "respond", pos: "v.", zh: "回应；答复" },
+            { w: "genuine", pos: "adj.", zh: "发自内心的；真诚的" },
+            { w: "sympathy", pos: "n.", zh: "同情" }
+          ],
+          grammar: [
+            { g: "祈使句·并列承接", part: "And respond with genuine sympathy", note: "与上句 Just pretend... 并列构成第二条反击建议，介词短语 with genuine sympathy 作方式状语。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-4d": {
+      translation: [
+        {
+          para: 1,
+          en: "Sperm whales (抹香鲸) may have taught each other how to avoid harpoon (鱼叉) when whalers began hunting them 200 years ago.",
+          zh: "200 年前捕鲸人开始猎杀抹香鲸时，抹香鲸可能曾互相传授如何躲避鱼叉。",
+          words: [
+            { w: "sperm whale", pos: "n.", zh: "抹香鲸" },
+            { w: "avoid", pos: "v.", zh: "躲避；避开" },
+            { w: "harpoon", pos: "n.", zh: "鱼叉" },
+            { w: "whaler", pos: "n.", zh: "捕鲸人；捕鲸船" },
+            { w: "hunt", pos: "v.", zh: "猎杀；捕猎" }
+          ],
+          grammar: [
+            { g: "情态动词·对过去的推测", part: "may have taught each other", note: "“may have + 过去分词”表示对过去已发生事情的合理推测，意为“当时可能已经教会了彼此”。" },
+            { g: "非谓语动词·疑问词+不定式", part: "how to avoid harpoon", note: "“how + 不定式”充当动词 taught 的直接宾语，与间接宾语 each other 构成双宾语。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "A new study presents facts of social learning in the animals and offers a window into a form of whale culture.",
+          zh: "一项新研究呈现了这种动物存在社会学习的证据，并为我们打开了一扇窥见某种鲸类文化的窗口。",
+          words: [
+            { w: "present", pos: "v.", zh: "呈现；展示" },
+            { w: "social learning", pos: "n.", zh: "社会学习" },
+            { w: "offer a window into", pos: "phr.", zh: "打开一扇了解……的窗口" }
+          ],
+          grammar: [
+            { g: "并列谓语·一般现在时", part: "presents facts ... and offers a window", note: "单数主语 A new study 带两个并列第三人称单数谓语动词，概括新研究的两方面成果。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "The research focused on 19th century whaler diaries from the North Pacific, which recorded details of hunts, such as the number of whales found or harpooned on a given sailing.",
+          zh: "该研究聚焦于 19 世纪来自北太平洋的捕鲸日志，这些日志记录了捕猎细节，例如某次出海航行中发现或用鱼叉击中的鲸鱼数量。",
+          words: [
+            { w: "focus on", pos: "phr.", zh: "聚焦于；关注" },
+            { w: "diary", pos: "n.", zh: "日记；日志" },
+            { w: "record", pos: "v.", zh: "记录" },
+            { w: "detail", pos: "n.", zh: "细节" },
+            { w: "sailing", pos: "n.", zh: "航行；出海" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句", part: "which recorded details of hunts", note: "关系代词 which 指代 19th century whaler diaries，补充说明航海日志记录的具体内容。" },
+            { g: "非谓语动词·过去分词作后置定语", part: "whales found or harpooned", note: "过去分词 found 与 harpooned 并列修饰名词 whales，表被动“被发现或被鱼叉击中的鲸鱼”。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Studies show that ship strike rate fell by 58% in less than two and half years after the whalers first arrived in the region.",
+          zh: "研究表明，在捕鲸船首次抵达该海域后的不到两年半时间里，捕鲸船的鱼叉命中率就下降了 58%。",
+          words: [
+            { w: "strike rate", pos: "n.", zh: "命中率；击中率" },
+            { w: "fall by", pos: "phr.", zh: "下降了（幅度）" },
+            { w: "region", pos: "n.", zh: "海域；地区" }
+          ],
+          grammar: [
+            { g: "宾语从句·嵌套时间状语从句", part: "that ship strike rate fell by 58% ... after the whalers first arrived", note: "that 引导宾语从句；注意 fall by + 百分比表示“下降幅度为……”，区别于 fall to“下降到……”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "The researchers thought that the drop-off wasn't due to other factors, for example, whalers chose to target weak whales.",
+          zh: "研究人员认为，命中率骤降并非源于其他因素，例如捕鲸人刻意挑选虚弱的鲸鱼作为目标。",
+          words: [
+            { w: "drop-off", pos: "n.", zh: "骤降；下降" },
+            { w: "due to", pos: "phr.", zh: "由于；源于" },
+            { w: "factor", pos: "n.", zh: "因素" },
+            { w: "target", pos: "v.", zh: "把……作为目标；瞄准" }
+          ],
+          grammar: [
+            { g: "宾语从句·排除干扰原因", part: "thought that the drop-off wasn't due to other factors", note: "that 引导宾语从句先否定其他可能因素，为下一句 Instead 提出真正原因做好铺垫。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Instead, they believed that Sperm whales, which have the largest brains of any animal on the Earth and live in complex social structures, came to understand the danger and adapted to new escape strategies, such as swimming upwind of the wind-powered ships.",
+          zh: "相反，他们相信，拥有地球上所有动物中最大脑容量且生活在复杂社会结构中的抹香鲸，逐渐认清了危险并采用了新的逃生策略，比如朝风力驱动捕鲸船的上风向游去。",
+          words: [
+            { w: "complex", pos: "adj.", zh: "复杂的" },
+            { w: "social structure", pos: "n.", zh: "社会结构" },
+            { w: "come to understand", pos: "phr.", zh: "逐渐认清；开始理解" },
+            { w: "adapt to", pos: "phr.", zh: "采用；适应" },
+            { w: "escape strategy", pos: "n.", zh: "逃生策略" },
+            { w: "upwind", pos: "adv.", zh: "逆风地；向上风向" },
+            { w: "wind-powered", pos: "adj.", zh: "风力驱动的" }
+          ],
+          grammar: [
+            { g: "定语从句·非限制性定语从句插入", part: "which have the largest brains ... and live in complex social structures", note: "插入在主语 Sperm whales 与谓语之间，补充说明抹香鲸具备极高智商的生理与社会条件。" },
+            { g: "宾语从句·长句主干拆解", part: "believed that Sperm whales ... came to understand ... and adapted to ...", note: "剥离中间非限制性定语从句即可看清从句主干：抹香鲸“逐渐理解危险”并“采用新逃生策略”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "This information was then shared, suggesting rapid social learning and real-time communication.",
+          zh: "这一信息随后在鲸群中传播共享，表明它们存在快速的社会学习与实时交流。",
+          words: [
+            { w: "suggest", pos: "v.", zh: "表明；暗示（熟词生义）" },
+            { w: "rapid", pos: "adj.", zh: "快速的" },
+            { w: "real-time", pos: "adj.", zh: "实时的" },
+            { w: "communication", pos: "n.", zh: "交流；信息传递" }
+          ],
+          grammar: [
+            { g: "被动语态·一般过去时", part: "This information was then shared", note: "一般过去时被动语态，强调逃生信息在鲸群内部“被分享传递”。" },
+            { g: "非谓语动词·现在分词作结果状语", part: "suggesting rapid social learning and real-time communication", note: "现在分词短语作自然结果状语，意为“从而表明存在快速的社会学习与实时沟通”。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "This study helps to highlight that whales and dolphins have culture and social learning, says Hodgins, a researcher at Whale & Dolphin Protection.",
+          zh: "鲸豚保护组织的研究员霍金斯表示，这项研究有助于凸显鲸鱼和海豚拥有文化和群体学习能力。",
+          words: [
+            { w: "highlight", pos: "v.", zh: "凸显；突出强调" },
+            { w: "dolphin", pos: "n.", zh: "海豚" },
+            { w: "protection", pos: "n.", zh: "保护" }
+          ],
+          grammar: [
+            { g: "宾语从句·highlight that", part: "highlight that whales and dolphins have culture", note: "that 引导宾语从句说明这项研究着力强调的核心发现。" },
+            { g: "同位语·身份说明", part: "a researcher at Whale & Dolphin Protection", note: "作人名 Hodgins 的同位语，交代发言人的专业背景。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "\"There's certainly an element of watch-and-learn in these animals, watching their parents' behavior and then <u>mimicking</u> it.\"",
+          zh: "“这些动物身上无疑存在观察学习的成分——先观察父母的行为，然后再加以模仿。”",
+          words: [
+            { w: "certainly", pos: "adv.", zh: "无疑；肯定" },
+            { w: "element", pos: "n.", zh: "成分；要素" },
+            { w: "watch-and-learn", pos: "n.", zh: "观察学习" },
+            { w: "behavior", pos: "n.", zh: "行为" },
+            { w: "mimic", pos: "v.", zh: "模仿；效仿" }
+          ],
+          grammar: [
+            { g: "非谓语动词·现在分词短语作解释说明", part: "watching their parents' behavior and then mimicking it", note: "紧承前文 watch-and-learn 作具体解释，直接为猜词题 mimicking = copying 提供关键线索。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Whaling hasn't been allowed since the 1980s but tens of thousands of whales are still killed by humans every year.",
+          zh: "自 20 世纪 80 年代以来捕鲸已被禁止，但每年仍有成千上万头鲸鱼死于人类之手。",
+          words: [
+            { w: "whaling", pos: "n.", zh: "捕鲸" },
+            { w: "allow", pos: "v.", zh: "允许" },
+            { w: "tens of thousands of", pos: "phr.", zh: "成千上万的" }
+          ],
+          grammar: [
+            { g: "被动语态·现在完成时被动", part: "hasn't been allowed since the 1980s", note: "“since + 过去年代”与现在完成时被动语态连用，说明禁捕令从 20 世纪 80 年代持续至今。" },
+            { g: "被动语态·一般现在时", part: "are still killed by humans", note: "用 but 转折，呈现当下每年仍有大量鲸类惨遭伤害的现状。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "\"Today, whales have to learn how to avoid boats and ship strikes,\" Hodgins says.",
+          zh: "“如今，鲸鱼不得不学习如何避开船只以及船只撞击，”霍金斯说道。",
+          words: [
+            { w: "have to", pos: "phr.", zh: "不得不" },
+            { w: "ship strike", pos: "n.", zh: "船只撞击" }
+          ],
+          grammar: [
+            { g: "非谓语动词·疑问词+不定式", part: "how to avoid boats and ship strikes", note: "“how + 不定式”作动词 learn 的宾语，意为“如何躲避船只与撞击”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "\"We know that whales and dolphins are incredibly intelligent and must have complex social lives.",
+          zh: "“我们知道鲸鱼和海豚极其聪明，而且一定拥有复杂的社交生活。",
+          words: [
+            { w: "incredibly", pos: "adv.", zh: "极其；难以置信地" },
+            { w: "intelligent", pos: "adj.", zh: "聪明的；高智商的" }
+          ],
+          grammar: [
+            { g: "情态动词·表肯定推测", part: "must have complex social lives", note: "情态动词 must 用于肯定句表把握极高的推断，意为“必定拥有复杂的社会生活”。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "This meaningful research not only proves that this happens, but hopefully means we can in turn protect them better.\"",
+          zh: "这项意义深远的研究不仅证明了这种现象确实存在，更有望意味着我们能够反过来更好地保护它们。”",
+          words: [
+            { w: "meaningful", pos: "adj.", zh: "意义深远的；有意义的" },
+            { w: "prove", pos: "v.", zh: "证明；证实" },
+            { w: "hopefully", pos: "adv.", zh: "有望；但愿" },
+            { w: "in turn", pos: "phr.", zh: "反过来；进而" },
+            { w: "protect", pos: "v.", zh: "保护" }
+          ],
+          grammar: [
+            { g: "固定句型·not only ... but (also)", part: "not only proves ..., but hopefully means ...", note: "连接两个并列三单谓语动词 proves 与 means，递进揭示该研究的保护价值，也印证霍金斯的积极肯定态度。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-5a": {
+      translation: [
+        {
+          para: 1,
+          en: "How can we keep healthy?",
+          zh: "我们怎样才能保持健康呢？",
+          words: [
+            { w: "keep healthy", pos: "phr.", zh: "保持健康" }
+          ],
+          grammar: [
+            { g: "系表结构·keep + 形容词", part: "keep healthy", note: "keep 作系动词意为“保持某种状态”，后接形容词 healthy 作表语。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "It's [[56|important]] to exercise often.",
+          zh: "经常锻炼是很重要的。",
+          words: [
+            { w: "important", pos: "adj.", zh: "重要的" },
+            { w: "exercise", pos: "v.", zh: "锻炼；运动" }
+          ],
+          grammar: [
+            { g: "固定句型·It is + adj. + to do", part: "It's important to exercise often.", note: "第 56 空考查形式主语 It 句型，真正主语是后面的不定式 to exercise often，系动词后填形容词 important。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "The Rice family try to exercise every day.",
+          zh: "赖斯一家努力做到每天锻炼。",
+          words: [
+            { w: "try to do", pos: "phr.", zh: "努力做某事" }
+          ],
+          grammar: [
+            { g: "主谓一致·集体名词作主语", part: "The Rice family try", note: "family 在此强调整个家庭的每一位成员，作复数看待，故谓语动词用复数原形 try。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Mr. Rice can't exercise in the morning [[57|because]] he must go to work at seven o'clock.",
+          zh: "赖斯先生早晨不能锻炼，因为他七点钟必须去上班。",
+          words: [
+            { w: "go to work", pos: "phr.", zh: "去上班" }
+          ],
+          grammar: [
+            { g: "状语从句·原因状语从句", part: "because he must go to work at seven o'clock", note: "第 57 空用从属连词 because 引导原因状语从句，说明不能晨练的原因。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "But he runs every evening. He walks a lot too.",
+          zh: "但他每天傍晚都去跑步，平时也走很多路。",
+          words: [
+            { w: "a lot", pos: "phr.", zh: "很多；大量" }
+          ]
+        },
+        {
+          para: 1,
+          en: "He walks to his office every day and sometimes he plays badminton [[58|with]] his friends after work.",
+          zh: "他每天步行去办公室，下班后有时还和朋友们一起打羽毛球。",
+          words: [
+            { w: "play badminton", pos: "phr.", zh: "打羽毛球" },
+            { w: "after work", pos: "phr.", zh: "下班后" }
+          ],
+          grammar: [
+            { g: "介词用法·with 表伴随", part: "plays badminton with his friends", note: "第 58 空考查介词 with 表示“和……一起”，play ... with sb. 为常见固定搭配。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Mrs. Rice goes to a yoga (瑜伽) class three times a week, but it isn't always this way.",
+          zh: "赖斯夫人每周上三次瑜伽课，但过去并不总是这样。",
+          words: [
+            { w: "three times a week", pos: "phr.", zh: "每周三次" },
+            { w: "this way", pos: "phr.", zh: "这样；如此" }
+          ],
+          grammar: [
+            { g: "频率表达·次数+时间", part: "three times a week", note: "表示动作频率的固定结构，意为“每周三次”，常与一般现在时连用。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Last year, Mr. and Mrs. Rice drove often. They thought they should use the car all the time.",
+          zh: "去年，赖斯夫妇经常开车出行。他们当时觉得应该一直用车。",
+          words: [
+            { w: "drive", pos: "v.", zh: "开车（过去式 drove）" },
+            { w: "all the time", pos: "phr.", zh: "一直；总是" }
+          ],
+          grammar: [
+            { g: "宾语从句·省略 that", part: "They thought they should use the car", note: "时间状语 Last year 决定叙述过去经历用一般过去时，thought 后接省略 that 的宾语从句。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Now the Rices don't use [[59|their]] car, and they all feel better.",
+          zh: "现在赖斯一家不再开他们的汽车了，而且他们所有人都感觉身体更好了。",
+          words: [
+            { w: "feel better", pos: "phr.", zh: "感觉更好" }
+          ],
+          grammar: [
+            { g: "专有名词·the + 姓氏复数", part: "the Rices", note: "“the + 姓氏复数”表示“某一家人”，作主语时谓语动词用复数 don't。" },
+            { g: "代词用法·形容词性物主代词", part: "their car", note: "第 59 空修饰单数可数名词 car，且与复数主语 the Rices 人称一致，故填形容词性物主代词 their。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "Now they think they mustn't be lazy.",
+          zh: "现在他们认为自己绝不能偷懒。",
+          words: [
+            { w: "mustn't", pos: "modal v.", zh: "绝不能；禁止" },
+            { w: "lazy", pos: "adj.", zh: "偷懒的；懒惰的" }
+          ],
+          grammar: [
+            { g: "情态动词·mustn't 表禁止", part: "mustn't be lazy", note: "mustn't 意为“绝不可以”，后接系动词原形 be 和形容词 lazy。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "And they think [[60|exercise]] is good for the mind and the body.",
+          zh: "并且他们认为锻炼对身心都有好处。",
+          words: [
+            { w: "exercise", pos: "n.", zh: "锻炼；运动（不可数）" },
+            { w: "be good for", pos: "phr.", zh: "对……有好处" }
+          ],
+          grammar: [
+            { g: "主谓一致·不可数名词作主语", part: "exercise is good for", note: "第 60 空在宾语从句中作主语，exercise 泛指“锻炼”为不可数名词，谓语系动词用单数 is。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-5b": {
+      translation: [
+        {
+          para: 1,
+          en: "Many parents buy everything their children want.",
+          zh: "许多父母会给孩子买他们想要的一切东西。",
+          words: [
+            { w: "everything", pos: "pron.", zh: "一切；所有东西" }
+          ],
+          grammar: [
+            { g: "定语从句·省略关系代词", part: "everything their children want", note: "先行词为不定代词 everything，关系代词 that 在从句中作 want 的宾语因而省略。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "If they keep doing so, the children won't know that money [[61|comes]] from hard work.",
+          zh: "如果他们一直这样做，孩子们就不会知道金钱来源于辛勤劳动。",
+          words: [
+            { w: "keep doing", pos: "phr.", zh: "一直做某事" },
+            { w: "come from", pos: "phr.", zh: "来源于；来自" },
+            { w: "hard work", pos: "n.", zh: "辛勤劳动" }
+          ],
+          grammar: [
+            { g: "状语从句·条件句主将从现", part: "If they keep doing so, the children won't know", note: "if 条件状语从句用一般现在时 keep，主句用一般将来时 won't know。" },
+            { g: "宾语从句·客观真理用一般现在时", part: "that money comes from hard work", note: "第 61 空陈述普遍客观事实须用一般现在时，且不可数名词 money 作主语，谓语动词用第三人称单数 comes。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "When they grow up, they will waste money, but not save.",
+          zh: "等他们长大后，就会挥霍钱财，而不会节俭存钱。",
+          words: [
+            { w: "grow up", pos: "phr.", zh: "长大" },
+            { w: "waste", pos: "v.", zh: "挥霍；浪费" },
+            { w: "save", pos: "v.", zh: "存钱；节约" }
+          ],
+          grammar: [
+            { g: "状语从句·时间句主将从现", part: "When they grow up, they will waste money", note: "when 引导表将来的时间状语从句，从句用一般现在时 grow up，主句用一般将来时 will waste。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "Some parents like [[62|having]] birthday parties for their children.",
+          zh: "有些父母喜欢为孩子举办生日派对。",
+          words: [
+            { w: "have a birthday party", pos: "phr.", zh: "举办生日派对" }
+          ],
+          grammar: [
+            { g: "非谓语动词·like doing", part: "like having birthday parties", note: "第 62 空考查固定搭配 have birthday parties，动词 like 后接动名词 having 表一贯偏好（填 to have 亦可）。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "If they go on doing so, the children will think they should enjoy birthday parties every year.",
+          zh: "如果他们继续这样做，孩子们就会觉得自己每年都理应享受生日派对。",
+          words: [
+            { w: "go on doing", pos: "phr.", zh: "继续做某事" }
+          ],
+          grammar: [
+            { g: "状语从句·条件句主将从现", part: "If they go on doing so, the children will think...", note: "条件从句用一般现在时 go on，主句用一般将来时 will think，其后接省略 that 的宾语从句。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "They may [[63|forget]] their parents' birthdays and only remember theirs.",
+          zh: "他们可能会忘记父母的生日，而只记得自己的生日。",
+          words: [
+            { w: "forget", pos: "v.", zh: "忘记" },
+            { w: "remember", pos: "v.", zh: "记得" },
+            { w: "theirs", pos: "pron.", zh: "他们的（生日）" }
+          ],
+          grammar: [
+            { g: "情态动词·后接动词原形", part: "may forget", note: "第 63 空与后文 remember 构成反义对比，情态动词 may 后必须接动词原形 forget。" },
+            { g: "代词用法·名词性物主代词", part: "only remember theirs", note: "theirs 相当于 their own birthdays，用来避免名词 birthday 的重复。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Many parents don't let their children do chores.",
+          zh: "许多父母不让孩子做家务。",
+          words: [
+            { w: "do chores", pos: "phr.", zh: "做家务" }
+          ],
+          grammar: [
+            { g: "非谓语动词·使役动词", part: "let their children do chores", note: "let sb. do sth. 主动语态接省略 to 的动词原形 do 作宾补。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "They think children have only one thing to do. They should study hard and be good at their lessons.",
+          zh: "他们认为孩子只有一件事要做，那就是努力学习、学好功课。",
+          words: [
+            { w: "study hard", pos: "phr.", zh: "努力学习" },
+            { w: "be good at", pos: "phr.", zh: "擅长；学好" }
+          ],
+          grammar: [
+            { g: "非谓语动词·不定式作后置定语", part: "only one thing to do", note: "动词不定式 to do 修饰名词 one thing，意为“要做的一件事”。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "If they go on doing so, children [[64|will think]] their parents should do chores and they won't like cleaning the floor or the desk after they find a job.",
+          zh: "如果他们继续这样做，孩子们就会认为做家务是父母该干的事，而且将来找到工作后也不会喜欢擦地板或擦桌子。",
+          words: [
+            { w: "clean the floor", pos: "phr.", zh: "擦地板" },
+            { w: "find a job", pos: "phr.", zh: "找到工作" }
+          ],
+          grammar: [
+            { g: "状语从句·条件句主将从现", part: "If they go on doing so, children will think...", note: "第 64 空 if 条件从句用一般现在时 go on，主句必须用一般将来时 will think，与后句 won't like 时态一致。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "Parents should teach children [[65|to do]] chores because it can make them healthy and help them like working.",
+          zh: "父母应当教孩子做家务，因为这能让他们保持健康，并帮助他们爱上劳动。",
+          words: [
+            { w: "teach sb. to do", pos: "phr.", zh: "教某人做某事" },
+            { w: "healthy", pos: "adj.", zh: "健康的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·teach sb. to do", part: "teach children to do chores", note: "第 65 空考查固定搭配 teach sb. to do sth.，用带 to 的动词不定式 to do 作宾语补足语。" },
+            { g: "非谓语动词·make 与 help 搭配", part: "make them healthy and help them like working", note: "“make sb. + 形容词”表示“使某人保持某状态”；help sb. (to) do sth. 中不定式符号 to 常省略。" }
+          ]
+        }
+      ]
+    },
+
+    "sec-6": {
+      sharedOptions: [
+        { key: "A", text: "So vision appears often in dreams.", zh: "因此视觉经常出现在梦中。" },
+        { key: "B", text: "But what about smells?", zh: "但气味呢？" },
+        { key: "C", text: "It is similar to taste and touch.", zh: "它与味觉和触觉相似。" },
+        { key: "D", text: "It takes up about 85 percent,", zh: "它大约占 85%，" },
+        { key: "E", text: "Dreams can give you sweet memories about your childhood.", zh: "梦能给你带来关于童年的甜蜜回忆。" },
+        { key: "F", text: "It connects directly to the memory and emotional systems.", zh: "它直接连接着记忆系统和情感系统。" },
+        { key: "G", text: "We may sometimes have awful dreams at night.", zh: "我们晚上有时可能会做噩梦。" }
+      ],
+      translation: [
+        {
+          para: 1,
+          en: "In your dreams, you may clearly see something or hear someone talking.",
+          zh: "在梦里，你可能会清楚地看到某些东西，或听见有人在说话。",
+          words: [
+            { w: "clearly", pos: "adv.", zh: "清楚地；清晰地" },
+            { w: "hear sb. doing", pos: "phr.", zh: "听见某人正在做某事" }
+          ],
+          grammar: [
+            { g: "非谓语动词·感官动词+doing", part: "hear someone talking", note: "hear sb. doing sth. 强调听见某人正在进行的动作“正在说话”。" }
+          ]
+        },
+        {
+          para: 1,
+          en: "[[66|But what about smells?]] Can you ever remember smells from your dreams?",
+          zh: "但气味呢？你能记得梦里的气味吗？",
+          words: [
+            { w: "what about", pos: "phr.", zh: "……怎么样呢？" },
+            { w: "smell", pos: "n.", zh: "气味；嗅觉" }
+          ],
+          grammar: [
+            { g: "固定句型·转折设问过渡", part: "But what about smells?", note: "第 66 空用 But 转折并以 what about...? 从前句视听自然切入嗅觉主题，与后句 smells 原词呼应。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "A study published in 1896 looked at different sensory experiences in dreams.",
+          zh: "一项发表于 1896 年的研究考察了梦境中不同的感官体验。",
+          words: [
+            { w: "publish", pos: "v.", zh: "发表；出版" },
+            { w: "look at", pos: "phr.", zh: "考察；研究" },
+            { w: "sensory", pos: "adj.", zh: "感官的" },
+            { w: "experience", pos: "n.", zh: "体验；经历" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "A study published in 1896", note: "过去分词短语 published in 1896 修饰主语 A study，表被动完成“发表于 1896 年的一项研究”。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "It found that visual experience mainly controls one's dreams.",
+          zh: "研究发现，视觉体验主要掌控着人的梦境。",
+          words: [
+            { w: "visual", pos: "adj.", zh: "视觉的" },
+            { w: "mainly", pos: "adv.", zh: "主要地" },
+            { w: "control", pos: "v.", zh: "掌控；控制" }
+          ],
+          grammar: [
+            { g: "宾语从句·that 引导", part: "found that visual experience mainly controls one's dreams", note: "that 引导宾语从句陈述研究发现的普遍规律，从句使用一般现在时 controls。" }
+          ]
+        },
+        {
+          para: 2,
+          en: "[[67|It takes up about 85 percent,]] while auditory (听觉的) experience makes up 69 percent, and smell only 7 percent.",
+          zh: "它大约占 85%，而听觉体验占 69%，嗅觉仅占 7%。",
+          words: [
+            { w: "take up", pos: "phr.", zh: "占据（比例）" },
+            { w: "auditory", pos: "adj.", zh: "听觉的" },
+            { w: "make up", pos: "phr.", zh: "占（比例）；构成" }
+          ],
+          grammar: [
+            { g: "并列连词·while 表对比", part: "It takes up about 85 percent, while auditory experience makes up 69 percent", note: "第 67 空 It 指代 visual experience，句末逗号无缝衔接小写对比连词 while，take up 与 make up 语义呼应。" }
+          ]
+        },
+        {
+          para: 3,
+          en: "But why? Scientists from the University of Illinois, the US, have a theory based on what is known about the brain.",
+          zh: "但这是为什么呢？美国伊利诺伊大学的科学家们根据目前对大脑的认知提出了一种理论。",
+          words: [
+            { w: "theory", pos: "n.", zh: "理论；学说" },
+            { w: "be based on", pos: "phr.", zh: "根据；基于" },
+            { w: "brain", pos: "n.", zh: "大脑" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "a theory based on...", note: "过去分词短语修饰 theory，意为“建立在……基础上的理论”。" },
+            { g: "宾语从句·what 引导", part: "what is known about the brain", note: "what 引导介词 on 的宾语从句，意为“目前关于大脑已知的内容”。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "In our brain, there is a special part called the cerebral cortex (大脑皮层). It is linked to our feelings.",
+          zh: "在我们的大脑中，有一个被称为大脑皮层的特殊区域。它与我们的感觉相联系。",
+          words: [
+            { w: "cerebral cortex", pos: "n.", zh: "大脑皮层" },
+            { w: "be linked to", pos: "phr.", zh: "与……相联系" },
+            { w: "feeling", pos: "n.", zh: "感觉；感受" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "a special part called the cerebral cortex", note: "过去分词短语修饰 part，意为“被称为大脑皮层的特殊部分”。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "As much as two-thirds of the cerebral cortex works in vision. [[68|So vision appears often in dreams.]]",
+          zh: "大脑皮层中多达三分之二的区域负责视觉工作。因此视觉经常出现在梦中。",
+          words: [
+            { w: "as much as", pos: "phr.", zh: "多达；高达" },
+            { w: "two-thirds", pos: "num.", zh: "三分之二" },
+            { w: "vision", pos: "n.", zh: "视觉" },
+            { w: "appear", pos: "v.", zh: "出现" }
+          ],
+          grammar: [
+            { g: "主谓一致·分数作主语", part: "two-thirds of the cerebral cortex works", note: "“分数 + of + 名词”作主语时，谓语单复数由 of 后的名词决定；the cerebral cortex 为单数，故谓语用 works。" },
+            { g: "并列连词·So 引出结果", part: "So vision appears often in dreams.", note: "第 68 空用 So 承接前句生理占比原因，顺势得出视觉常在梦中出现的结论。" }
+          ]
+        },
+        {
+          para: 4,
+          en: "Auditory experience is closely tied to language, and language is processed entirely in the cerebral cortex.",
+          zh: "听觉体验与语言紧密相连，而语言完全是在大脑皮层中处理的。",
+          words: [
+            { w: "be closely tied to", pos: "phr.", zh: "与……紧密相连" },
+            { w: "process", pos: "v.", zh: "处理；加工" },
+            { w: "entirely", pos: "adv.", zh: "完全地" }
+          ],
+          grammar: [
+            { g: "被动语态·一般现在时", part: "language is processed entirely in the cerebral cortex", note: "主语 language 与 process 为被动关系，说明语言处理完全由大脑皮层完成。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "Smell, on the other hand, has little to do with the cerebral cortex.",
+          zh: "另一方面，嗅觉与大脑皮层几乎没有关系。",
+          words: [
+            { w: "on the other hand", pos: "phr.", zh: "另一方面" },
+            { w: "have little to do with", pos: "phr.", zh: "与……几乎没有关系" }
+          ],
+          grammar: [
+            { g: "固定搭配·对比转折", part: "Smell, on the other hand, has little to do with...", note: "插入语 on the other hand 引出与上段视听机制截然不同的嗅觉特点。" }
+          ]
+        },
+        {
+          para: 5,
+          en: "[[69|It connects directly to the memory and emotional systems.]] That is why a smell can sometimes bring back a distant memory.",
+          zh: "它直接连接着记忆系统和情感系统。这就是为什么一种气味有时能唤起一段遥远的记忆。",
+          words: [
+            { w: "connect to", pos: "phr.", zh: "连接到" },
+            { w: "directly", pos: "adv.", zh: "直接地" },
+            { w: "emotional", pos: "adj.", zh: "情感的；情绪的" },
+            { w: "system", pos: "n.", zh: "系统" },
+            { w: "bring back", pos: "phr.", zh: "唤起；带回" },
+            { w: "distant", pos: "adj.", zh: "遥远的" }
+          ],
+          grammar: [
+            { g: "表语从句·That is why", part: "That is why a smell can sometimes bring back a distant memory.", note: "第 69 空 It 指代 Smell，先点明其直连记忆与情感系统的原因，再由后句 That is why 引导表语从句点出结果。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "Another possibility is that perhaps smell is not easily affected by our imagination.",
+          zh: "另一种可能是，嗅觉也许不容易受到我们想象力的影响。",
+          words: [
+            { w: "possibility", pos: "n.", zh: "可能；可能性" },
+            { w: "affect", pos: "v.", zh: "影响" },
+            { w: "imagination", pos: "n.", zh: "想象力" }
+          ],
+          grammar: [
+            { g: "表语从句·that 引导", part: "Another possibility is that perhaps smell...", note: "that 引导表语从句，具体说明第二种可能解释。" },
+            { g: "被动语态·一般现在时", part: "is not easily affected by", note: "一般现在时被动语态，意为“不容易受到……的影响”。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "For example, close your eyes and imagine your favorite dish. What do you get?",
+          zh: "例如，闭上眼睛想象一下你最喜欢的一道菜。你脑海中浮现出什么了？",
+          words: [
+            { w: "for example", pos: "phr.", zh: "例如" },
+            { w: "dish", pos: "n.", zh: "菜肴；一道菜" }
+          ],
+          grammar: [
+            { g: "祈使句·并列动作", part: "close your eyes and imagine your favorite dish", note: "动词原形 close 与 imagine 并列构成祈使句，通过生活小实验帮助读者理解。" }
+          ]
+        },
+        {
+          para: 6,
+          en: "It is easy to think about what it looks like. But it is not easy to imagine its smell.",
+          zh: "想出它看起来是什么样子很容易，但要想象出它的气味却并不容易。",
+          words: [
+            { w: "think about", pos: "phr.", zh: "想出；思考" },
+            { w: "look like", pos: "phr.", zh: "看起来像" }
+          ],
+          grammar: [
+            { g: "固定句型·It is + adj. + to do", part: "It is easy to think about ... / it is not easy to imagine ...", note: "It 作形式主语，动词不定式作真正主语，两句形成直观难易对比。" },
+            { g: "宾语从句·what 引导", part: "what it looks like", note: "what 引导宾语从句作介词 about 的宾语，同时在从句中作介词 like 的宾语。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "The vision and auditory senses are part of a complex process inside the brain.",
+          zh: "视觉和听觉属于大脑内部复杂处理过程的一部分。",
+          words: [
+            { w: "sense", pos: "n.", zh: "感官；感觉" },
+            { w: "complex", pos: "adj.", zh: "复杂的" },
+            { w: "process", pos: "n.", zh: "过程" }
+          ]
+        },
+        {
+          para: 7,
+          en: "But smell is a direct measurement of chemicals in the air. There is less imagination involved in smell.",
+          zh: "但嗅觉是对空气中化学物质的直接测定，嗅觉中所涉及的想象成分较少。",
+          words: [
+            { w: "direct", pos: "adj.", zh: "直接的" },
+            { w: "measurement", pos: "n.", zh: "测定；测量" },
+            { w: "chemical", pos: "n.", zh: "化学物质" },
+            { w: "involved", pos: "adj.", zh: "涉及的；参与其中的" }
+          ],
+          grammar: [
+            { g: "非谓语动词·过去分词作后置定语", part: "less imagination involved in smell", note: "过去分词短语 involved in smell 修饰 imagination，意为“嗅觉中所涉及的想象力”。" }
+          ]
+        },
+        {
+          para: 7,
+          en: "Therefore, smell might be less influenced by the brain activity that happens while dreaming. [[70|It is similar to taste and touch.]]",
+          zh: "因此，嗅觉受到做梦时大脑活动的影响可能较小。它与味觉和触觉相似。",
+          words: [
+            { w: "therefore", pos: "adv.", zh: "因此；所以" },
+            { w: "influence", pos: "v.", zh: "影响" },
+            { w: "brain activity", pos: "n.", zh: "大脑活动" },
+            { w: "be similar to", pos: "phr.", zh: "与……相似" },
+            { w: "taste", pos: "n.", zh: "味觉" },
+            { w: "touch", pos: "n.", zh: "触觉" }
+          ],
+          grammar: [
+            { g: "定语从句·关系代词 that", part: "the brain activity that happens while dreaming", note: "that 修饰 brain activity 并在从句中作主语；while dreaming 是 while you are dreaming 的省略形式。" },
+            { g: "固定搭配·类比过渡", part: "It is similar to taste and touch.", note: "第 70 空 It 指代 smell，用 be similar to 将嗅觉类推至味觉与触觉，自然引出末段结论。" }
+          ]
+        },
+        {
+          para: 8,
+          en: "That is why you don't usually have the experience of taste and touch in your dreams.",
+          zh: "这就是为什么你在梦里通常不会有味觉和触觉体验。",
+          words: [
+            { w: "usually", pos: "adv.", zh: "通常" }
+          ],
+          grammar: [
+            { g: "表语从句·That is why", part: "That is why you don't usually have...", note: "why 引导表语从句收束全文，与第 70 空引出的 taste and touch 严密呼应。" }
+          ]
+        }
+      ]
+    },
+
     "sec-writing": {
       modelEssay: "Nowadays, more and more people keep pets and even treat them as family members. However, keeping pets can also cause social problems if owners are not careful.\n\nTake Tom's family for example. At first, Tom and his sister played happily with their pet dog at home. Soon, however, the dog began to bark loudly outside, disturbing the neighbors. Even worse, one day it rushed at a passer-by and scared him into crying for help. In the end, Tom's family had no choice but to foster the dog at a pet shop.\n\nIn my opinion, pets are loyal friends rather than troublemakers. Owners should train them well, keep them on a leash in public, and always respect others.",
       translation: [
