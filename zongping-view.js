@@ -11,12 +11,14 @@
 (function () {
   "use strict";
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const ZP_VER = 2;
+  const ZP_VER = 3;
 
   // 招生政策状态
   const S = { bio: "", geo: "", zs: "", open: "" };
-  // 推荐生题库筛选状态
+  // 推荐生题库筛选状态（初升高 / 贯通 / 英才）
   const B = { school: "", subject: "", type: "", year: "", status: "", q: "" };
+  // 小升初专项筛选状态（济南外国语小升初 + 山师附中项目班等，独立于初升高）
+  const X = { school: "", subject: "", year: "", status: "", q: "" };
   // 面试真题筛选状态
   const I = { tab: "mock", school: "", q: "" };
 
@@ -29,7 +31,9 @@
   const HS_TO_BANK_SCHOOL = {
     "hs-shengshiyan": "山东省实验中学",
     "hs-licheng-erzhong-tangye": "历城二中",
-    "hs-jnfls": "济南外国语学校"
+    "hs-jnfls": "济南外国语学校",
+    "hs-jinan-yizhong": "济南一中",
+    "hs-ssfz": "山师附中"
   };
 
   function loadScript(src) {
@@ -112,10 +116,20 @@
   }
 
   // ==================== 推荐生顶部二级标签 ====================
-  function subTabsHTML(active, paperCount) {
-    const n = paperCount ? `<small>${paperCount} 套</small>` : "";
+  function splitStages(all) {
+    const xsc = (all || []).filter((p) => p.stage === "小升初");
+    const high = (all || []).filter((p) => p.stage !== "小升初");
+    return { high, xsc };
+  }
+
+  function subTabsHTML(active) {
+    const all = (window.QC_ZP_INDEX && window.QC_ZP_INDEX.papers) || [];
+    const { high, xsc } = splitStages(all);
+    const nHigh = high.length ? `<small>${high.length} 套</small>` : "";
+    const nXsc = xsc.length ? `<small>${xsc.length} 套</small>` : "";
     const tabs = [
-      ["bank", "#/zongping/bank", `推荐生题库${n}`],
+      ["bank", "#/zongping/bank", `推荐生题库${nHigh}`],
+      ["xsc", "#/zongping/xsc", `济外与名校小升初${nXsc}`],
       ["policy", "#/zongping", "招生政策与选校"],
       ["interview", "#/zongping/interview", "面试真题与备考"]
     ];
@@ -138,20 +152,24 @@
   const can = (sc) => S.zs === "A" && reqOf(sc)[1](S.bio, S.geo);
   const maybe = (sc) => sc.id === "hs-shengshiyan" && S.zs === "A" && !can(sc);
 
-  function schoolPaperCount(schoolName) {
+  function schoolPaperCounts(schoolName) {
     const ps = (window.QC_ZP_INDEX && window.QC_ZP_INDEX.papers) || [];
-    return ps.filter((p) => p.school === schoolName).length;
+    const high = ps.filter((p) => p.school === schoolName && p.stage !== "小升初").length;
+    const xsc = ps.filter((p) => p.school === schoolName && p.stage === "小升初").length;
+    return { high, xsc };
   }
 
   function rowHTML(sc) {
     const z = sc.zongping2026, ok = ready() ? can(sc) : null, line = sc.id === "hs-jnfls" ? "另算" : (sc.scores || {}).y2026 || "—";
     const row = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : "");
     const bankSchool = HS_TO_BANK_SCHOOL[sc.id] || "";
-    const bankCnt = bankSchool ? schoolPaperCount(bankSchool) : 0;
+    const cnts = bankSchool ? schoolPaperCounts(bankSchool) : { high: 0, xsc: 0 };
+    const bankLink = cnts.high ? `<a href="#/zongping/bank?school=${encodeURIComponent(bankSchool)}">做这所学校的推荐生真题（${cnts.high} 套）→</a>` : "";
+    const xscLink = cnts.xsc ? `<a href="#/zongping/xsc?school=${encodeURIComponent(bankSchool)}">${bankSchool === "济南外国语学校" ? "进入济外小升初专项" : "做本校小升初选拔真题"}（${cnts.xsc} 套）→</a>` : "";
     return `<details class="xf-zr${ok === false && !maybe(sc) ? " is-no" : ""}" data-zp="${esc(sc.id)}"${S.open === sc.id ? " open" : ""}>
       <summary><b>${esc(sc.name)}</b><span class="is-n"><i>招</i>${z.quota2026} 人</span><span class="is-r"><i>生物、地理</i>${reqOf(sc)[0]}</span><span class="is-l"><i>统招线</i>${line}</span>${ok === null ? "" : `<em class="rx-v ${ok ? "is-yes" : maybe(sc) ? "is-part" : "is-none"}">${ok ? `能报${sideOf(sc)}` : maybe(sc) ? "有特长才行" : "报不了"}</em>`}</summary>
       <div><dl class="xf-dl">${row("招谁", z.scope)}${row("条件", z.need)}${row("笔试", z.written)}${row("面试", z.interview)}${row("怎么录取", z.pick)}</dl>
-        <p class="xf-links"><a href="#/schools/hs/${esc(sc.id)}">看这所学校 →</a>${bankCnt ? `<a href="#/zongping/bank?school=${encodeURIComponent(bankSchool)}">做这所学校的推荐生真题（${bankCnt} 套）→</a>` : ""}</p></div>
+        <p class="xf-links"><a href="#/schools/hs/${esc(sc.id)}">看这所学校 →</a>${bankLink}${xscLink}</p></div>
     </details>`;
   }
 
@@ -173,19 +191,21 @@
 
   function renderPolicyPage(el) {
     const idx = window.QC_ZP_INDEX || { papers: [] };
-    const cnt = (idx.papers || []).length;
+    const { high, xsc } = splitStages(idx.papers || []);
+    const cnt = high.length;
     const dl = (l) => `<dl class="xf-dl">${l.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
     const sec = (t, h, id) => `<section class="xf-sec"${id ? ` id="${id}"` : ""}><h2>${t}</h2><div>${h}</div></section>`;
     const tr = (a, b, c) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`;
     const pr = (s, t) => `<a href="#/zongping/bank?subject=${encodeURIComponent(s)}">${t}</a>`;
-    el.innerHTML = `${subTabsHTML("policy", cnt)}
+    el.innerHTML = `${subTabsHTML("policy")}
       <header class="xf-h zp-head">
         <div>
           <h1>综合评价招生<small>以前叫“推荐生”</small></h1>
           <p>12 所高中在 5 月先考一次。<b>录上了，就不用参加 6 月的中考；没录上，照常参加中考，什么都不影响。</b>2026 年一共招 ${SUM.total.toLocaleString()} 人，比 2025 年的 ${SUM.last} 人多。</p>
         </div>
         <div class="zp-head-act">
-          <a class="btn btn-primary" href="#/zongping/bank">进入推荐生专属题库${cnt ? `（${cnt} 套）` : ""}</a>
+          <a class="btn btn-primary" href="#/zongping/bank">进入推荐生题库${cnt ? `（${cnt} 套）` : ""}</a>
+          ${xsc.length ? `<a class="btn" href="#/zongping/xsc">济外与名校小升初（${xsc.length} 套）</a>` : ""}
           <a class="btn" href="#/zongping/interview">看历年面试真题</a>
         </div>
       </header>
@@ -224,9 +244,9 @@
     document.title = "综合评价招生（推荐生） - 济南本地题库";
   }
 
-  // ==================== 2. 推荐生专属题库 (#/zongping/bank) ====================
-  const SCHOOL_ORDER = ["山东省实验中学", "历城二中", "济南外国语学校", "章丘区 / 长清一中", "济南一类高中"];
-  const SUBJECT_ORDER = ["数学", "物理", "化学", "语文", "英语", "理科综合", "语言综合"];
+  // ==================== 2. 推荐生专属题库 (#/zongping/bank) & 济外/名校小升初专项 (#/zongping/xsc) ====================
+  const SCHOOL_ORDER = ["山东省实验中学", "历城二中", "济南振声学校", "济南外国语学校", "济南一中", "山师附中", "章丘区 / 长清一中", "济南一类高中"];
+  const SUBJECT_ORDER = ["数学", "物理", "化学", "语文", "英语", "理科综合", "小升初综合", "语言综合"];
   const TYPE_ORDER = ["真题", "样题", "模拟"];
 
   function zpProg(id) {
@@ -240,27 +260,9 @@
     return pr.submitted ? "done" : "doing";
   }
 
-  function filteredBankPapers(all) {
-    const kw = String(B.q || "").trim().toLowerCase();
-    return all.filter((p) => {
-      if (B.school && p.school !== B.school) return false;
-      if (B.subject && p.subject !== B.subject) return false;
-      if (B.type && p.examType !== B.type) return false;
-      if (B.year && String(p.year) !== String(B.year)) return false;
-      if (B.status && paperStatus(p) !== B.status) return false;
-      if (kw) {
-        const hay = [p.title, p.school, p.subject, p.year, p.examType, p.summary, ...(p.tags || [])].join(" ").toLowerCase();
-        if (!kw.split(/\s+/).every((t) => hay.includes(t))) return false;
-      }
-      return true;
-    });
-  }
-
-  function bankListHTML(all) {
-    const list = filteredBankPapers(all);
-    const hasFilter = Boolean(B.school || B.subject || B.type || B.year || B.status || B.q);
+  function renderPaperRowsHTML(list, totalCount, hasFilter, resetAttr, isoLabel) {
     if (!list.length) {
-      return `<div class="empty"><h3>没有符合条件的推荐生试卷</h3><p>换个学校、科目或年份试试。</p>${hasFilter ? '<button type="button" class="btn btn-primary" data-zpb-reset>清空筛选</button>' : ""}</div>`;
+      return `<div class="empty"><h3>没有符合条件的试卷</h3><p>换个学校、科目或年份试试。</p>${hasFilter ? `<button type="button" class="btn btn-primary" ${resetAttr}>清空筛选</button>` : ""}</div>`;
     }
     const row = (p) => {
       const pr = zpProg(p.id);
@@ -277,6 +279,7 @@
       }
       const meta = [
         p.school,
+        p.track && p.track !== "综合评价" ? p.track : "",
         `${p.year} 年`,
         p.subject,
         p.examType,
@@ -299,22 +302,67 @@
         </div>
       </div>`;
     };
-    return `<div class="xf-lh"><span>共 <b>${list.length}</b> 套${hasFilter ? `（全部 ${all.length} 套）` : ""}${hasFilter ? '<button type="button" class="btn-link" data-zpb-reset>清空筛选</button>' : ""}</span><span class="zp-iso-note">独立题库 · 进度与主试卷库分开保存</span></div>
+    return `<div class="xf-lh"><span>共 <b>${list.length}</b> 套${hasFilter ? `（本专项共 ${totalCount} 套）` : ""}${hasFilter ? `<button type="button" class="btn-link" ${resetAttr}>清空筛选</button>` : ""}</span><span class="zp-iso-note">${esc(isoLabel)}</span></div>
       <div class="panel xf-list">${list.map(row).join("")}</div>`;
+  }
+
+  function filteredBankPapers(high) {
+    const kw = String(B.q || "").trim().toLowerCase();
+    return high.filter((p) => {
+      if (B.school && p.school !== B.school) return false;
+      if (B.subject && p.subject !== B.subject) return false;
+      if (B.type && p.examType !== B.type) return false;
+      if (B.year && String(p.year) !== String(B.year)) return false;
+      if (B.status && paperStatus(p) !== B.status) return false;
+      if (kw) {
+        const hay = [p.title, p.school, p.track, p.subject, p.year, p.examType, p.summary, ...(p.tags || [])].join(" ").toLowerCase();
+        if (!kw.split(/\s+/).every((t) => hay.includes(t))) return false;
+      }
+      return true;
+    });
+  }
+
+  function bankListHTML(high) {
+    const list = filteredBankPapers(high);
+    const hasFilter = Boolean(B.school || B.subject || B.type || B.year || B.status || B.q);
+    return renderPaperRowsHTML(list, high.length, hasFilter, "data-zpb-reset", "独立题库 · 进度与主试卷库分开保存");
+  }
+
+  function filteredXscPapers(xsc) {
+    const kw = String(X.q || "").trim().toLowerCase();
+    return xsc.filter((p) => {
+      if (X.school && p.school !== X.school) return false;
+      if (X.subject && p.subject !== X.subject) return false;
+      if (X.year && String(p.year) !== String(X.year)) return false;
+      if (X.status && paperStatus(p) !== X.status) return false;
+      if (kw) {
+        const hay = [p.title, p.school, p.subject, p.year, p.examType, p.summary].join(" ").toLowerCase();
+        if (!kw.split(/\s+/).every((t) => hay.includes(t))) return false;
+      }
+      return true;
+    });
+  }
+
+  function xscListHTML(xsc) {
+    const list = filteredXscPapers(xsc);
+    const hasFilter = Boolean(X.school || X.subject || X.year || X.status || X.q);
+    return renderPaperRowsHTML(list, xsc.length, hasFilter, "data-zpx-reset", "小升初独立专项 · 不与初升高及主试卷库混淆");
   }
 
   function renderBankPage(el) {
     const idx = window.QC_ZP_INDEX || { papers: [] };
-    const all = idx.papers || [];
-    const schools = SCHOOL_ORDER.filter((x) => all.some((p) => p.school === x));
-    all.forEach((p) => { if (p.school && !schools.includes(p.school)) schools.push(p.school); });
-    const subjects = SUBJECT_ORDER.filter((x) => all.some((p) => p.subject === x));
-    all.forEach((p) => { if (p.subject && !subjects.includes(p.subject)) subjects.push(p.subject); });
-    const years = [...new Set(all.map((p) => String(p.year)).filter(Boolean))].sort((a, b) => Number(b) - Number(a));
-    const types = TYPE_ORDER.filter((x) => all.some((p) => p.examType === x));
+    const { high, xsc } = splitStages(idx.papers || []);
+    const jnflsXscCnt = xsc.filter((p) => p.school === "济南外国语学校").length;
+    const jnflsHighCnt = high.filter((p) => p.school === "济南外国语学校").length;
+    const schools = SCHOOL_ORDER.filter((x) => high.some((p) => p.school === x));
+    high.forEach((p) => { if (p.school && !schools.includes(p.school)) schools.push(p.school); });
+    const subjects = SUBJECT_ORDER.filter((x) => high.some((p) => p.subject === x));
+    high.forEach((p) => { if (p.subject && !subjects.includes(p.subject)) subjects.push(p.subject); });
+    const years = [...new Set(high.map((p) => String(p.year)).filter(Boolean))].sort((a, b) => Number(b) - Number(a));
+    const types = TYPE_ORDER.filter((x) => high.some((p) => p.examType === x));
 
     let doneN = 0, doingN = 0, totalQ = 0;
-    all.forEach((p) => {
+    high.forEach((p) => {
       totalQ += Number(p.qCount) || 0;
       const st = paperStatus(p);
       if (st === "done") doneN++;
@@ -329,15 +377,21 @@
       </div></div>`;
     };
 
-    el.innerHTML = `${subTabsHTML("bank", all.length)}
+    const jnflsSubBanner = B.school === "济南外国语学校" && jnflsXscCnt ? `<div class="zp-sub-banner">
+      <div><b>济南外国语学校 · 专属双通道</b><span>当前显示济外高中推荐生 / 贯通班 / 初一英才班选拔真题（${jnflsHighCnt} 套）；小升初择校真题已单独设项管理，互不混淆。</span></div>
+      <a class="btn btn-sm btn-primary" href="#/zongping/xsc?school=${encodeURIComponent("济南外国语学校")}">进入济外小升初专项（${jnflsXscCnt} 套）→</a>
+    </div>` : "";
+
+    el.innerHTML = `${subTabsHTML("bank")}
       <header class="xf-h zp-head">
         <div>
-          <h1>推荐生专属题库<small>${all.length} 套 · 共 ${totalQ} 题</small></h1>
-          <p>收录济南各高中综合评价招生（推荐生）历年笔试真题、招生样题与模拟卷，配逐题分步精讲。<b>本库与主试卷库完全隔离</b>，作答进度、自评与错题标记均单独保存在推荐生栏目内。</p>
+          <h1>推荐生专属题库<small>${high.length} 套 · 共 ${totalQ} 题</small></h1>
+          <p>收录济南各高中综合评价招生（推荐生）、振声自招、济外贯通班与英才班历年选拔真题与模拟卷，配逐题零跳步精讲。<b>本库与主试卷库完全隔离</b>，作答进度单独保存。</p>
         </div>
         <div class="zp-stat-strip">
-          <span><b>${doneN}</b> / ${all.length} 已完成</span>
+          <span><b>${doneN}</b> / ${high.length} 已完成</span>
           ${doingN ? `<span><b>${doingN}</b> 套进行中</span>` : ""}
+          ${xsc.length ? `<a class="btn btn-sm" href="#/zongping/xsc">济外与名校小升初（${xsc.length} 套）→</a>` : ""}
           ${doneN + doingN ? '<button type="button" class="btn-link" data-zpb-clear-prog>清空推荐生作答记录</button>' : ""}
         </div>
       </header>
@@ -357,9 +411,68 @@
           ${chipRow("年份", "year", years, (y) => `${y} 年`)}
         </div>
       </section>
-      <div id="zpbList">${bankListHTML(all)}</div>
-      <p class="xf-foot">试题整理自济南各校历年推荐生笔试真题、样题及模拟卷，全部配逐题精讲，仅供备考练习使用。</p>`;
+      ${jnflsSubBanner}
+      <div id="zpbList">${bankListHTML(high)}</div>
+      <p class="xf-foot">试题整理自济南各校历年推荐生、自主招生、贯通班与英才班选拔真题，全部配逐题零跳步精讲，仅供备考练习使用。</p>`;
     document.title = "推荐生专属题库 - 综合评价招生 - 济南本地题库";
+  }
+
+  function renderXscPage(el) {
+    const idx = window.QC_ZP_INDEX || { papers: [] };
+    const { high, xsc } = splitStages(idx.papers || []);
+    const jnflsHighCnt = high.filter((p) => p.school === "济南外国语学校").length;
+    const schools = SCHOOL_ORDER.filter((x) => xsc.some((p) => p.school === x));
+    xsc.forEach((p) => { if (p.school && !schools.includes(p.school)) schools.push(p.school); });
+    const subjects = SUBJECT_ORDER.filter((x) => xsc.some((p) => p.subject === x));
+    xsc.forEach((p) => { if (p.subject && !subjects.includes(p.subject)) subjects.push(p.subject); });
+    const years = [...new Set(xsc.map((p) => String(p.year)).filter(Boolean))].sort((a, b) => Number(b) - Number(a));
+
+    let doneN = 0, doingN = 0, totalQ = 0;
+    xsc.forEach((p) => {
+      totalQ += Number(p.qCount) || 0;
+      const st = paperStatus(p);
+      if (st === "done") doneN++;
+      else if (st === "doing") doingN++;
+    });
+
+    const chipRow = (label, key, items, mapLabel) => {
+      if (!items.length) return "";
+      return `<div class="xf-fr"><span>${label}</span><div role="group" aria-label="${label}">
+        <button type="button" class="${!X[key] ? "on" : ""}" data-zpx-k="${key}" data-zpx-v="">全部</button>
+        ${items.map((v) => `<button type="button" class="${X[key] === v ? "on" : ""}" data-zpx-k="${key}" data-zpx-v="${esc(v)}">${esc(mapLabel ? mapLabel(v) : v)}</button>`).join("")}
+      </div></div>`;
+    };
+
+    el.innerHTML = `${subTabsHTML("xsc")}
+      <header class="xf-h zp-head">
+        <div>
+          <h1>济南外国语与名校小升初专项<small>${xsc.length} 套 · 共 ${totalQ} 题</small></h1>
+          <p>专为<b>济南外国语学校小升初</b>及<b>山师附中项目班（星航计划）</b>单设的小升初择校真题库，归属推荐生/选拔栏目下独立分区，不与初升高推荐生卷及主试卷库混排，全部配备矢量插图与零跳步精讲。</p>
+        </div>
+        <div class="zp-stat-strip">
+          <span><b>${doneN}</b> / ${xsc.length} 已完成</span>
+          ${doingN ? `<span><b>${doingN}</b> 套进行中</span>` : ""}
+          ${jnflsHighCnt ? `<a class="btn btn-sm" href="#/zongping/bank?school=${encodeURIComponent("济南外国语学校")}">济外高中推荐生 / 贯通 / 英才（${jnflsHighCnt} 套）→</a>` : ""}
+        </div>
+      </header>
+      <section class="xf-filter zp-filter">
+        <div class="wd-tools zp-tools">
+          <div class="wd-q"><input type="search" id="zpxSearch" value="${esc(X.q)}" placeholder="搜索济外小升初、山师附中、年份或题型…" aria-label="搜索小升初真题" /></div>
+          <div class="xf-ds" role="group" aria-label="按作答状态筛选">
+            ${[["", "全部状态"], ["todo", "未开始"], ["doing", "进行中"], ["done", "已完成"]].map(([v, t]) =>
+      `<button type="button" class="${X.status === v ? "on" : ""}" data-zpx-k="status" data-zpx-v="${v}">${t}</button>`
+    ).join("")}
+          </div>
+        </div>
+        <div class="xf-fp zp-fp">
+          ${chipRow("目标学校", "school", schools)}
+          ${chipRow("科目", "subject", subjects)}
+          ${chipRow("年份", "year", years, (y) => `${y} 年`)}
+        </div>
+      </section>
+      <div id="zpxList">${xscListHTML(xsc)}</div>
+      <p class="xf-foot">小升初专项题库独立归档于推荐生项目内，作答进度单独保存，不影响主试卷库与初升高推荐生题库。</p>`;
+    document.title = "济南外国语与名校小升初专项 - 综合评价招生 - 济南本地题库";
   }
 
   // ==================== 3. 面试真题与备考 (#/zongping/interview) ====================
@@ -412,8 +525,7 @@
   }
 
   function renderInterviewPage(el, data) {
-    const cnt = ((window.QC_ZP_INDEX && window.QC_ZP_INDEX.papers) || []).length;
-    el.innerHTML = `${subTabsHTML("interview", cnt)}
+    el.innerHTML = `${subTabsHTML("interview")}
       <header class="xf-h">
         <h1>推荐生面试真题与备考</h1>
         <p>汇总济南各高中综合评价招生历年面试真题、分校高频模拟题与五大热点素材。建议<b>先自己计时开口说 1—2 分钟，再点开对照参考思路</b>。</p>
@@ -491,6 +603,22 @@
         return;
       }
 
+      // 小升初专项筛选按钮
+      const fx = e.target.closest("[data-zpx-k]");
+      if (fx) {
+        const k = fx.dataset.zpxK, v = fx.dataset.zpxV;
+        X[k] = X[k] === v && v !== "" ? "" : v;
+        renderXscPage(rootEl);
+        return;
+      }
+
+      // 清空小升初专项筛选
+      if (e.target.closest("[data-zpx-reset]")) {
+        Object.assign(X, { school: "", subject: "", year: "", status: "", q: "" });
+        renderXscPage(rootEl);
+        return;
+      }
+
       // 下载推荐生试卷
       const dl = e.target.closest("[data-zpb-dl]");
       if (dl) {
@@ -541,7 +669,14 @@
         clearTimeout(qTimer);
         qTimer = setTimeout(() => {
           const box = rootEl.querySelector("#zpbList");
-          if (box && window.QC_ZP_INDEX) box.innerHTML = bankListHTML(window.QC_ZP_INDEX.papers || []);
+          if (box && window.QC_ZP_INDEX) box.innerHTML = bankListHTML(splitStages(window.QC_ZP_INDEX.papers || []).high);
+        }, 120);
+      } else if (e.target.id === "zpxSearch") {
+        X.q = e.target.value;
+        clearTimeout(qTimer);
+        qTimer = setTimeout(() => {
+          const box = rootEl.querySelector("#zpxList");
+          if (box && window.QC_ZP_INDEX) box.innerHTML = xscListHTML(splitStages(window.QC_ZP_INDEX.papers || []).xsc);
         }, 120);
       } else if (e.target.id === "zpiSearch") {
         I.q = e.target.value;
@@ -577,11 +712,11 @@
       if (params.has("subject")) B.subject = params.get("subject") || "";
       if (params.has("type")) B.type = params.get("type") || "";
       if (params.has("year")) B.year = params.get("year") || "";
-      el.innerHTML = `${subTabsHTML("bank", 0)}<div class="page-t"><div><h1>推荐生专属题库</h1></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `${subTabsHTML("bank")}<div class="page-t"><div><h1>推荐生专属题库</h1></div></div><div class="x-load"><i></i></div>`;
       try {
         await ensureZpIndex();
       } catch {
-        el.innerHTML = `${subTabsHTML("bank", 0)}<div class="empty"><h3>推荐生题库没有加载出来</h3><p>请检查网络，再试一次。</p><a class="btn btn-primary" href="#/zongping">回到招生政策</a></div>`;
+        el.innerHTML = `${subTabsHTML("bank")}<div class="empty"><h3>推荐生题库没有加载出来</h3><p>请检查网络，再试一次。</p><a class="btn btn-primary" href="#/zongping">回到招生政策</a></div>`;
         return;
       }
       if (rootEl !== el) return;
@@ -589,15 +724,32 @@
       return;
     }
 
+    if (sub === "xsc") {
+      lastListHash = "#/zongping/xsc";
+      if (params.has("school")) X.school = params.get("school") || "";
+      if (params.has("subject")) X.subject = params.get("subject") || "";
+      if (params.has("year")) X.year = params.get("year") || "";
+      el.innerHTML = `${subTabsHTML("xsc")}<div class="page-t"><div><h1>济南外国语与名校小升初专项</h1></div></div><div class="x-load"><i></i></div>`;
+      try {
+        await ensureZpIndex();
+      } catch {
+        el.innerHTML = `${subTabsHTML("xsc")}<div class="empty"><h3>小升初专项题库没有加载出来</h3><p>请检查网络，再试一次。</p><a class="btn btn-primary" href="#/zongping">回到招生政策</a></div>`;
+        return;
+      }
+      if (rootEl !== el) return;
+      renderXscPage(el);
+      return;
+    }
+
     if (sub === "interview") {
       lastListHash = "#/zongping/interview";
       if (params.get("tab")) I.tab = params.get("tab");
       if (params.get("school")) I.school = params.get("school");
-      el.innerHTML = `${subTabsHTML("interview", 0)}<div class="page-t"><div><h1>推荐生面试真题与备考</h1></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `${subTabsHTML("interview")}<div class="page-t"><div><h1>推荐生面试真题与备考</h1></div></div><div class="x-load"><i></i></div>`;
       try {
         await Promise.all([ensureZpIndex().catch(() => null), ensureZpInterview()]);
       } catch {
-        el.innerHTML = `${subTabsHTML("interview", 0)}<div class="empty"><h3>面试资料没有加载出来</h3><p>请检查网络，再试一次。</p><a class="btn btn-primary" href="#/zongping">回到招生政策</a></div>`;
+        el.innerHTML = `${subTabsHTML("interview")}<div class="empty"><h3>面试资料没有加载出来</h3><p>请检查网络，再试一次。</p><a class="btn btn-primary" href="#/zongping">回到招生政策</a></div>`;
         return;
       }
       if (rootEl !== el) return;
@@ -610,7 +762,7 @@
     const to = params.get("target") || "";
     S.open = to;
     if (!LIST.length) {
-      el.innerHTML = `${subTabsHTML("policy", 0)}<div class="page-t"><div><h1>综合评价招生</h1></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `${subTabsHTML("policy")}<div class="page-t"><div><h1>综合评价招生</h1></div></div><div class="x-load"><i></i></div>`;
       try {
         const [d] = await Promise.all([
           window.QCHighSchools.ensureLoaded(),

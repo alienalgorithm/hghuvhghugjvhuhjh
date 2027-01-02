@@ -1678,8 +1678,12 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 .zp-iv-quotes h4 { margin: 0 0 8px; font-size: 14.5px; font-weight: 600; color: var(--ink2); }
 .zp-iv-quotes ul { padding-left: 1.2em; list-style: disc; font-size: 15.5px; line-height: 1.85; color: var(--ink); }
 .zp-iv-quotes li + li { margin-top: 6px; }
+.zp-sub-banner { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 14px 0 4px; padding: 14px 18px; border: 1px solid var(--brand-l, var(--line2)); border-radius: 12px; background: var(--brand-w, var(--soft)); }
+.zp-sub-banner > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 320px; }
+.zp-sub-banner b { font-size: 15.5px; color: var(--ink); }
+.zp-sub-banner span { font-size: 14px; line-height: 1.7; color: var(--ink2); }
 @media (max-width: 760px) {
-  .zp-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .zp-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .zp-head-act { width: 100%; } .zp-head-act .btn { flex: 1; text-align: center; }
   .zp-fp .xf-fr { grid-template-columns: 1fr; padding: 6px 0; } .zp-fp .xf-fr > span { margin-bottom: 4px; }
   .zp-iso-note { display: none; }

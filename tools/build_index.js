@@ -25,6 +25,9 @@ for (const f of fs.readdirSync(path.join(ROOT, "papers")).filter((x) => x.endsWi
   (ctx.EXAM_PAPERS || []).slice(e0).forEach((p) => { fileOf[p.id] = "papers/" + f; isConv.add(p.id); });
 }
 ["illustrations-g7.js", "illustrations-g8.js", "illustrations-g9.js", "illustrations-phy9.js", "illustrations-zk-sit.js", "illustrations-hd-overrides.js"].forEach(run);
+if (fs.existsSync(path.join(ROOT, "vis"))) {
+  fs.readdirSync(path.join(ROOT, "vis")).filter((f) => f.endsWith(".js")).sort().forEach((f) => run("vis/" + f));
+}
 run("paper-core.js");
 const C = ctx.QCCore, T = require("../topics.js"), F = require("../paper-find.js"), KIND = require("./paper_kind.json"), badKind = []; ctx.QCTopics = T;
 const { withSize } = require("./figsize.js");                     // 配图显示多宽：按图里字的大小算

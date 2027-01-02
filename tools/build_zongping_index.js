@@ -16,9 +16,12 @@ const ANA_DIR = path.join(ZP, "analysis");
 const SCHOOL_RANK = {
   "山东省实验中学": 1,
   "历城二中": 2,
-  "济南外国语学校": 3,
-  "章丘区 / 长清一中": 4,
-  "济南一类高中": 5
+  "济南振声学校": 3,
+  "济南外国语学校": 4,
+  "济南一中": 5,
+  "山师附中": 6,
+  "章丘区 / 长清一中": 7,
+  "济南一类高中": 8
 };
 
 const SUBJECT_RANK = {
@@ -26,9 +29,10 @@ const SUBJECT_RANK = {
   "物理": 2,
   "化学": 3,
   "理科综合": 4,
-  "语文": 5,
-  "英语": 6,
-  "语言综合": 7
+  "小升初综合": 5,
+  "语文": 6,
+  "英语": 7,
+  "语言综合": 8
 };
 
 const files = fs.readdirSync(PAPERS_DIR).filter((f) => f.endsWith(".js")).sort();
@@ -55,16 +59,30 @@ for (const file of files) {
 
   let school = p.district || "";
   if (/省实验|山东省实验/.test(p.title + school)) school = "山东省实验中学";
+  else if (/振声/.test(p.title + school)) school = "济南振声学校";
   else if (/历城二中|历城第二中学/.test(p.title + school)) school = "历城二中";
-  else if (/外国语/.test(p.title + school)) school = "济南外国语学校";
+  else if (/外国语|济外/.test(p.title + school)) school = "济南外国语学校";
+  else if (/济南一中|济南第一中学/.test(p.title + school)) school = "济南一中";
+  else if (/山师附中|山东师大附中|山东师范大学/.test(p.title + school)) school = "山师附中";
   else if (/章丘|长清/.test(p.title + school)) school = "章丘区 / 长清一中";
   else if (/一类高中/.test(p.title + school)) school = "济南一类高中";
+
+  const isXsc = p.stage === "小升初" || /小升初/.test(p.title + (p.grade || ""));
+  const stage = isXsc ? "小升初" : "初升高";
+  let track = "";
+  if (isXsc) track = "小升初";
+  else if (/英才班/.test(p.title + (p.stage || ""))) track = "英才班";
+  else if (/贯通班/.test(p.title + (p.stage || ""))) track = "贯通班";
+  else if (/振声|自主招生/.test(p.title)) track = "自主招生";
+  else track = "综合评价";
 
   entries.push({
     id,
     title: p.title,
     shortTitle: p.shortTitle || p.title,
     school,
+    stage,
+    track,
     subject: p.subject,
     year: String(p.year || ""),
     examType: p.examType || "真题",
@@ -74,9 +92,9 @@ for (const file of files) {
     writingCount,
     summary: p.summary || "",
     src: `zongping/papers/${id}.js`,
-    vis: hasVis ? 2 : 0,
-    ana: hasAna ? 2 : 0,
-    v: 2
+    vis: hasVis ? 3 : 0,
+    ana: hasAna ? 3 : 0,
+    v: 3
   });
 }
 
