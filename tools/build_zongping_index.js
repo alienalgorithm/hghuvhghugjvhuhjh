@@ -74,9 +74,9 @@ for (const file of files) {
     writingCount,
     summary: p.summary || "",
     src: `zongping/papers/${id}.js`,
-    vis: hasVis ? 1 : 0,
-    ana: hasAna ? 1 : 0,
-    v: 1
+    vis: hasVis ? 2 : 0,
+    ana: hasAna ? 2 : 0,
+    v: 2
   });
 }
 

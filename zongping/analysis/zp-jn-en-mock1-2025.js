@@ -1957,7 +1957,7 @@
           title: "抓动词 inspire 判断期望他人做什么",
           work: [
             "本句：She said she hopes to “inspire” others to ____34____（她希望激励其他人去____）。",
-            "下句紧接着解释：这件事非常简单却有巨大影响力，我们需要重燃对书信的热爱——显然是希望大家“照着这样做”。"
+            "下句紧接着补充理由：写明信片这件事非常简单却能产生巨大影响力，我们需要重燃对书信的热爱——结合前文乔丹一家坚持每周写信的善举，可知这里表达的是希望带动更多人“效仿并照着这样做”。"
           ],
           why: "inspire others to... 后面接的正是前面自己示范出来的善举的延续。"
         },
@@ -2160,7 +2160,7 @@
         {
           src: "原文第1段",
           q: "clearly hasn’t let his disability get the ____38____ (good) of him after adapting to the ailment throughout his childhood.",
-          m: "固定搭配 get the ____ (good) of him，意为“他显然没有让身体残障打倒/战胜自己”。",
+          m: "结合句中副词 clearly（明显地、清楚地）与后文“童年一直在适应身体缺陷”的语境，固定搭配 get the ____ (good) of him 意为“他明显没有让身体残障打倒/战胜自己”。",
           at: [[1, "get the ____38____ (good) of him"]]
         },
         {
@@ -2175,7 +2175,7 @@
           title: "识别固定习语框架",
           work: [
             "观察空处前后结构：let his disability get the ____38____ (good) of him。",
-            "结合后半句“整个童年都在适应这种缺陷”可知，句意为“他显然没有让残疾打败自己”。"
+            "结合句中副词 clearly 以及后半句“整个童年都在适应这种缺陷”和后文乐观分享生活、自学盲打的语境可知，整句意为“他明显没有让身体残障打败自己”。"
           ],
           why: "语法填空中“the + (good) + of”前面带动词 get，是固定习语的鲜明标志。"
         },
@@ -3340,7 +3340,7 @@
         {
           para: 1,
           en: "A man who was born with just two fingers and a thumb on his right hand clearly hasn’t let his disability get the [[38|better]] of him after adapting to the ailment throughout his childhood.",
-          zh: "一名天生右手只有两根手指和一根大拇指的男子，在童年时期逐渐适应了这种身体缺陷后，显然没有让残障打倒自己。",
+          zh: "一名天生右手只有两根手指和一根大拇指的男子，在童年时期逐渐适应了这种身体缺陷后，明显没有让残障打倒自己。",
           words: [
             { w: "get the better of", pos: "phr.", zh: "战胜；占……的上风" },
             { w: "adapt to", pos: "phr.", zh: "适应" }

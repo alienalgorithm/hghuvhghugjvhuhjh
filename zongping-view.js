@@ -11,7 +11,7 @@
 (function () {
   "use strict";
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const ZP_VER = 1;
+  const ZP_VER = 2;
 
   // 招生政策状态
   const S = { bio: "", geo: "", zs: "", open: "" };
