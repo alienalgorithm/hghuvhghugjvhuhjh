@@ -1881,7 +1881,7 @@
       L.forEach((x) => { picK[x.l] = Math.round(Math.min(26, Math.max(6, x.w && s ? s * x.w : x.k)) * 10) / 10; });
     }
     const pk = Math.max(0, ...Object.values(picK)), pic4 = optVis && (opts.length === 4 || opts.length === 2);
-    const fit = pic4 ? `pf n${opts.length} p${[8, 11, 14, 18, 22].find((x) => pk <= x) || 26}` : !optVis && (opts.length === 4 || opts.length === 2) ? `fit n${opts.length} w${String(optSize(opts)).replace(".", "_")}` : `c${cols}`;
+    const fit = pic4 ? `pf n${opts.length} p${[8, 11, 14, 18, 22].find((x) => pk <= x) || 26}` : !optVis && (opts.length === 4 || opts.length === 2) ? `fit n${opts.length} w${String(optSize(opts)).replace(".", "_")}` : !optVis && opts.length === 3 ? `f3 w${String(optSize(opts)).replace(".", "_")}` : `c${cols}`;
     return `
       ${multi ? `<p class="x-rule">多选题：至少选两项，全对满分，漏选得部分分，错选不得分</p>` : ""}
       <div class="x-opts ${fit} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o, idx) => {
