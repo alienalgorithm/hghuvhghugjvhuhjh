@@ -68,10 +68,11 @@ for (const file of files) {
   else if (/一类高中/.test(p.title + school)) school = "济南一类高中";
 
   const isXsc = p.stage === "小升初" || /小升初/.test(p.title + (p.grade || ""));
-  const stage = isXsc ? "小升初" : "初升高";
+  const isYingcai = !isXsc && (/初一.*英才班|英才班/.test(p.title) && /七年级|初一/.test((p.grade || "") + p.title));
+  const stage = isXsc ? "小升初" : isYingcai ? "初一英才班" : "初升高";
   let track = "";
   if (isXsc) track = "小升初";
-  else if (/英才班/.test(p.title + (p.stage || ""))) track = "英才班";
+  else if (isYingcai) track = "初一英才班";
   else if (/贯通班/.test(p.title + (p.stage || ""))) track = "贯通班";
   else if (/振声|自主招生/.test(p.title)) track = "自主招生";
   else track = "综合评价";
