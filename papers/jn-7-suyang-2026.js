@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市章丘区教研室",
   "examDate": "2026年1月",
   "examType": "七年级上册期末学情与素养发展评估真题",
-  "totalScore": 120,
-  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026真题",
     "章丘区",
@@ -26,6 +27,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市章丘区七年级（上）期末英语真题卷（2025-2026学年）：阅读理解 3 篇、阅读六选五、标题匹配、补全对话、完形填空、词汇语法运用、情境运用、书面表达，共 52 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Have a good day!"
+            },
+            {
+              "key": "B",
+              "text": "Thank you for your help."
+            },
+            {
+              "key": "C",
+              "text": "Good evening."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "This is my friend."
+            },
+            {
+              "key": "B",
+              "text": "Are these your pencils?"
+            },
+            {
+              "key": "C",
+              "text": "Is that a cat?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where is my hat?"
+            },
+            {
+              "key": "B",
+              "text": "I get up at six o'clock."
+            },
+            {
+              "key": "C",
+              "text": "It's half past six."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I like fruit."
+            },
+            {
+              "key": "B",
+              "text": "I have beef for dinner."
+            },
+            {
+              "key": "C",
+              "text": "What about the fruit?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Welcome to my home."
+            },
+            {
+              "key": "B",
+              "text": "Do you want to come to my birthday party?"
+            },
+            {
+              "key": "C",
+              "text": "When is your birthday?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "What's Jenny's last name?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Brown."
+            },
+            {
+              "key": "B",
+              "text": "Miller."
+            },
+            {
+              "key": "C",
+              "text": "Smith."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "Where is the basketball?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On the table."
+            },
+            {
+              "key": "B",
+              "text": "Under the chair."
+            },
+            {
+              "key": "C",
+              "text": "Under the bed."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "How much is the yellow balloon?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's 10 yuan."
+            },
+            {
+              "key": "B",
+              "text": "It's 11 yuan."
+            },
+            {
+              "key": "C",
+              "text": "It's 12 yuan."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "What does Helen like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Apples."
+            },
+            {
+              "key": "B",
+              "text": "Pears."
+            },
+            {
+              "key": "C",
+              "text": "Bananas."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "What's Bill's favorite subject?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Art."
+            },
+            {
+              "key": "B",
+              "text": "Music."
+            },
+            {
+              "key": "C",
+              "text": "Chinese."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What does Ann do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She is a student."
+            },
+            {
+              "key": "B",
+              "text": "She is a math teacher."
+            },
+            {
+              "key": "C",
+              "text": "She is an English teacher."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "When is Ann's birthday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "December 21."
+            },
+            {
+              "key": "B",
+              "text": "December 12."
+            },
+            {
+              "key": "C",
+              "text": "December 31."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "What's Ann's favorite sport?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Basketball."
+            },
+            {
+              "key": "B",
+              "text": "Running."
+            },
+            {
+              "key": "C",
+              "text": "All kinds of games."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "How does she go to work?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She takes a bus."
+            },
+            {
+              "key": "B",
+              "text": "She walks to work."
+            },
+            {
+              "key": "C",
+              "text": "She runs to work."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "Who does Ann play sports with after class?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her friends."
+            },
+            {
+              "key": "B",
+              "text": "Her students."
+            },
+            {
+              "key": "C",
+              "text": "Her sisters."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "How old is Daisy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "12."
+            },
+            {
+              "key": "B",
+              "text": "14."
+            },
+            {
+              "key": "C",
+              "text": "40."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "What does Daisy's school have in April?",
+          "options": [
+            {
+              "key": "A",
+              "text": "An English party."
+            },
+            {
+              "key": "B",
+              "text": "An English test."
+            },
+            {
+              "key": "C",
+              "text": "An English festival."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "When is Kate's birthday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In March."
+            },
+            {
+              "key": "B",
+              "text": "In April."
+            },
+            {
+              "key": "C",
+              "text": "In August."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "What does Kate like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "English."
+            },
+            {
+              "key": "B",
+              "text": "Art."
+            },
+            {
+              "key": "C",
+              "text": "Sports."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "When does the school have a football game?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On Tuesday morning."
+            },
+            {
+              "key": "B",
+              "text": "On Friday afternoon."
+            },
+            {
+              "key": "C",
+              "text": "On Thursday morning."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 · A篇",

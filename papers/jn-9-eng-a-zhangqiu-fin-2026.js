@@ -14,11 +14,419 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市章丘区教研室",
   "examDate": "2026年1月 · 九年级上学期期末学业质量检测",
   "examType": "区期末统考",
-  "totalScore": 120,
-  "duration": 100,
-  "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "summary": "完整收录《2026.1 济南市章丘区九年级期末英语试卷》笔试全部120分真题：阅读A青少年三大暑期成长项目海报（绘画/领导力/工程体验）、B三亚环保志愿者李金守护海洋与水域事迹、C仿生自学习行走机器人Toddler及其未来应用、D英语语言变迁的必然性与历史争议（斯威夫特与塞缪尔·约翰逊）；七选五青少年心理健康保护多维措施；补全对话周末社区志愿保洁之约；完形填空北大学子丁文鑫15天骑行1328公里赴京报到；阅读填空济南地铁8号线贯通市区与章丘（明水古城与龙山文化遗址）；情境运用5幅1:1原卷配图及书信写作《Should Teenagers Be Allowed to Take After-school Interest Classes?》。逐题核对参考答案与详解讲义。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are you afraid of tests?"
+            },
+            {
+              "key": "B",
+              "text": "Will you pass the salt?"
+            },
+            {
+              "key": "C",
+              "text": "Do you like the blouse?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "It doesn't cost anything."
+            },
+            {
+              "key": "B",
+              "text": "We shouldn't litter here."
+            },
+            {
+              "key": "C",
+              "text": "The room can't be a boy's."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tim likes smooth music."
+            },
+            {
+              "key": "B",
+              "text": "Tom used to be shy."
+            },
+            {
+              "key": "C",
+              "text": "Sam lost his schoolbag."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "What bad luck!"
+            },
+            {
+              "key": "B",
+              "text": "How lucky I am!"
+            },
+            {
+              "key": "C",
+              "text": "What a pity!"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "How do you spell it?"
+            },
+            {
+              "key": "B",
+              "text": "Who hurt his knee?"
+            },
+            {
+              "key": "C",
+              "text": "Why do you like this CD?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "Where is the woman going?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To a park."
+            },
+            {
+              "key": "B",
+              "text": "To a hotel."
+            },
+            {
+              "key": "C",
+              "text": "To a theater."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "What job did the man's brother use to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A policeman."
+            },
+            {
+              "key": "B",
+              "text": "A postman."
+            },
+            {
+              "key": "C",
+              "text": "A teacher."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "How might Peter feel after his exams?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Good."
+            },
+            {
+              "key": "B",
+              "text": "Interested."
+            },
+            {
+              "key": "C",
+              "text": "Sad."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "Which of the following is NOT true?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tom failed to see the film."
+            },
+            {
+              "key": "B",
+              "text": "Tom bought two tickets in total."
+            },
+            {
+              "key": "C",
+              "text": "Tom found the film boring."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "What are the two speakers talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Going shopping."
+            },
+            {
+              "key": "B",
+              "text": "New materials."
+            },
+            {
+              "key": "C",
+              "text": "Environmental pollution."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What happened to the woman?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She lost her way."
+            },
+            {
+              "key": "B",
+              "text": "She lost her bag."
+            },
+            {
+              "key": "C",
+              "text": "She was late for work."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "What do you know about the bag?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has blue flowers on it."
+            },
+            {
+              "key": "B",
+              "text": "It is a gift for the woman's father."
+            },
+            {
+              "key": "C",
+              "text": "There is a notebook in it."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "Is there her ID card in the bag?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, there is."
+            },
+            {
+              "key": "B",
+              "text": "No, there isn't."
+            },
+            {
+              "key": "C",
+              "text": "We don't know."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "What does the man ask the woman to do in the end?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fill in the form."
+            },
+            {
+              "key": "B",
+              "text": "Get her ID card."
+            },
+            {
+              "key": "C",
+              "text": "Go to her office."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "Where does the conversation probably take place?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In a restaurant."
+            },
+            {
+              "key": "B",
+              "text": "In a police station."
+            },
+            {
+              "key": "C",
+              "text": "In a hotel."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "When is the painting competition?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On 13th April."
+            },
+            {
+              "key": "B",
+              "text": "On 7th April."
+            },
+            {
+              "key": "C",
+              "text": "On 30th April."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "Where should competitors go first on the day?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The meeting hall."
+            },
+            {
+              "key": "B",
+              "text": "The playground."
+            },
+            {
+              "key": "C",
+              "text": "The school art room."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "How many hours do competitors have to paint?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Three hours."
+            },
+            {
+              "key": "B",
+              "text": "Five hours."
+            },
+            {
+              "key": "C",
+              "text": "Two hours."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "Which prize will the best painter get?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A concert ticket."
+            },
+            {
+              "key": "B",
+              "text": "A new football."
+            },
+            {
+              "key": "C",
+              "text": "A free trip."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "What's the text type?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A letter."
+            },
+            {
+              "key": "B",
+              "text": "A notice."
+            },
+            {
+              "key": "C",
+              "text": "A story."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-read-a",
       "title": "第二部分 阅读 · 第一节 A篇（Teen Life 青少年暑期项目介绍）",

@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市章丘区教研室",
   "examDate": "2026年1月",
   "examType": "八年级上册期末真题",
-  "totalScore": 120,
-  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026期末",
     "章丘区",
@@ -26,6 +27,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市章丘区八年级（上）期末英语真题卷（2025-2026学年）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 59 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Long time no see."
+            },
+            {
+              "key": "B",
+              "text": "Let's play soccer."
+            },
+            {
+              "key": "C",
+              "text": "Good luck to you."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I will study math."
+            },
+            {
+              "key": "B",
+              "text": "She has a schoolbag."
+            },
+            {
+              "key": "C",
+              "text": "I cleaned the room."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Does he work hard?"
+            },
+            {
+              "key": "B",
+              "text": "Can they bring food?"
+            },
+            {
+              "key": "C",
+              "text": "Will you go fishing?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "She is not happy."
+            },
+            {
+              "key": "B",
+              "text": "They will not be late."
+            },
+            {
+              "key": "C",
+              "text": "I did not wear jeans."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Why do you like news?"
+            },
+            {
+              "key": "B",
+              "text": "Who can we go with?"
+            },
+            {
+              "key": "C",
+              "text": "How did he go there?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "How did the boy get the bird?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He got it from his classmate."
+            },
+            {
+              "key": "B",
+              "text": "He bought it from a shop."
+            },
+            {
+              "key": "C",
+              "text": "He got it from his uncle."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "Where does the woman want to go?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A bus stop."
+            },
+            {
+              "key": "B",
+              "text": "The Science Museum."
+            },
+            {
+              "key": "C",
+              "text": "Long Street."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "What will Mike do first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Take out the rubbish."
+            },
+            {
+              "key": "B",
+              "text": "Do his homework."
+            },
+            {
+              "key": "C",
+              "text": "Wash the clothes."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "How much is the shirt now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "18 dollars."
+            },
+            {
+              "key": "B",
+              "text": "60 dollars."
+            },
+            {
+              "key": "C",
+              "text": "30 dollars."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "What does Mr. Lin do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He's an actor."
+            },
+            {
+              "key": "B",
+              "text": "He's a doctor."
+            },
+            {
+              "key": "C",
+              "text": "He's a teacher."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What is the girl?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A student."
+            },
+            {
+              "key": "B",
+              "text": "A computer seller."
+            },
+            {
+              "key": "C",
+              "text": "A shop worker."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "What does the girl plan to do this summer vacation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Learn English."
+            },
+            {
+              "key": "B",
+              "text": "Do a part-time job."
+            },
+            {
+              "key": "C",
+              "text": "Go to high school."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "What kind of job is the girl going to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Help her uncle sell clothes."
+            },
+            {
+              "key": "B",
+              "text": "Teach her cousin."
+            },
+            {
+              "key": "C",
+              "text": "Help her uncle sell computers."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "Why does the girl need money?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To travel to Canada."
+            },
+            {
+              "key": "B",
+              "text": "To help her uncle."
+            },
+            {
+              "key": "C",
+              "text": "To buy a gift."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "What does the girl want to buy for her friend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A watch."
+            },
+            {
+              "key": "B",
+              "text": "A computer."
+            },
+            {
+              "key": "C",
+              "text": "A bag."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "How old was Tom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "14."
+            },
+            {
+              "key": "B",
+              "text": "15."
+            },
+            {
+              "key": "C",
+              "text": "16."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "Where did Tom and his father go fishing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By the pool."
+            },
+            {
+              "key": "B",
+              "text": "In the park."
+            },
+            {
+              "key": "C",
+              "text": "By the river."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "How much could the winner get as a prize?",
+          "options": [
+            {
+              "key": "A",
+              "text": "$10,000."
+            },
+            {
+              "key": "B",
+              "text": "$20,000."
+            },
+            {
+              "key": "C",
+              "text": "$40,000."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "What did Tom do for the competition?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He made money."
+            },
+            {
+              "key": "B",
+              "text": "He played basketball."
+            },
+            {
+              "key": "C",
+              "text": "He practised painting."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "When did Tom get the letter?",
+          "options": [
+            {
+              "key": "A",
+              "text": "After 2 days."
+            },
+            {
+              "key": "B",
+              "text": "After 2 weeks."
+            },
+            {
+              "key": "C",
+              "text": "After 2 months."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 · A篇",

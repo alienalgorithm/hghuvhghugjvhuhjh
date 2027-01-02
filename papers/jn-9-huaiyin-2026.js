@@ -15,10 +15,419 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "examDate": "2026年11月 · 九上期中质量检测",
   "examType": "区统考期中",
-  "totalScore": 120,
-  "examTime": "笔试 100 分钟（全卷含听力150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "summary": "2026年济南市槐荫区九年级上册期中英语真题（含详解与讲义）：阅读理解 4 篇、阅读理解七选五、补全对话、完形填空、阅读填空、情境运用、作文，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Let's work together."
+            },
+            {
+              "key": "B",
+              "text": "Believe in yourself."
+            },
+            {
+              "key": "C",
+              "text": "Please take a shopping list."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I can't remember very well."
+            },
+            {
+              "key": "B",
+              "text": "I don't quite understand."
+            },
+            {
+              "key": "C",
+              "text": "It was not difficult."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "How brave the woman is!"
+            },
+            {
+              "key": "B",
+              "text": "What amazing changes!"
+            },
+            {
+              "key": "C",
+              "text": "What easy ways to learn!"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "It will be more convenient."
+            },
+            {
+              "key": "B",
+              "text": "You have helped a lot."
+            },
+            {
+              "key": "C",
+              "text": "He wants to be a scientist."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "What did he leave behind?"
+            },
+            {
+              "key": "B",
+              "text": "When did it happen?"
+            },
+            {
+              "key": "C",
+              "text": "Why should we read aloud?"
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "What is John's favorite subject?",
+          "options": [
+            {
+              "key": "A",
+              "text": "History."
+            },
+            {
+              "key": "B",
+              "text": "Chinese."
+            },
+            {
+              "key": "C",
+              "text": "Chemistry."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "Which is the biggest change in Tim's hometown?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The new cinema."
+            },
+            {
+              "key": "B",
+              "text": "The environment."
+            },
+            {
+              "key": "C",
+              "text": "The new school."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "What's the conversation mainly about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Inspiring people."
+            },
+            {
+              "key": "B",
+              "text": "Ways of learning."
+            },
+            {
+              "key": "C",
+              "text": "The changing world."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "Where does the conversation probably take place?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In a hospital."
+            },
+            {
+              "key": "B",
+              "text": "In a flat."
+            },
+            {
+              "key": "C",
+              "text": "In a library."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "What's the relationship between the two speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reporter and student."
+            },
+            {
+              "key": "B",
+              "text": "Doctor and patient."
+            },
+            {
+              "key": "C",
+              "text": "Visitor and guide."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "How did Tom feel about the result?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Upset."
+            },
+            {
+              "key": "B",
+              "text": "Surprised."
+            },
+            {
+              "key": "C",
+              "text": "Bored."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "Why does Tom watch English videos?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To have fun."
+            },
+            {
+              "key": "B",
+              "text": "To improve listening."
+            },
+            {
+              "key": "C",
+              "text": "To make friends."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "Who helped Tom a lot?",
+          "options": [
+            {
+              "key": "A",
+              "text": "His teacher."
+            },
+            {
+              "key": "B",
+              "text": "Tu Youyou."
+            },
+            {
+              "key": "C",
+              "text": "His partners."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "How long does Tom read English books every day?",
+          "options": [
+            {
+              "key": "A",
+              "text": "20 minutes."
+            },
+            {
+              "key": "B",
+              "text": "40 minutes."
+            },
+            {
+              "key": "C",
+              "text": "30 minutes."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "What can we learn about Tom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He feels worried."
+            },
+            {
+              "key": "B",
+              "text": "He is creative."
+            },
+            {
+              "key": "C",
+              "text": "He works hard."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "When did David plan to go to the gym?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 2 p.m."
+            },
+            {
+              "key": "B",
+              "text": "At 4 p.m."
+            },
+            {
+              "key": "C",
+              "text": "At 6 p.m."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "How did David feel when he saw Anna?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Happy."
+            },
+            {
+              "key": "B",
+              "text": "Terrible."
+            },
+            {
+              "key": "C",
+              "text": "Tired."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "What did David do next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tell the truth to Dad."
+            },
+            {
+              "key": "B",
+              "text": "Say thanks to Anna."
+            },
+            {
+              "key": "C",
+              "text": "Finish the housework."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "What happened in the end?",
+          "options": [
+            {
+              "key": "A",
+              "text": "David went to the gym."
+            },
+            {
+              "key": "B",
+              "text": "Anna did the project alone."
+            },
+            {
+              "key": "C",
+              "text": "Dad went to work."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "What can we learn from the story?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stay healthy."
+            },
+            {
+              "key": "B",
+              "text": "Help your friends."
+            },
+            {
+              "key": "C",
+              "text": "Keep your word."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 A 篇（认识 AED）（共5小题，每小题2分，满分10分）",

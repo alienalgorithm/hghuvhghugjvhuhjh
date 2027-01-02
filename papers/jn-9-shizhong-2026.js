@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "examDate": "2026年11月 · 九上期中学业质量检测",
   "examType": "区统考期中",
-  "totalScore": 120,
-  "examTime": "笔试 100 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026真题",
     "市中区",
@@ -27,6 +28,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市市中区九年级（上）期中英语真题卷：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情境运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 个句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "在录音中，你将听到五个句子，从每小题 A、B、C 中选出适当的应答语。每个句子听两遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Never mind."
+            },
+            {
+              "key": "B",
+              "text": "Don't worry."
+            },
+            {
+              "key": "C",
+              "text": "Good idea."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "在录音中，你将听到五个句子，从每小题 A、B、C 中选出适当的应答语。每个句子听两遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Once a month."
+            },
+            {
+              "key": "B",
+              "text": "Last week."
+            },
+            {
+              "key": "C",
+              "text": "Just in a day."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "在录音中，你将听到五个句子，从每小题 A、B、C 中选出适当的应答语。每个句子听两遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sounds good."
+            },
+            {
+              "key": "B",
+              "text": "Thank you."
+            },
+            {
+              "key": "C",
+              "text": "I hope not."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "在录音中，你将听到五个句子，从每小题 A、B、C 中选出适当的应答语。每个句子听两遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nothing is possible."
+            },
+            {
+              "key": "B",
+              "text": "Yes, I'd love to."
+            },
+            {
+              "key": "C",
+              "text": "Not at all. Go ahead."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "在录音中，你将听到五个句子，从每小题 A、B、C 中选出适当的应答语。每个句子听两遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "No, I've never been there."
+            },
+            {
+              "key": "B",
+              "text": "Yes, our life is better now."
+            },
+            {
+              "key": "C",
+              "text": "That changed ten years ago."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "When does Ann review her notes now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the morning."
+            },
+            {
+              "key": "B",
+              "text": "After school."
+            },
+            {
+              "key": "C",
+              "text": "Before going to bed."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "Where does Ben often go during the weekend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To the countryside."
+            },
+            {
+              "key": "B",
+              "text": "To the city centre."
+            },
+            {
+              "key": "C",
+              "text": "To the nature museum."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "Where was the pen made?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In Japan."
+            },
+            {
+              "key": "B",
+              "text": "In Germany."
+            },
+            {
+              "key": "C",
+              "text": "In the US."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "What does the boy suggest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reading the passage as fast as possible."
+            },
+            {
+              "key": "B",
+              "text": "Taking quick notes to grasp the main ideas."
+            },
+            {
+              "key": "C",
+              "text": "Focusing on each new word while reading."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "What is the relationship between the two speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Strangers."
+            },
+            {
+              "key": "B",
+              "text": "Neighbors."
+            },
+            {
+              "key": "C",
+              "text": "Friends."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What is Li Ming's problem?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He can't speak English well."
+            },
+            {
+              "key": "B",
+              "text": "He feels bored with his homework."
+            },
+            {
+              "key": "C",
+              "text": "He can't remember new English words."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "How many types of memory are mentioned?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2."
+            },
+            {
+              "key": "B",
+              "text": "3."
+            },
+            {
+              "key": "C",
+              "text": "4."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "Which of the following is short-term memory?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Memorizing a phone number."
+            },
+            {
+              "key": "B",
+              "text": "Remembering your childhood."
+            },
+            {
+              "key": "C",
+              "text": "Making different ideas connected."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "What advice does Lin Fei give to Li Ming?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Read notes only once before tests."
+            },
+            {
+              "key": "B",
+              "text": "Use mind maps and review regularly."
+            },
+            {
+              "key": "C",
+              "text": "Study for hours without taking breaks."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "What will Li Ming do next?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Give up learning English words."
+            },
+            {
+              "key": "B",
+              "text": "Keep mind-mapping new words."
+            },
+            {
+              "key": "C",
+              "text": "Teach Lin Fei how to study English."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "What did the school build last year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A new library."
+            },
+            {
+              "key": "B",
+              "text": "A new science lab."
+            },
+            {
+              "key": "C",
+              "text": "A new sports centre."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "How many books are there in the library now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "About 120,000."
+            },
+            {
+              "key": "B",
+              "text": "About 10,000."
+            },
+            {
+              "key": "C",
+              "text": "About 20,000."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "What changes have taken place in the school playground?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was covered with grass and much greener."
+            },
+            {
+              "key": "B",
+              "text": "It was turned into a smaller basketball field."
+            },
+            {
+              "key": "C",
+              "text": "It became larger and the track was painted red."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "What new after-school club started this term?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The robot club."
+            },
+            {
+              "key": "B",
+              "text": "The sports club."
+            },
+            {
+              "key": "C",
+              "text": "The art club."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "How does the speaker feel about the new school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Surprised."
+            },
+            {
+              "key": "B",
+              "text": "Worried."
+            },
+            {
+              "key": "C",
+              "text": "Satisfied."
+            }
+          ],
+          "answer": "",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-reading-a",
       "title": "一、阅读理解 · A篇",

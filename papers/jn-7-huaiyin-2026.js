@@ -15,8 +15,9 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市槐荫区教研室",
   "examDate": "2026年1月",
   "examType": "七年级上册期末真题",
-  "totalScore": 120,
-  "examTime": "笔试 90 分钟（含听力全卷150分）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（满分 150 分）",
   "tags": [
     "2026真题",
     "槐荫区",
@@ -26,6 +27,414 @@ window.JINAN_PAPERS.push({
   ],
   "summary": "2026年济南市槐荫区七年级（上）期末英语真题卷（2025-2026学年）：语音辨音、阅读理解 3 篇、阅读六选五、标题匹配、补全对话、完形填空、词汇语法运用、情境运用、书面表达，共 57 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力",
+      "type": "mcq",
+      "subtitle": "共 20 小题，每小题 1.5 分，满分 30 分。第 1～5 题听 5 组句子，第 6～10 题听 5 段对话，第 11～15 题听 1 段长对话，第 16～20 题听 1 篇短文。",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Linda has long black hair."
+            },
+            {
+              "key": "B",
+              "text": "Tom walks to school."
+            },
+            {
+              "key": "C",
+              "text": "Cindy likes drawing pictures."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 2,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Let's clean the classroom."
+            },
+            {
+              "key": "B",
+              "text": "Open the window, please."
+            },
+            {
+              "key": "C",
+              "text": "Don't talk in the library."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 3,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I don't like rainy days."
+            },
+            {
+              "key": "B",
+              "text": "She can't ride a horse."
+            },
+            {
+              "key": "C",
+              "text": "There isn't a key on the desk."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 4,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are there maps on the wall?"
+            },
+            {
+              "key": "B",
+              "text": "Is your birthday in May?"
+            },
+            {
+              "key": "C",
+              "text": "Can you play soccer?"
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 5,
+          "stem": "听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Who is your maths teacher?"
+            },
+            {
+              "key": "B",
+              "text": "Why are you late today?"
+            },
+            {
+              "key": "C",
+              "text": "How old are you?"
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 6,
+          "stem": "Where is the cat?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Under the chair."
+            },
+            {
+              "key": "B",
+              "text": "On the sofa."
+            },
+            {
+              "key": "C",
+              "text": "Behind the door."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 7,
+          "stem": "When is Sam's birthday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "March 12th."
+            },
+            {
+              "key": "B",
+              "text": "March 20th."
+            },
+            {
+              "key": "C",
+              "text": "March 22nd."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 8,
+          "stem": "What subject does Tim like best?",
+          "options": [
+            {
+              "key": "A",
+              "text": "History."
+            },
+            {
+              "key": "B",
+              "text": "English."
+            },
+            {
+              "key": "C",
+              "text": "Maths."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 9,
+          "stem": "What are the speakers talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Making a new friend."
+            },
+            {
+              "key": "B",
+              "text": "Getting a good grade."
+            },
+            {
+              "key": "C",
+              "text": "Winning a game."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 10,
+          "stem": "When will Mike get to the cinema?",
+          "options": [
+            {
+              "key": "A",
+              "text": "At 4:40."
+            },
+            {
+              "key": "B",
+              "text": "At 5:00."
+            },
+            {
+              "key": "C",
+              "text": "At 5:05."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 11,
+          "stem": "What makes Teng Fei happy today?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Joining in a party."
+            },
+            {
+              "key": "B",
+              "text": "Going shopping."
+            },
+            {
+              "key": "C",
+              "text": "Making a gift."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 12,
+          "stem": "When does Lily ask her friends to come?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the morning."
+            },
+            {
+              "key": "B",
+              "text": "In the afternoon."
+            },
+            {
+              "key": "C",
+              "text": "In the evening."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 13,
+          "stem": "Why does Lily ask her friends to come earlier?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To cook food."
+            },
+            {
+              "key": "B",
+              "text": "To help with some work."
+            },
+            {
+              "key": "C",
+              "text": "To play games."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 14,
+          "stem": "What gift does Teng Fei want to buy for Lily?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A watch."
+            },
+            {
+              "key": "B",
+              "text": "A birthday card."
+            },
+            {
+              "key": "C",
+              "text": "A storybook."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 15,
+          "stem": "Where are the speakers now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In the gift shop."
+            },
+            {
+              "key": "B",
+              "text": "At home."
+            },
+            {
+              "key": "C",
+              "text": "In the school."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 16,
+          "stem": "What is the meeting time of the English Drama Club?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On Tuesdays."
+            },
+            {
+              "key": "B",
+              "text": "On Wednesdays."
+            },
+            {
+              "key": "C",
+              "text": "On Thursdays."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 17,
+          "stem": "What is Wang Fang's favourite subject?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Maths."
+            },
+            {
+              "key": "B",
+              "text": "Science."
+            },
+            {
+              "key": "C",
+              "text": "English."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        },
+        {
+          "num": 18,
+          "stem": "What club is Bill in?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The English Drama Club."
+            },
+            {
+              "key": "B",
+              "text": "The Robotics Club."
+            },
+            {
+              "key": "C",
+              "text": "The Basketball Club."
+            }
+          ],
+          "answer": "B",
+          "score": 1.5
+        },
+        {
+          "num": 19,
+          "stem": "What are the club teachers like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Friendly."
+            },
+            {
+              "key": "B",
+              "text": "Busy."
+            },
+            {
+              "key": "C",
+              "text": "Clever."
+            }
+          ],
+          "answer": "A",
+          "score": 1.5
+        },
+        {
+          "num": 20,
+          "stem": "What does Wang Fang think of school clubs?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Boring and difficult."
+            },
+            {
+              "key": "B",
+              "text": "Big and different."
+            },
+            {
+              "key": "C",
+              "text": "Interesting and helpful."
+            }
+          ],
+          "answer": "C",
+          "score": 1.5
+        }
+      ]
+    },
     {
       "id": "sec-phonetics",
       "title": "一、语音辨音（共5小题，每小题1分，满分5分）",
